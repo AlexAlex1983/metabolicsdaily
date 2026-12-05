@@ -3,13 +3,14 @@ name: Newsletter
 # "The Week in Metabolic Health" — composed from the week's best articles and created in
 # Buttondown (draft or sent, see settings.yaml -> newsletter). Fridays ~08:20 CET.
 on:
-  schedule:
-    - cron: "19 7 * * 5"          # weekly issue (+ language editions as drafts)
-    - cron: "41 17 * * *"         # congress daily: only does something on ATS / ERS congress days
+  # PAUSED (5 Dec 2026): automatic runs are off until Alex switches the news on. To switch on, remove the # below.
+  # schedule:
+  #  - cron: "19 7 * * 5"          # weekly issue (+ language editions as drafts)
+  #  - cron: "41 17 * * *"         # congress daily: only does something on congress days (awareness.yaml)
   workflow_dispatch:
     inputs:
       kind:
-        description: "weekly = The Week in Metabolic Health (+ language editions; first Friday also the patients monthly) · congress-daily = today's congress email · patients-monthly = Living with lung conditions (now)"
+        description: "weekly = The Week in Metabolic Health (+ language editions; first Friday also the patients monthly) · congress-daily = today's congress email · patients-monthly = Living with metabolic conditions (now)"
         type: choice
         options: [weekly, congress-daily, patients-monthly]
         default: weekly

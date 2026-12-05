@@ -7,8 +7,9 @@ name: Slot clock
 # (a duplicate start just waits in the queue; at most one clock runs at a time).
 
 on:
-  schedule:
-    - cron: "23 */2 * * *"
+  # PAUSED (5 Dec 2026): automatic runs are off until Alex switches the news on. To switch on, remove the # below.
+  # schedule:
+  #  - cron: "23 */2 * * *"
   workflow_dispatch:
 
 permissions:

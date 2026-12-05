@@ -1,9 +1,10 @@
 name: Follow
 
 on:
-  schedule:
+  # PAUSED (5 Dec 2026): automatic runs are off until Alex switches the news on. To switch on, remove the # below.
+  # schedule:
     # every 6 hours (00:41, 06:41, 12:41, 18:41 UTC)
-    - cron: "41 */6 * * *"
+  #  - cron: "41 */6 * * *"
   workflow_dispatch:
 
 permissions:
