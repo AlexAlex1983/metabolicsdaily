@@ -1,0 +1,179 @@
+name: Pipeline
+
+on:
+  # Scheduled runs are started by the "Slot clock" workflow (slot-clock.yml) at the times in
+  # config/settings.yaml (publishing.slots + publishing.write_times). GitHub's own cron was
+  # often hours late or skipped (9 Nov 2026: no slot fired between 10:00 and 14:46 CET).
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "all = full run · publish-slot = publish one ready article if a slot is due · write = collect + write into ready queue · release/discard = act on a held article · build = rebuild site only · linkedin-test = send one sample to Make · check-handles = look up X handles given in slug (comma-separated) · add-image = download image_url as the picture for slug, then build · from-url = write an article from the page at url (press release, announcement) and publish it at the next slot · qa = publish the email Q&A file given in slug (content/qa/<name>.md) · featured-test = send one sample featured email to editor@ only · tracker = fill the open-data tracker from published Approvals/Policy articles (backfill), then build"
+        type: choice
+        options: [all, publish-slot, write, release, discard, build, linkedin-test, check-handles, add-image, from-url, qa, featured-test, tracker]
+        default: all
+      slug:
+        description: "Article slug (for release/discard/add-image)"
+        required: false
+      image_url:
+        description: "add-image: direct URL of a picture we have the right to use (jpg/png/webp)"
+        required: false
+      image_credit:
+        description: "add-image: credit line shown under the picture, e.g. NASA Worldview"
+        required: false
+      url:
+        description: "from-url: link to the press release / announcement / news page"
+        required: false
+      category:
+        description: "from-url: optional section — voices, research, policy, approvals, people, events (blank = automatic)"
+        required: false
+      source_text:
+        description: "from-url: optional pasted source text (e.g. a paywalled editorial) used instead of fetching url; url is still cited. Not saved in the repo."
+        required: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pipeline
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main   # latest state, not the commit at queue time (queued runs otherwise conflict)
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Run
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
+          X_API_KEY: ${{ secrets.X_API_KEY }}
+          X_API_SECRET: ${{ secrets.X_API_SECRET }}
+          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+          X_ACCESS_SECRET: ${{ secrets.X_ACCESS_SECRET }}
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+          LINKEDIN_LI_AT: ${{ secrets.LINKEDIN_LI_AT }}
+          LINKEDIN_ORG_ID: ${{ secrets.LINKEDIN_ORG_ID }}
+          MAKE_LINKEDIN_WEBHOOK: ${{ secrets.MAKE_LINKEDIN_WEBHOOK }}
+          LINKEDIN_ACCESS_TOKEN: ${{ secrets.LINKEDIN_ACCESS_TOKEN }}
+          LINKEDIN_REFRESH_TOKEN: ${{ secrets.LINKEDIN_REFRESH_TOKEN }}
+          LINKEDIN_CLIENT_ID: ${{ secrets.LINKEDIN_CLIENT_ID }}
+          LINKEDIN_CLIENT_SECRET: ${{ secrets.LINKEDIN_CLIENT_SECRET }}
+          NCBI_API_KEY: ${{ secrets.NCBI_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHANNEL: ${{ secrets.TELEGRAM_CHANNEL }}
+          TELEGRAM_ADMIN_CHAT_ID: ${{ secrets.TELEGRAM_ADMIN_CHAT_ID }}
+          IN_SLUG: ${{ github.event.inputs.slug }}
+          IN_IMAGE_URL: ${{ github.event.inputs.image_url }}
+          IN_IMAGE_CREDIT: ${{ github.event.inputs.image_credit }}
+          IN_URL: ${{ github.event.inputs.url }}
+          IN_CATEGORY: ${{ github.event.inputs.category }}
+          IN_SOURCE_TEXT: ${{ github.event.inputs.source_text }}
+        run: |
+          ACTION="${{ github.event.inputs.action }}"
+          if [ -z "$ACTION" ]; then
+            if [ "${{ github.event.schedule }}" = "7 5,8,11,14,17,20 * * *" ]; then ACTION=write; else ACTION=publish-slot; fi
+          fi
+          echo "Action: $ACTION"
+          if [ "$ACTION" = "release" ] || [ "$ACTION" = "discard" ]; then
+            python -m metabolicsdaily.run "$ACTION" "${{ github.event.inputs.slug }}"
+            python -m metabolicsdaily.run build
+          elif [ "$ACTION" = "check-handles" ]; then
+            python -m metabolicsdaily.run check-handles "${{ github.event.inputs.slug }}"
+            python -m metabolicsdaily.run build
+          elif [ "$ACTION" = "linkedin-test" ]; then
+            python -m metabolicsdaily.run build
+          elif [ "$ACTION" = "add-image" ]; then
+            python -m metabolicsdaily.run add-image "$IN_SLUG" "$IN_IMAGE_URL" "$IN_IMAGE_CREDIT"
+            python -m metabolicsdaily.run build
+          elif [ "$ACTION" = "from-url" ]; then
+            python -m metabolicsdaily.run from-url "$IN_URL" "$IN_CATEGORY"
+          elif [ "$ACTION" = "qa" ]; then
+            python -m metabolicsdaily.run qa "$IN_SLUG"
+          elif [ "$ACTION" = "write" ] || [ "$ACTION" = "publish-slot" ]; then
+            python -m metabolicsdaily.run "$ACTION"
+          elif [ "$ACTION" = "build" ]; then
+            python -m metabolicsdaily.run build
+          elif [ "$ACTION" = "tracker" ]; then
+            python -m metabolicsdaily.run tracker 80
+          else
+            python -m metabolicsdaily.run all
+          fi
+
+      - name: Save state and articles
+        run: |
+          git config user.name "metabolicsdaily-bot"
+          git config user.email "metabolicsdaily-bot@users.noreply.github.com"
+          git add data content
+          git diff --cached --quiet || git commit -m "pipeline: $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase -q origin main && git push
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      # GitHub sometimes can't find the just-uploaded artifact ("No artifacts named github-pages"):
+      # wait and try again instead of failing the run and skipping the social step.
+      - id: deploy_first
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+
+      - name: Wait before retrying deploy
+        if: ${{ steps.deploy_first.outcome == 'failure' }}
+        run: sleep 45
+
+      - id: deploy_retry
+        if: ${{ steps.deploy_first.outcome == 'failure' }}
+        uses: actions/deploy-pages@v4
+
+      - id: deploy
+        name: Deploy result
+        run: echo "page_url=${{ steps.deploy_first.outputs.page_url || steps.deploy_retry.outputs.page_url }}" >> "$GITHUB_OUTPUT"
+
+      - name: Share on LinkedIn + Bluesky, featured emails (after deploy, so images are online)
+        if: ${{ github.event.inputs.action != 'discard' }}
+        env:
+          BLUESKY_HANDLE: ${{ secrets.BLUESKY_HANDLE }}
+          BLUESKY_APP_PASSWORD: ${{ secrets.BLUESKY_APP_PASSWORD }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
+          MAKE_LINKEDIN_WEBHOOK: ${{ secrets.MAKE_LINKEDIN_WEBHOOK }}
+          LINKEDIN_ORG_ID: ${{ secrets.LINKEDIN_ORG_ID }}
+          LINKEDIN_ACCESS_TOKEN: ${{ secrets.LINKEDIN_ACCESS_TOKEN }}
+          LINKEDIN_REFRESH_TOKEN: ${{ secrets.LINKEDIN_REFRESH_TOKEN }}
+          LINKEDIN_CLIENT_ID: ${{ secrets.LINKEDIN_CLIENT_ID }}
+          LINKEDIN_CLIENT_SECRET: ${{ secrets.LINKEDIN_CLIENT_SECRET }}
+        run: |
+          sleep 60
+          if [ "${{ github.event.inputs.action }}" = "featured-test" ]; then
+            python -m metabolicsdaily.run featured-test
+            exit $?
+          fi
+          if [ "${{ github.event.inputs.action }}" = "linkedin-test" ]; then
+            python -m metabolicsdaily.run linkedin-test
+            exit 0
+          fi
+          python -m metabolicsdaily.run social
+          git add content data
+          git diff --cached --quiet || git commit -m "social: $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase -q origin main && git push

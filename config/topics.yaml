@@ -1,0 +1,65 @@
+# What counts as metabolic-health news (diabetes, obesity, kidney, liver).
+
+categories:
+  voices:    "Voices — what clinicians, researchers, advocates and organisations are saying"
+  research:  "New Paper Alert — new studies and reviews"
+  policy:    "Policy & Prevention — WHO/UN/national policy, food and nutrition policy, access to medicines"
+  approvals: "Approvals & Trials — regulatory decisions, trial readouts, new devices and drugs"
+  people:    "People — appointments, awards, career moves"
+  events:    "Events — congresses, webinars, calls for grants"
+
+# Keyword query used for X and LinkedIn search (kept short: X query limit is 512 chars)
+# Single quotes keep the inner double quotes, so multi-word terms are searched as exact phrases.
+keywords:
+  - '"type 1 diabetes"'
+  - '"type 2 diabetes"'
+  - 'obesity'
+  - 'GLP-1'
+  - '"chronic kidney disease"'
+  - 'dialysis'
+  - 'MASLD'
+  - 'MASH'
+  - 'cirrhosis'
+  - '"metabolic health"'
+
+# X search for the People section (appointments, elections, awards, obituaries). The run adds
+# "lang:en -is:retweet -is:reply". Keep under ~470 characters.
+people_query: >-
+  ("elected president" OR "named president" OR "new president" OR "president-elect" OR appointed
+  OR "editor-in-chief" OR congratulations OR awarded OR "award winner" OR honoured OR honored
+  OR "lifetime achievement") (diabetes OR endocrinology OR obesity OR nephrology OR "kidney foundation"
+  OR hepatology OR "liver foundation" OR EASD OR EASL OR ADASciSessions)
+
+# Top journals or trials/meta-analyses/reviews on the four areas. GUESS (5 Dec 2026): tune after the first runs.
+pubmed_query: >-
+  (("diabetes mellitus"[MeSH] OR obesity[MeSH] OR "renal insufficiency, chronic"[MeSH]
+  OR "non-alcoholic fatty liver disease"[MeSH] OR MASLD[tiab] OR MASH[tiab] OR "liver cirrhosis"[MeSH]
+  OR GLP-1[tiab] OR "chronic kidney disease"[tiab] OR "type 2 diabetes"[tiab] OR "type 1 diabetes"[tiab])
+  AND (randomized controlled trial[pt] OR meta-analysis[pt] OR systematic review[pt]
+  OR "Lancet"[ta] OR "N Engl J Med"[ta] OR "Lancet Diabetes Endocrinol"[ta] OR "Diabetes Care"[ta]
+  OR "Diabetologia"[ta] OR "J Am Soc Nephrol"[ta] OR "Kidney Int"[ta] OR "J Hepatol"[ta]
+  OR "Hepatology"[ta] OR "JAMA"[ta] OR "BMJ"[ta] OR "Nat Med"[ta]))
+
+rss_feeds:
+  - name: "WHO news"
+    url: "https://www.who.int/rss-feeds/news-english.xml"
+  - name: "Google News — diabetes"
+    url: "https://news.google.com/rss/search?q=%22type+2+diabetes%22+OR+%22type+1+diabetes%22+when:2d&hl=en&gl=US&ceid=US:en"
+  - name: "Google News — obesity"
+    url: "https://news.google.com/rss/search?q=obesity+OR+%22weight-loss+drug%22+when:2d&hl=en&gl=US&ceid=US:en"
+  - name: "Google News — GLP-1"
+    url: "https://news.google.com/rss/search?q=GLP-1+OR+semaglutide+OR+tirzepatide+when:2d&hl=en&gl=US&ceid=US:en"
+  - name: "Google News — kidney disease"
+    url: "https://news.google.com/rss/search?q=%22chronic+kidney+disease%22+OR+dialysis+when:2d&hl=en&gl=US&ceid=US:en"
+  - name: "Google News — liver disease"
+    url: "https://news.google.com/rss/search?q=MASLD+OR+MASH+OR+%22fatty+liver%22+OR+cirrhosis+when:2d&hl=en&gl=US&ceid=US:en"
+  # --- Approvals & Trials ---
+  - name: "Google News — metabolic approvals"
+    url: "https://news.google.com/rss/search?q=%28FDA+OR+EMA+OR+CHMP+OR+MHRA%29+%28approves+OR+approval+OR+recommends%29+%28diabetes+OR+obesity+OR+%22kidney+disease%22+OR+MASH+OR+cirrhosis+OR+hepatitis%29+when:3d&hl=en&gl=US&ceid=US:en"
+  - name: "Google News — metabolic trial results"
+    url: "https://news.google.com/rss/search?q=%28%22phase+3%22+OR+%22phase+III%22+OR+%22topline+results%22+OR+%22phase+2%22%29+%28diabetes+OR+obesity+OR+%22kidney+disease%22+OR+MASH+OR+%22liver+disease%22%29+when:3d&hl=en&gl=US&ceid=US:en"
+  # --- People ---
+  - name: "Google News — metabolic appointments"
+    url: "https://news.google.com/rss/search?q=%28appointed+OR+%22named+president%22+OR+%22elected+president%22+OR+%22new+CEO%22+OR+%22editor-in-chief%22%29+%28diabetes+OR+endocrinology+OR+nephrology+OR+hepatology+OR+%22kidney+foundation%22+OR+%22liver+foundation%22%29+when:7d&hl=en&gl=US&ceid=US:en"
+  - name: "Google News — metabolic awards"
+    url: "https://news.google.com/rss/search?q=%28award+OR+honoured+OR+honored+OR+obituary%29+%28endocrinologist+OR+diabetologist+OR+nephrologist+OR+hepatologist%29+when:7d&hl=en&gl=US&ceid=US:en"

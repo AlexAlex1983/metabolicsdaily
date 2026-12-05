@@ -1,0 +1,139 @@
+{% extends "base.html" %}
+{% block description %}{{ post.dek }}{% endblock %}
+{% block head %}
+<link rel="canonical" href="{{ base }}/news/{{ post.slug }}/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="{{ post.headline }}">
+<meta property="og:description" content="{{ post.dek }}">
+<meta property="og:url" content="{{ base }}/news/{{ post.slug }}/">
+<meta property="og:image" content="{{ base }}/cards/{{ post.slug }}.png?v={{ build_id }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="{{ base }}/cards/{{ post.slug }}.png?v={{ build_id }}">
+{% if site.x_handle %}<meta name="twitter:site" content="@{{ site.x_handle }}">{% endif %}
+<script type="application/ld+json">
+{{ {"@context": "https://schema.org", "@type": "NewsArticle", "headline": post.headline, "description": post.dek,
+    "datePublished": post.date|isodate, "dateModified": post.date|isodate, "url": base ~ "/news/" ~ post.slug ~ "/",
+    "mainEntityOfPage": {"@type": "WebPage", "@id": base ~ "/news/" ~ post.slug ~ "/"},
+    "author": {"@type": "Organization", "name": site.name, "url": base ~ "/"},
+    "articleSection": post.category_label, "inLanguage": site.language or "en",
+    "publisher": {"@type": "Organization", "name": site.name, "url": base ~ "/",
+                  "logo": {"@type": "ImageObject", "url": base ~ "/static/icons/logo-512.png", "width": 512, "height": 512}},
+    "isBasedOn": post.source.url, "image": [base ~ "/cards/" ~ post.slug ~ ".png"], "keywords": post.tags|join(", ")}|tojson }}
+</script>
+{% endblock %}
+{% block content %}
+{% set url = base ~ "/news/" ~ post.slug ~ "/" %}
+{% set x_embed = post.embed and post.embed.type == "x" and post.embed.url %}
+<div class="story cat-{{ post.category }}">
+<article class="article">
+  <header class="story-head">
+    <a class="kicker" href="{{ root }}{{ post.category }}/">{{ post.category_label }}</a>
+    <h1>{{ post.headline }}</h1>
+    <p class="dek">{{ post.dek }}</p>
+    <div class="byline">
+      <p class="meta"><span class="by">By {{ site.name }}</span> · <time datetime="{{ post.date|isodate }}">{{ post.date|datefmt }}</time> · {{ post.read_min }} min read<br>
+        Source: <a href="{{ post.source.url }}" rel="nofollow noopener" target="_blank">{{ post.source.author_name or "original" }}</a>{% if post.source_type %} · <span class="stype stype-{{ post.source_type.key }}" title="What this article is based on">{{ post.source_type.label }}</span>{% endif %}</p>
+      <p class="share" aria-label="Share">
+        <a href="https://x.com/intent/post?text={{ post.headline|urlencode }}&url={{ url|urlencode }}{% if site.x_handle %}&via={{ site.x_handle }}{% endif %}" target="_blank" rel="noopener">Share on X</a>
+        <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ url|urlencode }}" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="{{ url }}" data-copy="{{ url }}">Copy link</a>
+      </p>
+    </div>
+  </header>
+
+  <figure class="hero-wrap">
+    <img class="hero" src="{{ root }}thumbs/{{ post.slug }}.png?v={{ build_id }}" alt="" width="1200" height="630">
+    {% if post.has_picture and post.picture_credit %}<figcaption class="credit">Image: {{ post.picture_credit }}</figcaption>{% endif %}
+  </figure>
+
+  {% if post.for_patients %}
+  <aside class="plain" aria-labelledby="plain-h">
+    <h2 id="plain-h">In plain words <span>for patients and families</span></h2>
+    <p>{{ post.for_patients }}</p>
+    <p class="plain-note">A short summary of the source, not medical advice. Don't change any treatment without talking to your doctor, nurse or pharmacist. <a href="{{ root }}living-with/">More for people living with metabolic conditions →</a></p>
+  </aside>
+  {% endif %}
+
+  {% if post.key_quote %}<blockquote class="pull">“{{ post.key_quote }}”{% if post.source.author_name %}<cite>— {{ post.source.author_name }}</cite>{% endif %}</blockquote>{% endif %}
+
+  <div class="body">{{ post.html|safe }}</div>
+
+  {% if post.figure %}
+  <figure class="source-figure">
+    <a href="{{ post.figure.source_url }}" rel="nofollow noopener" target="_blank"><img src="{{ root }}figures/{{ post.figure.file }}" alt="{{ post.figure.caption }}" loading="lazy"></a>
+    <figcaption>{{ post.figure.caption }}<span class="credit">Figure: {{ post.figure.credit }} · {{ post.figure.licence }}{% if post.figure.licence != "Public domain" %} · reproduced unchanged{% endif %}</span></figcaption>
+  </figure>
+  {% endif %}
+
+  {% set nl_id = "nl-a" %}{% set nl_compact = true %}{% set nl_source = base ~ "/news/" ~ post.slug ~ "/" %}
+  {% include "_newsletter.html" %}
+
+  <section class="source">
+    <h2>{% if post.kind == "qa" %}About the interviewee{% elif post.kind == "story" %}About this story{% else %}Original source{% endif %}</h2>
+    {% if post.kind == "story" %}<p>This is one person's experience, published in their own words with their written permission. It is not medical advice. <a href="{{ root }}share-your-story/">Share your story</a> · <a href="{{ root }}living-with/">Support communities</a></p>{% endif %}
+    {% if x_embed %}
+      <div class="xpost">
+        <blockquote class="twitter-tweet" data-dnt="true" data-conversation="none">
+          {% if post.key_quote %}<p>“{{ post.key_quote }}”</p>{% endif %}
+          — {{ post.source.author_name or "Post" }} <a href="{{ post.embed.url }}">View the post on X</a>
+        </blockquote>
+      </div>
+      <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+    {% elif post.embed.type == "linkedin" and post.embed.embed_url %}
+      <iframe src="{{ post.embed.embed_url }}" height="560" width="100%" frameborder="0" allowfullscreen title="LinkedIn post"></iframe>
+    {% elif post.kind != "story" %}
+      <a class="sourcecard" href="{{ post.source.url }}" rel="nofollow noopener" target="_blank">
+        <strong>{{ post.source.title or post.source.author_name or post.source.url }}</strong>
+        <span>{% if post.source.extra and post.source.extra.journal %}{{ post.source.extra.journal }} · {% endif %}{{ post.source.url }}</span>
+      </a>
+    {% endif %}
+  </section>
+
+  {% if post.tags %}<p class="tags">{% for t in post.tags %}<span>#{{ t }}</span>{% endfor %}</p>{% endif %}
+</article>
+
+{% if latest %}
+<aside class="latest story-rail" aria-labelledby="latest-h">
+  <h2 id="latest-h" class="rail-title"><span class="pulse" aria-hidden="true"></span>Latest</h2>
+  <ol>
+  {% for p in latest %}
+    <li class="cat-{{ p.category }}"><time datetime="{{ p.date|isodate }}" data-rel>{{ p.date|shortdate }}</time> <a class="kicker" href="{{ root }}{{ p.category }}/">{{ p.category_label }}</a>
+      <a class="hl" href="{{ root }}news/{{ p.slug }}/">{{ p.headline }}</a></li>
+  {% endfor %}
+  </ol>
+</aside>
+{% endif %}
+</div>
+
+{% macro cardrow(items) %}
+  {% for r in items %}
+    <article class="card compact cat-{{ r.category }}">
+      <a class="thumb" href="{{ root }}news/{{ r.slug }}/" tabindex="-1" aria-hidden="true"><img src="{{ root }}thumbs/{{ r.slug }}.png?v={{ build_id }}" alt="" loading="lazy" width="1200" height="630"></a>
+      <a class="kicker" href="{{ root }}{{ r.category }}/">{{ r.category_label }}</a>
+      <h3><a href="{{ root }}news/{{ r.slug }}/">{{ r.headline }}</a></h3>
+      <p class="meta"><time datetime="{{ r.date|isodate }}" data-rel>{{ r.date|shortdate }}</time></p>
+    </article>
+  {% endfor %}
+{% endmacro %}
+
+{% if related %}
+<section class="sect">
+  <header class="sect-head"><h2>Related stories</h2></header>
+  <div class="row four">{{ cardrow(related) }}</div>
+</section>
+{% endif %}
+{% if more %}
+<section class="sect cat-{{ post.category }}">
+  <header class="sect-head"><h2><a href="{{ root }}{{ post.category }}/">More in {{ post.category_label }}</a></h2>
+    <a class="more" href="{{ root }}{{ post.category }}/">See all <span aria-hidden="true">→</span></a></header>
+  <div class="row three">{{ cardrow(more) }}</div>
+</section>
+{% endif %}
+{% if post.kind == "qa" %}
+<p class="howmade">This Q&amp;A was conducted by email; the answers are published as given, with the interviewee's agreement. Introduction by {{ site.name }} under our <a href="{{ root }}editorial-policy/">editorial standards</a>. Spotted an error? <a href="{{ root }}opt-out/">Request a correction</a>.</p>
+{% else %}
+<p class="howmade">{{ site.name }} reports on public posts, papers and news from the diabetes, obesity, kidney and liver community. This article is based on the source linked above and was produced with AI-assisted tools under our <a href="{{ root }}editorial-policy/">editorial standards</a>; facts and quotes are checked against the original before publication. Featured here, or spotted an error? <a href="{{ root }}opt-out/">Request a correction or removal</a>.</p>
+{% endif %}
+{% endblock %}

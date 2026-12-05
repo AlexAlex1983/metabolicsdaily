@@ -1,0 +1,29 @@
+# Caregivers space: /caregivers/ — practical guides from trusted patient organisations for people
+# who look after someone with diabetes, obesity, kidney disease or liver disease, plus Metabolics Daily
+# news that matters to families. Metabolics Daily does not write its own medical advice here: every guide
+# links to the organisation's own page.
+# FIRST VERSION (5 Dec 2026): links point to the organisations' main sites and still need a click-check.
+
+intro: >-
+  Looking after someone with a long-term condition — a child with type 1 diabetes, a parent on dialysis,
+  a partner with liver disease — is demanding. This page brings together guides from trusted patient
+  organisations, and the news that matters to families and carers.
+safety: >-
+  This page links to information; it is not medical advice. If the person you care for suddenly becomes
+  very unwell — for example confused, very drowsy or unconscious, or vomiting blood — call your local
+  emergency number. For everything else, talk to their doctor, nurse, dietitian or pharmacist.
+
+sections:
+  - title: "Getting started as a carer"
+    guides:
+      - {title: "Diabetes information and support", org: "Diabetes UK", url: "https://www.diabetes.org.uk/"}
+      - {title: "Kidney disease support", org: "Kidney Care UK", url: "https://www.kidneycareuk.org/"}
+      - {title: "Liver disease information", org: "British Liver Trust", url: "https://britishlivertrust.org.uk/"}
+  - title: "Children and young people"
+    guides:
+      - {title: "Type 1 diabetes in children", org: "Breakthrough T1D", url: "https://www.breakthrought1d.org/"}
+
+# Metabolics Daily articles shown under "News for families and carers" (headline/dek/body, case-insensitive)
+news_keywords: ["caregiver", "carer", "family members", "families", "self-management", "insulin pump",
+                "action plan", "dialysis at home", "home dialysis", "home-based", "living with", "patient-reported", "palliative", "end-of-life", "transplant",
+                "patient organisation", "patient advocate", "patients and families", "quality of life"]

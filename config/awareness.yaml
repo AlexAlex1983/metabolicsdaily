@@ -1,0 +1,56 @@
+# Awareness days. Around each day (days_before .. days_after) the pipeline:
+#   * adds an extra Google News query and an X hashtag search for the day,
+#   * gives matching items a ranking boost (settings.yaml -> awareness.boost),
+#   * puts the day's hashtag first on X/LinkedIn posts about it,
+#   * shows a banner on the homepage linking to the day's page (/days/<slug>/).
+# date: "MM-DD" for a fixed date, or e.g. "second thursday of march".
+# match: words/phrases (case-insensitive) that make an article "about" the day.
+# Optional hub-page extras: theme / theme_url, watch / watch_url, facts: [{figure, text, source, url}] —
+# sourced figures only. FIRST VERSION (5 Dec 2026): no facts or themes added yet; add them from the
+# organisers' own pages before each day.
+
+days_before: 3
+days_after: 1
+
+days:
+  - slug: world-diabetes-day
+    name: "World Diabetes Day"
+    date: "11-14"
+    organiser: "IDF"
+    hashtag: "#WorldDiabetesDay"
+    days_before: 5
+    match: ["diabetes", "WorldDiabetesDay", "World Diabetes Day", "insulin"]
+    news_query: '"World Diabetes Day" OR diabetes'
+  - slug: world-obesity-day
+    name: "World Obesity Day"
+    date: "03-04"
+    organiser: "World Obesity Federation"
+    hashtag: "#WorldObesityDay"
+    match: ["obesity", "WorldObesityDay", "World Obesity Day"]
+    news_query: '"World Obesity Day" OR obesity'
+  - slug: world-kidney-day
+    name: "World Kidney Day"
+    date: "second thursday of march"
+    organiser: "ISN and IFKF"
+    hashtag: "#WorldKidneyDay"
+    match: ["kidney", "CKD", "renal", "dialysis", "WorldKidneyDay", "World Kidney Day"]
+    news_query: '"World Kidney Day" OR "kidney disease"'
+  - slug: world-liver-day
+    name: "World Liver Day"
+    date: "04-19"
+    hashtag: "#WorldLiverDay"
+    match: ["liver", "MASLD", "MASH", "fatty liver", "cirrhosis", "WorldLiverDay", "World Liver Day"]
+    news_query: '"World Liver Day" OR "liver disease"'
+  - slug: world-hepatitis-day
+    name: "World Hepatitis Day"
+    date: "07-28"
+    organiser: "WHO"
+    hashtag: "#WorldHepatitisDay"
+    match: ["hepatitis", "HBV", "HCV", "WorldHepatitisDay", "World Hepatitis Day"]
+    news_query: '"World Hepatitis Day" OR hepatitis'
+
+# Congresses: live coverage mode for the meeting (same machinery, a date range).
+# date/until = first and last congress day (YYYY-MM-DD, from the organisers' sites).
+# TO ADD once dates are checked: ADA Scientific Sessions 2027, EASL Congress 2027, ERA Congress 2027,
+# EASD 2027, ASN Kidney Week 2027, ObesityWeek / European Congress on Obesity 2027.
+congresses: []

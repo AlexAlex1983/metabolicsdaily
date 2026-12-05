@@ -1,0 +1,71 @@
+# Topic hubs: /topics/<slug>/ — latest news, papers, approvals and guidelines for one disease or theme.
+# An article belongs to a hub when it has one of `tags` (writer tags) or one of `keywords`
+# (case-insensitive, in headline/dek). `days`: awareness.yaml slugs shown on the hub — their sourced
+# facts appear in the "Key facts" box. `resources`: reference pages.
+# No unsourced facts here: intro text describes what the hub covers, nothing more.
+# FIRST VERSION (5 Dec 2026): resource URLs are the organisations' main pages and still need a click-check.
+
+hubs:
+  - slug: diabetes
+    name: "Diabetes"
+    intro: "Type 1, type 2 and gestational diabetes: new treatments, technology, guidelines, access to insulin and care."
+    tags: [diabetes, type-1, type-2, technology]
+    keywords: ["diabetes", "diabetic", "insulin", "HbA1c", "glucose", "T1D", "T2D"]
+    days: [world-diabetes-day]
+    resources:
+      - {title: "WHO fact sheet: Diabetes", url: "https://www.who.int/news-room/fact-sheets/detail/diabetes", org: "WHO"}
+      - {title: "Standards of Care in Diabetes", url: "https://diabetesjournals.org/care", org: "American Diabetes Association"}
+      - {title: "IDF Diabetes Atlas", url: "https://diabetesatlas.org/", org: "International Diabetes Federation"}
+  - slug: obesity
+    name: "Obesity"
+    intro: "Obesity: GLP-1 and other obesity medicines, surgery, prevention, policy and the people working on it."
+    tags: [obesity, glp-1]
+    keywords: ["obesity", "overweight", "weight loss", "weight-loss", "GLP-1", "semaglutide", "tirzepatide", "bariatric"]
+    days: [world-obesity-day]
+    resources:
+      - {title: "WHO fact sheet: Obesity and overweight", url: "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight", org: "WHO"}
+      - {title: "World Obesity Federation", url: "https://www.worldobesity.org/", org: "World Obesity"}
+  - slug: kidney
+    name: "Kidney disease"
+    intro: "Chronic kidney disease, dialysis and transplantation: research, new treatments, guidelines and access to care."
+    tags: [kidney, ckd, dialysis, transplant]
+    keywords: ["kidney", "renal", "CKD", "dialysis", "nephropathy", "eGFR"]
+    days: [world-kidney-day]
+    resources:
+      - {title: "KDIGO guidelines", url: "https://kdigo.org/guidelines/", org: "KDIGO"}
+      - {title: "International Society of Nephrology", url: "https://www.theisn.org/", org: "ISN"}
+  - slug: liver
+    name: "Liver disease"
+    intro: "Fatty liver disease (MASLD/MASH), cirrhosis, viral hepatitis and liver cancer: trials, approvals and guidelines."
+    tags: [liver, masld, cirrhosis, hepatitis, liver-cancer]
+    keywords: ["liver", "MASLD", "MASH", "NAFLD", "NASH", "fatty liver", "cirrhosis", "hepatitis", "hepatic"]
+    days: [world-hepatitis-day, world-liver-day]
+    resources:
+      - {title: "EASL Clinical Practice Guidelines", url: "https://easl.eu/publications/clinical-practice-guidelines/", org: "EASL"}
+      - {title: "WHO fact sheet: Hepatitis B", url: "https://www.who.int/news-room/fact-sheets/detail/hepatitis-b", org: "WHO"}
+      - {title: "WHO fact sheet: Hepatitis C", url: "https://www.who.int/news-room/fact-sheets/detail/hepatitis-c", org: "WHO"}
+  - slug: glp-1
+    name: "GLP-1 & new medicines"
+    intro: "GLP-1 and related medicines across diabetes, obesity, kidney and liver disease: trials, approvals, supply and prices."
+    tags: [glp-1]
+    keywords: ["GLP-1", "semaglutide", "tirzepatide", "retatrutide", "orforglipron", "incretin", "Wegovy", "Ozempic", "Mounjaro", "Zepbound"]
+  - slug: nutrition
+    name: "Food & nutrition policy"
+    intro: "Diet, food environments and nutrition policy: sugar taxes, labelling, marketing to children and the evidence behind them."
+    tags: [nutrition, food-policy]
+    keywords: ["sugar tax", "sugary drinks", "ultra-processed", "food labelling", "nutrition", "diet "]
+  - slug: children
+    name: "Children & young people"
+    intro: "Metabolic health in childhood: type 1 diabetes, childhood obesity and early-life risk."
+    tags: [paediatrics]
+    keywords: ["children", "paediatric", "pediatric", "adolescent", "childhood"]
+  - slug: global-health
+    name: "Global health & equity"
+    intro: "Diabetes, obesity, kidney and liver disease in global health and NCD policy: WHO, the UN, access and equity."
+    tags: [global-health, equity, ncds, who, access]
+    keywords: ["low- and middle-income", "LMIC", "noncommunicable", "NCD", "access to insulin"]
+  - slug: ai
+    name: "AI & digital health"
+    intro: "Artificial intelligence, CGMs, insulin pumps and digital tools in metabolic care and research."
+    tags: [ai, technology]
+    keywords: ["artificial intelligence", " AI ", "machine learning", "continuous glucose", "CGM", "closed-loop", "insulin pump"]

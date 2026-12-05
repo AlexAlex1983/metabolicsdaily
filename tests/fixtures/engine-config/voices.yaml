@@ -1,0 +1,347 @@
+# People and organisations to follow. Their posts are the core of "Voices",
+# and when an article names one of them, the X post tags them.
+# Fields: name, x (handle without @), linkedin (profile or company URL), tier (1 = top), tags,
+# aliases (other names used in articles, e.g. "ERS").
+#
+# Every X handle below was checked on X on 7 Nov 2026 (profile name matches).
+# Not on X: British Thoracic Society (left X in March 2026, LinkedIn only); IPCRG (no longer active on X).
+# Not found / unverified, so left out: Every Breath Counts coalition, ERS assemblies (no separate accounts found).
+# LinkedIn URLs were checked on 8 Nov 2026 (page name matches). FIRS: no LinkedIn company page found.
+# press_email: team press/comms address for "you've been featured" notes (found on the organisation's
+#   own site or press releases, 14 Nov 2026). WHO deliberately has none. GOLD, GINA, FIRS, BTS: none published.
+# linkedin_id: numeric LinkedIn company id (from each company page's own data, 14 Nov 2026) — lets LinkedIn posts tag the organisation.
+# linkedin_person_urn + linkedin_name: LinkedIn member id and exact profile name for @tags, read back from a
+#   hand-tagged LungDaily page post via Make (16 Nov 2026). Never add the owner.
+# lived_experience: true = patient advocate / person living with a lung condition (29 Nov 2026, /living-with/):
+#   +selection.lived_experience_boost. Add only public advocates who post publicly about it, handle verified on X.
+# focus: true = owner priority voice (settings.yaml -> selection.focus_boost / focus_min_score; LinkedIn + Bluesky queue first).
+# Individuals below: handles checked on 8 Nov 2026 with the X API (name and bio match).
+
+voices:
+  # --- Global bodies, initiatives and forums ---------------------------------------------
+  - name: "World Health Organization"
+    x: "WHO"
+    linkedin: "https://www.linkedin.com/company/world-health-organization/"
+    linkedin_id: "5350"
+    aliases: ["WHO"]
+    tier: 1
+    tags: [policy, global]
+  - name: "Forum of International Respiratory Societies"
+    x: "FIRS_LungsFirst"
+    aliases: ["FIRS"]
+    tier: 1
+    tags: [global, societies]
+  - name: "Global Initiative for Chronic Obstructive Lung Disease"
+    x: "GOLD_COPD"
+    linkedin: "https://www.linkedin.com/company/global-initiative-for-chronic-obstructive-lung-disease/"
+    linkedin_id: "10397257"
+    aliases: ["GOLD"]
+    tier: 1
+    tags: [copd, guidelines]
+  - name: "Global Initiative for Asthma"
+    x: "ginasthma"
+    linkedin: "https://www.linkedin.com/company/global-initiative-for-asthma/"
+    linkedin_id: "10397275"
+    aliases: ["GINA"]
+    tier: 1
+    tags: [asthma, guidelines]
+  - name: "International Union Against Tuberculosis and Lung Disease"
+    press_email: "union@theunion.org"
+    x: "TheUnion_TBLH"
+    linkedin: "https://www.linkedin.com/company/theunion-tblh/"
+    linkedin_id: "227180"
+    aliases: ["The Union", "IJTLD", "International Journal of Tuberculosis and Lung Disease", "IJTLD Open"]   # publisher of IJTLD
+    tier: 1
+    tags: [tb, tobacco, global]
+  - name: "Vital Strategies"
+    press_email: "press@vitalstrategies.org"
+    x: "VitalStrat"
+    linkedin: "https://www.linkedin.com/company/vital-strategies/"
+    linkedin_id: "10429529"
+    tier: 2
+    tags: [policy, tobacco, air-pollution]
+
+  # --- People ---------------------------------------------------------------------------
+  - name: "José Luis Castro"
+    linkedin_name: "José Luis Castro"            # exact LinkedIn profile name (for tags)
+    linkedin_person_urn: "urn:li:person:yJBxje-1X8"
+    focus: true                   # owner priority (14 Nov 2026): ranked higher, first in line for LinkedIn/Bluesky
+    x: "JLCastroGarcia"
+    linkedin: "https://www.linkedin.com/in/jose-luis-castro/"
+    aliases: ["Jose Luis Castro"]
+    tier: 1
+    tags: [policy, who]           # WHO Director-General's Special Envoy for Chronic Respiratory Diseases
+  - name: "Tonya Winders"
+    linkedin_name: "Tonya Winders"            # exact LinkedIn profile name (for tags)
+    linkedin_person_urn: "urn:li:person:6U9F6r13Ou"
+    focus: true                   # owner priority (14 Nov 2026): ranked higher, first in line for LinkedIn/Bluesky
+    x: "TonyaWinders"
+    linkedin: "https://www.linkedin.com/in/tonya-winders-7109169/"
+    tier: 1
+    tags: [patients, asthma]      # President & CEO, GAAPP
+  - name: "Dr Alexey Kulikov"
+    x: "KulikovUNIATF"
+    aliases: ["Alexey Kulikov"]
+    tier: 1
+    tags: [policy, ncds]
+
+  # --- International professional societies ---------------------------------------------
+  - name: "European Respiratory Society"
+    press_email: "press@ersnet.org"
+    x: "EuroRespSoc"
+    linkedin: "https://www.linkedin.com/company/european-respiratory-society/"
+    linkedin_id: "89819"
+    aliases: ["ERS"]
+    tier: 1
+    tags: [society]
+  - name: "ERS publications"
+    press_name: "European Respiratory Society publications"   # greeting in featured emails
+    press_email: "press@ersnet.org"
+    x: "ERSpublications"
+    aliases: ["European Respiratory Journal", "European Respiratory Review", "ERJ Open Research"]
+    tier: 2
+    tags: [journals]
+  - name: "American Thoracic Society"
+    press_email: "communications@thoracic.org"
+    x: "atscommunity"
+    linkedin: "https://www.linkedin.com/company/american-thoracic-society_2/"
+    linkedin_id: "248312"
+    aliases: ["ATS"]
+    tier: 1
+    tags: [society]
+  - name: "American College of Chest Physicians"
+    press_email: "media@chestnet.org"
+    x: "accpchest"
+    linkedin: "https://www.linkedin.com/company/american-college-of-chest-physicians/"
+    linkedin_id: "43597"
+    aliases: ["CHEST"]
+    tier: 1
+    tags: [society]
+  - name: "International Association for the Study of Lung Cancer"
+    press_email: "media@iaslc.org"
+    x: "IASLC"
+    linkedin: "https://www.linkedin.com/company/iaslc/"
+    linkedin_id: "1539579"
+    aliases: ["IASLC"]
+    tier: 1
+    tags: [lung-cancer]
+  - name: "The Lancet Respiratory Medicine"
+    x: "LancetRespirMed"
+    aliases: ["Lancet Respiratory Medicine"]
+    tier: 2
+    tags: [journals]
+
+  # --- Patient organisations and national lung associations ----------------------------
+  - name: "Global Allergy & Airways Patient Platform"
+    press_email: "info@gaapp.org"
+    x: "gaapporg"
+    linkedin: "https://www.linkedin.com/company/global-allergy-asthma-patient-platform/"
+    linkedin_id: "19108491"
+    aliases: ["GAAPP", "Global Allergy and Airways Patient Platform"]
+    tier: 1
+    tags: [patients]
+  - name: "COPD Foundation"
+    press_email: "mediarelations@copdfoundation.org"   # media contact on its press releases
+    linkedin: "https://www.linkedin.com/company/copd-foundation/"
+    linkedin_id: "394873"
+    linkedin_name: "COPD Foundation"
+    # x: "COPDFoundation"   # not yet verified on X — run check-handles first
+    aliases: ["COPDF", "COPD360social"]
+    tier: 1
+    tags: [copd, bronchiectasis, patients]   # added 3 Dec 2026 (owner)
+  - name: "European Lung Foundation"
+    press_email: "info@europeanlung.org"
+    x: "EuropeanLung"
+    linkedin: "https://www.linkedin.com/company/european-lung-foundation/"
+    linkedin_id: "4002515"
+    aliases: ["ELF"]
+    tier: 1
+    tags: [patients]
+  - name: "American Lung Association"
+    press_email: "media@lung.org"
+    x: "LungAssociation"
+    linkedin: "https://www.linkedin.com/company/american-lung-association/"
+    linkedin_id: "15396"
+    tier: 2
+    tags: [national, patients]
+  - name: "Asthma + Lung UK"
+    press_email: "press@asthmaandlung.org.uk"
+    x: "asthmalunguk"
+    linkedin: "https://www.linkedin.com/company/asthma-lung-uk/"
+    linkedin_id: "34720853"
+    aliases: ["Asthma and Lung UK"]
+    tier: 2
+    tags: [national, patients]
+  - name: "British Thoracic Society"
+    linkedin: "https://www.linkedin.com/company/british-thoracic-society/"
+    linkedin_id: "1942860"
+    aliases: ["BTS"]
+    tier: 2
+    tags: [society, national]     # left X in March 2026; LinkedIn only
+  - name: "Lung Foundation Australia"
+    press_email: "media@lungfoundation.com.au"
+    x: "Lungfoundation"
+    linkedin: "https://www.linkedin.com/company/lung-foundation-australia/"
+    linkedin_id: "6630991"
+    tier: 2
+    tags: [national, patients]
+
+  # --- Individual clinicians and researchers (X handles checked via the X API, 8 Nov 2026) ---
+  - name: "James D Chalmers"
+    x: "ProfJDChalmers"
+    aliases: ["James Chalmers", "Prof James Chalmers"]
+    tier: 1
+    tags: [bronchiectasis, copd, journals]   # Chief Editor, European Respiratory Journal
+  - name: "Nick Hopkinson"
+    x: "COPDdoc"
+    aliases: ["Prof Nick Hopkinson", "Nicholas Hopkinson"]
+    tier: 2
+    tags: [copd, tobacco, policy]
+  - name: "Narjust Florez"
+    x: "NarjustFlorezMD"
+    aliases: ["Dr Narjust Florez"]
+    tier: 2
+    tags: [lung-cancer]
+  - name: "Stephen V Liu"
+    x: "StephenVLiu"
+    aliases: ["Stephen Liu", "Dr Stephen Liu"]
+    tier: 2
+    tags: [lung-cancer]
+  - name: "H. Jack West"
+    x: "JackWestMD"
+    aliases: ["Jack West", "Dr Jack West"]
+    tier: 2
+    tags: [lung-cancer]          # now VP Global Medical Affairs at a company (see X bio)
+  - name: "Roy Herbst"
+    x: "DrRoyHerbst"
+    aliases: ["Dr Roy Herbst"]
+    tier: 2
+    tags: [lung-cancer]
+  - name: "Josh Farkas"
+    x: "PulmCrit"
+    aliases: ["Dr Josh Farkas"]
+    tier: 2
+    tags: [critical-care]
+
+  # --- LinkedIn-only individuals (added 15 Nov 2026; profile links from public LinkedIn search results,
+  #     confirm on first Apify read). Read at sources.linkedin_all_hours. No X handle checked yet. ---
+  - name: "Madhukar Pai"
+    linkedin: "https://www.linkedin.com/in/madhukar-pai/"
+    aliases: ["Prof Madhukar Pai", "Dr Madhukar Pai"]
+    tier: 1
+    tags: [tb, global-health, diagnostics]   # McGill; ~39K LinkedIn followers
+  - name: "Lucica Ditiu"
+    linkedin: "https://www.linkedin.com/in/ditiu-lucica-a3b2b829/"
+    aliases: ["Dr Lucica Ditiu", "Ditiu Lucica"]
+    tier: 1
+    tags: [tb, global-health, policy]   # Executive Director, Stop TB Partnership
+  - name: "Zorana Jovanovic Andersen"
+    linkedin: "https://www.linkedin.com/in/zorana-jovanovic-andersen-098496b/"
+    aliases: ["Zorana Andersen", "Prof Zorana Jovanovic Andersen"]
+    tier: 2
+    tags: [air-pollution, policy]   # University of Copenhagen
+  - name: "Sundeep Salvi"
+    linkedin: "https://www.linkedin.com/in/sundeep-salvi-933507272/"
+    aliases: ["Dr Sundeep Salvi"]
+    tier: 1
+    tags: [copd, air-pollution, global-health]   # Pulmocare Research and Education Foundation, Pune
+  - name: "Obianuju Ozoh"
+    linkedin: "https://www.linkedin.com/in/obianuju-ozoh-31247043/"
+    aliases: ["Prof Obianuju Ozoh", "Dr Obianuju Ozoh"]
+    tier: 2
+    tags: [asthma, copd, global-health]   # University of Lagos
+  - name: "Alvar Agustí"
+    linkedin_name: "Alvar Agustí"            # exact LinkedIn profile name (for tags)
+    linkedin_person_urn: "urn:li:person:i6nCZkOP9J"
+    linkedin: "https://www.linkedin.com/in/alvaragusti/"
+    aliases: ["Alvar Agusti", "Àlvar Agustí", "Prof Alvar Agustí"]
+    tier: 1
+    tags: [copd, guidelines]   # Cátedra de Salud Respiratoria, Barcelona; posts mostly in Spanish
+  - name: "MeiLan Han"
+    linkedin_name: "MeiLan Han"            # exact LinkedIn profile name (for tags)
+    linkedin_person_urn: "urn:li:person:AN20XnhVF6"
+    linkedin: "https://www.linkedin.com/in/meilan-han-03753133/"
+    aliases: ["Dr MeiLan Han", "MeiLan K Han"]
+    tier: 1
+    tags: [copd, air-pollution]   # University of Michigan
+  - name: "Francesca Polverino"
+    linkedin: "https://www.linkedin.com/in/francesca-polverino-49596625/"
+    aliases: ["Dr Francesca Polverino"]
+    tier: 2
+    tags: [copd]   # Baylor College of Medicine; American Lung Association spokesperson
+  - name: "Surya Bhatt"
+    linkedin: "https://www.linkedin.com/in/surya-bhatt-7ba14810/"
+    aliases: ["Dr Surya Bhatt", "Surya P Bhatt"]
+    tier: 2
+    tags: [copd, diagnostics]   # University of Alabama at Birmingham
+  - name: "Mona Bafadhel"
+    linkedin: "https://www.linkedin.com/in/mona-bafadhel/"
+    aliases: ["Prof Mona Bafadhel"]
+    tier: 2
+    tags: [copd, asthma]   # King's College London
+  - name: "John Hurst"
+    linkedin: "https://www.linkedin.com/in/professor-john-hurst-7006b5225/"
+    aliases: ["Professor John Hurst", "Prof John Hurst", "John R Hurst"]
+    tier: 2
+    tags: [copd]   # UCL
+  - name: "Omar Usmani"
+    linkedin: "https://www.linkedin.com/in/omar-usmani-08345437/"
+    aliases: ["Prof Omar Usmani"]
+    tier: 2
+    tags: [asthma, copd, therapeutics]   # Imperial College London; ERS Science Council Chair
+  - name: "Mohsen Sadatsafavi"
+    linkedin: "https://www.linkedin.com/in/msadatsafavi/"
+    aliases: ["Dr Mohsen Sadatsafavi"]
+    tier: 2
+    tags: [copd, asthma]   # University of British Columbia
+  - name: "Sanjay Ramakrishnan"
+    linkedin: "https://www.linkedin.com/in/sanjay-ramakrishnan-5808a354/"
+    aliases: ["Dr Sanjay Ramakrishnan"]
+    tier: 2
+    tags: [asthma, copd]   # Institute for Respiratory Health, Perth
+  - name: "Martijn Spruit"
+    linkedin: "https://www.linkedin.com/in/mspruit/"
+    aliases: ["Prof Martijn Spruit", "Martijn A Spruit"]
+    tier: 2
+    tags: [rehab, copd]   # Ciro, Netherlands
+  - name: "David Price"
+    linkedin: "https://www.linkedin.com/in/david-price/"
+    aliases: ["Prof David Price", "David B Price"]
+    tier: 2
+    tags: [asthma, copd, primary-care]   # Observational & Pragmatic Research Institute; mostly reposts
+  - name: "Jean Wright"
+    linkedin_name: "Jean Wright, MD MBA"            # exact LinkedIn profile name (for tags)
+    linkedin_person_urn: "urn:li:person:HhRSmnLjzZ"
+    linkedin: "https://www.linkedin.com/in/jeanwrightmdmba/"
+    aliases: ["Dr Jean Wright", "Jean Wright, MD MBA"]
+    tier: 1
+    tags: [copd, patients]   # CEO, COPD Foundation
+  - name: "Ruth Tal-Singer"
+    linkedin_name: "Ruth Tal-Singer"            # exact LinkedIn profile name (for tags)
+    linkedin_person_urn: "urn:li:person:YhLidBUoup"
+    linkedin: "https://www.linkedin.com/in/r-tal-singer-phd/"
+    aliases: ["Dr Ruth Tal-Singer"]
+    tier: 2
+    tags: [copd, bronchiectasis, patients]   # patient advocate and lung health researcher
+
+  - name: "Siân Williams"
+    linkedin_name: "Siân Williams"   # confirm exact profile name; tagging also needs linkedin_person_urn
+    linkedin: "https://www.linkedin.com/in/sianwilliams4health/"
+    aliases: ["Sian Williams"]
+    tier: 2
+    tags: [primary-care, global-health]   # primary care respiratory health (IPCRG); added 3 Dec 2026 (owner)
+
+  - name: "John Cush"
+    linkedin_name: "John Cush"
+    linkedin_person_urn: "urn:li:person:KN2BXDq_PL"
+    aliases: ["Dr. John Cush", "Dr John Cush", "John J Cush"]
+    tier: 2
+    tags: [ild]   # rheumatologist (RheumNow); LinkedIn profile URL not yet added
+
+  # --- Add leading pulmonologists, lung cancer specialists and respirologists here -------
+  # Run reports list "suggested voices": people whose posts scored highly in keyword searches.
+  # - name: "Dr Example"
+  #   x: "handle"
+  #   linkedin: "https://www.linkedin.com/in/slug/"
+  #   tier: 2
+  #   tags: [copd]

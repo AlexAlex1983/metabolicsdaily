@@ -1,0 +1,48 @@
+# Living with a metabolic condition: /living-with/ — for people living with diabetes, obesity,
+# kidney disease or liver disease, and their families.
+# Metabolics Daily does not run its own forum: this page points to established, moderated peer-support
+# communities run by patient organisations, and collects Metabolics Daily articles that carry the
+# plain-language "In plain words" box, plus first-person stories (content/qa/, kind: story).
+# Add only communities run (or endorsed) by established patient organisations.
+# FIRST VERSION (5 Dec 2026): links point to the organisations' main sites and still need a click-check
+# (the build machine could not open them); replace with the exact community pages once checked.
+
+intro: >-
+  Living with a long-term condition such as diabetes, obesity, kidney disease or liver disease is easier
+  when you can talk to people who understand. Here you can find support communities run by trusted patient
+  organisations, the latest news explained in plain words, and stories from people living with these conditions.
+safety: >-
+  This page links to information and support; it is not medical advice. If you or someone with you
+  suddenly becomes very unwell — for example confused, very drowsy or unconscious, or vomiting blood —
+  call your local emergency number. For everything else, talk to your doctor, nurse, dietitian or pharmacist.
+
+# news shown in "In plain words": articles with a for_patients box (newest first)
+news_limit: 12
+
+communities:
+  - title: "Diabetes"
+    items:
+      - {name: "Diabetes UK Forum", org: "Diabetes UK", url: "https://forum.diabetes.org.uk/",
+         what: "Online forum for people with diabetes and their families", where: "Online, UK-based"}
+      - {name: "Beyond Type 1 community", org: "Beyond Type 1", url: "https://beyondtype1.org/",
+         what: "Stories, resources and community for people living with type 1 and type 2 diabetes", where: "Online, worldwide"}
+  - title: "Obesity"
+    items:
+      - {name: "Obesity Action Coalition", org: "Obesity Action Coalition", url: "https://www.obesityaction.org/",
+         what: "Patient organisation with education and community for people affected by obesity", where: "Online, US-based"}
+  - title: "Kidney disease"
+    items:
+      - {name: "Kidney Care UK support", org: "Kidney Care UK", url: "https://www.kidneycareuk.org/",
+         what: "Support, advice and peer contact for people with kidney disease", where: "UK"}
+      - {name: "National Kidney Foundation", org: "National Kidney Foundation", url: "https://www.kidney.org/",
+         what: "Patient information, peer mentoring and community", where: "US"}
+  - title: "Liver disease"
+    items:
+      - {name: "Support groups", org: "British Liver Trust", url: "https://britishlivertrust.org.uk/",
+         what: "Online and local support groups for people with liver disease and their families", where: "UK"}
+      - {name: "American Liver Foundation", org: "American Liver Foundation", url: "https://liverfoundation.org/",
+         what: "Patient information and support", where: "US"}
+
+# ways to take part (shown under "Have your say")
+get_involved:
+  - {name: "Recruiting clinical trials", url: "trials/", internal: true, what: "Diabetes, obesity, kidney and liver trials that are recruiting now, from ClinicalTrials.gov"}

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ title }}</title>
+<meta name="description" content="{% block description %}{{ site.description or site.tagline }}{% endblock %}">
+<link rel="alternate" type="application/rss+xml" title="{{ site.name }}" href="{{ root }}rss.xml">
+<link rel="icon" href="{{ base }}/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="96x96" href="{{ base }}/static/icons/icon-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="{{ base }}/static/icons/icon-192.png">
+<link rel="icon" type="image/svg+xml" href="{{ base }}/static/metabolicsdaily-mark.svg">
+<link rel="apple-touch-icon" href="{{ base }}/static/icons/apple-touch-icon.png">
+<link rel="manifest" href="{{ base }}/site.webmanifest">
+<meta name="theme-color" content="#5B2A5E">
+{% if site.google_site_verification %}<meta name="google-site-verification" content="{{ site.google_site_verification }}">{% endif %}
+{% if site.bing_site_verification %}<meta name="msvalidate.01" content="{{ site.bing_site_verification }}">{% endif %}
+<meta property="og:site_name" content="{{ site.name }}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ root }}static/style.css?v={{ build_id }}">
+{% block head %}{% endblock %}
+{% if site.goatcounter %}<script data-goatcounter="https://{{ site.goatcounter }}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>{% endif %}
+</head>
+<body>
+<header class="masthead">
+  <div class="topline">
+    <div class="wrap topline-in">
+      <span class="today" data-today>{{ today }}</span>
+      <span class="topline-links">
+        <a href="{{ root }}today/">Today's top 5</a>
+        <a href="{{ root }}search/">Search</a>
+        {% if site.x_handle %}<a class="tl-social" href="https://x.com/{{ site.x_handle }}" rel="noopener">X</a>{% endif %}
+        {% if site.linkedin_url %}<a class="tl-social" href="{{ site.linkedin_url }}" rel="noopener">LinkedIn</a>{% endif %}
+        {% if site.bluesky_handle %}<a class="tl-social" href="https://bsky.app/profile/{{ site.bluesky_handle }}" rel="noopener">Bluesky</a>{% endif %}
+        <a class="tl-social" href="{{ root }}rss.xml">RSS</a>
+        <a href="{{ root }}submit-news/">Send us news</a>
+      </span>
+    </div>
+  </div>
+  <div class="wrap bar">
+    <a class="brand" href="{{ root }}"><img class="mark" src="{{ root }}static/metabolicsdaily-mark.svg" alt="" width="40" height="40"><span><b>Metabolics</b>Daily</span></a>
+    <span class="tagline">{{ site.tagline }}</span>
+  </div>
+  <nav class="cats-wrap" aria-label="Sections">
+    <div class="wrap cats">
+    <a href="{{ root }}" {% if not active %}class="on"{% endif %}>Latest</a>
+    {% for key, label in categories.items() %}
+    <a href="{{ root }}{{ key }}/" {% if active == key %}class="on"{% endif %}>{{ label }}</a>
+    {% endfor %}
+    <span class="cats-sep" aria-hidden="true"></span>
+    <a href="{{ root }}topics/" {% if active == "topics" %}class="on"{% endif %}>Topics</a>
+    <a href="{{ root }}trackers/" {% if active == "trackers" %}class="on"{% endif %}>Trackers</a>
+    <a href="{{ root }}directory/" {% if active == "directory" %}class="on"{% endif %}>Directory</a>
+    <a href="{{ root }}living-with/" {% if active in ("living-with", "caregivers") %}class="on"{% endif %}>Patients &amp; carers</a>
+    </div>
+  </nav>
+</header>
+{% for d in awareness_banner or [] %}
+<div class="awareness"><div class="wrap awareness-in">
+  <span><b>{% if d.until %}{{ d.name }}{% if d.days_to_go > 0 %} starts {{ d.date.strftime('%A') }} {{ d.date.day }} {{ d.date.strftime('%B') }}{% elif d.until >= d.today %} is on now, until {{ d.until.day }} {{ d.until.strftime('%B') }}{% else %} ended on {{ d.until.day }} {{ d.until.strftime('%B') }}{% endif %}{% if d.city %} · {{ d.city }}{% endif %}{% elif d.is_today %}Today is {{ d.name }}{% elif d.days_to_go > 0 %}{{ d.name }} is on {{ d.date.strftime('%A') }} {{ d.date.day }} {{ d.date.strftime('%B') }}{% else %}{{ d.name }} was on {{ d.date.strftime('%A') }} {{ d.date.day }} {{ d.date.strftime('%B') }}{% endif %}</b>{% if d.hashtag %} · {{ d.hashtag }}{% endif %}</span>
+  <a href="{{ root }}days/{{ d.slug }}/">{% if d.until %}Live coverage →{% else %}Our coverage →{% endif %}</a>
+</div></div>
+{% endfor %}
+<main class="wrap">
+{% block content %}{% endblock %}
+</main>
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <a class="brand brand-sm" href="{{ root }}"><img class="mark" src="{{ root }}static/metabolicsdaily-mark.svg" alt="" width="28" height="28"><span><b>Metabolics</b>Daily</span></a>
+      <p>{{ site.description }}</p>
+    </div>
+    <div>
+      <h2>Sections</h2>
+      <ul>{% for key, label in categories.items() %}<li><a href="{{ root }}{{ key }}/">{{ label }}</a></li>{% endfor %}
+        <li><a href="{{ root }}topics/">Topics</a></li><li><a href="{{ root }}trackers/">Trackers</a></li>
+        <li><a href="{{ root }}directory/">Directory</a></li><li><a href="{{ root }}living-with/">Living with a metabolic condition</a></li><li><a href="{{ root }}caregivers/">For caregivers</a></li></ul>
+    </div>
+    <div>
+      <h2>About</h2>
+      <ul>
+        <li><a href="{{ root }}about/">About {{ site.name }}</a></li>
+        <li><a href="{{ root }}editorial-policy/">Editorial standards</a></li>
+        <li><a href="{{ root }}corrections/">Corrections</a></li>
+        <li><a href="{{ root }}opt-out/">Request a correction or opt-out</a></li>
+        <li><a href="{{ root }}widget/">Headlines widget for your site</a></li>
+        <li><a href="{{ root }}submit-news/">Send us your news</a></li>
+        <li><a href="{{ root }}share-your-story/">Share your story</a></li>
+        <li><a href="{{ root }}reports/">Monthly reports</a></li>
+        <li><a href="{{ root }}days/">Awareness days &amp; congresses</a></li>
+        <li><a href="{{ root }}featured/">Featured? Get the badge</a></li>
+        {% if site.contact_email %}<li><a href="mailto:{{ site.contact_email }}">Contact</a></li>{% endif %}
+      </ul>
+    </div>
+    <div>
+      <h2>Follow</h2>
+      <ul>
+        {% if site.x_handle %}<li><a href="https://x.com/{{ site.x_handle }}">X @{{ site.x_handle }}</a></li>{% endif %}
+        {% if site.linkedin_url %}<li><a href="{{ site.linkedin_url }}">LinkedIn</a></li>{% endif %}
+        {% if site.bluesky_handle %}<li><a href="https://bsky.app/profile/{{ site.bluesky_handle }}">Bluesky</a></li>{% endif %}
+        {% if newsletter.buttondown_username %}<li><a href="{{ root }}newsletter/">Weekly newsletter</a></li>{% endif %}
+        {% if site.telegram_channel %}<li><a href="https://t.me/{{ site.telegram_channel|replace('@','') }}">Telegram</a></li>{% endif %}
+        <li><a href="{{ root }}rss.xml">RSS feed</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap foot-base">
+    <p>Every article links to its original source. Articles are produced with AI-assisted tools under our <a href="{{ root }}editorial-policy/">editorial standards</a> and checked against the source before publication.</p>
+    <p>© {{ year }} {{ site.name }} · Not medical advice.</p>
+  </div>
+</footer>
+<script>
+(function(){
+  var d=new Date(), t=document.querySelector('[data-today]');
+  if(t){t.textContent=d.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'});}
+  document.querySelectorAll('time[data-rel]').forEach(function(el){
+    var then=new Date(el.getAttribute('datetime')); if(isNaN(then)) return;
+    var m=Math.round((d-then)/60000);
+    if(m<0||m>=1440) return;
+    el.textContent = m<60 ? (m<=1?'Just now':m+' min ago') : Math.floor(m/60)+' h ago';
+  });
+  var c=document.querySelector('[data-copy]');
+  if(c){c.addEventListener('click',function(e){e.preventDefault();
+    try{navigator.clipboard.writeText(c.getAttribute('data-copy'));c.textContent='Link copied';}catch(_){}
+  });}
+})();
+</script>
+</body>
+</html>

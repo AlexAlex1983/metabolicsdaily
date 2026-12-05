@@ -1,0 +1,114 @@
+# Respiratory awareness days. Around each day (days_before .. days_after) the pipeline:
+#   * adds an extra Google News query and an X hashtag search for the day,
+#   * gives matching items a ranking boost (settings.yaml -> awareness.boost),
+#   * puts the day's hashtag first on X/LinkedIn posts about it,
+#   * shows a banner on the homepage linking to the day's page (/days/<slug>/).
+# date: "MM-DD" for a fixed date, or e.g. "third wednesday of november".
+# match: words/phrases (case-insensitive) that make an article "about" the day.
+# Optional hub-page extras: theme / theme_url (the organiser's official theme), watch / watch_url
+# (one thing to look out for), facts: [{figure, text, source, url}] — sourced figures only.
+# Dates as listed by FIRS for 2026; World COPD Day = third Wednesday of November (GOLD).
+
+days_before: 3
+days_after: 1
+
+days:
+  - slug: world-copd-day
+    name: "World COPD Day"
+    date: "third wednesday of november"
+    organiser: "GOLD"
+    hashtag: "#WorldCOPDDay"
+    days_before: 5            # big day: start the lead-up coverage earlier
+    match: ["COPD", "chronic obstructive", "emphysema", "WorldCOPDDay", "World COPD Day", "spirometry"]
+    news_query: '"World COPD Day" OR COPD'
+    # Hub page extras (/days/world-copd-day/). Facts: only from the linked source, checked 15 Nov 2026.
+    theme: "Early Diagnosis and Management for a Better Life"     # GOLD's 2026 theme
+    theme_url: "https://goldcopd.org/world-copd-day-2026/"
+    watch: "GOLD says the full 2027 GOLD Report will be published on World COPD Day."
+    watch_url: "https://www.healio.com/news/pulmonology/20261109/2027-gold-report-discusses-ct-use-nonpharmacological-treatments-cvd-in-copd"
+    facts:
+      - figure: "4th"
+        text: "leading cause of death worldwide"
+        source: "WHO COPD fact sheet"
+        url: "https://www.who.int/news-room/fact-sheets/detail/chronic-obstructive-pulmonary-disease-(copd)"
+      - figure: "3.5 million"
+        text: "deaths in 2021, about 5% of all deaths globally"
+        source: "WHO COPD fact sheet"
+        url: "https://www.who.int/news-room/fact-sheets/detail/chronic-obstructive-pulmonary-disease-(copd)"
+      - figure: "~90%"
+        text: "of COPD deaths in people under 70 occur in low- and middle-income countries"
+        source: "WHO COPD fact sheet"
+        url: "https://www.who.int/news-room/fact-sheets/detail/chronic-obstructive-pulmonary-disease-(copd)"
+  - slug: world-pneumonia-day
+    name: "World Pneumonia Day"
+    date: "11-12"
+    hashtag: "#WorldPneumoniaDay"
+    match: ["pneumonia", "WorldPneumoniaDay", "pneumococcal", "RSV"]
+    news_query: '"World Pneumonia Day" OR pneumonia'
+  - slug: world-tb-day
+    name: "World TB Day"
+    date: "03-24"
+    organiser: "WHO"
+    hashtag: "#WorldTBDay"
+    match: ["tuberculosis", " TB ", "WorldTBDay", "World TB Day"]
+    news_query: '"World TB Day" OR tuberculosis'
+  - slug: world-asthma-day
+    name: "World Asthma Day"
+    date: "first tuesday of may"
+    organiser: "GINA"
+    hashtag: "#WorldAsthmaDay"
+    match: ["asthma", "WorldAsthmaDay", "inhaler"]
+    news_query: '"World Asthma Day" OR asthma'
+  - slug: world-no-tobacco-day
+    name: "World No Tobacco Day"
+    date: "05-31"
+    organiser: "WHO"
+    hashtag: "#NoTobacco"
+    match: ["tobacco", "smoking", "cigarette", "vaping", "e-cigarette", "nicotine", "NoTobacco"]
+    news_query: '"World No Tobacco Day" OR tobacco'
+  - slug: world-bronchiectasis-day
+    name: "World Bronchiectasis Day"
+    date: "07-01"
+    hashtag: "#WorldBronchiectasisDay"
+    match: ["bronchiectasis", "WorldBronchiectasisDay"]
+    news_query: '"World Bronchiectasis Day" OR bronchiectasis'
+  - slug: world-lung-cancer-day
+    name: "World Lung Cancer Day"
+    date: "08-01"
+    hashtag: "#WorldLungCancerDay"
+    match: ["lung cancer", "NSCLC", "SCLC", "lung cancer screening", "WorldLungCancerDay"]
+    news_query: '"World Lung Cancer Day" OR "lung cancer"'
+  - slug: world-lung-day
+    name: "World Lung Day"
+    date: "09-25"
+    organiser: "FIRS"
+    hashtag: "#WorldLungDay"
+    match: ["lung health", "respiratory", "WorldLungDay", "World Lung Day", "lungs"]
+    news_query: '"World Lung Day" OR "lung health"'
+
+# Congresses: live coverage mode for the meeting (same machinery, a date range).
+# date/until = first and last congress day (YYYY-MM-DD; dates from the organisers' sites, checked 14 Nov 2026).
+# Add next year's meetings as they are announced.
+congresses:
+  - slug: ats-2027
+    name: "ATS 2027"
+    date: "2027-05-14"
+    until: "2027-05-19"
+    city: "New Orleans"
+    organiser: "the American Thoracic Society"
+    hashtag: "#ATS2027"
+    days_before: 7
+    days_after: 2
+    match: ["ATS 2027", "ATS2027", "ATS International Conference", "American Thoracic Society"]
+    news_query: '"ATS 2027" OR "American Thoracic Society" conference'
+  - slug: ers-congress-2027
+    name: "ERS Congress 2027"
+    date: "2027-09-11"
+    until: "2027-09-14"
+    city: "Milan"
+    organiser: "the European Respiratory Society"
+    hashtag: "#ERSCongress"
+    days_before: 7
+    days_after: 2
+    match: ["ERS Congress", "ERSCongress", "ERS 2027", "European Respiratory Society Congress"]
+    news_query: '"ERS Congress" OR "European Respiratory Society"'

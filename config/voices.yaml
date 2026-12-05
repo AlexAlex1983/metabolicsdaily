@@ -1,0 +1,104 @@
+# People and organisations to follow. Their posts are the core of "Voices",
+# and when an article names one of them, the X post tags them.
+# Fields: name, x (handle without @), linkedin (profile or company URL), tier (1 = top), tags,
+# aliases (other names used in articles, e.g. "EASD"), press_email, linkedin_id, linkedin_person_urn,
+# linkedin_name, lived_experience, focus — same meaning as in LungDaily.
+#
+# FIRST VERSION (5 Dec 2026): starter list of major organisations only. The X handles below are
+# NOT YET CHECKED on X — verify each one (profile name matches) before switching on X posting,
+# because a wrong handle tags the wrong account. No LinkedIn URLs, press emails or people yet.
+# Aim for 200–500 voices over time, as on LungDaily.
+
+voices:
+  # --- Global bodies ------------------------------------------------------------------------
+  - name: "World Health Organization"
+    x: "WHO"
+    aliases: ["WHO"]
+    tier: 1
+    tags: [policy, global]
+  # --- Diabetes -----------------------------------------------------------------------------
+  - name: "International Diabetes Federation"
+    x: "IntDiabetesFed"
+    aliases: ["IDF"]
+    tier: 1
+    tags: [diabetes, global]
+  - name: "American Diabetes Association"
+    x: "AmDiabetesAssn"
+    aliases: ["ADA"]
+    tier: 1
+    tags: [diabetes, guidelines]
+  - name: "European Association for the Study of Diabetes"
+    x: "EASDnews"
+    aliases: ["EASD"]
+    tier: 1
+    tags: [diabetes, guidelines]
+  - name: "Diabetes UK"
+    x: "DiabetesUK"
+    tier: 2
+    tags: [diabetes, patients]
+  - name: "Breakthrough T1D"
+    x: "BreakthroughT1D"
+    aliases: ["JDRF"]
+    tier: 2
+    tags: [diabetes, type-1, patients]
+  # --- Obesity ------------------------------------------------------------------------------
+  - name: "World Obesity Federation"
+    x: "WorldObesity"
+    aliases: ["World Obesity"]
+    tier: 1
+    tags: [obesity, global]
+  - name: "European Association for the Study of Obesity"
+    x: "EASOobesity"
+    aliases: ["EASO"]
+    tier: 2
+    tags: [obesity]
+  - name: "The Obesity Society"
+    x: "ObesitySociety"
+    aliases: ["TOS"]
+    tier: 2
+    tags: [obesity]
+  # --- Kidney -------------------------------------------------------------------------------
+  - name: "International Society of Nephrology"
+    x: "ISNkidneycare"
+    aliases: ["ISN"]
+    tier: 1
+    tags: [kidney, global]
+  - name: "KDIGO"
+    x: "goKDIGO"
+    aliases: ["Kidney Disease: Improving Global Outcomes"]
+    tier: 1
+    tags: [kidney, guidelines]
+  - name: "American Society of Nephrology"
+    x: "ASNKidney"
+    aliases: ["ASN"]
+    tier: 2
+    tags: [kidney]
+  - name: "European Renal Association"
+    x: "ERAkidney"
+    aliases: ["ERA"]
+    tier: 2
+    tags: [kidney]
+  - name: "National Kidney Foundation"
+    x: "nkf"
+    aliases: ["NKF"]
+    tier: 2
+    tags: [kidney, patients]
+  # --- Liver --------------------------------------------------------------------------------
+  - name: "European Association for the Study of the Liver"
+    x: "EASLnews"
+    aliases: ["EASL"]
+    tier: 1
+    tags: [liver, guidelines]
+  - name: "American Association for the Study of Liver Diseases"
+    x: "AASLDtweets"
+    aliases: ["AASLD"]
+    tier: 1
+    tags: [liver, guidelines]
+  - name: "World Hepatitis Alliance"
+    x: "Hepatitisorg"
+    tier: 2
+    tags: [liver, hepatitis, patients]
+  - name: "British Liver Trust"
+    x: "LoveYourLiver"
+    tier: 2
+    tags: [liver, patients]
