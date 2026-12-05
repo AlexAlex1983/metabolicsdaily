@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-05-ada-and-easd-update-adult-type-1-diabetes-consensus-making-cgm-standar",
+  "headline": "ADA and EASD update adult type 1 diabetes consensus, making CGM standard of care",
+  "dek": "The 2026 report replaces the groups' 2021 guidance and names automated insulin delivery the best option for insulin delivery when used consistently.",
+  "body": "The American Diabetes Association (ADA) and the European Association for the Study of Diabetes (EASD) have updated their consensus report on managing type 1 diabetes in adults. It says continuous glucose monitoring (CGM) should be the main way to track glucose and that automated insulin delivery (AID) systems are the best option for delivering insulin when used consistently. The report was published online on 16 September 2026, in the December 2026 issue of Diabetes Care, and simultaneously in Diabetologia. It updates the 2021 guidance.\n\nThe new version adds guidance on diagnosis, screening for long-term complications, obesity and heart disease risk. Richard I.G. Holt of the University of Southampton co-chaired the writing group for EASD. He and his team wrote that many people with type 1 diabetes remain above the glucose targets that help prevent complications, and that the field has changed quickly since 2021.\n\nOn diagnosis, the report noted that more than 40% of people diagnosed after age 30 are first treated as having type 2 diabetes. It recommends testing for islet autoantibodies first in adults with suspected type 1 diabetes, starting with GAD antibodies. C-peptide testing can help when the diagnosis is unclear.\n\nOnce-weekly basal insulins are not recommended for routine use, largely because trials showed higher rates of more serious low blood sugar. No add-on drugs to insulin are routinely recommended. The authors wrote that GLP-1 drugs approved for obesity are not contraindicated in type 1 diabetes and may be considered under close supervision. The report says much of the evidence is observational because high-quality randomised trials are limited in many areas.",
+  "key_quote": "GLP-1 drugs approved for obesity are not contraindicated in people with type 1 diabetes and may be considered under close supervision",
+  "tags": [
+    "type-1",
+    "guidelines",
+    "technology",
+    "obesity",
+    "diagnostics"
+  ],
+  "people": [
+    "Richard I.G. Holt"
+  ],
+  "for_patients": "Updated guidance from two diabetes organisations says adults with type 1 diabetes should use continuous glucose monitoring, and that automated insulin delivery systems are the best option for delivering insulin when used consistently.",
+  "category": "policy",
+  "score": 9.0,
+  "created_at": "2026-12-05T21:31:35+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.managedhealthcareexecutive.com/view/new-type-1-diabetes-guidance-for-adults-puts-technology-obesity-and-heart-risk-at-the-center-of-care"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:a7dde2091a435385",
+    "source": "rss",
+    "url": "https://www.managedhealthcareexecutive.com/view/new-type-1-diabetes-guidance-for-adults-puts-technology-obesity-and-heart-risk-at-the-center-of-care",
+    "title": "New type 1 diabetes guidance for adults puts technology, obesity and heart risk at the center of care",
+    "author_name": "Managed Healthcare Executive",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-03T22:10:57+00:00",
+    "extra": {
+      "feed": "Google News — diabetes",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

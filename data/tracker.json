@@ -1,1 +1,14 @@
-{}
+{
+  "2026-12-05-fda-approves-25-mg-oral-semaglutide-tablet-for-adults-with-type-2-diab": {
+    "kind": "approval",
+    "body": "US Food and Drug Administration",
+    "subject": "",
+    "condition": "type 2 diabetes",
+    "country": "",
+    "outcome": "approved",
+    "date": "2026-12-05",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-05T21:32:01+00:00"
+  }
+}

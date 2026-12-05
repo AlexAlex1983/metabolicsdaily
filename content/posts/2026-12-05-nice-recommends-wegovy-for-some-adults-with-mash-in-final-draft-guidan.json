@@ -1,0 +1,43 @@
+{
+  "slug": "2026-12-05-nice-recommends-wegovy-for-some-adults-with-mash-in-final-draft-guidan",
+  "headline": "NICE recommends Wegovy for some adults with MASH in final draft guidance",
+  "dek": "The UK health technology body has recommended Novo Nordisk's Wegovy for eligible adults with non-cirrhotic MASH and moderate to advanced liver fibrosis, which could make it the first NICE-recommended medicine for the condition.",
+  "body": "The UK's National Institute for Health and Care Excellence (NICE) on Thursday recommended Novo Nordisk's Wegovy in final draft guidance as a once-weekly treatment for eligible adults with non-cirrhotic metabolic dysfunction-associated steatohepatitis (MASH) and moderate to advanced liver fibrosis. It is to be used alongside diet and exercise, with a maintenance dose of up to 2.4 mg per week.\n\nThe recommendation could make Wegovy the first medicine recommended by NICE for MASH, a progressive form of fatty liver disease. It follows conditional authorisation of the drug for MASH by the Medicines and Healthcare products Regulatory Agency in July 2026. MASH can remain undiagnosed until substantial liver damage has occurred.\n\nNICE based its recommendation on an ongoing late-stage trial. After 72 weeks, liver inflammation had resolved in 62.9% of participants who received semaglutide, compared with 34.3% of those given a placebo.\n\nNovo estimates that about 3.3 million adults in Britain are living with MASH, often alongside obesity or type 2 diabetes. The number of advanced cases is expected to rise further by 2030.\n\nWegovy is already approved in the UK for chronic weight management and to reduce the risk of major cardiovascular events in certain patients with obesity or overweight.",
+  "key_quote": "",
+  "tags": [
+    "masld",
+    "glp-1",
+    "liver",
+    "policy",
+    "therapeutics"
+  ],
+  "people": [],
+  "for_patients": "NICE has recommended, in final draft guidance, Wegovy once a week for some adults with MASH, a progressive fatty liver disease, who have moderate to advanced liver scarring but not cirrhosis. It would be used alongside diet and exercise.",
+  "category": "approvals",
+  "score": 8.0,
+  "created_at": "2026-12-05T21:31:59+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://mezha.net/eng/news/mezha-d1dd085ab9298d6b2394f9bf_nice_recommends_wegovy/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:2151a687c3a37fbc",
+    "source": "rss",
+    "url": "https://mezha.net/eng/news/mezha-d1dd085ab9298d6b2394f9bf_nice_recommends_wegovy/",
+    "title": "NICE recommends Wegovy for some patients with MASH",
+    "author_name": "Mezha.net",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-04T02:18:44+00:00",
+    "extra": {
+      "feed": "Google News — liver disease",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

@@ -1,59 +1,5 @@
 [
   {
-    "id": "pubmed:43121074",
-    "source": "pubmed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43121074/",
-    "title": "Endoscopic Sleeve Gastroplasty as a Multisystem Metabolic Intervention: A Systematic Evidence Mapping Study.",
-    "text": "Endoscopic Sleeve Gastroplasty (ESG) is an established minimally invasive treatment for obesity, with emerging evidence suggesting benefits beyond weight loss. However, findings regarding obesity-related comorbidities remain dispersed across different clinical domains. To systematically map the available evidence on the clinical and metabolic outcomes associated with ESG and identify patterns of benefit across obesity-related comorbidities. Systematic evidence mapping study was conducted following PRISMA principles (PROSPERO CRD420251161090). Search was performed across major biomedical databases and grey literature sources. Eligible studies included adults undergoing ESG and reporting at least one obesity-related comorbidity or weight-loss outcome. Methodological quality was assessed using the Newcastle-Ottawa Scale and NIH Study Quality Assessment Tools. Evidence was synthesized through domain-based mapping and longitudinal analyses of weight-loss outcomes. Forty studies met the eligibility criteria. Most were rated as good methodological quality (70%), while the remainder were classified as fair. ESG was consistently associated with improvements in Type 2 diabetes mellitus, hypertension, dyslipidemia, insulin resistance, obstructive sleep apnea, metabolic syndrome, gastroesophageal disorders, and liver-related outcomes. Favourable findings predominated across the major clinical domains evaluated. Weight-loss analyses demonstrated progressive reductions during the first postoperative year, with maintenance of clinically meaningful total body weight loss during longer-term follow-up. Adverse events were uncommon and predominantly mild. Current evidence suggests that ESG functions as a multisystem metabolic intervention with benefits extending beyond weight loss alone. Consistent improvements across multiple obesity-related comorbidities, together with durable weight-loss outcomes and a favourable safety profile, support its role in contemporary obesity management.",
-    "author_name": "Luiz Gustavo de Quadros, Manoel Galvao Neto, Fernanda de Oliveira Azôr et al.",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2027-02-01T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "journal": "Clinical obesity",
-      "doi": "10.1111/cob.70129",
-      "pub_types": [
-        "Journal Article",
-        "Systematic Review",
-        "Review"
-      ],
-      "first_author": "Luiz Gustavo de Quadros"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "pubmed:43139210",
-    "source": "pubmed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43139210/",
-    "title": "A phase III randomized, placebo-controlled trial of obeticholic acid in metabolic dysfunction-associated steatohepatitis: End-of-study results.",
-    "text": "BACKGROUND & AIMS: Obeticholic acid (OCA) demonstrated a statistically significant antifibrotic effect in the interim analysis of the phase 3 REGENERATE trial in patients with pre-cirrhotic fibrosis due to metabolic dysfunction-associated steatohepatitis (MASH). This report presents the final trial results after up to 48 months of OCA treatment. METHODS: Patients with biopsy-confirmed MASH and fibrosis stage 2 or 3 were randomly assigned in a 1:1:1 ratio to receive once-daily oral placebo, OCA 10 mg, or OCA 25 mg. The primary endpoint was time to first occurrence of prespecified clinical outcomes, including progression to cirrhosis. Additional endpoints included histologic improvement measures in liver fibrosis using the last postbaseline liver biopsy, regardless of time point. The study was prematurely discontinued for failure to achieve marketing approval. RESULTS: Of 2187 patients in the intent-to-treat population, clinical outcomes occurred in 18.8%, 15.8%, and 14.7% patients treated with placebo, OCA 10 mg, and OCA 25 mg, respectively. Compared with placebo, the hazard ratio for the primary clinical outcome composite endpoint based on the intent-to-treat population was 0.814 for OCA 10 mg and 0.772 for OCA 25 mg, which was driven by fewer patients receiving OCA progressing to cirrhosis. Fibrosis improvement by ≥1 stage without MASH worsening was achieved in 10.0%, 17.1%, and 19.5% of patients in the placebo, OCA 10 mg, and OCA 25 mg groups, respectively. The incidence of serious adverse events was similar across treatment groups. CONCLUSIONS: Although the primary endpoint was not met, OCA was associated with a reduction in the proportion of patients who progressed to cirrhosis. Event rates for hepatic decompensation, liver transplantation, and death were insufficient to support meaningful comparisons. (ClinicalTrials.gov identifier: NCT02548351) CLINICAL TRIAL NUMBER: NCT02548351 IMPACT AND IMPLICATIONS: Patients with metabolic dysfunction-associated steatohepatitis (MASH) and stage 2 or higher fibrosis face an increased risk of morbidity and mortality, with progression to cirrhosis conferring an exponentially greater risk of liver-related complications. Although the primary endpoint of the REGENERATE trial was not met, long-term treatment with obeticholic acid (OCA) was associated with a reduction in the proportion of patients who progressed to cirrhosis and an increase in the proportion of patients who improved fibrosis. The placebo arm provides the first long-term prospective controlled data on disease progression in pre-cirrhotic MASH. Despite early termination following failure to achieve marketing approval, REGENERATE represents the first and largest study to report both clinical outcomes and histologic assessments over 48 months of OCA treatment. The REGENERATE study findings will help guide future trial design and endpoint selection for pre-cirrhotic MASH.",
-    "author_name": "Arun J Sanyal, Rohit Loomba, Vlad Ratziu et al.",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "journal": "Journal of hepatology",
-      "doi": "10.1016/j.jhep.2026.10.037",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "first_author": "Arun J Sanyal"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
     "id": "pubmed:43130621",
     "source": "pubmed",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43130621/",
@@ -77,35 +23,15 @@
       ],
       "first_author": "Adnan Jafar"
     },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "pubmed:43127151",
-    "source": "pubmed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43127151/",
-    "title": "Impact of cardiometabolic and psychiatric comorbidities on hypoglossal nerve stimulation outcomes in obstructive sleep apnea: a systematic review.",
-    "text": "BACKGROUND: Hypoglossal nerve stimulation (HNS) has emerged as an effective therapy for obstructive sleep apnea (OSA), particularly in patients intolerant to continuous positive airway pressure. Candidates for HNS often present with cardiometabolic and psychiatric comorbidities. The extent to which hypertension, type 2 diabetes mellitus, and depression influence treatment response remains unclear. METHODS: A systematic review was conducted in PubMed, Embase, and Web of Science through September 24, 2026, yielding 1850 results. Studies were uploaded to Covidence, de-duplicated, and dual-screened against predefined eligibility criteria. Eligible studies evaluated hypertension, type 2 diabetes, depression, or related psychiatric factors in relation to response or adherence after HNS. Outcomes of interest included postoperative apnea-hypopnea index (AHI) improvement, device adherence, and patient-reported measures. RESULTS: Eleven studies encompassing 1,424 patients (mean age 60.4 years; 78.6% male) met inclusion criteria. Baseline AHI was 35.2 events/hour. Baseline comorbidity burden was significant, with diabetes present in 14.4%, hypertension in 46.1%, and depression in 37.8%. Hypertension demonstrated the strongest association with outcome modification, with pooled analysis showing higher postoperative AHI compared to non-hypertensive patients. In contrast, diabetes status was not associated with poorer AHI response or adherence. Baseline depression generally did not predict physiologic response or device usage; however, anxiety and psychological distress were significantly associated with reduced device adherence. CONCLUSION: Comorbidities influence HNS outcomes through distinct pathways. Hypertension may attenuate physiologic response, while psychological factors, such as anxiety, primarily affect adherence. Depression and diabetes were not associated with reduced AHI improvement. Further prospective studies are needed to clarify these relationships.",
-    "author_name": "Ahsan S Ahmed, Roxanna Mosavian, Justina Shafik et al.",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-02T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "journal": "Sleep & breathing = Schlaf & Atmung",
-      "doi": "10.1007/s11325-026-03866-x",
-      "pub_types": [
-        "Journal Article",
-        "Systematic Review",
-        "Review"
-      ],
-      "first_author": "Ahsan S Ahmed"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
+    "collected_at": "2026-12-05T21:21:05+00:00",
+    "triage": {
+      "score": 7.0,
+      "category": "research",
+      "author_type": "person",
+      "duplicate": false,
+      "reason": "Randomised trial post hoc analysis comparing empagliflozin and semaglutide in type 1 diabetes",
+      "at": "2026-12-05T21:29:26+00:00"
+    }
   },
   {
     "id": "pubmed:43123309",
@@ -131,339 +57,15 @@
       ],
       "first_author": "Shane S Kelly"
     },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "pubmed:43129369",
-    "source": "pubmed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43129369/",
-    "title": "Dose-Response Effects of High‑Intensity Interval Training on Visceral Adiposity in Young Women with Overweight or Obesity.",
-    "text": "This study examined the dose-response relationship between high-intensity interval training (HIIT) workload and visceral adipose tissue (VAT) reductions in young women with overweight or obesity. Seventy-two participants with matched percent body fat were randomly assigned to one of five cycling-based HIIT workload groups (50, 100, 150, 200, 300 KJ⸳session-1) or a non-exercise control (n = 12 in each group). All HIIT groups completed four sessions per week at work rates corresponding to 90% V̇O2peak using a 4:3 min work-to-rest ratio for eight weeks. Weekly HIIT dose (149-1543 MET⸳min⸳wk-1) was calculated from participant's V̇O2 corresponding to 90% V̇O2peak and accumulated weekly exercise time. Dual-energy X-ray absorptiometry (DXA) quantified VAT, whole-body fat, and regional adiposity pre-and post-intervention. Habitual dietary patterns were maintained throughout the intervention period. HIIT workloads ≥ 100 KJ⸳session-1 significantly reduced DXA-estimated VAT and other adiposity variables (P < 0.05), whereas the lowest workload and control showed no meaningful changes (P > 0.05). Individual-level regression revealed a distinct non-linear, U-shaped dose-response curve, with DXA-estimated VAT reduction increasing from low to moderate weekly doses, peaking at intermediate doses, and steadily attenuating at higher workloads. A quartic model provided the best fit (r2 = 0.65), identifying an optimal weekly HIIT dose of 778 MET.min.wk-1 (95% CI: 603-1318), corresponding to the maximal predicted DXA-estimated VAT reduction within the fitted dose-response curve. This optimal dose is equivalent to approximately 174 KJ⸳session-1 (~7 exercise bouts⸳session-1; 95% PI: 6-8.5 bouts) at four sessions per week. The dose aligns with recent meta-analytic evidence and falls within the upper boundary of WHO guidelines recommending 75-150 min⸳wk-1 of vigorous-intensity activity (approximately 450-900 MET⸳min⸳wk-1). These findings indicate that moderate-to-high HIIT doses are most conducive to eliciting substantial VAT reduction in young women with overweight or obesity, while excessively high workloads do not appear to provide proportional additional benefit.",
-    "author_name": "Haifeng Zhang, Xiangui Zhu, Tomas K Tong et al.",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-01T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "journal": "Journal of sports science & medicine",
-      "doi": "10.52082/jssm.2026.995",
-      "pub_types": [
-        "Journal Article",
-        "Randomized Controlled Trial"
-      ],
-      "first_author": "Haifeng Zhang"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "pubmed:43120591",
-    "source": "pubmed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43120591/",
-    "title": "First and recurrent cardiovascular events in patients with type 2 diabetes: pre-specified and post-hoc analyses of the CAROLINA and CARMELINA trials.",
-    "text": "BACKGROUND: Patients with type 2 diabetes (T2D) are at high risk of cardiovascular (CV) and hospitalization events, including recurrent events. We examined the effect of linagliptin on first and total (first plus recurrent) CV and hospitalization events. We also investigated baseline characteristics associated with first and total events. METHODS: The CAROLINA and CARMELINA trials investigated linagliptin versus glimepiride in patients with relatively early T2D at high CV risk, and linagliptin versus placebo in patients with long-standing T2D at high CV and renal risk, respectively. In pre-specified and post-hoc analyses, we examined the effect of linagliptin versus comparators on first and total events of 3-point major adverse cardiovascular events (3P-MACE; primary outcome), hospitalization for heart failure (HF), and all-cause hospitalization. We also descriptively investigated the association between baseline factors and first and total events in basic and multivariable models. RESULTS: The effect of linagliptin versus glimepiride (CAROLINA) and versus placebo (CARMELINA) was not significantly different for first or total events of 3P-MACE (relative risk [95% confidence interval]: CAROLINA: first events: 0.98 [0.84-1.13], total events: 0.97 [0.82-1.15]; CARMELINA: first events: 1.02 [0.89-1.17], total events: 0.98 [0.82-1.16]), hospitalization for HF, and all-cause hospitalization. In post-hoc, exploratory, and descriptive analyses, in both trials, an estimated glomerular filtration rate (eGFR) <60 ml/min/1.73 m2 and albuminuria were positively associated with 3P-MACE, hospitalization for HF, and all-cause hospitalization for both first and total events. For the majority of analyses, baseline variables significantly associated with first and total events had point estimates numerically further away from unity with total than with first events. CONCLUSIONS: In pre-specified and post-hoc analyses of high-CV risk patients with T2D, linagliptin did not increase or decrease the risk of first or total CV or hospitalization events compared with either placebo or glimepiride. In these analyses, impaired kidney function was associated with first and recurrent CV and hospitalization events, both in patients with relatively early and long-standing T2D; and in a majority of analyses, total CV and hospitalization events had point estimates numerically further away from unity than first events. TRIAL REGISTRATION: CAROLINA: ClinicalTrials.gov Identifier: NCT01243424. CARMELINA: ClinicalTrials.gov Identifier: NCT01897532.",
-    "author_name": "Nikolaus Marx, Julio Rosenstock, Darren K McGuire et al.",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-11-25T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "journal": "Cardiovascular diabetology",
-      "doi": "10.1186/s12933-026-03444-1",
-      "pub_types": [
-        "Clinical Trial, Phase III",
-        "Comparative Study",
-        "Journal Article",
-        "Multicenter Study",
-        "Randomized Controlled Trial"
-      ],
-      "first_author": "Nikolaus Marx"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "pubmed:43134487",
-    "source": "pubmed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43134487/",
-    "title": "From cardiorenal research to emerging cardiovascular-kidney-metabolic frontiers: the knowledge landscape and clinical evidence interpretation in type 2 diabetes-related research (2000-2026).",
-    "text": "BACKGROUND: A body of type 2 diabetes mellitus (T2DM)-related cardiovascular and kidney research accumulated before the introduction of the cardiovascular-kidney-metabolic (CKM) health framework. Previous bibliometric studies have focused on traditional cardiorenal topics or recent literature explicitly using CKM-related terminology, leaving the long-term knowledge structure of T2DM-related cardiorenal research and its development toward CKM research insufficiently characterized. This study aimed to map knowledge evolution, examine links between earlier cardiorenal evidence and recent CKM research, and identify emerging research directions. METHODS: We searched Web of Science Core Collection and Scopus for English-language articles and reviews published from 2000 to 1 June 2026, constructing dataset 1 (D1; T2DM-related cardiorenal research) and dataset 2 (D2; T2DM research using CKM-related terminology). VOSviewer, CiteSpace, and bibliometrix were used to analyze publication trends, collaboration networks, intellectual foundations, thematic structures, and temporal evolution, alongside overlap and thematic links between datasets. RESULTS: D1 and D2 included 2,538 and 305 publications, respectively, with 202 shared publications (66.2% of D2). The proportion of annual D1 publications shared with D2 increased from 5.1% in 2023 to 19.9% in 2025. Co-citation and thematic evolution analyses traced an expansion from kidney risk control to multiorgan outcomes. Early research addressed diabetic nephropathy, albuminuria, renin-angiotensin system blockade, and comprehensive risk factor control, alongside cardiovascular outcomes. Research attention subsequently broadened toward cardiorenal outcomes, including chronic kidney disease and heart failure outcomes, as well as multiorgan risk and organ-protective therapies. The D2 analysis identified an interconnected thematic structure encompassing chronic kidney disease, heart failure, obesity, cardiovascular risk, and organ-protective therapies. Keyword bursts for CKM syndrome, glucagon-like peptide-1 receptor agonists, body composition, and gut microbiota remained active at the search cutoff, suggesting growing interest in metabolic risk phenotypes and potential mechanisms. CONCLUSION: The mapped literature showed a broadening of research attention from kidney risk control toward multiorgan outcomes and integrated management, with publication overlap and thematic links between the two retrieved corpora. The dual-dataset design situates emerging CKM frontiers within the historical development of T2DM-related cardiorenal research literature, providing a systematic bibliometric basis for multiorgan risk research and interdisciplinary research agendas from a CKM perspective.",
-    "author_name": "Zhengri Cong, Shaotao Chen, Chongwen Zhong et al.",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-11-19T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "journal": "Frontiers in endocrinology",
-      "doi": "10.3389/fendo.2026.2010773",
-      "pub_types": [
-        "Journal Article",
-        "Systematic Review"
-      ],
-      "first_author": "Zhengri Cong"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "pubmed:43128395",
-    "source": "pubmed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43128395/",
-    "title": "Global trends and hotspots in high-intensity interval training among older adults: a bibliometric analysis based on Web of Science and Scopus.",
-    "text": "BACKGROUND: High-intensity interval training (HIIT) has attracted growing interest in geriatric health promotion and rehabilitation because of its time efficiency and potent physiological stimulus. A multi-database bibliometric analysis of HIIT-indexed studies in older adults would clarify the field's development and themes. OBJECTIVE: We analyzed publication trends, collaboration, and thematic hotspots in HIIT-indexed records on older adults from 2010 to 20 June 2026, considering database and search constraints. METHODS: We searched the Web of Science Core Collection and Scopus for English-language Articles and Reviews published between 1 January 2010 and 20 June 2026. The search combined HIIT and related terms; sprint interval training (SIT) and reduced-exertion high-intensity interval training (REHIT) were treated as separate intervention categories and were excluded unless records also met the HIIT terminology criterion. After deduplication, screening, and field normalization, 2,468 records underwent descriptive and thematic bibliometric analysis using Bibliometrix, Biblioshiny, and VOSviewer. RESULTS: Within the retrieved corpus, annual publication output increased over time, with an average annual growth rate of 20.68%; the rate was 25.45% after excluding incomplete 2026 records. The United States and China ranked highest in corresponding-author publication volume. The University of Copenhagen had the highest publication count among the ranked institutions, whereas the Norwegian University of Science and Technology had the highest cumulative citation count. Frontiers in Physiology, Medicine and Science in Sports and Exercise, and European Journal of Applied Physiology were among the most frequently represented journals. \"Obesity,\" \"cardiorespiratory fitness,\" \"type 2 diabetes,\" \"rehabilitation,\" and \"body composition\" were the most frequent author-assigned keywords. Exploratory four-period segmentation, balancing publication volume rather than statistical breakpoints, suggested a shift from cardiopulmonary and metabolic assessment toward chronic disease rehabilitation, cognitive and mental health, and evidence synthesis. CONCLUSIONS: Restricted to HIIT-indexed publications, this analysis does not cover the complete SIT, REHIT, or broader interval-training literature. It describes changes in research attention, not clinical effectiveness, protocol superiority, or readiness for precision prescription. The literature expanded toward chronic disease rehabilitation, functional outcomes, and evidence synthesis, whereas precision exercise prescription remained largely aspirational. These findings provide a hypothesis-generating bibliometric baseline limited by database, language, search-term, and citation-lag constraints.",
-    "author_name": "Xun Li, Yeting Zhang",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-11-18T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "journal": "Frontiers in physiology",
-      "doi": "10.3389/fphys.2026.1925012",
-      "pub_types": [
-        "Journal Article",
-        "Systematic Review"
-      ],
-      "first_author": "Xun Li"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "pubmed:43128362",
-    "source": "pubmed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43128362/",
-    "title": "Major adverse cardiovascular events of patients with diabetes-related foot ulcers: a systematic review and meta-analysis.",
-    "text": "AIMS: This study evaluates the incidence of major adverse cardiovascular events (MACE) in patients with diabetes-related foot ulcers (DFUs) and summarizes potential risk factors. METHODS: PUBMED, EMBASE, Web of Science and Cochrane Library databases were retrieved to search all cohort studies related to DFU and MACE, with the retrieval time from database inception to August 2026. MACE was defined as the composite endpoint of cardiovascular mortality (CVM), non-fatal myocardial infarction (nfMI), and non-fatal stroke (nfST). Literature quality was evaluated according to Newcastle-Ottawa Scale standards. A meta-analysis was conducted using a random-effects model. Individual patient data (IPD) were reconstructed from Kaplan-Meier curves to estimate time-stratified cumulative MACE incidences. RESULTS: 13 cohort studies comprising 16,636 patients were included, with maximum reported follow-up periods ranging from 1 to 10.9 years. The pooled cumulative incidence of composite MACE was 31% (95% CI: 13%-49%). The overall incidence rates of CVM, nfMI, and nfST were 18% (95% CI: 11%-26%), 8% (95% CI: 3%-13%), and 8% (95% CI: 4%-12%), respectively. Time-stratified IPD analysis over the first 5 years, the longest follow-up period during which at least three cohorts continued to contribute at-risk patients-revealed cumulative MACE incidences of 6.3% (95% CI: 5.5%-7.1%) at 1 year, 19.7% (95% CI: 18.3%-21.0%) at 3 years, and 31.2% (95% CI: 29.6%-32.8%) at 5 years, indicating an accelerating risk trajectory. Metabolic dysfunction-related fatty liver disease, high-sensitivity troponin T, estimated glomerular filtration rate, atrial fibrillation, history of coronary artery disease, age, and chronic kidney disease were identified as potential risk factors for MACE. CONCLUSIONS: MACE incidence in DFU patients rises progressively over time, with cumulative rates of 6.3%, 19.7%, and 31.2% at 1, 3, and 5 years, respectively. The persistently increasing risk trajectory during the first 5 years, particularly the accelerated accumulation between 1 and 5 years, highlights the importance of early and sustained cardiovascular risk assessment and intervention in this population.",
-    "author_name": "Guangxin Zhou, Yukun Tao, Lulu Liu et al.",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-11-18T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "journal": "Frontiers in endocrinology",
-      "doi": "10.3389/fendo.2026.1989749",
-      "pub_types": [
-        "Journal Article",
-        "Systematic Review",
-        "Meta-Analysis"
-      ],
-      "first_author": "Guangxin Zhou"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "pubmed:43128349",
-    "source": "pubmed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43128349/",
-    "title": "The mTOR homeostatic window in kidney disease.",
-    "text": "INTRODUCTION: Mechanistic target of rapamycin (mTOR) signaling is both essential for renal cellular homeostasis and a driver of pathological remodeling when persistently activated. This paradox is especially evident in podocytes, where excessive mTOR complex 1 (mTORC1) activity promotes hypertrophy, metabolic stress, proteinuria, and fibrosis, whereas excessive suppression can destabilize the filtration barrier. METHODS: We review cell- and context-specific functions of mTORC1 and mTOR complex 2 (mTORC2) across kidney disease, including podocytopathies, chronic kidney disease, acute kidney injury-to-chronic kidney disease transition, and transplantation. RESULTS: We propose that the therapeutic objective should shift from global mTOR inhibition toward precision modulation defined by cell identity, molecular complex, dose, disease stage, and duration. Podocyte-targeted everolimus delivery provides preclinical support that spatial restriction can reshape pathway effects and raises the hypothesis that it could widen the therapeutic window. DISCUSSION: This homeostatic window theory may guide safer antifibrotic and glomerular therapies.",
-    "author_name": "Kui Fan, Qin Zhou, Lanxing Zhou et al.",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-11-18T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "journal": "Frontiers in nephrology",
-      "doi": "10.3389/fneph.2026.2008149",
-      "pub_types": [
-        "Journal Article",
-        "Systematic Review"
-      ],
-      "first_author": "Kui Fan"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "pubmed:43121278",
-    "source": "pubmed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43121278/",
-    "title": "Electroacupuncture for diabetic peripheral neuropathy: evidence on efficacy and safety from a systematic review and meta-analysis.",
-    "text": "UNLABELLED: Diabetic peripheral neuropathy (DPN) is a chronic complication encountered in people with diabetes worldwide, and electroacupuncture has been incorporated into some treatment regimens. We therefore examined the efficacy and safety of EA in DPN. Searches of nine Chinese- and English-language databases through the end of 2025 yielded 2,732 records. The RStudio meta-analysis ultimately included 23 randomized controlled trials n = 1565 . Methods conformed to the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA 2020), and the protocol was entered in PROSPERO as CRD42023491269. Methodological bias was evaluated with Cochrane RoB 2.0. Pooled estimates favored electroacupuncture for both motor nerve conduction velocity (MNCV; MD = 4.34, 95% CI [3.07, 5.62], p < 0.001) and sensory nerve conduction velocity (SNCV; MD = 4.33, 95% CI [2.92, 5.74], p < 0.001). Between-study heterogeneity was nevertheless pronounced (I 2 > 90%). In subgroup analyses, comparatively favorable outcomes were seen with an 8-week course, a disease course of less than 10 years, stable waveforms, and electroacupuncture combined with medicine; estimates also varied according to waveform, disease course, and treatment duration. Removing studies one at a time did not materially alter the combined estimate, but heterogeneity remained high. The available trials indicate that electroacupuncture might increase MNCV and SNCV in DPN. Confidence in this finding is limited, however, because heterogeneity exceeded 90% and the overall RoB 2 judgment was \"Some concerns\". The results do not establish definitive clinical efficacy and should be read cautiously. Confirmation requires rigorously designed, high-quality RCTs conducted with standardized protocols. SYSTEMATIC REVIEW REGISTRATION: https://www.crd.york.ac.uk/prospero/display_record.php?RecordID=491269.",
-    "author_name": "Leyan Hu, Jiawei Wang, Shimin Li et al.",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-11-17T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "journal": "Frontiers in neurology",
-      "doi": "10.3389/fneur.2026.1959274",
-      "pub_types": [
-        "Journal Article",
-        "Systematic Review",
-        "Meta-Analysis"
-      ],
-      "first_author": "Leyan Hu"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "pubmed:43127510",
-    "source": "pubmed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43127510/",
-    "title": "Factors associated with cognitive impairment in people with diabetes-related foot ulcers: a systematic review.",
-    "text": "BACKGROUND: Diabetes-related foot ulcers (DFUs) are common and serious complications of diabetes mellitus, and recent evidence indicates a potential association between DFUs and the development of cognitive impairment. However, no comprehensive review has been conducted to investigate the true associations between DFUs and cognition. Therefore, this systematic review aimed to investigate the factors contributing to cognitive impairment in people with DFUs. METHODS: This review was conducted in accordance with the PRISMA guidelines. MEDLINE via EBSCOhost, PubMed, CINAHL, EMBASE, and PsycINFO databases were searched from inception to June 2025 for studies assessing cognition in people with DFUs. All observational study designs were included. Results were independently screened for eligibility by two reviewers. Included studies were assessed for methodological quality using the Mixed Methods Appraisal Tool, and data were extracted using a customised data extraction tool by two reviewers. RESULTS: The database search identified 460 records, of which 317 were screened, and four studies were included. All studies were conducted in single centres. Three were two case-control studies, and two cross-sectional studies. None of the studies reported risk factors for cognitive impairment. Among these associated factors, 14 were identified in bivariate analyses, and those are remained significant in multivariate analyses in at least one of the included studies, such as socio-demographic factors (age, sex, education), lifestyle factors (smoking, BMI, depression), diabetes-specific factors (HbA1c, duration of diabetes), comorbidities (cardiovascular, cerebrovascular, nephropathy, retinopathy) and foot-related complications (peripheral neuropathy, amputation). No meta-analysis was conducted due to the heterogeneity of the included studies. CONCLUSIONS: Although no studies specifically identified risk factors, this review suggests that multiple factors, including sociodemographic, lifestyle, diabetes-related, comorbidities, and foot-related complications, are associated with cognitive impairment in people with DFUs. To establish a robust relationship between cognition and DFUs, these associated factors need to be considered in future studies. Furthermore, more rigorous cohort studies are warranted to identify risk factors for cognitive impairment in this population.",
-    "author_name": "Nimantha Karunathilaka, Vignesvararajah Lokeesan, Sarath Rathnayake",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-09-13T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "journal": "BMC endocrine disorders",
-      "doi": "10.1186/s12902-026-02561-y",
-      "pub_types": [
-        "Journal Article",
-        "Systematic Review"
-      ],
-      "first_author": "Nimantha Karunathilaka"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "pubmed:43127483",
-    "source": "pubmed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43127483/",
-    "title": "The efficacy of behavioural interventions for weight management in multi-ethnic adults with overweight or obesity in Asia: a systematic review and meta-analysis.",
-    "text": "Obesity is a global public health challenge, especially in Asia. While the efficacy of behavioural interventions for weight management has been extensively studied in the Western populations, it remains inadequately evaluated in Asian countries. Therefore, we performed a systematic review and meta-analysis to assess the efficacy of behavioural interventions in weight management in Asia.We searched 6 databases for randomised controlled trials (RCTs) of behavioural interventions published between 2008 and 2023 involving adults with overweight or obesity in Asia. We considered 3 adiposity indices: body weight, body mass index (BMI) and waist circumference. We (i) conducted meta-analyses using random-effects models; (ii) analysed the network of Behaviour Change Technique (BCT) clusters implemented and (iii) performed stratified meta-regressions adjusting for 13 covariates potentially associated with changes in adiposity.Of 25,950 records screened, 55 RCTs (11,092 participants) were included. The most frequently utilised BCT components were shaping knowledge (19.9%), feedback and monitoring (18.5%) and goals and planning (18.2%). Behavioural interventions were associated with statistically significant but clinically small reductions in body weight, BMI and waist circumference (unadjusted: -2.12 Kg [95% CI -2.39 to -1.85; 43 RCTs; I2 = 99.4%], -0.81 Kg/m2 [95% CI -0.94 to -0.68; 41 RCTs; I2 = 99.7%] and - 2.64 cm [95% CI -3.10 to -2.17; 33 RCTs; I2 = 99.8%], respectively), corresponding to approximately 2.8% of baseline adiposity measures. In stratified meta-regressions, behavioural interventions incorporating the 3 most frequent BCT clusters show slightly greater pooled reductions in adiposity (-2.24 Kg [95% CI -2.57 to -1.91], -0.88 Kg/m2 [95%CI -1.05 to -0.72] and - 2.70 cm [95% CI -3.26 to -2.14], respectively. However, these findings should be interpreted cautiously given substantial clinical, methodological and statistical heterogeneity across studies.Behavioural interventions in Asia are associated with statistically significant but clinically small improvements in adiposity. Future research should prioritise culturally adapted, theory-driven interventions with longer follow-up and integration into local healthcare settings.",
-    "author_name": "Wei Chieh Nelson Wee, Zhao'an Cheng, Xin Rong Ng et al.",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-09-12T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "journal": "BMC public health",
-      "doi": "10.1186/s12889-026-29221-z",
-      "pub_types": [
-        "Systematic Review",
-        "Journal Article",
-        "Meta-Analysis"
-      ],
-      "first_author": "Wei Chieh Nelson Wee"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "pubmed:43120619",
-    "source": "pubmed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43120619/",
-    "title": "Weight management practices, views, and experiences among adults with low socioeconomic position and obesity: a qualitative systematic review.",
-    "text": "BACKGROUND: Low socioeconomic position (SEP) is linked to obesity in high- and upper-middle-income countries. However, individual views and experiences concerning weight management of people with low SEP and obesity have been largely ignored. This qualitative systematic review aimed to synthesize the current research evidence on weight management practices, views, and experiences of adults with low SEP and obesity. METHODS: We systematically searched MEDLINE (Ovid), APA PsychINFO (Ovid), CINAHL (EBSCOhost), Scopus, Web of Science, the Finnish health sciences database MEDIC, Google Scholar, and ProQuest Dissertations and Theses. Two researchers performed the title and abstract screening, full-text screening, and critical appraisal. One researcher performed the data extraction, categorized the findings, and aggregated the categories into synthesized findings with careful consultation with the other researchers. We assessed confidence in the findings and included only unequivocal and credible findings in the synthesis. RESULTS: We screened a total of 1098 records, resulting in the inclusion of 12 final studies. A meta-aggregative synthesis yielded 5 main themes, derived from 17 categories: (1) social living environments were experienced to both support and hinder weight management; (2) unfavorable living conditions, such as lack of financial resources and challenging working conditions, hampered weight management; (3) constructive and personalized advice and support for weight management were desired from health professionals, but they were not often received; (4) psychological, spiritual, and physical health aspects influenced and often served as motivators for weight management; and (5) transitions in life cycle, such as becoming a parent, posed challenges to weight management, but provided also chances to engage in healthy lifestyle habits. The confidence scores of the synthesized findings were low. CONCLUSIONS: The findings of this review highlight the needs and aspirations of people with low SEP and obesity regarding their weight management, related to their social and living environment and to services provided by healthcare professionals. The support provided for weight management should consider both individual- and community-level aspects, and policy actions should improve structural factors (e.g., access to services and obesity stigma) that hamper weight management among people with low SEP and obesity. SYSTEMATIC REVIEW REGISTRATION: PROSPERO CRD42023407938.",
-    "author_name": "Jatta Valkonen, Anu Joki, Terhi Koivumäki et al.",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-09-11T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "journal": "Systematic reviews",
-      "doi": "10.1186/s13643-026-03321-8",
-      "pub_types": [
-        "Journal Article",
-        "Systematic Review"
-      ],
-      "first_author": "Jatta Valkonen"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "pubmed:43120260",
-    "source": "pubmed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43120260/",
-    "title": "Level of willingness to receive mHealth services and associated factors among patients with diabetes in Ethiopia: systematic review and meta-analysis.",
-    "text": "BACKGROUND: Mobile health (mHealth) technologies are increasingly recognized as a cost-effective and convenient means of delivering high-quality healthcare services to patients with diabetes. Therefore, this study aimed to assess the level of willingness to receive mHealth services and associated factors among patients with diabetes in Ethiopia. METHODS: A systematic review and meta-analysis following PRISMA and MOOSE guidelines was conducted and registered with PROSPERO (Registration Number: CRD420251055460). Observational studies in English reporting the level of willingness to receive mHealth services and associated factors among patients with diabetes in Ethiopia, published before May 1, 2025, were included. Searches were performed across Embase, PubMed, Cochrane libraries, HINARI, Scopus, African Journal Online, and Google Scholar. Cochrane's Q and I2 tests were used to evaluate the studies' heterogeneity. To determine the pooled level of willingness to receive mHealth services among patients with diabetes, a random-effects model was employed. To assess publication bias, Egger's test was used. RESULTS: Seven publications that met the inclusion criteria were retained for the final meta-analysis after reviewing 2474 articles. Among patients with diabetes, the pooled level of willingness to receive mHealth services was 58% (95% CI: 47%- 70%). Factors that include: age below 35 years old (AOR: 2.43; 95% CI: 1.05-3.81), having attended formal education (AOR: 2.69; 95% CI: 1.26-4.12), having internet access (AOR: 2.84; 95% CI: 1.32-4.37), use of oral medication (AOR: 3.08; 95% CI: 1.23-4.9), perceived ease of use of mHealth services (AOR: 3.15; 95% CI: 1.85-4.46), and perceived usefulness of mHealth services (AOR: 4.67; 95% CI: 3.22-6.11) were significantly associated with willingness to receive mHealth services among patients with diabetes. CONCLUSIONS: In general, this meta-analysis reveals a significant willingness to adopt mHealth services among diabetic patients in Ethiopia, with a pooled willingness rate of 58%. The findings highlight critical factors influencing willingness, including younger age, having formal education, internet access, use of oral medication, and perceptions of the ease and usefulness of mHealth services. Strengthening digital literacy, improving internet access, and developing patient-centered, user-friendly mHealth services may enhance adoption and improve diabetes management.",
-    "author_name": "Dawit Firdisa, Birhanu Shegene, Alemayehu Tesfaye et al.",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-09-11T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "journal": "BMC public health",
-      "doi": "10.1186/s12889-026-29340-7",
-      "pub_types": [
-        "Journal Article",
-        "Systematic Review",
-        "Meta-Analysis"
-      ],
-      "first_author": "Dawit Firdisa"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "pubmed:43120398",
-    "source": "pubmed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43120398/",
-    "title": "Burden of tuberculosis disease in patients with liver cirrhosis: a systematic review and meta-analysis.",
-    "text": "BACKGROUND: Liver cirrhosis and tuberculosis (TB) share a bidirectional and clinically significant relationship, with cirrhosis associated immune dysfunction encompassing impaired cell mediated immunity, complement deficiency, and gut associated lymphoid tissue dysfunction substantially elevating susceptibility to both primary TB infection and reactivation of latent TB disease. This risk is further compounded in TB endemic settings and among patients with alcohol related cirrhosis, where the two conditions converge to worsen clinical outcomes. Despite growing recognition of this association, the burden of TB disease in patients with liver cirrhosis remain scarce and inconsistent across the existing literature, limiting evidence based approaches to screening and prevention in this high risk population. METHODS: We conducted a systematic review and meta-analysis of observational epidemiological studies reporting TB among patients with liver cirrhosis. A search was performed across Embase, PubMed, Web of Science, Scopus, ScienceDirect, Hinari, and Google Scholar for studies published in English from January 1, 2000 - June 15, 2025. Two authors screened studies, extracted data, and assessed methodological quality using the Joanna Briggs Institute appraisal tool. Statistical analyses were performed using STATA version 16. The Freeman-Tukey double arcsine transformation was applied to stabilize variance and normalize proportions. Subgroup analyses were conducted to explore sources of heterogeneity, and leave-one-out sensitivity analysis was performed to assess the robustness of the pooled estimate. RESULTS: The search identified 960 articles, of which seven studies (n = 72,039) met the inclusion criteria. The pooled proportion of TB disease among patients with cirrhosis was 4,000 per 100,000 population (95% CI: 3,000-5,000). In subgroup analysis, the pooled proportion was highest in South Asia (4,000 per 100,000; 95% CI: 2,000-7,000). Considerable heterogeneity was observed in the overall pooled estimate (I² = 99.2%, P < 0.001) and persisted across nearly all subgroups (I² = 94.7-99.8%). CONCLUSIONS: This meta-analysis demonstrates a substantially elevated pooled proportion of TB disease among patients with liver cirrhosis compared to the general population, with considerable demographic and clinical disparities in risk. These findings support heightened clinical vigilance for TB in this population and highlight the need for standardized screening protocols, informed by further prospective research.",
-    "author_name": "Beshada Zerfu Woldegeorgis, Kinfe Woldu Ekubazgi, Ermiyas Abera Urgesa",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-09-10T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "journal": "BMC infectious diseases",
-      "doi": "10.1186/s12879-026-14381-5",
-      "pub_types": [
-        "Systematic Review",
-        "Journal Article",
-        "Meta-Analysis"
-      ],
-      "first_author": "Beshada Zerfu Woldegeorgis"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
+    "collected_at": "2026-12-05T21:21:05+00:00",
+    "triage": {
+      "score": 7.0,
+      "category": "research",
+      "author_type": "person",
+      "duplicate": false,
+      "reason": "Notable single-islet proteomics study of presymptomatic type 1 diabetes",
+      "at": "2026-12-05T21:29:26+00:00"
+    }
   },
   {
     "id": "pubmed:43123036",
@@ -490,259 +92,15 @@
       ],
       "first_author": ""
     },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:80ec0264346c02d3",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOcmtnSG8zVk1oSE1raEZpVDZLN2RvWmFpUTd2Qzk2eG5qVzJqX1Bjd3FrMVo1a2dqUmtCQl9kN2oxUTVYcGlsYkhlVmZzWlB6UDlmaDJUcE9GeWlUeHR2SmxndHFYMXdjYmFlV2h0YTl4amNrSjJtRmdCcTdzckZFWFRJSS1ydFBxVTl5R0pkOENadlpmUkhsM0U5Zm5laVd2Qm1Vb2tlb1laX0F2TUozVnV6aFRCNnRMY1M5X2VuVm9wUHVaRGcxSWg1QXpLVkFzYzFYRWNnN002SERENGhGLWVn?oc=5",
-    "title": "Probable Pleural Actinomycosis Presenting as Empyema in a Patient With Type 2 Diabetes Mellitus: A Case Report",
-    "text": "Probable Pleural Actinomycosis Presenting as Empyema in a Patient With Type 2 Diabetes Mellitus: A Case Report Cureus",
-    "author_name": "Cureus",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-05T15:06:23+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — diabetes"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:fde82e0e0ccad394",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTUhOY1E5d2RteGV4MWk2TDRJVXF3MnRSVU81Sy1GUUtaQjhxdHZibGxINldEdERlQnhXUU1MQWptaGRxR0EyMzZ2LXdsbnY4X05LRXJvRGd3bFJMc19xX0FYa2d1c0x0Zk93cEFzRGFybkg5a2FGWFVtQ2tUZEwwdw?oc=5",
-    "title": "How Does Type 2 Diabetes Affect Ischemic Stroke Incidence?",
-    "text": "How Does Type 2 Diabetes Affect Ischemic Stroke Incidence? Neurology Advisor",
-    "author_name": "Neurology Advisor",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T05:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — diabetes"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:a7dde2091a435385",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNWGE1LUh4NkpFNDZFYkZiRE1abm1vcTJiX21qdTN5NHA5MzdIRzNSR0ZtUXJ1ZUJ1bkRiYmgtcGttS3V2b1IwQVBBc054anQyaERpQVJLYnpTZ25FTy1tbVh3bzlGbTJ4Z0tweDVqZHJtTVBYa2VBT05oVHp6UGw3eWF3dThZSGRqalVlTk5GZXBaVGZySGo3b0w2eDU1cjh2QW9yMTlneEhUTks5MWVqdEl2YzVwejRnbURQT0xBOXVjZkp1d0F6SUN3aDJ3M3hLN2IxUUZjc0VrTWVGb1h3UWJB?oc=5",
-    "title": "New type 1 diabetes guidance for adults puts technology, obesity and heart risk at the center of care",
-    "text": "New type 1 diabetes guidance for adults puts technology, obesity and heart risk at the center of care Managed Healthcare Executive",
-    "author_name": "Managed Healthcare Executive",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-03T22:10:57+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — diabetes"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:1ab7b7ac0c007778",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZjc4dUd3akJiNVJ6M0RhSF9zUDdqOGNpc0w5VnBMZV9ubTBwV1pSQ19VUUVrLTE4ajJSOEYxRTNMRk12QTBsbUQ0WkxRU05jUkhWXzVHazgwT0NWN3duRF9wZmJtQ2FrTG0zY0NocWZGUDBDQ3VWbmtFNDRQbEFneU5uLUxLR3hzbHc?oc=5",
-    "title": "Continuous glucose monitoring improves HbA1c in adults with insulin-requiring type 2 diabetes",
-    "text": "Continuous glucose monitoring improves HbA1c in adults with insulin-requiring type 2 diabetes Medical Xpress",
-    "author_name": "Medical Xpress",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T21:00:06+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — diabetes"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:5dafa8d126d4e9a7",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcGV5RE1Sa0VHaTVhYWsxWFhPcnlMc2V5SC1SR1RQc3duVTJSZHFvZW5yeDZ4QnZlU1F5UG9zZ2VmNHZKMW9jUmVQaUtwamF6ZWRHSUd6Njhpa002WGhCaE9sLUhlYzZUZ1FiQ1ZjZWdwQmlIMF9wdkxWTkVfUGlHX2VnQ210SS1fWWI3Mk1qU21TNEVyREhmdw?oc=5",
-    "title": "FDA Approves Higher-Dose Semaglutide Pill for Type 2 Diabetes",
-    "text": "FDA Approves Higher-Dose Semaglutide Pill for Type 2 Diabetes Drug Topics",
-    "author_name": "Drug Topics",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T14:36:46+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — diabetes"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:daf5e757ca41f4d7",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTjhjNTJucm9NSGFuWldPVTZXZFFZMFNXU2FjRWYzb19aUE5NOWUxR21ibEUyRldpZkd3RkRydlQ2czdWeDZ3dUpBbmdrdEZvS0o0Wko4bmZxa2VEUlNSeU1LUVktSnNLVlFKaDJnR0dPSGZ5d1ZOWEZRcUdUWDNaLUFBOUhVZWJjYkJUajVTMmlESVJDNk9uTFo1UU91R2t4WTU5ek9xR2xSLWc0WG1XamYxelVrYTF1RjMzU05BazJFSWtLRjNCV1Q0Mkw?oc=5",
-    "title": "Bentley basketball player Cooper Farrell advocates for people with Type 1 diabetes like himself",
-    "text": "Bentley basketball player Cooper Farrell advocates for people with Type 1 diabetes like himself Waltham Times",
-    "author_name": "Waltham Times",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T01:25:04+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — diabetes"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:ccf2153a604d8e37",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWFVLbFd4SHdoNnh5bTRtbk5zTjVCZ09YdnBqNWNTaXl1YnZIMnZGaERUQW9heHlGdUZhR29ZV2xDc3B2cHhlVDkyWUJweTZ0RmZRX0ZOa1J0OE5nUXZuRnBmOHVNS19pdzBtRkRyamRONVNhdHJFV2wyckh2TERWWFhhaUJJMmlKN190SmgzdXZUUWk2Nlh0NHktbjBiaUg1LThOWXBHaEhORXNtNkVkenZXMA?oc=5",
-    "title": "With growing type 2 diabetes problem in US, 'ImPossible' movie aims to fight stigma",
-    "text": "With growing type 2 diabetes problem in US, 'ImPossible' movie aims to fight stigma WBTV",
-    "author_name": "WBTV",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T15:52:20+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — diabetes"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:3193d57998113969",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZkNXd0xRWmJCMVNnTzRYOVQtT2pQZ3d6SENjWWp0a0pwakRSVEtVQkNtYmdURUxZcGl2SF9FM0VGYVN0NzZ3MGROYUZDN1VqdzB6OEZiSWVkMk5HWkVEQ3JpZno3Yl9LTEhyNm0tN2F0dWgzeFF6bDExQmt6dnlQMWtTZVNXVVN4QUp3QQ?oc=5",
-    "title": "Staying Aware: Type 1 Diabetes",
-    "text": "Staying Aware: Type 1 Diabetes KUTV",
-    "author_name": "KUTV",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T05:33:54+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — diabetes"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:1f1dc898b589d565",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNG5LWWgtbVhJdzhTdFVuY0t2SjB0RVhhdi01WE5pcU1VWTRJcmVPZjBKa0JDRWc4YUpsSEFQTVdTQmZDZzFScWVmc2FDOGx2MERBQ3dFb3JkUTNaSmZtQm9uMHN1Y3lZazR1ZVIzbFZucWdxUVBBQTVKWXhJR2Q5NGV3VjNuZ1ZnTzVmSjdSNXlpNlJKS0lNbGltYw?oc=5",
-    "title": "Narrow Medicare proposal for type 2 coverage drives down CGM makers",
-    "text": "Narrow Medicare proposal for type 2 coverage drives down CGM makers MassDevice",
-    "author_name": "MassDevice",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T16:03:13+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — diabetes"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:92958e4493d9e82e",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYUd3c3lLZ2lnSWlLNTFWeVhiQ2ZoZnFtSWdLY3EySVA2eXctYTlWWm9fbl9CQklhbWV4czY4TXRVTUR1eVFzSmszMkowWVVMREFkQkhrenNvcmEtdVFoeDZhQnhac0xJSkNLLVdxcXRFby1EZzZaQURhUjVvWFBKakZPSGs5aVlVR2xNYWhoVV9yenJUY0NocUFJZ1pidDVRNVVUMkpoLTY2UmtvY3VZRUpyN0tNN2ZnVWpiZEdIZG9HX2ZVWDFENw?oc=5",
-    "title": "Can Magnesium Help Prevent Blood Sugar Spikes in Type 2 Diabetes?",
-    "text": "Can Magnesium Help Prevent Blood Sugar Spikes in Type 2 Diabetes? Yahoo Health",
-    "author_name": "Yahoo Health",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T19:14:56+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — diabetes"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:8ed1e4c578dee658",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPRnBWV0dhOUpHUDZRY3l6NFMzZFd0MldTeGpYMldZU1BCZTlMTnBJWTl6eUxaMnBqaEVGbTFGeFU4cl9lMUZxdW5WenlZem1LM2hxV0xaa0tZdWtnclozM0c1U0ZyS0Z0dE14TEVheXVlWHhoSWd1VjV0QmxJWlRxV1J6N0JrM2JMa2FJOXVtMmxzRFVwQkUtRVBZM01rWUZIcGwyMU1zLUxuUUdKRWdVTmVfSkFiRnZicW1wZW1ZampjNUp2SGZOTFB4UndVOHBsdWQwNTBMamFaUXBzeldPUHhvc0xMNEdDb3ZNNG12UmE5MUpZYUZCUUlmaml1VkltajZEMjBhZWdMVnhpM1ZldXFmUl9lMTRXbkYxeHlxZFQ1V2d6TEdRNDdyUEZLWkE?oc=5",
-    "title": "Cyclist's cross-country journey for Type 1 diabetes awareness rolls through Rochester area",
-    "text": "Cyclist's cross-country journey for Type 1 diabetes awareness rolls through Rochester area 13wham.com",
-    "author_name": "13wham.com",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-05T00:22:30+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — diabetes"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:50190e7f04b66b10",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPa0NWYXgwUXlTYlNfVDNQMW5Ja0tZLWE5aWtjUllsdTZGVU0xRVZNVzJmc0hSNTZhVnlHb3EwOGFjTnF6cVBvU3VwWGR6aFJpZ2ZiM1ZkS3lUMUpDSFRaa05XM1dZcFZJb1g0RXYxUWhieUpMU0NWSnRka0RKVEZhQmg4ZUE?oc=5",
-    "title": "FDA Approves Ozempic 25 mg Oral Pill for Type 2 Diabetes",
-    "text": "FDA Approves Ozempic 25 mg Oral Pill for Type 2 Diabetes Voice of Healthcare",
-    "author_name": "Voice of Healthcare",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-05T06:04:36+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — diabetes"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
+    "collected_at": "2026-12-05T21:21:05+00:00",
+    "triage": {
+      "score": 8.0,
+      "category": "research",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "AASLD-EASL consensus on PBC endpoints and real-world evidence",
+      "at": "2026-12-05T21:29:34+00:00"
+    }
   },
   {
     "id": "rss:31a377a6c99834ff",
@@ -763,70 +121,15 @@
     "extra": {
       "feed": "Google News — diabetes"
     },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:d92e716d77a58cbc",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSUpGdmxQc0NIQ1FjMTFGWkxkX29YWjA1WVpFNlNTeFVkenpBUWhOTXVGYXBUYTdSSmlqZjNLTm5Bb1hOOHA2RDNYUWJRZlRmX3VTN1dXSGZucVp2SWpocUw3WDJ6RVZGcFRKTVA4c1BfVHE5YUpsUGdWZW55Ri02V0xEem1rbmNyTkw5RlBsdVY4S1F0TjRPbE04ZG5EcXJBWjU3SmJBYWt1Z1k?oc=5",
-    "title": "Type 2 Diabetes and Blood Biomarkers Signal Higher Dementia Risk",
-    "text": "Type 2 Diabetes and Blood Biomarkers Signal Higher Dementia Risk EMJ",
-    "author_name": "EMJ",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T19:38:31+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — diabetes"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:8c30c559350677e5",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYjh1MXFtT1FHSURDS1o2UkFEZkNydjJRT2U2YTdpSDlncTVfMGVkdnUxNzRWQ2QzRGhQdjhLMTJKREtsLUZNb21pRWFnYnFDQVBZazJfRklfb1FoUEdWX2NhU09oeWRuZWVLQWlLbFR5RjVhRlhCVWFTbTlJZ010aG50bmdqaDVZOXNlcEF3S2Jrbm9pYXJfYjNfYWZucEwx?oc=5",
-    "title": "A Common Form of Diabetes Is Linked to Significantly Higher Alzheimer's Risk",
-    "text": "A Common Form of Diabetes Is Linked to Significantly Higher Alzheimer's Risk ScienceAlert",
-    "author_name": "ScienceAlert",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T10:01:19+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — diabetes"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:a1af0885b663b6f8",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeVYwellsdEs0bHNLb3ZaVzNWbV9tVkJFSTFmMkQ5YnVrLWZtRUNyMm9QNloxNVRET2dER1hJM2pJVHdqbklfSjJTZGxVVFRrdTNHZkFqMGEzaDhCVUMyb0JfQm1fblZLR2tja0xUNzRSNmdYb3gwTzJ4V2EtSUNpMEJEd0JvdkJqaUl3RjRFRjlaZUJjNDhuTEg3cGRKUDJmMjNVYkQxQzJNRTA?oc=5",
-    "title": "Does obesity affect breast cancer recurrence differently across subtypes?",
-    "text": "Does obesity affect breast cancer recurrence differently across subtypes? Targeted Oncology",
-    "author_name": "Targeted Oncology",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-05T17:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — obesity"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
+    "collected_at": "2026-12-05T21:21:05+00:00",
+    "triage": {
+      "score": 8.0,
+      "category": "policy",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "Proposed CMS Medicare CGM coverage rule change for type 2 diabetes",
+      "at": "2026-12-05T21:29:44+00:00"
+    }
   },
   {
     "id": "rss:b96b70f5c1a0d364",
@@ -847,154 +150,15 @@
     "extra": {
       "feed": "Google News — obesity"
     },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:726bcaaab8cfcf50",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOTRZdVEyZTlGcFRHQVEtc0hBZjBPRlR5Q2R0dUZyMlowSWFWNGVaSi1QNVdhM0pkMjRQT3djVWtoQ1dqelh2dVNVdkV6elNYRWNSSHFmOFVSN25VdlNIWENoQmQ1ZXpkTWNiREhFN2JFbWZfbml4TW0wSEg0MmgtWlRpbnl0d2NFTTg2TjdZYnBINTB3bFdOVFlOTUE?oc=5",
-    "title": "Can Precision Medicine Guide Obesity Treatment?",
-    "text": "Can Precision Medicine Guide Obesity Treatment? Medscape",
-    "author_name": "Medscape",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T11:29:11+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — obesity"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:61fd1bfe51680e64",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMzg4cXFwVmQ1aFBVTXJJNTZaNUM4c3A5NVBOck9qV0xrY1JfT2RtNXpWdFkxSDFzekVQSkxFZWh5eVlDVTZjTDZlOEJCblAwSUItWXhOTzJnX0RuRE1Od1BFa0JTX21kS1RfVWJYOXhZd2dWN2w0aldFOW1LZWpiUTZfRHVrRjZHRW1ESFlBVkxCc1A3dURzNEgzUlg4SXYtZGxnX2Y0NXBuQjJxT1hMVEhCbzZDM2R2VFVpTm00Tk8yLTVjLWFSNXFmQldDZmNKbmczZ3NWZ2nSAdgBQVVfeXFMTjM4OHFxcFZkNWhQVU1ySTU2WjVDOHNwOTVQTnJPaldMa2NSX09kbTV6VnRZMUgxc3pFUEpMRWVoeXlZQ1U2Y0w2ZThCQm5QMElCLVl4Tk8yZ19EbkRNTndQRWtCU19tZEtUX1ViWDl4WXdnVjdsNGpXRTltS2VqYlE2X0R1a0Y2R0VtREhZQVZMQnNQN3VEczRIM1JYOEl2LWRsZ19mNDVwbkIycU9YTFRIQm82QzNkdlRVaU5tNE5PMi01Yy1hUjVxZkJXQ2ZjSm5nM2dzVmdp?oc=5",
-    "title": "Children's Hospital Los Angeles Study Finds No Best Window for Time-Restricted Eating in Teens with Obesity | Newswise",
-    "text": "Children's Hospital Los Angeles Study Finds No Best Window for Time-Restricted Eating in Teens with Obesity | Newswise Newswise",
-    "author_name": "Newswise",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-05T02:25:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — obesity"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:b17df0e05318b195",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOVjRRNlVNYkdWVzdBNlhYRkw5VEpwVnJ3d1A5S2ctYzItU005NkxldFFCMlVqMFY3RjNEMFpIdUVLY2ZKOXBaQTdZaXFwXzV6cjdLVzIyY2hlSjJUOXJZ?oc=5",
-    "title": "Maternal pre-pregnancy obesity is associated with altered placental transfer of toxic metal/metalloids",
-    "text": "Maternal pre-pregnancy obesity is associated with altered placental transfer of toxic metal/metalloids Nature",
-    "author_name": "Nature",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T12:10:24+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — obesity"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:8701d279d4090bdd",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZENKbTVvV3NoSHU0WHRZTTdqdFhlNnFIZjFaejdZRDJhc2RrZmVyaWV0RWR0TmhrUFVrdXV6VHVJWlNoQkhzSFNjNmZUZWlUMzlsZk84cUZtNkxESDdYUVRwVm9JVG5VSF9GblhHRGN0TDc2SzhZbmhQbHlyX1ROTVROZU5vSW5QZDdKa2FxS2h5b2JHdEdLQXNRVzRwY2JwT3Z1U29pY2VtbHExQnFTNHQtUFp4UVhNQmhXUmFYWGR1T3k2WXc?oc=5",
-    "title": "Deaths due to obesity, 2023 | Global Health",
-    "text": "Deaths due to obesity, 2023 | Global Health Our World in Data",
-    "author_name": "Our World in Data",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T09:06:22+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — obesity"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:f1decfbf52f752ad",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaVJlVmt4TXhibzBZNjdXMk9MeV83ekY0V0szRXJJSDNieTd0bDlMZ2JSYmQ3N0JUeF9MWEY5NEtxZVhTUTBpSFd3eUQ3OU9fRXhpZHVhT2FKODM0T3R2d0tFcElJLUtFRS0zZUUwejU2bEVUcUE3Y0V3ZlRVWU9oVGFxTVJZZGVPbDVIOXBETV9QRWk3T2VvYjRlS1Q?oc=5",
-    "title": "First patient dosed in Pioneering Medicines’ Phase I obesity trial",
-    "text": "First patient dosed in Pioneering Medicines’ Phase I obesity trial Clinical Trials Arena",
-    "author_name": "Clinical Trials Arena",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T12:09:41+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — obesity"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:0669a34ffd27895a",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPNEx1czE4ZUh6aVE2MEloMUxGc3JtdVNUREtmV093SUJpMDI1YWlzZDJkaFpQVUhUdURXTWRIVUlNUnBDRzdycFowUW1lUHhsc1NLcjZFOEVjSy1GRkp0elNIMzZOM1R4eXJwNGktUHZvb1pvdkxfMnV4NlJjYjM5Y1FmYlVpZHRUOUpYVkE5TUpfX29LaVRmVHNSR0Z4SGtVb2RlYWU3X1VDVHBUOXhNUy0wSTRyQ3RMOTNkek5ERlNjZEtiYXdmb2RkSEo4bFhIRTFvOFBJekotdnA3SXd3Mm9SMGdqeFVqcjMtaWlXVkdwZ0ZJcnlqOVk5MGhRdVZpdDhMbnhIM2M0MzlfYTltb3dWcUFHS2x5MU9rWW9HbnRFWkYzdFJVOHExYThDUzZmOWRB?oc=5",
-    "title": "Knowledge, Attitudes, Personal Health Practices, and Disordered Eating Behaviors Related to Obesity Among Final-Year Medical Students in Saudi Arabia: A Cross-Sectional Study",
-    "text": "Knowledge, Attitudes, Personal Health Practices, and Disordered Eating Behaviors Related to Obesity Among Final-Year Medical Students in Saudi Arabia: A Cross-Sectional Study Cureus",
-    "author_name": "Cureus",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T14:46:19+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — obesity"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:67f0998608234167",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeVBKbjhhYjIxQnlIbG1OUFpET0VqbGxNY1lCYlNKMUhIU0dTV01vU1FvQ1V0SXhfLWttOW13anRfZ1lETU40YWdONzVxa2pGc0N2OFRTX0VhODlKY201c2xrRjQzeEJqNFNhelYwQmJzSWJ3SGxiZ3ZJc3hwQ1dudlptdnpmRjdzeGVWenhNVzUzQU1pWkNMVzJRZWctWjBXdGc?oc=5",
-    "title": "New peptide BRP3 opens another avenue for obesity treatment",
-    "text": "New peptide BRP3 opens another avenue for obesity treatment BioWorld News",
-    "author_name": "BioWorld News",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T13:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — obesity"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
+    "collected_at": "2026-12-05T21:21:05+00:00",
+    "triage": {
+      "score": 8.0,
+      "category": "events",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "First national registry for standardized obesity treatment clinical data",
+      "at": "2026-12-05T21:29:44+00:00"
+    }
   },
   {
     "id": "rss:e7f8076b872e6fc0",
@@ -1015,217 +179,15 @@
     "extra": {
       "feed": "Google News — obesity"
     },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:ef2702dc01faa1bd",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQN2lyM3IzdmVkWlpqekFseU13UGR5YnN2QkMwUVBIdm8zZ3Ztc2RBcHpJV3ZlZGdOY1BpWjhZRHhpLWtGeWw5TldGRkoyNWRMTlpvYy02VThET1RWOXFfN0t0cERqOHc2bXFzVzlqbXlSRmEzOW5GQVRlUU1zOHJvRnQ1Y0Z1b1dsaE5SOUZB?oc=5",
-    "title": "Flagship starts first-in-human trial of MC4R agonist for obesity",
-    "text": "Flagship starts first-in-human trial of MC4R agonist for obesity AllSci",
-    "author_name": "AllSci",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T16:20:26+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — obesity"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:f5628d1bcb588c25",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZGFQQnNhbVQ0bkRwREExSHlWUzVjZF96ZDVYWlFHQzNVYW1wZTY5c1Y4WmZCODNlUzRsZGJ5YXRqTHNFYnNWSWZNRzBDcV9QVlRwbDJQaUNUN3Q3eTNsTWJVTVVCSVBFUGo1R0dRYUpjVHBEUFVXSEtVWGxpOWhlOGdKNXJLR0kxY3kxRWpuRmw?oc=5",
-    "title": "Vox: Why Are Fewer Black Americans Getting GLP-1s?",
-    "text": "Vox: Why Are Fewer Black Americans Getting GLP-1s? Cedars-Sinai",
-    "author_name": "Cedars-Sinai",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T17:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — obesity"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:4c060ff7a8281cf6",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVE5GUERSTDdBR2NPdHEwRWI3M2pOV1B0LTZlRm1rUDBUYzhZVWhFc3VLOXNNc2FYTVlhdFFNanN3cDN5RlVtRDBVenJzNk5HSFBNV1lMUzIzV2twMWsxQXJxMzUxU3ZsRkVreThjWmJ3QldEdkpDMlVLelg4Y3IwNzhuVnFic0xxTHpxcktWbmEwN2dBTm9COExRcU03MWoyVkE?oc=5",
-    "title": "Roche probes ‘potential’ cyber incident; Arrowhead provides Ph1/2a obesity data",
-    "text": "Roche probes ‘potential’ cyber incident; Arrowhead provides Ph1/2a obesity data Endpoints News",
-    "author_name": "Endpoints News",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T14:57:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — obesity"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:7f65e27f43e4e0a8",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMU1kcWhCaTBzX3pkRk1Fa1F1Z3J2Zk1nT1oxd1JTcVMwS0d2bFZLb05XZjMtT3FZX1hDcTVvSldZaUlLYURoblhIZlRiT1c1MGVabkRSbEJlWWNFNHhmX1pCZ24yeTNuMEp3eGY3OXBySm0wZldSbGRVUC04UFlpUWNvT1ZNY0U?oc=5",
-    "title": "GLP-1 weight-loss drugs show promise for treating obesity in young children — but there are concerns",
-    "text": "GLP-1 weight-loss drugs show promise for treating obesity in young children — but there are concerns PhillyVoice",
-    "author_name": "PhillyVoice",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-03T22:31:50+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — obesity"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:87cbd19cb1d65834",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdVhVZkh2eGpIZ2VWSFp3ajFSdUMzWTF3a1I5dlF1b3ZWUUI0enBHd09fcUxJUmhDMkdUcjB5WmxHUDAyNWcteHFhbi1pa0w5SnZlVXZVbzhoVi1UUTdZbzJxVFV6ZXA2VXRaOE1hZjJSMWRCb3NpTy1EbDJNc3lHMlZLbzByM3BCVHREMEItR3czeW1PMU45aU1ndC1SVFU5MHE1aDhlblBOenhscmw0ellib2pyZ1F4U3ZzRnlPN2dDLVVJT3lQWEN0MnQ3SFNueWU3UTZpQ1NXejVxdDA4ZVdvX3NPSDA?oc=5",
-    "title": "Netherlands' Horizon Scan Shows Growing Drug Pipeline, Including New Obesity Drugs and First mRNA Cancer Vaccine",
-    "text": "Netherlands' Horizon Scan Shows Growing Drug Pipeline, Including New Obesity Drugs and First mRNA Cancer Vaccine NAVLIN DAILY",
-    "author_name": "NAVLIN DAILY",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T14:38:36+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — obesity"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:7f42ba9c8ffd76e7",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPLUNuOFdYVHlHUE52Yk9Qc3BxR2dzM3RIT1BRRkRubkkxaXExWlVQUkJ2NTQ2RXhjRWM2RFc4NFh1QnY2VzBKVW02LW1KMWh5b0NxM1FnTmZTQWh3b21keERrbUl3a21aajV1ay0yYVdpWnV6end2bU9iejBxTExmRHF0cWpDY2hjRzJOYi1CMUl2dWNBMTRidFBvbE5EUlRaOUQzb0pNQVNqeGJKZEY0bXVqLURKb3lacE5aOHZHQQ?oc=5",
-    "title": "Moving Less On Your GLP-1? Here’s Why That Matters More Than The Scale",
-    "text": "Moving Less On Your GLP-1? Here’s Why That Matters More Than The Scale MindBodyGreen",
-    "author_name": "MindBodyGreen",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-05T13:43:40+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — GLP-1"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:82d324779417ffd8",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5fMVJha2VaeGptLTloQWIwUGZpZFZvZVdGMHRmekNJLWNYOUVVekl4b2F5SFhaVi0xLURaeUFJbC1NSnRpaGxsSGVxVFI5WmZwR19yeExDZ1pIOGFaQS1VMk9OT3A1djZWV01ZUUZCWGR5UQ?oc=5",
-    "title": "Wegovy vs. Mounjaro: 8 Important Differences",
-    "text": "Wegovy vs. Mounjaro: 8 Important Differences GoodRx",
-    "author_name": "GoodRx",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T23:12:06+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — GLP-1"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:b1ca78a81e04084d",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaVRMOUpsYkFPT2psU0xZNUp0OVFlWE1xVnhPY1RwWGZzNzFIZVZvUmlLcEF1QWtGbnhSbFoyNm11VFpXV05LVHhHVnFidU1INU5nWjIwcjRnRTlWYnF0OGh3XzUzeVRXQWRwUEFJaHNEcUJvelJTS0t0Y2tleDVZSUlaVXg0UVRUOG1SWHgyQllUNTRCbVdmQU40T1BtQVlvU2I3OGZXdWpBLVBzcXVBMktn0gHGAUFVX3lxTFBQWENqSFRwT0dkdk9rWEdHRDJvM0xueWdLQk4tZFZjbUFLS241aXpneU5yTnhjS19pTWRtRHAtZmRSalNmWjFzb0pmejZVRHZXRlJ6QUlSTzgwaGZfeFJJOEZEeVIwY0Z3b0w1bzZRUGZiM1ZMV2FrVWZfb3JRcGdvQnU1dHZlaGlycUtDTG8zNW45bFluTDB5b1dWRldWaGhXZ2N0YlBQbUNzQzRPdkJvcGlkMnh3dWMtSUxqYnBIYmhQbFRBZw?oc=5",
-    "title": "UAB doctor says ‘natural GLP-1’ supplements differ from prescription weight loss drugs",
-    "text": "UAB doctor says ‘natural GLP-1’ supplements differ from prescription weight loss drugs WBRC",
-    "author_name": "WBRC",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-05T03:53:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — GLP-1"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:95d31cff795f05e7",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcS05UzdLSGdGMzR1UTgybzhmNTlKS3R0YlpKTDFqWTZkVmVhLTVpM2dhQjhsWGFpREdMc1N5OE1sSkg4VEhqTG9SaU10RURPMzJPNmRnYTZzOFhOSjJlMTBGN1RINUdIUWdDTVBVZWxnQ29WalJmQk9KdGtZZUFiV1BhY3V5dXZLbWJmWXQtbzJOcWRYOGdGOWtR?oc=5",
-    "title": "Most seniors still don’t know about Medicare’s GLP-1 pilot, survey finds",
-    "text": "Most seniors still don’t know about Medicare’s GLP-1 pilot, survey finds Healthcare Dive",
-    "author_name": "Healthcare Dive",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T20:41:02+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — GLP-1"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:1caee41d6479c770",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVmcxU1h5N2F0WXZCX2lFMWRaZG94NVpMbEJ4a3NiV0g0QkJCYWR2STNWMXQtVENlcEgweThvUUxyZVlhOWlDam56aWluYTdYNFF5OGlfaHdEMWZsVTAxcC1nZ1J3RHk4ZV9nejJZZG9JeG9oUE9xLTM1bHlhazRCOHd2TkhvQzhKbk9zRUNQSU9oY3huellwRDhVeFVFQVllR3RidGUxRFFvcXBob0xJLWJZME5QcEpQbE4yR1ZTdFhDSVBOSEtJU3NhX1lxSGpDUG5YU1JVTEtzY0dn?oc=5",
-    "title": "FDA issues vision loss warning on GLP-1 medication: HealthLink",
-    "text": "FDA issues vision loss warning on GLP-1 medication: HealthLink KING5.com",
-    "author_name": "KING5.com",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-05T02:51:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — GLP-1"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
+    "collected_at": "2026-12-05T21:21:05+00:00",
+    "triage": {
+      "score": 7.0,
+      "category": "approvals",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "Phase 2 weight loss readout for ARO-ALK7 plus tirzepatide",
+      "at": "2026-12-05T21:29:44+00:00"
+    }
   },
   {
     "id": "rss:b73bab98e4e7d938",
@@ -1246,301 +208,15 @@
     "extra": {
       "feed": "Google News — GLP-1"
     },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:27bcd384dd607b3c",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTWNPbnhLUjBMSzZQX05CMndYNmVNNFNUUjI2R3ZMLUoyTU94ZGpNMGpOMGFLWHl0MEthYjV5dU5xZmVKOURZUXJkOHNGdkhEcjU5Y21jQjBPXzZrRS1tRTNJdUhqS0R4Ul9LLUQwSjVqUXZpaXBTb2d3aUZoeWpRR205b19PWV9FSnJuYzBDWW1oQ1h4WmlybTAzSHBfdzBjY1QtNUFXYk1Fb00?oc=5",
-    "title": "Medication Adherence Trajectories Among GLP-1 RA New Users in Real-World Settings",
-    "text": "Medication Adherence Trajectories Among GLP-1 RA New Users in Real-World Settings AJMC",
-    "author_name": "AJMC",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T14:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — GLP-1"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:285d4d4c4326acdc",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUFJDNUxTSEoteTZheHduQWthY21DM1RFRkVxakNjMElMVFNjSWF0WWtRb2F4cXNSNWZEOTY3bkhlWlgwa0s4MUVuekYtMlk2bnZtcUpLMi1jZmNIMklPYVpWbnNmV3pVYTBsbUV6elRrRVFTQ2Q2b2Z5Xy13Q1BSUmhzVnhlWEZfLVUwd1NLQ3AzS1VxeENKdWxIaFhZNE1Ib3NXTkNjZVh2NTRrU3BjNQ?oc=5",
-    "title": "Eli Lilly: Rich GLP-1 Opportunities At Hefty Premiums; Downgrade To Hold (NYSE:LLY)",
-    "text": "Eli Lilly: Rich GLP-1 Opportunities At Hefty Premiums; Downgrade To Hold (NYSE:LLY) Seeking Alpha",
-    "author_name": "Seeking Alpha",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-05T14:14:23+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — GLP-1"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:48eddadd4cc5621e",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB1eFFPalRPaDFHRzVocWFWZEMtSUVXbFBScXpyQ0RPX0tmbE92VERpWjIxWXNNQzVKR1JxLTE2bE5EWjlwSUpiYzg2ZVhFanBEUm5acVpiLUw4NmtYa3V5Uk9Kb3NpUG1rSFFnaGxRQ09sSzZ2?oc=5",
-    "title": "Get the skinny on GLP-1 safety",
-    "text": "Get the skinny on GLP-1 safety Association of Health Care Journalists",
-    "author_name": "Association of Health Care Journalists",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T10:21:02+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — GLP-1"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:ed9d3acf72b242a6",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOblpaanQzekZPd1l4RDNuN2xRYTZia2tPQ1ZmVnc2SVpEUEItTjJWU3ZnT3V2YnREWUtiNlpIeGJpVDdCTDZjYTlkbkhneGZwM1FYczNEMkxMOHpaeUlTU3FsVE15YlhSLU1pd1FDTlNwdmcwalhUMXRPTjNJci16cHk3aXVWYlhUWElkT0ljNjhnUEJwU3dpRXNxVEtIbXA5ZXNKdTlKTzNQUy1LWmlweThveVh3UFRzWmVYSTA2SFIzc1hmQ0tibzVvWQ?oc=5",
-    "title": "FDA approves larger dose of Novo Nordisk’s semaglutide pill",
-    "text": "FDA approves larger dose of Novo Nordisk’s semaglutide pill Cardiovascular Business",
-    "author_name": "Cardiovascular Business",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T21:44:57+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — GLP-1"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:4ded427d21fac717",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWi1SWDhOa2RXNGlrT3AxRFEyNFBkMllmbEctVE9XTWV6UU5hQWg4cHJIMkhTSjRfZ3JlYjVIUndFc2JEd3NNRkxEUEVtMHVJQ3Jrck45aEI3d1RXUmZDVUxUbTVfbXRhX2hRVjVWR1FRYTIydFViUDd3TWhlYjZuZDg4UmdDVmt2bS1VYlMxVVI?oc=5",
-    "title": "I’m a doctor — how to prevent going blind on a GLP-1",
-    "text": "I’m a doctor — how to prevent going blind on a GLP-1 New York Post",
-    "author_name": "New York Post",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T19:09:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — GLP-1"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:047466011663b1cc",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYVJYSUZFTVIwY1dZXzJBbkZ4RTFqY1lWakFOQTFtcndnWlp1TWd4QUxGcm5od3JISkJaMUQ5ZHZ6aVJ2UHJJdlRFNy03TElSc1VSeXJSdVFOdFhQYzloMG8xZmdXWEV0ckFHQ1V3TEtLSVMzSGNUNWxjTlJuTEM5T1lJbF9DT2VyUHc1Z1RKYmFjcldkX3c?oc=5",
-    "title": "GLP-1 Medications May Cut Breast Cancer Recurrence Risk",
-    "text": "GLP-1 Medications May Cut Breast Cancer Recurrence Risk Cancer Health",
-    "author_name": "Cancer Health",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-03T21:42:43+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — GLP-1"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:5fd14a29255330d0",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONFVHZ1VEYjdCbDZGbXduNWppU1F5bzAwcG5aQmFNRUtSRS1wMzNodTRySWRJekVFb0lTWVB1a3NnSjJzRkdQVDlHTFJYTHI4dTVhSUpsdnRaTDBrdzZ3QUdXNnFxcEFDWExMUDNrSGJjYlF5UVEtenlwYWV4U1pvZzl4VXN3cm93T21fUUNPUExtdXN1OEE?oc=5",
-    "title": "Johnson City launches GLP-1 program for employees",
-    "text": "Johnson City launches GLP-1 program for employees Johnson City Press",
-    "author_name": "Johnson City Press",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-05T14:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — GLP-1"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:cf14af4d378da600",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRGNrWGlWY1VJZTdaNzZEOEpfLTFBQWw0WnhyaWZpLTU3N2lZamdtbm5obmVxclNrbEgydm1EbmdMM3JqbFc3UVFVOTFMalRhTDUwS29jcW02SW1DRldMcm9xZVAydHBtTXduckdkRUFDRGhQWjVvZjNvT3k0N3l4U0YxNUQ0TEFWUGIwb0IweHRVRmtkdUE?oc=5",
-    "title": "Taking a GLP-1? How Older Adults Can Protect Their Strength.",
-    "text": "Taking a GLP-1? How Older Adults Can Protect Their Strength. Outside Magazine",
-    "author_name": "Outside Magazine",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T00:25:24+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — GLP-1"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:f7d9d4ca3d2062c3",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZXFleURhTlFtb0JnVnA3QjFpRFVRU3l5NEd3N3JidVZ6S2tPVHBDbDg1YjltWXNlNTl1dTExM2EtWE9DYl9JLXJWMXR1LVFmWXdCOTUtSDVGTVlyWmpHMkxTdHZOcEprajF5OEQ0N3ROY2J3MW43ZWY1bXAwaHUtclNScjdfMmJkeVN6UGVWZ1dhWU5QOUhUTDlWaXdlajB5OEt6WWYydHpwVEJiczB3OHdVbw?oc=5",
-    "title": "Beyond the Bedside: A Dialysis Nurse Finds Her Purpose in Public Health",
-    "text": "Beyond the Bedside: A Dialysis Nurse Finds Her Purpose in Public Health Boston University",
-    "author_name": "Boston University",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T18:11:18+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — kidney disease"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:a963f197bf647e3f",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQc3VGUEhrTS1GWUJsaE9xTTVXWnA4OHozQXNvMmUxX0VyWUYyd2tWUWFha21EazBOT2oxZEV5dlBWQXJxTWZDd3BUSXJET29KN2NfSHY4bDFxeTlwcUxCc1J6aTJobVhZM1V0T2pjMmo5Um9ISlQxSExXcVk4VGxxYTAyaDRISkhkVVkyZE0teENQSXltWDRnZXhJSnFHcVlkSkYyX0NCMGVPMXA1RGpESjgzN0RIazlkUmZrXzZPcHNVS3N2UzVIdUltSjRSNnNneU1zTWRYU0I?oc=5",
-    "title": "Representative Delia C. Ramirez introduces H.R. 11226: Kidney, Nephrology, and Dialysis Care at VA Act",
-    "text": "Representative Delia C. Ramirez introduces H.R. 11226: Kidney, Nephrology, and Dialysis Care at VA Act Quiver Quantitative",
-    "author_name": "Quiver Quantitative",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-05T15:48:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — kidney disease"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:46538a4a478862dd",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOW9PVmRQbjIxSFJfbTZMOFRkZ3JGa1FWTklSSG13Z0FKeXBwRV81TGd5a3pnU3F2OUJSbThxelBNWlFpakZyMFZRbVptSEhPa2dQVm1ELTg3RGp5VEY4Z20zSlNxUG9GNmV4cTQzNi1qNmlLd2NRZmxfdXRmZXF0RWdubVduTFRObDNVaHhvak5wOWk5c1JhSVk5QWtoVzdac0VKT1hRRFhsZFpsXzI5bEktcw?oc=5",
-    "title": "Can we ‘boost’ the immune system of people with chronic kidney disease?",
-    "text": "Can we ‘boost’ the immune system of people with chronic kidney disease? Kidney Research UK",
-    "author_name": "Kidney Research UK",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T16:54:45+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — kidney disease"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:78fe5a3c899f7316",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd2lFdVBLbEZPcnBQWVJvT043aktzTjdheDBkM2RtMUFXcFJuLWM2RG9JM0o1bFh2NUhSR3liczAwbmdNVzJWNXl3cTVrQUNzZjhRZlJMa2xscGFOQXRyMDUzajhsNE03Tk9uZW5OaXowRWhwbmF2SlA3THREOVFmMER4bFk5YXJGNkFoTUpTQVVRNExVZ0MtVm5faGgyU0ZRSHF5NHNCZ3pqUnpzVWxtWA?oc=5",
-    "title": "NC Life Sciences News: Humacyte’s Dialysis Access Filing, United Therapeutics’ Transplant & More",
-    "text": "NC Life Sciences News: Humacyte’s Dialysis Access Filing, United Therapeutics’ Transplant & More BioBuzz",
-    "author_name": "BioBuzz",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T16:11:09+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — kidney disease"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:963ca88d9e6f5938",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ1dmQjZXOUtvNktFRkJmWExILVBDOUZ4dDZBU0xuMmN4MEFmS3ZCbk5MNlFUdmJRUDB4MzVfU3pjUXNzcFc0MGR1aW1hZndUVlVNaUlIZGdfWmJ3WEQwRWhOZ1ctWE02SjY2dUJjdmhzeVJmcUpDNVNBa19Za1NpSHg1cWpyVk45RVFCelotVWtPUQ?oc=5",
-    "title": "Colleague Spotlight: Nicole Boller",
-    "text": "Colleague Spotlight: Nicole Boller Fresenius Medical Care",
-    "author_name": "Fresenius Medical Care",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T19:52:13+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — kidney disease"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:7142dd5c770b0ed0",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMnh5dWJIcmpOd1lSSE1wdWtISGIxZUV5STZrTVVnQzFoUkx4dTRxRTgzUGVSS0FtVzgwdG12MHpNcjhvRkhOZkVVTk9NODhETHVfNl8yUDNJU0RPUWVqXzl3NTczbkdVQmZUMzFQMnJpLXNVQ0pWVHF3elVKQkdCR0pZeXZLSkw5M0VLZ2xLYVNNMk14?oc=5",
-    "title": "Horizon Health dialysis center earns 5-star rating",
-    "text": "Horizon Health dialysis center earns 5-star rating The Prairie Press",
-    "author_name": "The Prairie Press",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T21:36:39+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — kidney disease"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
+    "collected_at": "2026-12-05T21:21:05+00:00",
+    "triage": {
+      "score": 8.0,
+      "category": "research",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "Analysis suggests GLP-1s may delay breast cancer recurrence",
+      "at": "2026-12-05T21:29:54+00:00"
+    }
   },
   {
     "id": "rss:76698f2238970340",
@@ -1561,469 +237,15 @@
     "extra": {
       "feed": "Google News — kidney disease"
     },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:f2f4d3eab3ffd952",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUFpiVF85V1R6em5XODc2OGNOOVkxZUdBQTJEX2JoVmpnVGFaUTRxSjc5TDZFelA0TlNYV19ybWxSZUlaOWliU3h0NHpxakdhdGRDbWRFcDdrX2laLVRROTRpNE5RYXhCU2VVVmRTNFFob3BnUDR2QzZCZHd5VXV4ZTJ0Z2xvMFJMMjVuUWtYLVJaeTN4TU1lbXFkN1g0eU1NXzZkYlQ5ZXNLbzdoQUVLWGNZa3B5SlpOTDBBQ21vTzlJbDhDenc?oc=5",
-    "title": "People with chronic kidney disease account for one-fifth of hospital inpatient deaths – study",
-    "text": "People with chronic kidney disease account for one-fifth of hospital inpatient deaths – study Irish Medical Times",
-    "author_name": "Irish Medical Times",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-05T08:08:14+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — kidney disease"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:0d43c1e20e4120e0",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS0VLSzlBeW1vSDFXVF9kUGN3UDVMNDVSNXZaMlNndGdPNmFfdTYwNDNJXzNTcFQ3cWVOWEx2Z1RQWnUwNmZ4aUFaVUVMSll6ekRkdzc5R3ZGeFFkWGN2TW5hcjhzME44aFlLeUxiVkxuNXdHblVBLURRWmNZRFZaQmlwUjI0akFtSTVSSkJ6T05WeXdQVUFhU0JvMWtWdVla?oc=5",
-    "title": "Review links obstructive sleep apnea to chronic kidney disease progression",
-    "text": "Review links obstructive sleep apnea to chronic kidney disease progression Bioengineer.org",
-    "author_name": "Bioengineer.org",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T02:38:57+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — kidney disease"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:a91bf8ac43b3774f",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNanRLakNURjhrMVFSallXb1BMcmpCakZlaTFoSlgzLVBUcXR3OG4yRXZjZkhsUzBSaHptTy1NSjBZeTR3RmoxNVZUYU12OUM4VHZ0VHdfbHc0UXBkUEI4dnpBcWllQW9QanBQQXlHQjNQTHFWWlFhVGtKZHlpNm4zX2lHanZNamZyemczNlVDOGtobUUtdDFhOGFVTW9fLURlRWhGWkk1X3pVeHFPYm1RLQ?oc=5",
-    "title": "LUMC study confirms important threshold in chronic kidney disease: kidney function of 60 percent",
-    "text": "LUMC study confirms important threshold in chronic kidney disease: kidney function of 60 percent Leids Universitair Medisch Centrum | LUMC",
-    "author_name": "Leids Universitair Medisch Centrum | LUMC",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T17:12:24+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — kidney disease"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:83516e11c7ee409d",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8yOURwekVabWY0NS1SVmRPdmxVT2xTRlk5UUFKUHZmaGZJcDI4VTU0dDQtQi1KN0MxX21FMGZtenB4SWZ5aTZkSkNpcHJVYWo5?oc=5",
-    "title": "Fresenius Medical Care AG (FMS) Stock Price, News, Quote & History",
-    "text": "Fresenius Medical Care AG (FMS) Stock Price, News, Quote & History Yahoo! Finance Canada",
-    "author_name": "Yahoo! Finance Canada",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-05T01:09:17+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — kidney disease"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:aa7c3568f17f9b0a",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcVVTdG5mallrS1NmSl83bWdvZXVReWJiSDFJR0RhUWQxOFZvNTc1Si11QVFhazRnYnZuZnYwQzNiQmVEcW9ieklySW1GZnRjRE1zOVE1OWR2SDM5Q19LWVhMeTl1VjNOdUJoM19VY2g0WkxsUldhMWVkbmVZaVZfZTFNbDNkSldfbUhKMw?oc=5",
-    "title": "Liver dialysis device heads to China’s Hainan zone",
-    "text": "Liver dialysis device heads to China’s Hainan zone Longevity.Technology",
-    "author_name": "Longevity.Technology",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T00:11:57+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — kidney disease"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:207d7170b0409eeb",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNY2s1SlpTT3EzM2ZYX0NXeDQyNjNxZ0hhUjJVNGw4OGZFeElFcjlUZE8wUjZvMXdWeTlXaGhvelJSUk1YeG1qV2MxcllTRTg5UHdhX2NHY3JFUmJLMGk1NEg1ZUVvYTZybmhwLUNldjVjV25ZcFA5Zmg2U056TWxWX3lyUjhTZnY2RTBjUG5KdFhOX2ctaU1wYw?oc=5",
-    "title": "New dialysis unit in Ennis to open before Christmas",
-    "text": "New dialysis unit in Ennis to open before Christmas The Clare Herald",
-    "author_name": "The Clare Herald",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-05T01:44:27+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — kidney disease"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:5cb46064a71e6f55",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9aNXVzSXBtRmcyY2tmTGxSZ2ptMERVNmNLb1ZVanU2MVNkNGsyWjNJUU1BY044Z1pTSXZPR1RHS1VEN0FPbFhjXzBKSlJSQW8wX0F5MEhZSk83bHBVejZiaEpfbmkzelpKNFhnVE15OA?oc=5",
-    "title": "CSL's drug for rare kidney disease enters use in Denmark with efficacy requirement",
-    "text": "CSL's drug for rare kidney disease enters use in Denmark with efficacy requirement MedWatch",
-    "author_name": "MedWatch",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T07:37:25+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — kidney disease"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:c81f007c22c4f165",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNamZiYzBVVVpjOG1NSTVpMlkxdGN6akhpdmI3U0NReHI2UkJMR1ZGT093NGY5MHlrakxaelFUd0lyZUJTQzk1MzNIeUVTLTRIQnRINEZGQ3BZR19zc21LbVJCdkdobXd1MmFKSktsbnFubmkwelZ6S3JtVVhka0RvVEdPVnFZVDdCbzB2R3pFdzlCSDBWbUlzcHVNTS04Vjl0bFBuZjhjbHJRbnhsSkQ2Z2VlNGlRaERoQmthcG5leldOcXRtSUhEa3JZWkhaXy1NbVFWZkpnNDhsTXRzb2xab0EyMEhremlU?oc=5",
-    "title": "Gaza Ministry of Health Warns Fuel Deliveries Stopped, Dialysis and Surgeries at Risk: 8 outlets compared",
-    "text": "Gaza Ministry of Health Warns Fuel Deliveries Stopped, Dialysis and Surgeries at Risk: 8 outlets compared NewsCord",
-    "author_name": "NewsCord",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-03T23:27:04+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — kidney disease"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:e399c125ff641106",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUnBKNVVQdERpTXZzR3ZVV2xYQ2piR1IwVjkxdWNldlgzdTV5a093XzF0OFU0MlJNdUZTNkRvWWIyX1RzMmU0OEFvQXpFS0dSQVN2Y3NieUw0eHpQRHhSQlZMeG8xWVpXeXZld1ZleC1ZejBRRUxYMDg3cWx5MF9QR3JNNWwtbEV2UjJYVndWV1VQakpRR2RjeWM1X0NDOTN6MXl5OHhLdGRHZmtYSW5nS2s4S28zWV9TVVBnTDdPWQ?oc=5",
-    "title": "Diagnostic deserts stymie MASLD care",
-    "text": "Diagnostic deserts stymie MASLD care Mayo Clinic",
-    "author_name": "Mayo Clinic",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T09:11:34+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — liver disease"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:6748b859db840cde",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMzJ6a25tUVlfWE8zcER2Q3NKdDNBWWdMUThEZTVDT0VBTnRPbVJjTl9Ud2tlRXU3bHRDSVBwTjR4MnBxUzB2bVoxVFk4Snl6QmVWYWloaGtJNkJ4b1V5c2RWbjhXLV9EVEFzVWJHV1BCQmZmYy1ERmc2Mjg4MjhzRWFjNm1sa2NMM2daYWYyd1FZR0FsMXA2cGd6Mmx0RzE3STB4UWJxM1VwWnlnQUZBSnF1R1Y0ZkpENWRudXE1bkJWbG4wcW9Sb0ZmYU55T3PSAc8BQVVfeXFMTkV6MF9fWXNwU2I3NFZvWGttZmlNbHc1YUFQVHdRd0gySkpNeG8wVlp6eF93TEp4YXdUQlJlNlhlSDVTbGh6TjZweGtjSk5MR0JLSjItc2hlcGlTU0FVb0lpY3FTUjFxOWx0c2dIQ2hRR0Eya1RUaW1YN2hxVDRfeUtpZ2hxNTR2UTQ2TTdZUkVONkFVUHRtWUFfVE02ZkFKalM3a2EweXdYdW9pY1FEQ2R1MnJUaVJVWWVrNXI2UUVxelN3blAyTW5YMmdtZmpn?oc=5",
-    "title": "Could a Chinese team’s engineered probiotic help treat severe fatty liver disease?",
-    "text": "Could a Chinese team’s engineered probiotic help treat severe fatty liver disease? South China Morning Post",
-    "author_name": "South China Morning Post",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T04:00:16+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — liver disease"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:30815222e8738942",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbHJyd2tSSG9Gam1xNzk4VkhiYzdoSUM4NnQ5NXVnc1pqUkJaeEd2c05KMkpvMzFQOEtmR0FMVkh2R2tqMEdJWnBrTEhJTzYwVy1jdXdLWWxlT3FiWHgwMFlWaHBTakhvRXBaTy1VWUZKdlFXNDhoMkZRQU1YSGxrSG5hcHA5RDUt?oc=5",
-    "title": "Trimethylamine N-oxide is elevated in cirrhosis and induces hepatocyte stress responses",
-    "text": "Trimethylamine N-oxide is elevated in cirrhosis and induces hepatocyte stress responses PLOS",
-    "author_name": "PLOS",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T20:13:10+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — liver disease"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:cb25bc6193b1a636",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdWdKU0pQMTlROUQ0SHY5cU8xM1p6VzFJYVdmZUtmWlNmNjFfdVBBUm5HSWdERHgxbGg1NktCb2d6bEdfSlVod0laV2cxX3k2ZmxwQWF5c2E2UERiY01lMDdja29hbjlCNDFISTVOV3YzNTlTU2hnMDBHU2M3OWhNX3AySUJ6cE02d3o1b2lR0gGiAUFVX3lxTE5OZFplY0xwUUpUSVk1c3NfaGIwYWxLLTMwMm84SUlqTnBzNl9sbjMxdWxPMEZHWThrQWhZcFlnaFBZZThJSm5MblZHOUJVWkJFNTVneW9VVzlqenk5MlJ6VDFWWmxCekxibF9NQ2gwU1FMQ2xLX3J0NFRIOGdtcnpGaEhfVmdHMDlhdkdla2J2MnJBS3hPVTRuc042VUtrU3VBZw?oc=5",
-    "title": "Radio M.A.S.H. toy drive returns for 42nd year at Post Oak Mall",
-    "text": "Radio M.A.S.H. toy drive returns for 42nd year at Post Oak Mall KBTX News 3",
-    "author_name": "KBTX News 3",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T21:57:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — liver disease"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:b5beed636e401612",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTzJ5SU1lZWhOYU1xUnlzUGJxZGpzb2ZSM3hJUXgxb0EycGd6M3lwMFpRMzFHb09xaXZULWwtUW5ZNXRDTDI0UWdnR2ZLT2EzQy1Ed2NKaUM4eXYxNEh3TVZpYlJxX0RQSC1JVXVqU3pzaTlLNC0zZTlCRFkwTUFFZjhvMVJ6Rm8?oc=5",
-    "title": "A Fatty Liver Drug Enters the Planning Window",
-    "text": "A Fatty Liver Drug Enters the Planning Window Distilled Post",
-    "author_name": "Distilled Post",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T11:46:10+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — liver disease"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:bc6f53e8e34a44b5",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZ1FVejMwck5MX3NnRng5T1BpMEZJeTFCOHMxVk1MOXdYbVJhZ3ktMHBDajkta0F4S21kSElkYzdDeHR6ZVNJYXJYT1BBX3BtaXRYWkF2ajFTNVdmSkhpTnAzQTNrbkFURGpyLXlGVDZsVEJsdS0yMFhwYWVicmZScllyQWVFRFlLYlc1c3l3TzRkc2xwXzBOQUdQU2Z0cEFyQ1lKMnloMndWMEVFZmxST3E0VDN1Mm1HeFdJ?oc=5",
-    "title": "West Texas Radio Group and Diamondback Energy hold annual M.A.S.H. donation event",
-    "text": "West Texas Radio Group and Diamondback Energy hold annual M.A.S.H. donation event CBS7 | Permian Basin, West Texas News | Midland, TX",
-    "author_name": "CBS7 | Permian Basin, West Texas News | Midland, TX",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-05T00:20:22+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — liver disease"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:108458157aea171b",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeE5BR0piUURNUmEySzdtRVZPcnNkZVlLNlZsWlBqV3R1b1FMSndmNmJ2dzNDczJzYi1nN2ZMc0ZxZGc5dWlzSXRJdWJ3SjVKTmJKclJRRGQ3TmdDckV4TEhwd1RvTmc1NXBORmI0RHRRVVdZS0ptZkx1dW85bmRHWXA3WHFaYmdESENXMVpodjROcXpQRkZyWFdzN1RwLVRGeFRBMnJ5RGpsc1B2dWNj?oc=5",
-    "title": "Promising fatty liver and prediabetes results with keto",
-    "text": "Promising fatty liver and prediabetes results with keto The Star",
-    "author_name": "The Star",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-05T12:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — liver disease"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:6a968b6f541e993f",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNME5jdkxhOFA2bnJXdE9sMDF2cmtnb3NEc2NFLXNOcTFXUm52SGo4Vm43ckRrZDM4cUxCYm50c2luWkh1OHVfYnVvTTRSUXhXNEpRU1FYNTJsTl92ZG9qQzFUdW9YTkZRQTVqQjkxVWxrUUdRVzV2X3VGR1V6QTZGbUEwckZMMWdJc0haMkdXaVN4U2FsODBaaTZWZWp1ZGdiUHYtS2E3QQ?oc=5",
-    "title": "Plane drops ‘independence’ leaflets – and mash potato – over Cuba",
-    "text": "Plane drops ‘independence’ leaflets – and mash potato – over Cuba Canadian Affairs",
-    "author_name": "Canadian Affairs",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-05T10:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — liver disease"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:657bdf14f8878a72",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOT0hVbXBIdXQ1MEdqNE9DREFvX1NKN0Q1T2hUZVh1eHFHaU55SE1mbjNiNXJPaGlXeDg3TTlsY0N1a1gtdkdBcmpZOWNUaUJvdW8tRTlOU3Eta1RTN1kxYmVVNW9JUmRyNUdxUVhYOU9sR0x1Znhlbk03ZUx5UTVTS3JLTUdYU1F0MkxVWXdScjRFS0NxUWxNOXNsanFFMnppZGZIaElqd1V6NGh1RncyLTVfOUFYMXcxSS1VdlJTRGJLczR2bGxRV2xB?oc=5",
-    "title": "1201 girls bkb mash tip-off mash wood - wood2.jpg",
-    "text": "1201 girls bkb mash tip-off mash wood - wood2.jpg Meadville Tribune",
-    "author_name": "Meadville Tribune",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-05T02:23:31+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — liver disease"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:346bb82586b48cf9",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVmZtRzJSNU05aUJfQzlsZlM4b1Y0RldqdDUyTjZWUTliOFVtQVE5ejFhYWJnVGtISWVySFliUnJITDhsYm5UaXFSeTMwb1VrcnNJLXlVLTJQa3FVeVdQUEppVHJnSDBKTnYwNEZSM3lqaDhQSEZDZ2FNbXhXNi16M3daWDktaVg2V1JFTVlQOFQ1YXhqWWFIU29R?oc=5",
-    "title": "Human Liver Cohorts and Mouse Model Associate KRT222 With Fatty Liver",
-    "text": "Human Liver Cohorts and Mouse Model Associate KRT222 With Fatty Liver Bioengineer.org",
-    "author_name": "Bioengineer.org",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T00:32:46+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — liver disease"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:1449ea4db6d32b4a",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOOWd4d0k0QzEzODdzbEs5TTNoYV8td0pWS3ZlTGtTX2hoYng3YVpxcC1fSXdJQWVkSGRjZThMYWZzTkpSY0pQODFwazRyLXdVdGdsT215VEJKbkYzZ0lXMkZNaVhyV0kzTmJkWG5HN0JVdnFMbmc2UVJuQ0xoRGNEUnNOcTJ0bjNObU9SZ2xySE1MS0x2WEh2eEgyODQ1SU12eHlVcGxMUDZQZWE1VkQtajRidFM4aG5GaGVZUkx4TTItMnYyekV0ajVmTkd1WXN3dzBaZFVYd0pHME1oZ3ZySVE2YjBPWmFQNEE?oc=5",
-    "title": "Recent Fatty Liver Treatment Market Analysis by The Business Research Company, Featuring Upcoming Industry Trends",
-    "text": "Recent Fatty Liver Treatment Market Analysis by The Business Research Company, Featuring Upcoming Industry Trends EIN News",
-    "author_name": "EIN News",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T17:15:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — liver disease"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:2151a687c3a37fbc",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNM1JoUHRhOTVpT3c4d1Z0b1VlZDh4bTBYeGFOdUxFWnljeFl0bW1STFZfTUFrRTdZTE80WnZDYmQ4TFVGOHdMR3hvb2VTWllhLVhrYi1PRUpFck1CNFdFWEhhVFNwWFNTbVhrSkVIekdSRlhpX0Q3SzliVlBkaFZYWGR2YTJRTTFX?oc=5",
-    "title": "NICE recommends Wegovy for some patients with MASH",
-    "text": "NICE recommends Wegovy for some patients with MASH Mezha.net",
-    "author_name": "Mezha.net",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T02:18:44+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — liver disease"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:5f82ea8e5e384fc0",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5hcm5RNEpycHRWNDFwU2lNNGlYcTZHb2ozNzcwN0U2eTNQWnRIbXBzWTVkWUU5czBNNGNuQVVTQWZpTHFsTElNM2ZabElrd3RTV1NmU3JnSEoxeWhnNGdCRHBQSzBsajZtbWJBc3hybWtCSWpUYTRMd0hOQQ?oc=5",
-    "title": "Plane drops 'independence' leaflets - and mash potato - over Cuba",
-    "text": "Plane drops 'independence' leaflets - and mash potato - over Cuba Yahoo News UK",
-    "author_name": "Yahoo News UK",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-05T01:02:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — liver disease"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:ee6a58aea210a30d",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNd3JuVXB2aXJyQVN6bGRLazdfbXZQa3Y3VVU0cEp3ZWlscmlaSjdmSG91cUNTU0JHZEFDUlphYlNjdmR3aVZjMXhfcGpuQU45bHlXaTB1N0xweW91NWxFakljM0s5a2tWMkFLMUZteURCMlhhZzRkR0Zjand6VjhHM1V4c2lvR2RMd3RRY3ZKUS1UUG5Nb3N2VTVNZXRrQXhCRHdCTlhtMXhzOXFtOGxB?oc=5",
-    "title": "Obesity, Fatty Liver & Diabetes: Is America Finally Taking on Ultra-Processed Foods? - Manny Munoz",
-    "text": "Obesity, Fatty Liver & Diabetes: Is America Finally Taking on Ultra-Processed Foods? - Manny Munoz iHeart",
-    "author_name": "iHeart",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T18:04:48+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — liver disease"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
+    "collected_at": "2026-12-05T21:21:05+00:00",
+    "triage": {
+      "score": 8.0,
+      "category": "policy",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "National health ministry expands home dialysis and safety rules",
+      "at": "2026-12-05T21:30:03+00:00"
+    }
   },
   {
     "id": "rss:83de91616933a10c",
@@ -2044,280 +266,15 @@
     "extra": {
       "feed": "Google News — liver disease"
     },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:a799b71b9a2d6c3b",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZDR2Z3hsQjNtbnVaazhvYnMwTVZWWm1iZUtLLW5iVHdOLTJuUkJYeEg5YTljN2JuOE93TG1KeGFuWmsyS0U4LTllZDBHR3hLLTRSd0h4cHZxRW40LXRKb1dGSHZ6NW1uYWxzbUxLUC1MV3dBbDlXalA2ZXBaLW0zMlhwc3ZtTFVIU2l0U2J3eVVCc3c?oc=5",
-    "title": "FDA Approves 25 mg Dose of Oral Semaglutide for Type 2 Diabetes",
-    "text": "FDA Approves 25 mg Dose of Oral Semaglutide for Type 2 Diabetes AJMC",
-    "author_name": "AJMC",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-03T19:44:12+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — metabolic approvals"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:fd04b1666121aff6",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQ3Q2VHp4ODczWFJkMnpHcTV5RUZ3R2V5TXZUc213eHNmUmc5YldvR2ZTb1hpQlM5S2ZVQklLWVlhRWM2eUF5MFdJMUxVM3NOUUhJYnJtbHpaamhfeUpSMzNpbkhFZVdCX3FUR1VQR0oyLUVpRTRDbTlSZTd3cUVQUXpzX1VkTFdzVkNUeWRIU3pnVC0tX1FacXpqaF90Wk1Z?oc=5",
-    "title": "FDA Approves Higher-Dose Ozempic Pill for Type 2 Diabetes",
-    "text": "FDA Approves Higher-Dose Ozempic Pill for Type 2 Diabetes Medscape",
-    "author_name": "Medscape",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-03T19:00:53+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — metabolic approvals"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:9aebd111c46f7e54",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUlEtaTB5a2tUam83S1FnNmJYVXlaUUFKRzB2RFBtdDVNUVh1UkppUFBIck9GTXFoQWVtclgwQXhvV0VLSW91a1hacDVLRGtGWjRWQ1V5YzEyT3V6UkVmcGowUzdKSXhWOUdiRGpNUE5yamNMRW5UTHZZamN6TGhHdElucHREa3NHZEtRbW96WjhrSlQwTjROcEVnRlluYU1XcEVBMFZQSlcxYkl0eG1OdHlUY3h1MDZCNEJhbw?oc=5",
-    "title": "Novo Nordisk Gets U.S. Approval For Higher Dose Ozempic Pill to Treat Diabetes",
-    "text": "Novo Nordisk Gets U.S. Approval For Higher Dose Ozempic Pill to Treat Diabetes WSJ",
-    "author_name": "WSJ",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-03T07:48:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — metabolic approvals"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:06d23e733f2bf2e8",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYzhNbzdtb050WFIxNENuSVY5SUFMRTgtdVpmdWF4SkpzaTEzOHAwazl6Z2I3U1VyNEVQWlJtYm1oQllIMURDV1o0WWZWaVVNRjlEc0NnX2VCdE1WRWlCLUh5STRNbGdud0xyMGNSTEU2QXZtYzgtOGNIbHJ5cURnNlJwZlRQR2Ztdzh2MHdvaHA3QkZUOHlnSFhHczc1QQ?oc=5",
-    "title": "FDA Approves Oral Semaglutide 25 mg (Ozempic pill) for Type 2 Diabetes",
-    "text": "FDA Approves Oral Semaglutide 25 mg (Ozempic pill) for Type 2 Diabetes HCPLive",
-    "author_name": "HCPLive",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-03T13:05:44+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — metabolic approvals"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:b625d07a5929c91b",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRW85UzZ0NFJYeUVKZmpNMklPM3N1aWk0U1VYdmpXZ3R6elNuMGJCNlNoRW5KaHdrRG5hTHZRZjBSdGIxTkJNejRzdUpaWjd1Y2tVWlBleXNSNDZlTW56b3VXZndadkRPZVZOWFVtSzB3c3FMUmtJWWczb1EwakZlaVBIaXZwUTU0X3BOY2VxTTM0ZG50YURDVzV3NUpkalcwM0d6U2RSNlY?oc=5",
-    "title": "FDA Approves Higher 25-mg Dose of Oral Semaglutide for Type 2 Diabetes",
-    "text": "FDA Approves Higher 25-mg Dose of Oral Semaglutide for Type 2 Diabetes Pharmacy Times",
-    "author_name": "Pharmacy Times",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-03T21:10:38+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — metabolic approvals"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:0f663220c85d76ae",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZzlnakpxS1hQVzd1MlFDUEpzand3dnRwZU9KZDZlRjlHN1ZRQ3Ywa0NjS2h6LXdMSHRGYXNRM0xodHBIWEV0Yjhfa0pMaGtRVjVNR2V6bFJkenFDR1dmWm92UHR0V2xHNC11RHFnNUVFTy1pNE0wTWJlXzRFZVR3Nmt0YVNoZlRlc2lhTUlGNzFLemxYdS1SY3BZbWNQY0ZKOVZpSEhKR1JObWJKMmpLWnZCYlY?oc=5",
-    "title": "FDA approves higher 25-mg dose of Ozempic pill for type 2 diabetes",
-    "text": "FDA approves higher 25-mg dose of Ozempic pill for type 2 diabetes Managed Healthcare Executive",
-    "author_name": "Managed Healthcare Executive",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-03T18:13:43+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — metabolic approvals"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:dbc8b7c4dbfb1c27",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1YSzdMaFByZVVtNnJDNlFjWG84c1pFNHJKZXRhQWczSHEtbDlFUGhKZG5kVlZpN0lRc0RaT1l2ZlZ1ZktiM0dnbXdDb2pDOFpEdW1UMWtsZFRuQXl1UDl0Sko0eDdVSXN4LVZoSUY2eTJWSTJIZEE?oc=5",
-    "title": "14 New Weight Loss Drugs",
-    "text": "14 New Weight Loss Drugs GoodRx",
-    "author_name": "GoodRx",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-03T05:50:29+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — metabolic approvals"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:d653c236742ab833",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZGZNUlk3ekJBMkZqNF9DNWkwNGNndWFhcm5qUE1WdE1pd1hnb3VQcDIwN1RrM2xjbmVLY19waDJBZFotcHMyTjlFV1VGRzlyRlFTck92a1BhcFpsLTdaTzFkOGRHaXdSNkEwcWN4ZlRJb2w0S3kzZURpMlYtZzd3WTN3Z2NTcTVZR0NqSWZ5OVloZw?oc=5",
-    "title": "FDA Approves Higher-Dose 25mg Ozempic Tablet for Type 2 Diabetes - MPR",
-    "text": "FDA Approves Higher-Dose 25mg Ozempic Tablet for Type 2 Diabetes - MPR Medical Professionals Reference",
-    "author_name": "Medical Professionals Reference",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-03T05:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — metabolic approvals"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:b303f9f85e6f68e5",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZWw5X2QzY1ZBNklDX0FMcVl6OGJTcVlTN1JKNmVvQWY4YUowc3l1aFZGUG1wSVF2elFlemRRTlRhNGZRTjFWd0NvUjV2Vk5fNDkzelRwWmg0RHczMm9OSXVTY1NIZHowWG1ObUxnc1AxT1ZTVHhzUmRjMmszVTFrVUQ5YWdjLUxzbmZSdmF3TTZRMURiRWtyYnRvZUhnbmJLN2E2eDh3?oc=5",
-    "title": "After Ozempic pill relaunch, Novo snags FDA nod for higher dose in diabetes",
-    "text": "After Ozempic pill relaunch, Novo snags FDA nod for higher dose in diabetes Fierce Pharma",
-    "author_name": "Fierce Pharma",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-03T14:51:40+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — metabolic approvals"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:5464b8fe58a2c45a",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYl92QXhkalVXOGFSZHhoUVFvaXRYSzFvN1NUN2s2dnAxQ3UwLTRzbDVoSFdFUW5kMlEyalFDbzczSTJjVnRhaXFfWFVBQ2dIS3AyanRYVHRxX2R4U0NnOGF1SXNvdllnd0xiZlA2VVU5RWRvVjBEOS1YYUw1SkFiTm02OTk0MVRxbzNZaG9USjAzSUE?oc=5",
-    "title": "The FDA Just Approved a Higher Max Dose of the Ozempic Pill",
-    "text": "The FDA Just Approved a Higher Max Dose of the Ozempic Pill Everyday Health",
-    "author_name": "Everyday Health",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-03T22:00:16+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — metabolic approvals"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:aa9d5cf630c5c6e5",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNXy1WVXVhV2pQa2NhWC1YcDVFUkJRMDhORkV0Zl9OUFd4OEhLWERhSkZDM3ZhR3FyejNlMFFaT0c3WVQ2Ukc1Und2dGJqbWZWN3Bpa09fbml6eWNwYXhXM1paNV9XeFIzQnVsT04tYXFILXN6eUhfRzlvNl9DVmJUWHlrSHdtbzEzdlE?oc=5",
-    "title": "Stronger 25 mg Ozempic Pill Wins FDA Approval After Lowering Blood Sugar More Than the 14 mg Dose",
-    "text": "Stronger 25 mg Ozempic Pill Wins FDA Approval After Lowering Blood Sugar More Than the 14 mg Dose Medical Daily",
-    "author_name": "Medical Daily",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-03T23:41:23+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — metabolic approvals"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:9bdead604d768dec",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOGNqdXZPVXVoMXpMd25kdFdWZFJyUzEzMmdfMVdJa0hHQzVwSWpfd0pGUG1CSFpzWEZYcXdTczhjcVZINzBGeXd1WWFWZnV2OWhSUUN4WFhxckV3dDdkQlBmVzV6eFBUS2tKSFUzNXRVcTdMS2F1NzFNS1E3Tkhpd1Bhc0NRYjlYSUstZFFwazV4Zw?oc=5",
-    "title": "Novo’s Ozempic® pill, the only oral GLP-1 peptide for adults with type 2 diabetes, now FDA-approved in a higher 25 mg dose",
-    "text": "Novo’s Ozempic® pill, the only oral GLP-1 peptide for adults with type 2 diabetes, now FDA-approved in a higher 25 mg dose Yahoo Finance",
-    "author_name": "Yahoo Finance",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-02T23:08:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — metabolic approvals"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:2bb92e44093aa10e",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBZblk1eU8xVXR1SGxwdVVSVnBOemtnSVlNVmpyZlRaa2JtRDlqZGt3UENNb0pJNGtYQXFqX25LSEo4MDROQmV5WUFTa2h6V1llaDk5cHBmUHZxRTRuMU91VmxxUUxIcFgwVmhmRzNkZkdTTUg3QzMw?oc=5",
-    "title": "Novo Nordisk wins FDA approval for higher 25 mg dose of Ozempic pill",
-    "text": "Novo Nordisk wins FDA approval for higher 25 mg dose of Ozempic pill Mugglehead Investment Magazine",
-    "author_name": "Mugglehead Investment Magazine",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-03T15:52:07+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — metabolic approvals"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
+    "collected_at": "2026-12-05T21:21:05+00:00",
+    "triage": {
+      "score": 8.0,
+      "category": "policy",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "NICE recommends semaglutide for MASH, a national access decision",
+      "at": "2026-12-05T21:30:20+00:00"
+    }
   },
   {
     "id": "rss:8c2a32f5c956cec0",
@@ -2338,280 +295,15 @@
     "extra": {
       "feed": "Google News — metabolic trial results"
     },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:481701ace1c78f50",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWThqUDAwdnNlNVUyRGpaVGVVTUxmY3U1R3BYWnNaY3VLTWpxeG5EeE11N0dlcUloano5WGRMT0JMV3oxUkRuanJHbzl1Y2JneTM1WkpIMDJPNEo3WHUxUUtYaE43RlNiM0RkTE1Ib0ZSaXJFUjhYcDdTdllxUTcwUVhuRUNKQ0hGVkZLaHM5aG40M3NZTjZ0cVBvbW4tX0xyU21hZzZhMkpkSUNkaTJjb01JWkp1MDRhR3NHN3g4clU?oc=5",
-    "title": "Key facts: SKYRIZI Gains; Bretisilocin Phase III; Obesity Search",
-    "text": "Key facts: SKYRIZI Gains; Bretisilocin Phase III; Obesity Search TradingView",
-    "author_name": "TradingView",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-03T08:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — metabolic trial results"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:d5fd0a8da86415b6",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTnRnd1BuczNSVnY5anZ6YUduOW1JeVh1STNkUmlKRXJUQ05xQVdUOEI4eUdKTkZFWll0Y19aenBPOXNxUlZTdUgtcnZ6bW4yY2dSVm5BQldHS0l3a1Q0c25wLUgwRGduUGhnZzBQcXk2d3ptWUNSU1hCZUpKa0tvUjM1d0VTTGM5MFNBaVc4aTUxQUx2ckNMU3lHVHZUcUxKSzVyN0JGMHpQc1dJZGFpeE1TRnhrRFBKUnI1OWxlMEl0eHhPUUdYeVFNZ1B5RHdGa3M0RHJUZUxiSDRuZTF1Uw?oc=5",
-    "title": "Novo Nordisk (NYSE: NVO) Trades At A Deep Discount To Peers, But A 60% Recovery By 2030 May Be In Reach",
-    "text": "Novo Nordisk (NYSE: NVO) Trades At A Deep Discount To Peers, But A 60% Recovery By 2030 May Be In Reach Foreign Policy Journal",
-    "author_name": "Foreign Policy Journal",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-05T17:26:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — metabolic trial results"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:d95d9ea03155fe09",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9tY3g4UFdhT1BNNXFmRnJmRWRGdTB3cFJKYnZNUEFTSlo0UGFNVTJ1dElYT055YkZpTDNYX1g3aDh3OTlvNmk1YW1ZRERrd2NWRWY1VXZudG9jSDFLNXgtTzQzN0dGSnVIUmxpTUN6MUZJN3ZabmpsaQ?oc=5",
-    "title": "Diasome Pharmaceuticals",
-    "text": "Diasome Pharmaceuticals The Pharma Letter",
-    "author_name": "The Pharma Letter",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T03:21:22+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — metabolic trial results"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:de19e74f1b193581",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMjE2Y25yRmo3YW41UU5Cb2FCb2Rla3JqQjN6dkdqYndqU3Nwd2xkSFh4YkFUTmkxVi1UYnFkbDVPMS1UVDhOaFFrSHc2T2ZlZGhrT2dJRXNZX0puY29JZVd2Sy1OdExYWmFCeDRNdnIxaDdvUkVkN05LUVEzamp1QVNXMjFqdVVFOThEX0FGaEtlZDNsNjc1ZlF5MldLRkJMQWpoUlFEcjBLQS1TZ2V2SC1TeU5TbnFuX1NqNG1FYw?oc=5",
-    "title": "Moderna Bets on Personalized Cancer Vaccine, Phase 3 Data and AI Speed-Up Become Key Tests",
-    "text": "Moderna Bets on Personalized Cancer Vaccine, Phase 3 Data and AI Speed-Up Become Key Tests NAI500",
-    "author_name": "NAI500",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-05T14:56:06+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — metabolic trial results"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:dd50e28e8b23a923",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPdkpqaUFjVHhGalUyZ3NwcUluU2lpTmRrdll6THhBZklad0dFT2IybFg0eEtfaUVkODZQV1lYMWpsMUVrQW96d0pBMnJQTUF4VVlyVHNyNEJYZVY1bWp5X0RLTC05VS1MMVUxTTY0S0tUb0VWRkkyaGd4SHdpSVFXSFF5SVREZ1ZKQXk2RmdHdVJsQ0swM0hyR1BZZHUwMXVFUEIxV0FBUjZ0NmZnbWxkaVRDbWtxRExBOHFDbmxtalpaVmZsbXRZRk45Qm1EdXg1eFVXeVVfdGVWbE5FQTJxZ3dHVVpYTUw4TjhZUjdzNERNVFNQM2JXbi1PTUk?oc=5",
-    "title": "Hepta Expands Collaboration with Madrigal to Read Liver Biology from Blood, Revealing How MASH and Its Treatment Affect the Organ",
-    "text": "Hepta Expands Collaboration with Madrigal to Read Liver Biology from Blood, Revealing How MASH and Its Treatment Affect the Organ BioSpace",
-    "author_name": "BioSpace",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-03T15:10:28+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — metabolic trial results"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:20fe6d05b20bff09",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQU1hHbzJIcWp4b1piTF9xb2ZGM2NQMzBOTVlUS2NkM1BUWGlMek13NWVtSHNwNU0xXzhwLXh4b2tXcTJqU1I5b0JWNGlLS2xiUk9NM2w5S2pFa0UwRUN6ZGN1UjBhWmFNeHo5ZzMzLXFmclVwYkhyTUIxZzE3dkpscUlXSXZRaHlPMGJ4RVpJY3phUDlJelZ3WVlqejMzaEhXZmp1bzJB?oc=5",
-    "title": "Gates Foundation backs Cirius diabetes drug for postpartum prevention",
-    "text": "Gates Foundation backs Cirius diabetes drug for postpartum prevention Dealroom",
-    "author_name": "Dealroom",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T21:23:45+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — metabolic trial results"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:83c1c94cabf73834",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPVmRTaHJpVnNhYVpkQTZkOENWcU9tZV9WaElqZVdHY3Zja2lDUGljTzl1cnItMmExcFN2c1VybHBUdG44R2NMNFpVUHkzOUFBUkhCSWUtWVNNczZIVExHTUVPd1ZlbHEzbkc4TVcyMWtPOTBrMmtWRnlmWDJoRkFkdHVtcTBzWEw1LUNfdm9sdzc2ajRnd0dYYWRac1hBTGlySjZVMzFlZUNLYUZMejBpNi1kSFc2MVNsTHJFQTZlS1pielFnblFXOFpwbExzRXgyb2FtVURwdENqeXZyZG91WlJiSER3V1oxSHdBU0MyUjdtSnZ2WUZn?oc=5",
-    "title": "Cirius Therapeutics Announces Advancement and Additional Funding for Postpartum Gestational Diabetes Program",
-    "text": "Cirius Therapeutics Announces Advancement and Additional Funding for Postpartum Gestational Diabetes Program PR Newswire",
-    "author_name": "PR Newswire",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T18:22:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — metabolic trial results"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:e35675896686cd89",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbnhyZk80SWh2c1lET1pTVVdOUERKWUtKSmd2TGlSWVBoVkxnNlZyQzVNdVZXQzJZM054RU5kcm5XalN4MDk4Y2JBQm9icWJuaDY4R3NSUlR6MWdaYUlfeFJpSzRxR1BDM1VxUWFHLUhxOGw1bjB3QUJaZjNfWmlTMkhKUmk1UmxPUkY1a1cwQkZuTlVsMFN1OWxIMkJDc1UwdV9pWURYWGZONlRqYlNXbVlnY1M?oc=5",
-    "title": "Kailera Therapeutics: If GLP-1 Potential Meets Reality, There's Great Upside (NASDAQ:KLRA)",
-    "text": "Kailera Therapeutics: If GLP-1 Potential Meets Reality, There's Great Upside (NASDAQ:KLRA) Seeking Alpha",
-    "author_name": "Seeking Alpha",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-03T23:11:06+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — metabolic trial results"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:266603d62483b83b",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOY21fanBXeGtDVU9HRjZicERNVi0yU2FGR3Mwdm5KYmlpSmIwbWJxaGxRLUJpOTlYZFhrMXhiTndoQ2w4WXAycWp6SWN5RzVUZmMtenY2aXNwaWpVZ2lWSGI2eU9kQnRIMjZINXJrdTY1dkFvUGV1cXoyWENheEVRWi1wNGIyR1BuQkVnSzZnU2tuN2VONFQxbUJhbThsU3IyTUlxa1Y5QklUeFRpRUpCVHRILThIelk1THZOcVI1djJ5aHlhR2kwZGJVZlMzS0dhWlRrWXpjeDVIbVAyNWU5eW1QWk5Md2M?oc=5",
-    "title": "Flagship's PM-4907 Obesity Drug Enters Humans; 400-Fold Receptor Selectivity Claim Lacks Assay Data",
-    "text": "Flagship's PM-4907 Obesity Drug Enters Humans; 400-Fold Receptor Selectivity Claim Lacks Assay Data Tech Times",
-    "author_name": "Tech Times",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-03T18:21:49+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — metabolic trial results"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:2fa30fc0a1cb0170",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcHM2VkY5eXNHc3ltQ1VLdTlrLXRpbkhIMTl6c1MzNG9sQXduWi1FSks5Z056aTJwYm1ETmpnMHp6dWMtUWZrbV9IajlxN0FxazB5bmt5eUlXQ2ZsUVZXdWJVLVc1X3pyU0NyLVhhczhNenRxRndlSWtEMkxwek1VampFQVJiaFNLWVZUM2lZZkg2MVRhWU1HbWRQc00?oc=5",
-    "title": "Novo Nordisk wins FDA approval for 25-mg Ozempic tablets",
-    "text": "Novo Nordisk wins FDA approval for 25-mg Ozempic tablets 더파마뉴스",
-    "author_name": "더파마뉴스",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T02:44:01+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — metabolic trial results"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:ce130f499f01e02f",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPX2JLVkRrSnRNRGZOaHUwRjRYTE5NRF9hQnZMNG9VM0FwRnA5ZjQzdHNhSEhSN3V3VzkxMXFXcXNEUC1Jd2M2eS15Wlc3SW9kMHRTVzZzMzFEekpsSlEwY3dfTGs3WXdNZWE0MFFxS3JUbGIzaGNzOWUtR1FJc1RvN3I3N1JPeGNfb1RwOWRpYkQxaFBoN0YyT2wyYThfMzRjSFBDTV8waEdobHRpU20tdjRoM0w5TEwzaEdjUQ?oc=5",
-    "title": "Eli Lilly Stock Trades Above 50- and 200-Day SMAs: Buy, Sell or Hold?",
-    "text": "Eli Lilly Stock Trades Above 50- and 200-Day SMAs: Buy, Sell or Hold? TradingView",
-    "author_name": "TradingView",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T11:06:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — metabolic trial results"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:dbbd221efa07b4c7",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNME9KcXE0TXNjM0RIS0tjNmdmOXQtRTk3amhWZ1hrWlR4dEZzSkdQWnNYSEdaNG1reG1PUzh6cG1fQXFLNjF2SUxZaGJvTC0xV1JiSlRFQUQ2WjA4T2dJZFBUbGhGZ29QT2RfeXZHM29hbG94bFRGdm51QTAzdHAxUGFQWTA4ZDJqa09GWHNxNW1vWThlc2hF?oc=5",
-    "title": "NICE backs Wegovy on the NHS for MASH liver disease with liver scarring",
-    "text": "NICE backs Wegovy on the NHS for MASH liver disease with liver scarring MLQ.ai",
-    "author_name": "MLQ.ai",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-03T05:01:14+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — metabolic trial results"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:39c55736565a86f8",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNT1ppNWFFM3EyR3E0LWRJdUlpdDdQNk15QS15UThYS2RsZG44bHpKQ2hHdkpfS2xWa3FoZ2hhWXhFLW50WXdqcmdlUFBsXzZvbHhzX1R6SEdaZjhHcUF5bXdOU01maFF4MDhvbEFvVDNKX2xXSVdGNlNVVkZJX0xBejZXTE9FSlFIVDZpZEo1UTc4U0FJUEtPR1gweEZ4dVZvRXJMbFdmSWxrWHpLVDk1bUl5OWlSdThIY29fS200ck1FU0N2ZWZuWkJGU2xrRk5QcjA4R1NNWUJXWVFfQmYtSw?oc=5",
-    "title": "Viking Therapeutics Eyes 2027 Obesity Drug Results as It Prepares for Potential Launch",
-    "text": "Viking Therapeutics Eyes 2027 Obesity Drug Results as It Prepares for Potential Launch TradingView",
-    "author_name": "TradingView",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T01:14:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — metabolic trial results"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
+    "collected_at": "2026-12-05T21:21:05+00:00",
+    "triage": {
+      "score": 7.0,
+      "category": "approvals",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "Gates funds Cirius postpartum gestational diabetes program; substantive funding news",
+      "at": "2026-12-05T21:30:29+00:00"
+    }
   },
   {
     "id": "rss:f928d35270b86709",
@@ -2632,70 +324,15 @@
     "extra": {
       "feed": "Google News — metabolic appointments"
     },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:f7876a476cb712ac",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZVdjV0RwZ1FtdUpteE16anl1dGNxSmdmTzJOejVoVlFFTDJYd29RTzUwN3JoendjTTR3Z0RkaXBUQnlteVR4REd0NWRpSTFvMkNlalpWSDZHM0h2bkp3d2FBcThpVlFxYm8wSzIyTU5mcl9BaGlIcS1xZEZUekI1aDJSZUVYZEFlQ2laRE92Wkl5eUs2SUk4Zm1fbDFBdw?oc=5",
-    "title": "Dr. Catherine Weber Appointed Associate Chair of Education",
-    "text": "Dr. Catherine Weber Appointed Associate Chair of Education McGill University",
-    "author_name": "McGill University",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T19:40:43+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — metabolic appointments"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:efae8c3b7e4c839f",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWGpVcm90MTlLOXNoUExTVFFhdWNBUVptWFJ0djhRdG1KWlpycnpzUmRpeXo2cmR4QXpRNVZZTmV4TU5wR01wOV9tNXhCR01KT1VYZXJ6YTFzUDdXOThSV3o3U2RPd1ZILTFPSllONkZhbFczeHdxNDRPVGlGMWhuWTVIQ0pGcU40V3JXTy1qcmdNYlJqVW1UcU9NU1kzdGlCSDRNQjhacGdnU2h5SlFpV2Nudmstek5tZEtrbG1TWjZiUQ?oc=5",
-    "title": "Morphic Medical Appoints Dennis Shay and Lina Ginnetti to Advance RESET Market Access",
-    "text": "Morphic Medical Appoints Dennis Shay and Lina Ginnetti to Advance RESET Market Access citybiz",
-    "author_name": "citybiz",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-03T22:35:55+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — metabolic appointments"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
-  },
-  {
-    "id": "rss:92dbcead76b808c0",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZHY4cVZ1aXQ0SE1Vc2dsSDRvTHVoOEhFX1hYVURVZHpORU1LMzNSN25FZmdjeVlJYW5CMUhiQmRDbkxGUXZiN1NUcHYtMEZLTkItZURVRE81R0FJb1B5VG1DbFZXSDc0aVk3VHBCYTFxTTdDbGQ5M3NhZ2VqcHVnU0xiakxaeXRMNzl0akxiMl9abjdCb29Pb2pRbGJ1ZkhOOWY0dy1PSjFxMkVwYk9XT3luejFFMVZwSnNlbEk3UmJ5bWtRU2RvNFVHcHhKVEFFZmtXOVl6b9IB3AFBVV95cUxQR2VvMzRSQ09yYV9nRlFwY3o3emdQZDY2XzNjM1o3RmM5Z09HVUZPWG0wM2tXeGJSY0tJUS1aVUt2dFlLSVYzVzUzZlo0T25vaWZUdDdJN2pRTjRvZk1fSjFRWEl3WUhucDU3Tkh4RHFzUktFWnRhaTdhRGVjQkdrWnpFVHo4aGRveFd3azBEcVJ3bVBFTEMwenBVT19fdXZ5NHRaRFpVR1lQR3kxeExzWlVEUHpjbTB6a3ZzQ0JXb0ZvODlsY09KX0ppMjJndWtLQ3dHMDJwVFAyQ0tV?oc=5",
-    "title": "Dr ( Prof) A.K. Bhalla appointed Chairman of Board of Management at Sir Ganga Ram Hospital",
-    "text": "Dr ( Prof) A.K. Bhalla appointed Chairman of Board of Management at Sir Ganga Ram Hospital Medical Dialogues",
-    "author_name": "Medical Dialogues",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T12:00:54+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — metabolic appointments"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00"
+    "collected_at": "2026-12-05T21:21:05+00:00",
+    "triage": {
+      "score": 7.0,
+      "category": "people",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "Renal chief named National Kidney Foundation president-elect; notable appointment",
+      "at": "2026-12-05T21:30:29+00:00"
+    }
   },
   {
     "id": "rss:728181243216d2ee",
@@ -2716,48 +353,478 @@
     "extra": {
       "feed": "Google News — metabolic appointments"
     },
-    "collected_at": "2026-12-05T21:21:05+00:00"
+    "collected_at": "2026-12-05T21:21:05+00:00",
+    "triage": {
+      "score": 7.0,
+      "category": "people",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "Acting CDC head appointment, significant public health leadership news",
+      "at": "2026-12-05T21:30:35+00:00"
+    }
   },
   {
-    "id": "rss:8faf99f794d8cdef",
+    "id": "rss:1ab7b7ac0c007778",
     "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORkVabjFlZHlOdm5vbFViSmZFVWxqUlFoNnU3TDF1aUpCaGNsQ29IWDJWN3lTQ3NpRDJ0ZTJlWWRTVl9tTmZoaFJJQUx1eU1lMG82X2FabE1PSXdRMGpLU2dRYm12R3ZkVEZ5QThrR2xZMmZNTHJXWEYtVXJDcTlHdGlEVlFNSEh3YzJIa084M2F3ZmppZ2ZySl9ZS0s1bXN5WDE1d1hYaFVULUZP?oc=5",
-    "title": "Modular Medical Appoints Dr. Michael Heile to Pivot Innovation Council",
-    "text": "Modular Medical Appoints Dr. Michael Heile to Pivot Innovation Council citybiz",
-    "author_name": "citybiz",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZjc4dUd3akJiNVJ6M0RhSF9zUDdqOGNpc0w5VnBMZV9ubTBwV1pSQ19VUUVrLTE4ajJSOEYxRTNMRk12QTBsbUQ0WkxRU05jUkhWXzVHazgwT0NWN3duRF9wZmJtQ2FrTG0zY0NocWZGUDBDQ3VWbmtFNDRQbEFneU5uLUxLR3hzbHc?oc=5",
+    "title": "Continuous glucose monitoring improves HbA1c in adults with insulin-requiring type 2 diabetes",
+    "text": "Continuous glucose monitoring improves HbA1c in adults with insulin-requiring type 2 diabetes Medical Xpress",
+    "author_name": "Medical Xpress",
     "author_handle": "",
     "author_url": "",
     "author_headline": "",
-    "published_at": "2026-12-03T14:25:48+00:00",
+    "published_at": "2026-12-04T21:00:06+00:00",
     "metrics": {
       "likes": 0,
       "reposts": 0,
       "comments": 0
     },
     "extra": {
-      "feed": "Google News — metabolic appointments"
+      "feed": "Google News — diabetes"
     },
-    "collected_at": "2026-12-05T21:21:05+00:00"
+    "collected_at": "2026-12-05T21:21:05+00:00",
+    "triage": {
+      "score": 7.0,
+      "category": "research",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "Study showing CGM improves HbA1c in insulin-treated type 2",
+      "at": "2026-12-05T21:29:34+00:00"
+    }
   },
   {
-    "id": "rss:d81d31c1a719ee69",
+    "id": "rss:1f1dc898b589d565",
     "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeEdMZjJzTVZHME1WUWtLdlozQ25QOFB6R2Z2SFQxdXlRZndZT2hhZkVWVExxVTEyVlNrTTVtMGFiSk9GZ09TRjJ2NXNWblFkZGxxckpXN2JmeTcxbkhmUVM3Nk5NMnk5SUI5VUVPQVA1dTl3d1lmYVZUd2hWUDNLUFc2SGZJOHZDSzVPTXhNUEhJNEY4?oc=5",
-    "title": "Nine honored at Evening of Distinction and ETSU Pride",
-    "text": "Nine honored at Evening of Distinction and ETSU Pride Elizabethton Star",
-    "author_name": "Elizabethton Star",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNG5LWWgtbVhJdzhTdFVuY0t2SjB0RVhhdi01WE5pcU1VWTRJcmVPZjBKa0JDRWc4YUpsSEFQTVdTQmZDZzFScWVmc2FDOGx2MERBQ3dFb3JkUTNaSmZtQm9uMHN1Y3lZazR1ZVIzbFZucWdxUVBBQTVKWXhJR2Q5NGV3VjNuZ1ZnTzVmSjdSNXlpNlJKS0lNbGltYw?oc=5",
+    "title": "Narrow Medicare proposal for type 2 coverage drives down CGM makers",
+    "text": "Narrow Medicare proposal for type 2 coverage drives down CGM makers MassDevice",
+    "author_name": "MassDevice",
     "author_handle": "",
     "author_url": "",
     "author_headline": "",
-    "published_at": "2026-12-04T19:21:51+00:00",
+    "published_at": "2026-12-04T16:03:13+00:00",
     "metrics": {
       "likes": 0,
       "reposts": 0,
       "comments": 0
     },
     "extra": {
-      "feed": "Google News — metabolic awards"
+      "feed": "Google News — diabetes"
     },
-    "collected_at": "2026-12-05T21:21:05+00:00"
+    "collected_at": "2026-12-05T21:21:05+00:00",
+    "triage": {
+      "score": 7.0,
+      "category": "policy",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "Proposed Medicare CGM coverage for type 2 affects device makers",
+      "at": "2026-12-05T21:29:34+00:00"
+    }
+  },
+  {
+    "id": "rss:61fd1bfe51680e64",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMzg4cXFwVmQ1aFBVTXJJNTZaNUM4c3A5NVBOck9qV0xrY1JfT2RtNXpWdFkxSDFzekVQSkxFZWh5eVlDVTZjTDZlOEJCblAwSUItWXhOTzJnX0RuRE1Od1BFa0JTX21kS1RfVWJYOXhZd2dWN2w0aldFOW1LZWpiUTZfRHVrRjZHRW1ESFlBVkxCc1A3dURzNEgzUlg4SXYtZGxnX2Y0NXBuQjJxT1hMVEhCbzZDM2R2VFVpTm00Tk8yLTVjLWFSNXFmQldDZmNKbmczZ3NWZ2nSAdgBQVVfeXFMTjM4OHFxcFZkNWhQVU1ySTU2WjVDOHNwOTVQTnJPaldMa2NSX09kbTV6VnRZMUgxc3pFUEpMRWVoeXlZQ1U2Y0w2ZThCQm5QMElCLVl4Tk8yZ19EbkRNTndQRWtCU19tZEtUX1ViWDl4WXdnVjdsNGpXRTltS2VqYlE2X0R1a0Y2R0VtREhZQVZMQnNQN3VEczRIM1JYOEl2LWRsZ19mNDVwbkIycU9YTFRIQm82QzNkdlRVaU5tNE5PMi01Yy1hUjVxZkJXQ2ZjSm5nM2dzVmdp?oc=5",
+    "title": "Children's Hospital Los Angeles Study Finds No Best Window for Time-Restricted Eating in Teens with Obesity | Newswise",
+    "text": "Children's Hospital Los Angeles Study Finds No Best Window for Time-Restricted Eating in Teens with Obesity | Newswise Newswise",
+    "author_name": "Newswise",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-05T02:25:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — obesity"
+    },
+    "collected_at": "2026-12-05T21:21:05+00:00",
+    "triage": {
+      "score": 7.0,
+      "category": "research",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "Study finds no best time-restricted eating window in teens",
+      "at": "2026-12-05T21:29:44+00:00"
+    }
+  },
+  {
+    "id": "rss:b17df0e05318b195",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOVjRRNlVNYkdWVzdBNlhYRkw5VEpwVnJ3d1A5S2ctYzItU005NkxldFFCMlVqMFY3RjNEMFpIdUVLY2ZKOXBaQTdZaXFwXzV6cjdLVzIyY2hlSjJUOXJZ?oc=5",
+    "title": "Maternal pre-pregnancy obesity is associated with altered placental transfer of toxic metal/metalloids",
+    "text": "Maternal pre-pregnancy obesity is associated with altered placental transfer of toxic metal/metalloids Nature",
+    "author_name": "Nature",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-04T12:10:24+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — obesity"
+    },
+    "collected_at": "2026-12-05T21:21:05+00:00",
+    "triage": {
+      "score": 7.0,
+      "category": "research",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "Notable study: maternal obesity alters placental metal transfer",
+      "at": "2026-12-05T21:29:44+00:00"
+    }
+  },
+  {
+    "id": "rss:f1decfbf52f752ad",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaVJlVmt4TXhibzBZNjdXMk9MeV83ekY0V0szRXJJSDNieTd0bDlMZ2JSYmQ3N0JUeF9MWEY5NEtxZVhTUTBpSFd3eUQ3OU9fRXhpZHVhT2FKODM0T3R2d0tFcElJLUtFRS0zZUUwejU2bEVUcUE3Y0V3ZlRVWU9oVGFxTVJZZGVPbDVIOXBETV9QRWk3T2VvYjRlS1Q?oc=5",
+    "title": "First patient dosed in Pioneering Medicines’ Phase I obesity trial",
+    "text": "First patient dosed in Pioneering Medicines’ Phase I obesity trial Clinical Trials Arena",
+    "author_name": "Clinical Trials Arena",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-04T12:09:41+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — obesity"
+    },
+    "collected_at": "2026-12-05T21:21:05+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "approvals",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "Phase I obesity trial first dosing; company trial start",
+      "at": "2026-12-05T21:29:44+00:00"
+    }
+  },
+  {
+    "id": "rss:ef2702dc01faa1bd",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQN2lyM3IzdmVkWlpqekFseU13UGR5YnN2QkMwUVBIdm8zZ3Ztc2RBcHpJV3ZlZGdOY1BpWjhZRHhpLWtGeWw5TldGRkoyNWRMTlpvYy02VThET1RWOXFfN0t0cERqOHc2bXFzVzlqbXlSRmEzOW5GQVRlUU1zOHJvRnQ1Y0Z1b1dsaE5SOUZB?oc=5",
+    "title": "Flagship starts first-in-human trial of MC4R agonist for obesity",
+    "text": "Flagship starts first-in-human trial of MC4R agonist for obesity AllSci",
+    "author_name": "AllSci",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-04T16:20:26+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — obesity"
+    },
+    "collected_at": "2026-12-05T21:21:05+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "approvals",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "First-in-human MC4R agonist obesity trial start announced",
+      "at": "2026-12-05T21:29:44+00:00"
+    }
+  },
+  {
+    "id": "rss:95d31cff795f05e7",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcS05UzdLSGdGMzR1UTgybzhmNTlKS3R0YlpKTDFqWTZkVmVhLTVpM2dhQjhsWGFpREdMc1N5OE1sSkg4VEhqTG9SaU10RURPMzJPNmRnYTZzOFhOSjJlMTBGN1RINUdIUWdDTVBVZWxnQ29WalJmQk9KdGtZZUFiV1BhY3V5dXZLbWJmWXQtbzJOcWRYOGdGOWtR?oc=5",
+    "title": "Most seniors still don’t know about Medicare’s GLP-1 pilot, survey finds",
+    "text": "Most seniors still don’t know about Medicare’s GLP-1 pilot, survey finds Healthcare Dive",
+    "author_name": "Healthcare Dive",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-04T20:41:02+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — GLP-1"
+    },
+    "collected_at": "2026-12-05T21:21:05+00:00",
+    "triage": {
+      "score": 7.0,
+      "category": "research",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "Survey on Medicare GLP-1 pilot awareness; policy-relevant data",
+      "at": "2026-12-05T21:29:54+00:00"
+    }
+  },
+  {
+    "id": "rss:27bcd384dd607b3c",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTWNPbnhLUjBMSzZQX05CMndYNmVNNFNUUjI2R3ZMLUoyTU94ZGpNMGpOMGFLWHl0MEthYjV5dU5xZmVKOURZUXJkOHNGdkhEcjU5Y21jQjBPXzZrRS1tRTNJdUhqS0R4Ul9LLUQwSjVqUXZpaXBTb2d3aUZoeWpRR205b19PWV9FSnJuYzBDWW1oQ1h4WmlybTAzSHBfdzBjY1QtNUFXYk1Fb00?oc=5",
+    "title": "Medication Adherence Trajectories Among GLP-1 RA New Users in Real-World Settings",
+    "text": "Medication Adherence Trajectories Among GLP-1 RA New Users in Real-World Settings AJMC",
+    "author_name": "AJMC",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-04T14:00:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — GLP-1"
+    },
+    "collected_at": "2026-12-05T21:21:05+00:00",
+    "triage": {
+      "score": 7.0,
+      "category": "research",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "Real-world adherence study of new GLP-1 RA users",
+      "at": "2026-12-05T21:29:54+00:00"
+    }
+  },
+  {
+    "id": "rss:a963f197bf647e3f",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQc3VGUEhrTS1GWUJsaE9xTTVXWnA4OHozQXNvMmUxX0VyWUYyd2tWUWFha21EazBOT2oxZEV5dlBWQXJxTWZDd3BUSXJET29KN2NfSHY4bDFxeTlwcUxCc1J6aTJobVhZM1V0T2pjMmo5Um9ISlQxSExXcVk4VGxxYTAyaDRISkhkVVkyZE0teENQSXltWDRnZXhJSnFHcVlkSkYyX0NCMGVPMXA1RGpESjgzN0RIazlkUmZrXzZPcHNVS3N2UzVIdUltSjRSNnNneU1zTWRYU0I?oc=5",
+    "title": "Representative Delia C. Ramirez introduces H.R. 11226: Kidney, Nephrology, and Dialysis Care at VA Act",
+    "text": "Representative Delia C. Ramirez introduces H.R. 11226: Kidney, Nephrology, and Dialysis Care at VA Act Quiver Quantitative",
+    "author_name": "Quiver Quantitative",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-05T15:48:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — kidney disease"
+    },
+    "collected_at": "2026-12-05T21:21:05+00:00",
+    "triage": {
+      "score": 7.0,
+      "category": "policy",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "Federal bill introduced on VA kidney and dialysis care",
+      "at": "2026-12-05T21:30:03+00:00"
+    }
+  },
+  {
+    "id": "rss:f2f4d3eab3ffd952",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUFpiVF85V1R6em5XODc2OGNOOVkxZUdBQTJEX2JoVmpnVGFaUTRxSjc5TDZFelA0TlNYV19ybWxSZUlaOWliU3h0NHpxakdhdGRDbWRFcDdrX2laLVRROTRpNE5RYXhCU2VVVmRTNFFob3BnUDR2QzZCZHd5VXV4ZTJ0Z2xvMFJMMjVuUWtYLVJaeTN4TU1lbXFkN1g0eU1NXzZkYlQ5ZXNLbzdoQUVLWGNZa3B5SlpOTDBBQ21vTzlJbDhDenc?oc=5",
+    "title": "People with chronic kidney disease account for one-fifth of hospital inpatient deaths – study",
+    "text": "People with chronic kidney disease account for one-fifth of hospital inpatient deaths – study Irish Medical Times",
+    "author_name": "Irish Medical Times",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-05T08:08:14+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — kidney disease"
+    },
+    "collected_at": "2026-12-05T21:21:05+00:00",
+    "triage": {
+      "score": 7.0,
+      "category": "research",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "Study: CKD accounts for one-fifth of inpatient deaths",
+      "at": "2026-12-05T21:30:03+00:00"
+    }
+  },
+  {
+    "id": "rss:a91bf8ac43b3774f",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNanRLakNURjhrMVFSallXb1BMcmpCakZlaTFoSlgzLVBUcXR3OG4yRXZjZkhsUzBSaHptTy1NSjBZeTR3RmoxNVZUYU12OUM4VHZ0VHdfbHc0UXBkUEI4dnpBcWllQW9QanBQQXlHQjNQTHFWWlFhVGtKZHlpNm4zX2lHanZNamZyemczNlVDOGtobUUtdDFhOGFVTW9fLURlRWhGWkk1X3pVeHFPYm1RLQ?oc=5",
+    "title": "LUMC study confirms important threshold in chronic kidney disease: kidney function of 60 percent",
+    "text": "LUMC study confirms important threshold in chronic kidney disease: kidney function of 60 percent Leids Universitair Medisch Centrum | LUMC",
+    "author_name": "Leids Universitair Medisch Centrum | LUMC",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-04T17:12:24+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — kidney disease"
+    },
+    "collected_at": "2026-12-05T21:21:05+00:00",
+    "triage": {
+      "score": 7.0,
+      "category": "research",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "University study confirming 60% kidney function clinical threshold",
+      "at": "2026-12-05T21:30:03+00:00"
+    }
+  },
+  {
+    "id": "rss:aa7c3568f17f9b0a",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcVVTdG5mallrS1NmSl83bWdvZXVReWJiSDFJR0RhUWQxOFZvNTc1Si11QVFhazRnYnZuZnYwQzNiQmVEcW9ieklySW1GZnRjRE1zOVE1OWR2SDM5Q19LWVhMeTl1VjNOdUJoM19VY2g0WkxsUldhMWVkbmVZaVZfZTFNbDNkSldfbUhKMw?oc=5",
+    "title": "Liver dialysis device heads to China’s Hainan zone",
+    "text": "Liver dialysis device heads to China’s Hainan zone Longevity.Technology",
+    "author_name": "Longevity.Technology",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-04T00:11:57+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — kidney disease"
+    },
+    "collected_at": "2026-12-05T21:21:05+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "approvals",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "Liver dialysis device expanding into China's Hainan zone",
+      "at": "2026-12-05T21:30:03+00:00"
+    }
+  },
+  {
+    "id": "rss:5cb46064a71e6f55",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9aNXVzSXBtRmcyY2tmTGxSZ2ptMERVNmNLb1ZVanU2MVNkNGsyWjNJUU1BY044Z1pTSXZPR1RHS1VEN0FPbFhjXzBKSlJSQW8wX0F5MEhZSk83bHBVejZiaEpfbmkzelpKNFhnVE15OA?oc=5",
+    "title": "CSL's drug for rare kidney disease enters use in Denmark with efficacy requirement",
+    "text": "CSL's drug for rare kidney disease enters use in Denmark with efficacy requirement MedWatch",
+    "author_name": "MedWatch",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-04T07:37:25+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — kidney disease"
+    },
+    "collected_at": "2026-12-05T21:21:05+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "approvals",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "Rare kidney drug reimbursement in Denmark; regulatory access news, brief",
+      "at": "2026-12-05T21:30:12+00:00"
+    }
+  },
+  {
+    "id": "rss:e399c125ff641106",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUnBKNVVQdERpTXZzR3ZVV2xYQ2piR1IwVjkxdWNldlgzdTV5a093XzF0OFU0MlJNdUZTNkRvWWIyX1RzMmU0OEFvQXpFS0dSQVN2Y3NieUw0eHpQRHhSQlZMeG8xWVpXeXZld1ZleC1ZejBRRUxYMDg3cWx5MF9QR3JNNWwtbEV2UjJYVndWV1VQakpRR2RjeWM1X0NDOTN6MXl5OHhLdGRHZmtYSW5nS2s4S28zWV9TVVBnTDdPWQ?oc=5",
+    "title": "Diagnostic deserts stymie MASLD care",
+    "text": "Diagnostic deserts stymie MASLD care Mayo Clinic",
+    "author_name": "Mayo Clinic",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-04T09:11:34+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — liver disease"
+    },
+    "collected_at": "2026-12-05T21:21:05+00:00",
+    "triage": {
+      "score": 7.0,
+      "category": "research",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "Mayo Clinic piece on MASLD diagnostic access gaps",
+      "at": "2026-12-05T21:30:12+00:00"
+    }
+  },
+  {
+    "id": "rss:30815222e8738942",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbHJyd2tSSG9Gam1xNzk4VkhiYzdoSUM4NnQ5NXVnc1pqUkJaeEd2c05KMkpvMzFQOEtmR0FMVkh2R2tqMEdJWnBrTEhJTzYwVy1jdXdLWWxlT3FiWHgwMFlWaHBTakhvRXBaTy1VWUZKdlFXNDhoMkZRQU1YSGxrSG5hcHA5RDUt?oc=5",
+    "title": "Trimethylamine N-oxide is elevated in cirrhosis and induces hepatocyte stress responses",
+    "text": "Trimethylamine N-oxide is elevated in cirrhosis and induces hepatocyte stress responses PLOS",
+    "author_name": "PLOS",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-04T20:13:10+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — liver disease"
+    },
+    "collected_at": "2026-12-05T21:21:05+00:00",
+    "triage": {
+      "score": 7.0,
+      "category": "research",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "Notable study linking TMAO to cirrhosis and hepatocyte stress",
+      "at": "2026-12-05T21:30:12+00:00"
+    }
+  },
+  {
+    "id": "rss:266603d62483b83b",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOY21fanBXeGtDVU9HRjZicERNVi0yU2FGR3Mwdm5KYmlpSmIwbWJxaGxRLUJpOTlYZFhrMXhiTndoQ2w4WXAycWp6SWN5RzVUZmMtenY2aXNwaWpVZ2lWSGI2eU9kQnRIMjZINXJrdTY1dkFvUGV1cXoyWENheEVRWi1wNGIyR1BuQkVnSzZnU2tuN2VONFQxbUJhbThsU3IyTUlxa1Y5QklUeFRpRUpCVHRILThIelk1THZOcVI1djJ5aHlhR2kwZGJVZlMzS0dhWlRrWXpjeDVIbVAyNWU5eW1QWk5Md2M?oc=5",
+    "title": "Flagship's PM-4907 Obesity Drug Enters Humans; 400-Fold Receptor Selectivity Claim Lacks Assay Data",
+    "text": "Flagship's PM-4907 Obesity Drug Enters Humans; 400-Fold Receptor Selectivity Claim Lacks Assay Data Tech Times",
+    "author_name": "Tech Times",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-03T18:21:49+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — metabolic trial results"
+    },
+    "collected_at": "2026-12-05T21:21:05+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "approvals",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "Phase 1 obesity drug entering humans; unverified selectivity claim",
+      "at": "2026-12-05T21:30:29+00:00"
+    }
   }
 ]

@@ -1,1 +1,35 @@
-[]
+[
+  {
+    "at": "2026-12-05T21:30:37+00:00",
+    "id": "rss:ed9d3acf72b242a6",
+    "kind": "thin",
+    "score": 9.0,
+    "source": "rss",
+    "author": "Cardiovascular Business",
+    "title": "FDA approves larger dose of Novo Nordisk’s semaglutide pill",
+    "url": "https://cardiovascularbusiness.com/topics/clinical/heart-health/glp-1-drugs/fda-approves-larger-dose-novo-nordisks-semaglutide-pill",
+    "why": "source too thin (12 words of text)"
+  },
+  {
+    "at": "2026-12-05T21:30:38+00:00",
+    "id": "rss:2fa30fc0a1cb0170",
+    "kind": "thin",
+    "score": 9.0,
+    "source": "rss",
+    "author": "더파마뉴스",
+    "title": "Novo Nordisk wins FDA approval for 25-mg Ozempic tablets",
+    "url": "https://thepharmanews.net/en/article/nobo-nodiseukeu-gyeonggu-ojempik-25-goyongnyang-fda-seungin",
+    "why": "source too thin (11 words of text)"
+  },
+  {
+    "at": "2026-12-05T21:30:40+00:00",
+    "id": "rss:dbbd221efa07b4c7",
+    "kind": "thin",
+    "score": 9.0,
+    "source": "rss",
+    "author": "MLQ.ai",
+    "title": "NICE backs Wegovy on the NHS for MASH liver disease with liver scarring",
+    "url": "https://mlq.ai/news/nice-backs-wegovy-on-the-nhs-for-mash-liver-disease-with-liver-scarring/",
+    "why": "source too thin (15 words of text)"
+  }
+]

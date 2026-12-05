@@ -1,0 +1,51 @@
+{
+  "slug": "2026-12-05-regenerate-end-of-study-obeticholic-acid-misses-primary-endpoint-but-f",
+  "headline": "REGENERATE end-of-study: obeticholic acid misses primary endpoint but fewer MASH patients progress to cirrhosis",
+  "dek": "Final results of the phase 3 trial in 2,187 patients with MASH and fibrosis stage 2 or 3 show fewer clinical outcomes with obeticholic acid than with placebo, though the primary endpoint was not met.",
+  "body": "The final results of the phase 3 REGENERATE trial of obeticholic acid (OCA) in metabolic dysfunction-associated steatohepatitis (MASH) have been published in the Journal of Hepatology. The report covers up to 48 months of treatment. An earlier interim analysis had shown a statistically significant antifibrotic effect in patients with pre-cirrhotic fibrosis.\n\nPatients with biopsy-confirmed MASH and fibrosis stage 2 or 3 were randomly assigned 1:1:1 to once-daily oral placebo, OCA 10 mg or OCA 25 mg. The primary endpoint was time to first occurrence of prespecified clinical outcomes, including progression to cirrhosis. According to the authors, the study was prematurely discontinued because it failed to achieve marketing approval.\n\nIn the intent-to-treat population of 2,187 patients, clinical outcomes occurred in 18.8% of the placebo group, 15.8% of the OCA 10 mg group and 14.7% of the OCA 25 mg group. Hazard ratios against placebo for the primary composite endpoint were 0.814 for OCA 10 mg and 0.772 for OCA 25 mg, driven by fewer patients on OCA progressing to cirrhosis. Fibrosis improvement of at least one stage without MASH worsening was achieved in 10.0% of the placebo group, 17.1% on OCA 10 mg and 19.5% on OCA 25 mg. Serious adverse events were similar across groups.\n\nThe authors concluded that, although the primary endpoint was not met, OCA was associated with a reduction in the proportion of patients progressing to cirrhosis. Event rates for hepatic decompensation, liver transplantation and death were insufficient to support meaningful comparisons. The authors state that the placebo arm provides the first long-term prospective controlled data on disease progression in pre-cirrhotic MASH, and that the findings will help guide future trial design and endpoint selection. The trial is registered as NCT02548351.",
+  "key_quote": "Although the primary endpoint was not met, OCA was associated with a reduction in the proportion of patients who progressed to cirrhosis.",
+  "tags": [
+    "masld",
+    "liver",
+    "trial",
+    "therapeutics",
+    "cirrhosis"
+  ],
+  "people": [
+    "Arun J Sanyal",
+    "Rohit Loomba",
+    "Vlad Ratziu"
+  ],
+  "for_patients": "In a long-term trial of people with MASH (a type of fatty liver disease with inflammation) and scarring, fewer people taking obeticholic acid developed cirrhosis than those on placebo. The trial's main goal was not met and it ended early.",
+  "category": "research",
+  "score": 8.0,
+  "created_at": "2026-12-05T21:31:23+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43139210/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43139210",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43139210/",
+    "title": "A phase III randomized, placebo-controlled trial of obeticholic acid in metabolic dysfunction-associated steatohepatitis: End-of-study results.",
+    "author_name": "Arun J Sanyal, Rohit Loomba, Vlad Ratziu et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-04T00:00:00+00:00",
+    "extra": {
+      "journal": "Journal of hepatology",
+      "doi": "10.1016/j.jhep.2026.10.037",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Arun J Sanyal"
+    }
+  },
+  "status": "ready"
+}
