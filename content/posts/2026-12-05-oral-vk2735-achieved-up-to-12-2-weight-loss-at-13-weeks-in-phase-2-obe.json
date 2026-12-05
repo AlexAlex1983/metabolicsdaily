@@ -1,0 +1,51 @@
+{
+  "slug": "2026-12-05-oral-vk2735-achieved-up-to-12-2-weight-loss-at-13-weeks-in-phase-2-obe",
+  "headline": "Oral VK2735 achieved up to 12.2% weight loss at 13 weeks in phase 2 obesity study",
+  "dek": "In the VENTURE-Oral trial of 280 adults without diabetes, once-daily oral VK2735 produced dose-dependent weight reduction, and the authors say the data support moving into phase 3.",
+  "body": "Once-daily oral VK2735, a dual GIP/GLP-1 receptor agonist, produced dose-dependent weight loss over 13 weeks in adults with obesity or overweight, according to a phase 2 study published in The Journal of Clinical Endocrinology and Metabolism. The lead authors include Caroline M Apovian, Parke Hedges and Harold E Bays.\n\nVENTURE-Oral was a randomised, double-blind, placebo-controlled, dose-finding study conducted between 18 December 2024 and 15 August 2025 at 15 research sites in the US. It enrolled 280 adults with a BMI of 30 kg/m² or above, or 27 kg/m² or above with at least one weight-related comorbidity. People with diabetes were excluded. Participants received VK2735 at 15, 30, 60, 90 or 120 mg, or matching placebo, once daily. The primary outcome was percentage change in body weight from baseline.\n\nAt week 13, mean weight reductions were 2.3% at 15 mg, 7.0% at 30 mg, 8.7% at 60 mg, 11.1% at 90 mg and 12.2% at 120 mg. The authors reported that weight change ranged from -1.34 kg with placebo to -12.11 kg with 120 mg, and that all doses above 15 mg performed significantly better than placebo. All doses above 15 mg also had significantly more participants achieving weight loss of at least 5% and at least 10%.\n\nTreatment-emergent adverse events were generally mild to moderate. Gastrointestinal events such as nausea and vomiting were the most common. They occurred mainly during the initial dose-escalation steps and declined steadily after titration.\n\nThe authors concluded that daily oral VK2735 achieves progressive weight reduction with an acceptable tolerability profile.",
+  "key_quote": "These 13-week data justify progression into phase 3 registrational studies.",
+  "tags": [
+    "obesity",
+    "glp-1",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [
+    "Caroline M Apovian",
+    "Parke Hedges",
+    "Harold E Bays"
+  ],
+  "for_patients": "",
+  "category": "approvals",
+  "score": 7.0,
+  "created_at": "2026-12-05T21:43:24+00:00",
+  "checker": {
+    "pass": true,
+    "issues": [],
+    "note": "patient box removed by fact-check"
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43130492/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43130492",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43130492/",
+    "title": "Efficacy and safety of oral VK2735, a GIP/GLP-1 receptor dual agonist, for weight management in participants without diabetes: 13-week VENTURE-Oral study.",
+    "author_name": "Caroline M Apovian, Parke Hedges, Harold E Bays et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-03T00:00:00+00:00",
+    "extra": {
+      "journal": "The Journal of clinical endocrinology and metabolism",
+      "doi": "10.1210/clinem/dgag392",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Caroline M Apovian"
+    }
+  },
+  "status": "ready"
+}
