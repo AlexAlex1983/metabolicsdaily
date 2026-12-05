@@ -365,11 +365,12 @@ body{font-size:16.5px}
 
 /* ---------- the board ---------- */
 .board{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:6px 0 34px}
-.quad{background:var(--ad,var(--a));color:#fff;padding:30px 34px 32px;min-height:260px;display:flex;flex-direction:column}
-.quad1{border-top-left-radius:150px 120px;padding-right:110px}
-.quad2{border-top-right-radius:150px 120px;padding-left:110px}
-.quad3{border-bottom-left-radius:150px 120px;padding-right:110px}
-.quad4{border-bottom-right-radius:150px 120px;padding-left:110px}
+.quad{background:var(--ad,var(--a));color:#fff;padding:40px 48px;min-height:260px;display:flex;flex-direction:column}
+/* the curved outer corner eats space: keep text well away from it, and leave room for the sun */
+.quad1{border-top-left-radius:150px 120px;padding:64px 96px 34px 72px}
+.quad2{border-top-right-radius:150px 120px;padding:64px 72px 34px 96px}
+.quad3{border-bottom-left-radius:150px 120px;padding:34px 96px 64px 72px}
+.quad4{border-bottom-right-radius:150px 120px;padding:34px 72px 64px 96px}
 .quad1,.quad3{align-items:flex-start;text-align:left}
 .quad2,.quad4{align-items:flex-end;text-align:right}
 .quad1,.quad2{justify-content:flex-end}

@@ -1,8 +1,6 @@
 # Metabolics Daily
 
-Automated news site on diabetes, obesity, kidney and liver health: a sister site of
-[LungDaily](https://lungdaily.org), built on the same system (same pipeline, templates and editorial rules;
-only the configuration, prompts, brand and topic lists differ).
+Automated news site on diabetes, obesity, kidney and liver health: The Digest of Cardiometabolic Health.
 
 ## First-version status (5 Dec 2026)
 

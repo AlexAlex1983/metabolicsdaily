@@ -76,17 +76,11 @@ rss_feeds:
   - {name: "International Journal of Obesity", url: "https://www.nature.com/ijo.rss"}
   - {name: "Kidney International", url: "https://www.kidney-international.org/inpress.rss"}
   - {name: "Journal of Hepatology", url: "https://www.journal-of-hepatology.eu/inpress.rss"}
-  - {name: "BMJ", url: "https://www.bmj.com/rss/recent.xml"}
-  - {name: "Diabetes Care", url: "https://diabetesjournals.org/rss/site_1000003/advanceAccess_1000003.xml"}
-  # JASN and Hepatology (LWW) serve broken XML: covered through PubMed instead.
+  # Tested 5 Dec 2026, no working feed (covered through PubMed instead): BMJ, Diabetes Care, JASN, Hepatology,
+  # Circulation, JACC, Cardiovascular Diabetology. AHA and ESC news feeds failed too (reach them via Google News).
   # --- Cardiometabolic (agreed with Alex 5 Dec 2026): heart sources, kept only when the story touches
   #     diabetes, obesity, kidney or liver (the triage scores pure cardiology low) ---
-  - {name: "Circulation", url: "https://www.ahajournals.org/action/showFeed?type=etoc&feed=rss&jc=circ"}
-  - {name: "JACC", url: "https://www.jacc.org/action/showFeed?type=etoc&feed=rss&jc=jacc"}
   - {name: "European Heart Journal", url: "https://academic.oup.com/rss/site_5375/advanceAccess_3236.xml"}
-  - {name: "Cardiovascular Diabetology", url: "https://cardiab.biomedcentral.com/articles/most-recent/rss.xml"}
-  - {name: "AHA newsroom", url: "https://newsroom.heart.org/news/rss"}
-  - {name: "ESC press releases", url: "https://www.escardio.org/rss/press-releases"}
   - name: "Google News — cardiometabolic"
     url: "https://news.google.com/rss/search?q=%28cardiometabolic+OR+%22cardiovascular-kidney-metabolic%22+OR+%22cardiovascular+outcomes%22%29+%28GLP-1+OR+SGLT2+OR+semaglutide+OR+tirzepatide+OR+diabetes+OR+obesity+OR+CKD+OR+MASH%29+when:2d&hl=en&gl=US&ceid=US:en"
   # --- Regulators ---
