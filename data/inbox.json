@@ -1,37 +1,67 @@
 [
   {
-    "id": "pubmed:43123036",
+    "id": "pubmed:43126496",
     "source": "pubmed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43123036/",
-    "title": "AASLD-EASL Delphi consensus statement on surrogate endpoints and real-world evidence in primary biliary cholangitis.",
-    "text": "Drug development in primary biliary cholangitis (PBC) has led to the conditional approval of three second-line therapies, yet the transition to full regulatory approval remains challenging due to (1) the reliance on liver biochemistry and non-invasive measures of liver fibrosis as biomarkers of clinical outcomes, which are not accepted by regulatory authorities as validated efficacy endpoints; (2) the limited integration of real-world data and real-world evidence to complement clinical trials; and (3) the absence of harmonised and standardised use of patient-reported outcomes (PROs). To address these limitations, the European Association for the Study of the Liver (EASL) and the American Association for the Study of Liver Diseases (AASLD) commissioned an international, multi-stakeholder consensus panel to conduct a modified Delphi process to review current evidence, identify unmet research needs, and create a framework aligned with regulatory expectations to guide ongoing and future research in PBC. A total of 62 panellists, including clinicians, methodologists, regulators, industry partners, and patient representatives, were divided into three working groups and participated in regular online meetings, one in-person conference, and two online Delphi voting rounds. Response rates across the two voting sessions were 88% and 60%, respectively. The Delphi process resulted in agreement on 16 statements and 42 recommendations across the three thematic domains. Collectively, these consensus recommendations provide a comprehensive and pragmatic framework to support and expand the existing regulatory pathway for the development and approval of new therapies in PBC.",
-    "author_name": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43126496/",
+    "title": "Bariatric Surgery and Risk of Myocardial Infarction: A Systematic Review and Meta-Analysis.",
+    "text": "Cardiovascular diseases remains a major global health burden, with obesity as a key modifiable risk factor. Bariatric surgery offers durable weight loss and cardiometabolic improvements. This systematic review and meta-analysis assessed the association between bariatric surgery and the risk of myocardial infarction among individuals with obesity. Following the 2020 PRISMA guidelines, 21 cohort studies encompassing 1,121,335 participants were analyzed. Bariatric surgery was associated with a significantly lower risk of myocardial infarction (HR 0.61, 95% CI: 0.51-0.72; p < 0.00001). Subgroup analysis showed a consistent benefit among individuals with type 2 diabetes, whereas the association did not reach statistical significance in the subgroup with morbid obesity. This protective association may be explained by improvements in metabolic profile, reduced systemic and local vascular inflammation, and enhanced coronary microvascular function following bariatric surgery. These findings suggest that bariatric surgery is associated with a reduced risk of myocardial infarction among individuals with obesity, particularly those with type 2 diabetes.",
+    "author_name": "Belia Nurmaulida Anindito Putri, Alfatih Muhammad Ismail, Ali Mustofa et al.",
     "author_handle": "",
     "author_url": "",
     "author_headline": "",
-    "published_at": "2026-09-01T00:00:00+00:00",
+    "published_at": "2026-12-02T00:00:00+00:00",
     "metrics": {
       "likes": 0,
       "reposts": 0,
       "comments": 0
     },
     "extra": {
-      "journal": "Hepatology (Baltimore, Md.)",
-      "doi": "10.1097/HEP.0000000000001791",
+      "journal": "Obesity reviews : an official journal of the International Association for the Study of Obesity",
+      "doi": "10.1111/obr.70266",
       "pub_types": [
         "Journal Article",
-        "Consensus Statement"
+        "Review"
       ],
-      "first_author": ""
+      "first_author": "Belia Nurmaulida Anindito Putri"
+    },
+    "collected_at": "2026-12-05T21:42:30+00:00",
+    "triage": {
+      "score": 8.0,
+      "category": "research",
+      "author_type": "person",
+      "duplicate": false,
+      "reason": "Meta-analysis of 21 cohorts: bariatric surgery and lower MI risk",
+      "at": "2026-12-05T21:48:21+00:00"
+    }
+  },
+  {
+    "id": "rss:a963f197bf647e3f",
+    "source": "rss",
+    "url": "https://www.quiverquant.com/news/Representative+Delia+C.+Ramirez+introduces+H.R.+11226%3A+Kidney%2C+Nephrology%2C+and+Dialysis+Care+at+VA+Act",
+    "title": "Representative Delia C. Ramirez introduces H.R. 11226: Kidney, Nephrology, and Dialysis Care at VA Act",
+    "text": "Representative Delia C. Ramirez introduces H.R. 11226: Kidney, Nephrology, and Dialysis Care at VA Act Quiver Quantitative\n\nARTICLE PAGE TEXT:\nWe have received text from H.R. 11226: Kidney, Nephrology, and Dialysis Care at VA Act. This bill was received on 2026-12-03, and currently has 1 cosponsor.\nThis bill would change how the Department of Veterans Affairs (VA) provides dialysis and kidney-related care to veterans, with a focus on bringing more of that care in-house or through the VA’s existing community care system rather than through certain separate contracts.\nHere are some bills which have recently been proposed by Representative Delia C. Ramirez:\nYou can track bills proposed by Representative Delia C. Ramirez on Quiver Quantitative's politician page for Ramirez .\nQuiver Quantitative estimates that Representative Delia C. Ramirez is worth $841.0K , as of December 5th, 2026. This is the 359th highest net worth in Congress, per our live estimates.\nRamirez has approximately $0 invested in publicly traded assets which Quiver is able to track live.\nYou can track Representative Delia C. Ramirez's net worth on Quiver Quantitative's politician page for Ramirez .\nThere has been approximately $1,737,099 of spending in Illinois's 3rd congressional district elections over the last two years, per our estimates.\nThe rating for this race is currently \"Solid D\".\nYou can track this election on our matchup page for the 2026 Illinois's 3rd congressional district election .\nThis article is not financial advice. See Quiver Quantitative's disclaimers for more information.\nAdd Quiver Quantitative to your preferred sources on Google\nBe the first to react to congressional trades, insider buys, and government contracts — within moments of being filed.",
+    "author_name": "Quiver Quantitative",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-05T15:48:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — kidney disease",
+      "page_fetched": true
     },
     "collected_at": "2026-12-05T21:21:05+00:00",
     "triage": {
       "score": 8.0,
       "category": "policy",
-      "author_type": "organisation",
+      "author_type": "person",
       "duplicate": false,
-      "reason": "AASLD-EASL Delphi consensus on PBC surrogate endpoints and evidence",
-      "at": "2026-12-05T21:42:43+00:00"
+      "reason": "Federal bill on VA kidney and dialysis care introduced",
+      "at": "2026-12-05T21:48:31+00:00"
     }
   },
   {
@@ -60,8 +90,8 @@
       "category": "approvals",
       "author_type": "media",
       "duplicate": false,
-      "reason": "ARO-ALK7 plus tirzepatide trial results show about 11% weight loss",
-      "at": "2026-12-05T21:42:43+00:00"
+      "reason": "Phase 1/2a ARO-ALK7 plus tirzepatide obesity data from company",
+      "at": "2026-12-05T21:48:21+00:00"
     }
   },
   {
@@ -89,8 +119,8 @@
       "category": "people",
       "author_type": "organisation",
       "duplicate": false,
-      "reason": "VA renal chief named National Kidney Foundation president-elect",
-      "at": "2026-12-05T21:42:43+00:00"
+      "reason": "Renal chief named NKF president-elect; kidney medicine appointment",
+      "at": "2026-12-05T21:48:21+00:00"
     }
   },
   {
@@ -123,42 +153,8 @@
       "category": "research",
       "author_type": "person",
       "duplicate": false,
-      "reason": "Senolytics improve islet transplant outcomes in preclinical diabetes models",
-      "at": "2026-12-05T21:42:55+00:00"
-    }
-  },
-  {
-    "id": "pubmed:43136225",
-    "source": "pubmed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43136225/",
-    "title": "The Effect of Liraglutide Treatment on Mental Health and Its Relationship With Insulin Sensitivity and Muscle, Liver and Visceral Fat Changes-An Intervention Study.",
-    "text": "AIMS: Obesity increases the incidence of depression and anxiety. The influence of liraglutide on mental health may be the consequence of changes in metabolic parameters. The main aim was to assess the effect of 12-week liraglutide treatment on depressive/anxiety symptom severity in people with obesity and to study their relationship with changes in insulin sensitivity (IS) and muscle, liver and visceral fat content. METHODS: In this prespecified, secondary and exploratory analysis, the whole group consisted of 67 individuals randomly assigned to treatment with low-calorie diet (LCD, n = 34) or liraglutide in combination with LCD (liraglutide + LCD, n = 33). Hyperinsulinemic euglycaemic clamp (HEC), magnetic resonance spectroscopy, dual-energy x-ray absorptiometry, HOMA-IR, Matsuda index, Visceral Adiposity Index (VAI), Beck Depression Inventory (BDI) and the Hospital Anxiety and Depression Scale (HADS) were assessed at baseline and after the intervention. RESULTS: At baseline, BDI score was associated with IS in HEC, Matsuda index, HOMA-IR and VAI, whereas HADS was associated with IS in HEC, Matsuda index and the percentage of visceral fat. Analyses in linear mixed-effects models showed that the change in BDI was higher in the liraglutide + LCD group compared to the LCD group. In multivariate regression analyses, the change in BDI was associated with the reduction in liver fat (β = 0.30, p = 0.039) and VAI (β = 0.45, p < 0.001), while the change in HADS was related to a decrease in HOMA-IR (β = 0.30, p = 0.022) and VAI (β = 0.28, p = 0.025). CONCLUSION: Short-term liraglutide treatment combined with LCD was associated with greater improvements in depressive symptoms than diet alone. These improvements may be accompanied by reductions in liver fat and markers of visceral fat dysfunction.",
-    "author_name": "Lidia Łapińska, Anna Krentowska, Adrian Kołakowski et al.",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "journal": "Diabetes, obesity & metabolism",
-      "doi": "10.1111/dom.71631",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "first_author": "Lidia Łapińska"
-    },
-    "collected_at": "2026-12-05T21:42:30+00:00",
-    "triage": {
-      "score": 7.0,
-      "category": "research",
-      "author_type": "person",
-      "duplicate": false,
-      "reason": "Liraglutide trial links mental health gains to metabolic changes",
-      "at": "2026-12-05T21:42:55+00:00"
+      "reason": "Nature Metabolism senolytic islet transplant study; notable preclinical diabetes work",
+      "at": "2026-12-05T21:48:21+00:00"
     }
   },
   {
@@ -191,8 +187,8 @@
       "category": "research",
       "author_type": "person",
       "duplicate": false,
-      "reason": "Multicentre cohort comparing kidney trajectories with GLP-1RA versus DPP-4i",
-      "at": "2026-12-05T21:43:02+00:00"
+      "reason": "Multicentre cohort on kidney outcomes with GLP-1RA versus DPP-4i",
+      "at": "2026-12-05T21:48:21+00:00"
     }
   },
   {
@@ -225,8 +221,8 @@
       "category": "research",
       "author_type": "person",
       "duplicate": false,
-      "reason": "Large matched cohort on GLP-1 RA and fragility fracture risk",
-      "at": "2026-12-05T21:43:02+00:00"
+      "reason": "Large TriNetX study of GLP-1 RA and fragility fracture risk",
+      "at": "2026-12-05T21:48:21+00:00"
     }
   },
   {
@@ -259,43 +255,8 @@
       "category": "research",
       "author_type": "person",
       "duplicate": false,
-      "reason": "SEER-Medicare study on GLP-1RA and cancer risk; widely discussed safety question",
-      "at": "2026-12-05T21:43:02+00:00"
-    }
-  },
-  {
-    "id": "pubmed:43126496",
-    "source": "pubmed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43126496/",
-    "title": "Bariatric Surgery and Risk of Myocardial Infarction: A Systematic Review and Meta-Analysis.",
-    "text": "Cardiovascular diseases remains a major global health burden, with obesity as a key modifiable risk factor. Bariatric surgery offers durable weight loss and cardiometabolic improvements. This systematic review and meta-analysis assessed the association between bariatric surgery and the risk of myocardial infarction among individuals with obesity. Following the 2020 PRISMA guidelines, 21 cohort studies encompassing 1,121,335 participants were analyzed. Bariatric surgery was associated with a significantly lower risk of myocardial infarction (HR 0.61, 95% CI: 0.51-0.72; p < 0.00001). Subgroup analysis showed a consistent benefit among individuals with type 2 diabetes, whereas the association did not reach statistical significance in the subgroup with morbid obesity. This protective association may be explained by improvements in metabolic profile, reduced systemic and local vascular inflammation, and enhanced coronary microvascular function following bariatric surgery. These findings suggest that bariatric surgery is associated with a reduced risk of myocardial infarction among individuals with obesity, particularly those with type 2 diabetes.",
-    "author_name": "Belia Nurmaulida Anindito Putri, Alfatih Muhammad Ismail, Ali Mustofa et al.",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-02T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "journal": "Obesity reviews : an official journal of the International Association for the Study of Obesity",
-      "doi": "10.1111/obr.70266",
-      "pub_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "first_author": "Belia Nurmaulida Anindito Putri"
-    },
-    "collected_at": "2026-12-05T21:42:30+00:00",
-    "triage": {
-      "score": 7.0,
-      "category": "research",
-      "author_type": "person",
-      "duplicate": false,
-      "reason": "Meta-analysis of 21 cohorts: bariatric surgery lowers myocardial infarction risk",
-      "at": "2026-12-05T21:43:02+00:00"
+      "reason": "SEER-Medicare study of GLP-1RA and cancer risk in diabetes",
+      "at": "2026-12-05T21:48:21+00:00"
     }
   },
   {
@@ -328,8 +289,111 @@
       "category": "research",
       "author_type": "person",
       "duplicate": false,
-      "reason": "30-month ALERTT1 trial follow-up on rtCGM alarms and time in range",
-      "at": "2026-12-05T21:43:02+00:00"
+      "reason": "ALERTT1 30-month rtCGM trial follow-up in adults with type 1 diabetes",
+      "at": "2026-12-05T21:48:21+00:00"
+    }
+  },
+  {
+    "id": "pubmed:43131128",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43131128/",
+    "title": "Fat-free mass and cardiometabolic health in humans: genetic evidence for a beneficial effect.",
+    "text": "BACKGROUND AND AIMS: Fat-free mass (FFM), particularly skeletal muscle, is widely considered protective against cardiovascular disease (CVD). However, its independent role remains uncertain due to confounding by other cardiometabolically relevant anthropometric traits, namely fat mass (FM), fat distribution, and height. This study applied two complementary genetic approaches to disentangle the independent effects of FFM on CVD and related metabolic risk factors. METHODS: Multivariable Mendelian randomization (MVMR) was used to estimate the effect of FFM while accounting for FM, fat distribution, and height. In parallel, an FFM-specific polygenic score (PGS) was derived by excluding variants associated with these traits. The FFM-specific PGS (58 variants) was validated in an independent dual-energy X-ray absorptiometry-measured sample and an external lean mass genome-wide association study (GWAS). Associations with cardiometabolic outcomes were tested using large-scale GWAS meta-analyses and FinnGen (combined n ≈ 1.8 million), with fixed-effects or random-effects meta-analysis selected based on heterogeneity. RESULTS: Both MVMR and the FFM-specific PGS indicated that higher genetically predicted FFM was associated with lower risk of stroke (MVMR: odds ratio [OR] 0.84, 95% confidence interval [CI] 0.77-0.92; PGS: OR 0.79, 95% CI 0.70-0.90) and type 2 diabetes (MVMR: OR 0.83, 95% CI 0.76-0.91; PGS: OR 0.81, 95% CI 0.74-0.88), and with improved postprandial glucose tolerance and insulin sensitivity. For myocardial infarction, both approaches yielded directionally consistent inverse associations, though the PGS estimate did not reach statistical significance (MVMR: OR 0.89, 95% CI 0.81-0.98; PGS: OR 0.89, 95% CI 0.76-1.05). CONCLUSIONS: Genetic evidence supports an independent beneficial role of FFM in cardiometabolic health, underscoring the value of preserving or increasing FFM in CVD and type 2 diabetes prevention.",
+    "author_name": "Xuye Jiang, Mario García-Ureña, César Cunha et al.",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-03T00:00:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "journal": "European heart journal",
+      "doi": "10.1093/eurheartj/ehag891",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Xuye Jiang"
+    },
+    "collected_at": "2026-12-05T21:48:07+00:00",
+    "triage": {
+      "score": 7.0,
+      "category": "research",
+      "author_type": "person",
+      "duplicate": false,
+      "reason": "Mendelian randomisation on fat-free mass and cardiometabolic risk; EHJ",
+      "at": "2026-12-05T21:48:31+00:00"
+    }
+  },
+  {
+    "id": "pubmed:43137950",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43137950/",
+    "title": "Life-Course Cumulative Blood Pressure Load and Cardiovascular-Kidney-Metabolic Syndrome in Midlife.",
+    "text": "IMPORTANCE: Cardiovascular-kidney-metabolic (CKM) syndrome reflects interconnected cardiovascular, kidney, and metabolic dysfunction. It is uncertain whether cumulative exposure to elevated blood pressure (BP) from childhood through adulthood is associated with advanced CKM syndrome stages in midlife. OBJECTIVE: To examine the association of life-course cumulative BP load with advanced CKM syndrome stages and individual cardiac, kidney, and metabolic abnormalities in midlife. DESIGN, SETTING, AND PARTICIPANTS: This prospective cohort study used data from the ongoing Hanzhong Adolescent Hypertension Study, which enrolled participants aged 6 to 18 years in 1987 and followed them for 36 years through 2023. Participants were recruited from 20 primary and middle schools across 26 rural sites in 3 towns (Qili, Shayang, and Laojun) in northwestern China. Analyses were conducted from March to August 2025. EXPOSURES: Cumulative systolic BP (SBP), diastolic BP (DBP), and mean arterial pressure (MAP) loads. Loads were calculated as the percentage of total area under the curve above age-, sex-, and height-specific 90th percentiles in childhood and BP of 130/80 mm Hg or higher in adulthood. For each BP measure, participants with no cumulative load formed the reference group (group 0), and participants with a nonzero load were divided into tertiles (groups 1, 2, and 3). MAIN OUTCOMES AND MEASURES: The primary outcomes were the associations of cumulative SBP, DBP, and MAP loads with advanced CKM syndrome stages. Stages were classified according to the 2023 American Heart Association framework as early (stages 0-2) or advanced (stages 3-4). Multivariable logistic regression was used to evaluate advanced stages of CKM syndrome and its cardiac, kidney, and metabolic components. RESULTS: Among 1803 participants (mean [SD] age, 12.5 [3.1] years at baseline and 48.1 [3.2] years at follow-up; 989 males [54.9%]), 1655 (91.8%) had CKM syndrome stage 1 or higher and 470 (26.1%) had advanced CKM syndrome stages. Compared with participants with no cumulative load, the adjusted odds ratios (AORs) for advanced CKM syndrome across increasing cumulative SBP load were 1.60 (95% CI, 1.16-2.21) for group 1, 2.10 (95% CI, 1.54-2.88) for group 2, and 3.75 (95% CI, 2.77-5.09) for group 3; the corresponding AORs for cumulative DBP load were 2.83 (95% CI, 1.88-4.33), 3.17 (95% CI, 2.11-4.86), and 6.79 (95% CI, 4.54-10.41), respectively. Higher cumulative BP load was associated with left ventricular diastolic dysfunction, left ventricular hypertrophy, subclinical kidney damage, albuminuria, central obesity, diabetes, and hypertriglyceridemia. Similar results were observed for MAP load. CONCLUSIONS AND RELEVANCE: In this cohort study, higher life-course cumulative BP load was associated with advanced CKM syndrome stages and cardiac, kidney, and metabolic abnormalities in midlife. Cumulative BP exposure from early life may help identify individuals with higher odds of adverse CKM syndrome outcomes.",
+    "author_name": "Yang Wang, Ke-Xin Li, Gui-Lin Hu et al.",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "journal": "JAMA network open",
+      "doi": "10.1001/jamanetworkopen.2026.45306",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Yang Wang"
+    },
+    "collected_at": "2026-12-05T21:48:07+00:00",
+    "triage": {
+      "score": 7.0,
+      "category": "research",
+      "author_type": "person",
+      "duplicate": false,
+      "reason": "Cohort links childhood BP load to midlife CKM syndrome stages",
+      "at": "2026-12-05T21:48:31+00:00"
+    }
+  },
+  {
+    "id": "pubmed:43123036",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43123036/",
+    "title": "AASLD-EASL Delphi consensus statement on surrogate endpoints and real-world evidence in primary biliary cholangitis.",
+    "text": "Drug development in primary biliary cholangitis (PBC) has led to the conditional approval of three second-line therapies, yet the transition to full regulatory approval remains challenging due to (1) the reliance on liver biochemistry and non-invasive measures of liver fibrosis as biomarkers of clinical outcomes, which are not accepted by regulatory authorities as validated efficacy endpoints; (2) the limited integration of real-world data and real-world evidence to complement clinical trials; and (3) the absence of harmonised and standardised use of patient-reported outcomes (PROs). To address these limitations, the European Association for the Study of the Liver (EASL) and the American Association for the Study of Liver Diseases (AASLD) commissioned an international, multi-stakeholder consensus panel to conduct a modified Delphi process to review current evidence, identify unmet research needs, and create a framework aligned with regulatory expectations to guide ongoing and future research in PBC. A total of 62 panellists, including clinicians, methodologists, regulators, industry partners, and patient representatives, were divided into three working groups and participated in regular online meetings, one in-person conference, and two online Delphi voting rounds. Response rates across the two voting sessions were 88% and 60%, respectively. The Delphi process resulted in agreement on 16 statements and 42 recommendations across the three thematic domains. Collectively, these consensus recommendations provide a comprehensive and pragmatic framework to support and expand the existing regulatory pathway for the development and approval of new therapies in PBC.",
+    "author_name": "",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-09-01T00:00:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "journal": "Hepatology (Baltimore, Md.)",
+      "doi": "10.1097/HEP.0000000000001791",
+      "pub_types": [
+        "Journal Article",
+        "Consensus Statement"
+      ],
+      "first_author": ""
+    },
+    "collected_at": "2026-12-05T21:21:05+00:00",
+    "triage": {
+      "score": 7.0,
+      "category": "research",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "AASLD-EASL Delphi consensus on PBC endpoints; liver regulatory guidance",
+      "at": "2026-12-05T21:48:21+00:00"
     }
   },
   {
@@ -353,70 +417,12 @@
     },
     "collected_at": "2026-12-05T21:42:30+00:00",
     "triage": {
-      "score": 8.0,
+      "score": 7.0,
       "category": "policy",
       "author_type": "organisation",
       "duplicate": false,
-      "reason": "EU pharmaceutical legislation published; major access-to-medicines policy",
-      "at": "2026-12-05T21:43:09+00:00"
-    }
-  },
-  {
-    "id": "rss:b96b70f5c1a0d364",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOGdIYlZ4SUQ2V2xVYXkzR2ZDZnhQNUs0WVNFdWxlYVc1ODEzdmR3ZFNKY093T2p1Uk9Ma0gtS3d2bHFVbkFqNWdNUFRqVjRWTWdOZi1sOWNFMm9mbnBiWjNQeXZFYWx1LVhtdVRqVnhCV2tfOGtWWm14NllqX2lLVkV2MUZpS1NZeV9vdE5XT2xibVB4SVlWQ2xSSkJ6UnVQNzFLYkhyZ0VnTXhsS2xfYVhxNVJDUkszY0tTVnUwU0NTd2hiUHRpR3hYQm5OVTlJWmM4Q3JfVkktcWs?oc=5",
-    "title": "ACS launches first national registry to collect standardized clinical data on obesity treatment",
-    "text": "ACS launches first national registry to collect standardized clinical data on obesity treatment News-Medical",
-    "author_name": "News-Medical",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-05T02:46:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — obesity"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00",
-    "triage": {
-      "score": 7.0,
-      "category": "events",
-      "author_type": "organisation",
-      "duplicate": false,
-      "reason": "ACS launches national registry for standardized obesity treatment data",
-      "at": "2026-12-05T21:42:43+00:00"
-    }
-  },
-  {
-    "id": "rss:b73bab98e4e7d938",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRFNqNGcyRU9nQm1YaW93OWpFTk1pU2pBN1hmSUkyLVE0YllwRjNrazNoZ205YnlZUXFTbElRVXNGeWMxV3JBczI1cV9HMktOWVZQczEwbzJQMkZNVGpvbjBXb3owN05SR2NjYng0RmJKeUdlSjN3M2xma3BvWm5jZkdCR0RwQnlrdVMwQlNwRkZJTVo1clAzX25BSXdxY01odXVnbjZOZWFlcl82anFWdTJuSmZqMVBFZWxfcG0zaXZGZDBkdmtMUDNqWklubFhORlE5SHV1OXQ5a29iTjh5VnBR?oc=5",
-    "title": "NEWSLETTER: GLP-1 weight-loss drugs may delay breast cancer recurrence, analysis suggests",
-    "text": "NEWSLETTER: GLP-1 weight-loss drugs may delay breast cancer recurrence, analysis suggests Reuters",
-    "author_name": "Reuters",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T12:05:44+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — GLP-1"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00",
-    "triage": {
-      "score": 7.0,
-      "category": "research",
-      "author_type": "media",
-      "duplicate": false,
-      "reason": "Analysis suggests GLP-1 drugs may delay breast cancer recurrence",
-      "at": "2026-12-05T21:42:43+00:00"
+      "reason": "EU pharmaceutical legislation published; major medicines access policy",
+      "at": "2026-12-05T21:48:21+00:00"
     }
   },
   {
@@ -444,37 +450,8 @@
       "category": "policy",
       "author_type": "media",
       "duplicate": false,
-      "reason": "Kuwait health ministry expands home dialysis and tightens safety rules",
-      "at": "2026-12-05T21:42:43+00:00"
-    }
-  },
-  {
-    "id": "rss:1ab7b7ac0c007778",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZjc4dUd3akJiNVJ6M0RhSF9zUDdqOGNpc0w5VnBMZV9ubTBwV1pSQ19VUUVrLTE4ajJSOEYxRTNMRk12QTBsbUQ0WkxRU05jUkhWXzVHazgwT0NWN3duRF9wZmJtQ2FrTG0zY0NocWZGUDBDQ3VWbmtFNDRQbEFneU5uLUxLR3hzbHc?oc=5",
-    "title": "Continuous glucose monitoring improves HbA1c in adults with insulin-requiring type 2 diabetes",
-    "text": "Continuous glucose monitoring improves HbA1c in adults with insulin-requiring type 2 diabetes Medical Xpress",
-    "author_name": "Medical Xpress",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T21:00:06+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — diabetes"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00",
-    "triage": {
-      "score": 7.0,
-      "category": "research",
-      "author_type": "media",
-      "duplicate": false,
-      "reason": "CGM improves HbA1c in insulin-requiring type 2 diabetes study",
-      "at": "2026-12-05T21:42:43+00:00"
+      "reason": "Kuwait health ministry expands home dialysis; national policy decision",
+      "at": "2026-12-05T21:48:21+00:00"
     }
   },
   {
@@ -500,68 +477,10 @@
     "triage": {
       "score": 7.0,
       "category": "research",
-      "author_type": "organisation",
-      "duplicate": false,
-      "reason": "Study finds no best time-restricted eating window in teens",
-      "at": "2026-12-05T21:42:43+00:00"
-    }
-  },
-  {
-    "id": "rss:b17df0e05318b195",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOVjRRNlVNYkdWVzdBNlhYRkw5VEpwVnJ3d1A5S2ctYzItU005NkxldFFCMlVqMFY3RjNEMFpIdUVLY2ZKOXBaQTdZaXFwXzV6cjdLVzIyY2hlSjJUOXJZ?oc=5",
-    "title": "Maternal pre-pregnancy obesity is associated with altered placental transfer of toxic metal/metalloids",
-    "text": "Maternal pre-pregnancy obesity is associated with altered placental transfer of toxic metal/metalloids Nature",
-    "author_name": "Nature",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T12:10:24+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — obesity"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00",
-    "triage": {
-      "score": 7.0,
-      "category": "research",
-      "author_type": "organisation",
-      "duplicate": false,
-      "reason": "Notable Nature study on obesity and placental metal transfer",
-      "at": "2026-12-05T21:42:55+00:00"
-    }
-  },
-  {
-    "id": "rss:f1decfbf52f752ad",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaVJlVmt4TXhibzBZNjdXMk9MeV83ekY0V0szRXJJSDNieTd0bDlMZ2JSYmQ3N0JUeF9MWEY5NEtxZVhTUTBpSFd3eUQ3OU9fRXhpZHVhT2FKODM0T3R2d0tFcElJLUtFRS0zZUUwejU2bEVUcUE3Y0V3ZlRVWU9oVGFxTVJZZGVPbDVIOXBETV9QRWk3T2VvYjRlS1Q?oc=5",
-    "title": "First patient dosed in Pioneering Medicines’ Phase I obesity trial",
-    "text": "First patient dosed in Pioneering Medicines’ Phase I obesity trial Clinical Trials Arena",
-    "author_name": "Clinical Trials Arena",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T12:09:41+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — obesity"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "approvals",
       "author_type": "media",
       "duplicate": false,
-      "reason": "Phase I obesity trial first dosing; company trial start, modest news",
-      "at": "2026-12-05T21:42:55+00:00"
+      "reason": "Notable trial on time-restricted eating timing in teens with obesity",
+      "at": "2026-12-05T21:48:31+00:00"
     }
   },
   {
@@ -589,8 +508,8 @@
       "category": "policy",
       "author_type": "media",
       "duplicate": false,
-      "reason": "Survey on Medicare GLP-1 pilot awareness; access policy news",
-      "at": "2026-12-05T21:42:55+00:00"
+      "reason": "Survey on Medicare GLP-1 pilot awareness; access policy relevance",
+      "at": "2026-12-05T21:48:31+00:00"
     }
   },
   {
@@ -618,37 +537,8 @@
       "category": "research",
       "author_type": "media",
       "duplicate": false,
-      "reason": "Real-world GLP-1 adherence trajectories study; substantive new data",
-      "at": "2026-12-05T21:42:55+00:00"
-    }
-  },
-  {
-    "id": "rss:a963f197bf647e3f",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQc3VGUEhrTS1GWUJsaE9xTTVXWnA4OHozQXNvMmUxX0VyWUYyd2tWUWFha21EazBOT2oxZEV5dlBWQXJxTWZDd3BUSXJET29KN2NfSHY4bDFxeTlwcUxCc1J6aTJobVhZM1V0T2pjMmo5Um9ISlQxSExXcVk4VGxxYTAyaDRISkhkVVkyZE0teENQSXltWDRnZXhJSnFHcVlkSkYyX0NCMGVPMXA1RGpESjgzN0RIazlkUmZrXzZPcHNVS3N2UzVIdUltSjRSNnNneU1zTWRYU0I?oc=5",
-    "title": "Representative Delia C. Ramirez introduces H.R. 11226: Kidney, Nephrology, and Dialysis Care at VA Act",
-    "text": "Representative Delia C. Ramirez introduces H.R. 11226: Kidney, Nephrology, and Dialysis Care at VA Act Quiver Quantitative",
-    "author_name": "Quiver Quantitative",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-05T15:48:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — kidney disease"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00",
-    "triage": {
-      "score": 7.0,
-      "category": "policy",
-      "author_type": "media",
-      "duplicate": false,
-      "reason": "Federal bill introduced on VA kidney and dialysis care",
-      "at": "2026-12-05T21:42:55+00:00"
+      "reason": "Real-world GLP-1 RA adherence trajectories study; substantive data",
+      "at": "2026-12-05T21:48:31+00:00"
     }
   },
   {
@@ -676,8 +566,8 @@
       "category": "research",
       "author_type": "media",
       "duplicate": false,
-      "reason": "Study: CKD patients account for one-fifth of inpatient deaths",
-      "at": "2026-12-05T21:42:55+00:00"
+      "reason": "Study: CKD patients make up one-fifth of inpatient deaths",
+      "at": "2026-12-05T21:48:31+00:00"
     }
   },
   {
@@ -705,37 +595,8 @@
       "category": "research",
       "author_type": "organisation",
       "duplicate": false,
-      "reason": "LUMC study confirming 60% kidney function CKD threshold",
-      "at": "2026-12-05T21:42:55+00:00"
-    }
-  },
-  {
-    "id": "rss:aa7c3568f17f9b0a",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcVVTdG5mallrS1NmSl83bWdvZXVReWJiSDFJR0RhUWQxOFZvNTc1Si11QVFhazRnYnZuZnYwQzNiQmVEcW9ieklySW1GZnRjRE1zOVE1OWR2SDM5Q19LWVhMeTl1VjNOdUJoM19VY2g0WkxsUldhMWVkbmVZaVZfZTFNbDNkSldfbUhKMw?oc=5",
-    "title": "Liver dialysis device heads to China’s Hainan zone",
-    "text": "Liver dialysis device heads to China’s Hainan zone Longevity.Technology",
-    "author_name": "Longevity.Technology",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T00:11:57+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — kidney disease"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "approvals",
-      "author_type": "media",
-      "duplicate": false,
-      "reason": "Liver dialysis device expanding to Hainan; deployment news, limited detail",
-      "at": "2026-12-05T21:42:55+00:00"
+      "reason": "Study confirms 60% eGFR threshold in CKD; clinically important",
+      "at": "2026-12-05T21:48:31+00:00"
     }
   },
   {
@@ -763,8 +624,8 @@
       "category": "approvals",
       "author_type": "media",
       "duplicate": false,
-      "reason": "CSL rare kidney drug reimbursed in Denmark with conditions",
-      "at": "2026-12-05T21:42:55+00:00"
+      "reason": "Reimbursement decision for rare kidney drug in Denmark",
+      "at": "2026-12-05T21:48:31+00:00"
     }
   },
   {
@@ -792,37 +653,8 @@
       "category": "research",
       "author_type": "organisation",
       "duplicate": false,
-      "reason": "Mayo Clinic piece on diagnostic gaps in MASLD care",
-      "at": "2026-12-05T21:42:55+00:00"
-    }
-  },
-  {
-    "id": "rss:30815222e8738942",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbHJyd2tSSG9Gam1xNzk4VkhiYzdoSUM4NnQ5NXVnc1pqUkJaeEd2c05KMkpvMzFQOEtmR0FMVkh2R2tqMEdJWnBrTEhJTzYwVy1jdXdLWWxlT3FiWHgwMFlWaHBTakhvRXBaTy1VWUZKdlFXNDhoMkZRQU1YSGxrSG5hcHA5RDUt?oc=5",
-    "title": "Trimethylamine N-oxide is elevated in cirrhosis and induces hepatocyte stress responses",
-    "text": "Trimethylamine N-oxide is elevated in cirrhosis and induces hepatocyte stress responses PLOS",
-    "author_name": "PLOS",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T20:13:10+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — liver disease"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00",
-    "triage": {
-      "score": 7.0,
-      "category": "research",
-      "author_type": "organisation",
-      "duplicate": false,
-      "reason": "Study linking elevated TMAO to cirrhosis hepatocyte stress",
-      "at": "2026-12-05T21:42:55+00:00"
+      "reason": "Mayo Clinic analysis of diagnostic access gaps in MASLD care",
+      "at": "2026-12-05T21:48:31+00:00"
     }
   }
 ]
