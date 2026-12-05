@@ -480,7 +480,7 @@ body{font-size:16.5px}
 .rail{background:var(--brand-dark);color:#eadcec;position:relative}
 .rail-top{position:sticky;top:0;max-height:100vh;overflow-y:auto;padding:28px 22px 24px;scrollbar-width:thin}
 .rail-brand{display:flex;flex-direction:column;align-items:flex-start;gap:12px;text-decoration:none;color:#fff}
-.rail-brand .mark{width:56px;height:56px;background:#fff;border-radius:50%;padding:3px}
+.rail-brand .mark{width:56px;height:56px}
 .rail-word{font:500 1.7rem/1 Inter,var(--sans);letter-spacing:-.03em;color:#fff}
 .rail-word b{font-weight:600;color:#e2c6e6}
 .rail-tag{font:italic 500 .95rem/1.35 var(--serif);color:#d9c3dc;margin:10px 0 18px}
@@ -516,7 +516,7 @@ body{font-size:16.5px}
   .rail{position:sticky;top:0;z-index:20}
   .rail-top{position:static;max-height:none;padding:10px 16px;display:grid;grid-template-columns:auto 1fr;align-items:center;gap:0 12px}
   .rail-brand{flex-direction:row;align-items:center;gap:10px}
-  .rail-brand .mark{width:36px;height:36px;padding:2px}
+  .rail-brand .mark{width:36px;height:36px}
   .rail-word{font-size:1.35rem}
   .rail-tag{display:none}
   .rail-menu{grid-column:1/-1;margin-top:0}
