@@ -639,7 +639,7 @@ assert _pa.area_of({"headline": "Tirzepatide and fatty liver", "dek": "", "tags"
 build.build()
 for _a in ("diabetes", "obesity", "kidney", "liver", "across"):
     assert (site / _a / "index.html").exists(), _a
-assert 'class="board"' in (site / "index.html").read_text() and 'class="area-tab' in (site / "index.html").read_text()
+assert 'class="board"' in (site / "index.html").read_text() and 'class="rail-area' in (site / "index.html").read_text()
 print("OK area sections")
 print("OK — articles built:", n, "| example:", slug)
 '''
