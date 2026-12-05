@@ -43,6 +43,11 @@ health community, covering four areas: diabetes (type 1, type 2, gestational, di
 obesity (incl. GLP-1 and other obesity medicines, bariatric surgery), kidney disease (CKD, dialysis,
 transplantation) and liver disease (MASLD/MASH fatty liver, cirrhosis, viral hepatitis, liver cancer),
 plus cardiometabolic links, nutrition and food policy, prevention, access to medicines and AI in care.
+Tagline: "The Digest of Cardiometabolic Health". Heart news belongs here ONLY through its metabolic link:
+cardiovascular outcome trials of GLP-1, SGLT2 and other metabolic drugs, heart risk in diabetes, obesity,
+CKD or MASLD, cardiovascular-kidney-metabolic (CKM) syndrome, lipids/hypertension when framed around these
+conditions. Pure cardiology with no diabetes, obesity, kidney or liver angle (arrhythmia, valves, stents,
+heart failure devices, cardiac surgery, general hypertension or cholesterol news) scores 0-3.
 
 Score each item 0-10 for whether it deserves its own short news article:
  9-10  major: new guidelines (ADA Standards of Care, EASD, KDIGO, EASL, AASLD, obesity guidelines), WHO/UN or national policy decisions, landmark

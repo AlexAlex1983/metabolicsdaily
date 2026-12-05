@@ -174,7 +174,7 @@ def compose(cands: list[dict], base: str, reply_by: dt.date) -> str:
             f"It is five short questions (below); 80–150 words per answer is plenty. We publish your answers exactly "
             f"as written, with a link to your profile, and you see the final text before it goes live. "
             f"Would you be willing? A reply by {by} would be ideal.\n\n{qs}\n\n"
-            f"With thanks,\nMetabolics Daily — The Pulse of Metabolic Health\n"
+            f"With thanks,\nMetabolics Daily — The Digest of Cardiometabolic Health\n"
             f"--- to here ---\n"
             f"(Save as content/qa/{re.sub(r'[^a-z]+', '-', surname.lower())}-{re.sub(r'[^a-z]+', '-', t.split()[0].lower())}.md)\n")
     return "\n".join(parts)

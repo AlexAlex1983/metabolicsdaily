@@ -2,7 +2,7 @@
 # Built on the LungDaily system (Dec 2026). Lines marked GUESS are first-version guesses to confirm.
 site:
   name: "Metabolics Daily"
-  tagline: "The Pulse of Metabolic Health"      # GUESS: mirrors LungDaily's "The Pulse of Respiratory Health"
+  tagline: "The Digest of Cardiometabolic Health"   # chosen by Alex 5 Dec 2026
   description: "Daily news, study breakdowns and expert voices on diabetes, obesity, kidney and liver health."
   base_url: "https://metabolicsdaily.com"       # GUESS: .com as primary (the X/LinkedIn setup uses .com); .org can redirect
   custom_domain: "metabolicsdaily.com"

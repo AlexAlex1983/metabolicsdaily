@@ -9,7 +9,7 @@ only the configuration, prompts, brand and topic lists differ).
 Still to decide or check before going live (search the config for `GUESS` / `FIRST VERSION`):
 
 - Primary domain: metabolicsdaily.com (the .org can redirect to it).
-- Tagline "The Pulse of Metabolic Health".
+- Tagline "The Digest of Cardiometabolic Health".
 - `config/voices.yaml`: starter list of 19 organisations; X handles not yet checked on X.
 - `config/living_with.yaml`, `config/caregivers.yaml`, `config/hubs.yaml`: links go to organisations' main sites, not yet click-checked.
 - `config/awareness.yaml`: 5 awareness days, no congress dates yet (ADA, EASL, ERA, EASD, ASN Kidney Week 2027).
