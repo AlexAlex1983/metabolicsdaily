@@ -539,3 +539,10 @@ body{font-size:16.5px}
   .rail-menu[open] summary{position:static}
   .rail-menu[open] .rail-nav{position:fixed;left:0;right:0;top:56px;bottom:0;overflow-y:auto;background:var(--brand-dark);padding:6px 20px 28px;z-index:30;box-shadow:0 18px 30px rgba(0,0,0,.25)}
 }
+/* four quarters always the same size, whatever the amount of text */
+@media (min-width:861px){
+  .board{grid-auto-rows:1fr}
+  .quad{min-height:290px}
+  .quad h2{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden}
+  .quad .dek{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+}
