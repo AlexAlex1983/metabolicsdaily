@@ -15,7 +15,8 @@ PRESS_WIRES = ("prnewswire.", "businesswire.", "globenewswire.", "newswire.", "a
                "stocktitan.", "eurekalert.")
 PREPRINTS = ("medrxiv.", "biorxiv.", "researchsquare.", "ssrn.", "preprints.org", "arxiv.")
 JOURNALS = ("doi.org", "thelancet.", "nejm.", "ersjournals.", "atsjournals.", "bmj.", "jamanetwork.", "nature.com",
-            "wiley.", "springer.", "sciencedirect.", "mdpi.", "frontiersin.", "journal.chestnet", "cell.com",
+            "wiley.", "springer.", "sciencedirect.", "mdpi.", "frontiersin.", "journal.chestnet", "cell.com", "diabetesjournals.", "journals.lww.", "kidney-international.", "journal-of-hepatology.",
+            "acpjournals.", "ahajournals.",
             "academic.oup.", "tandfonline.", "plos.", "biomedcentral.", "ncbi.nlm.nih.gov", "pubmed.")
 
 
