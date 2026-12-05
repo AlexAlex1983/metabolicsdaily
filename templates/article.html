@@ -26,10 +26,10 @@
 {% block content %}
 {% set url = base ~ "/news/" ~ post.slug ~ "/" %}
 {% set x_embed = post.embed and post.embed.type == "x" and post.embed.url %}
-<div class="story cat-{{ post.category }}">
+<div class="story cat-{{ post.category }} area-{{ post.area }}" style="--a:{{ post.area_info.colour }};--ai:{{ post.area_info.ink }};--at:{{ post.area_info.tint }}">
 <article class="article">
   <header class="story-head">
-    <a class="kicker" href="{{ root }}{{ post.category }}/">{{ post.category_label }}</a>
+    <p class="chips-k"><a class="achip" href="{{ root }}{{ post.area }}/"><span class="dot" aria-hidden="true"></span>{{ post.area_info.long or post.area_info.name }}</a><a class="kicker" href="{{ root }}{{ post.category }}/">{{ post.category_label }}</a></p>
     <h1>{{ post.headline }}</h1>
     <p class="dek">{{ post.dek }}</p>
     <div class="byline">
@@ -109,9 +109,9 @@
 
 {% macro cardrow(items) %}
   {% for r in items %}
-    <article class="card compact cat-{{ r.category }}">
+    <article class="card tile compact cat-{{ r.category }}" style="--a:{{ r.area_info.colour }};--ai:{{ r.area_info.ink }}">
       <a class="thumb" href="{{ root }}news/{{ r.slug }}/" tabindex="-1" aria-hidden="true"><img src="{{ root }}thumbs/{{ r.slug }}.png?v={{ build_id }}" alt="" loading="lazy" width="1200" height="630"></a>
-      <a class="kicker" href="{{ root }}{{ r.category }}/">{{ r.category_label }}</a>
+      <span class="chips-k"><a class="achip" href="{{ root }}{{ r.area }}/"><span class="dot" aria-hidden="true"></span>{{ r.area_info.name }}</a><a class="kicker" href="{{ root }}{{ r.category }}/">{{ r.category_label }}</a></span>
       <h3><a href="{{ root }}news/{{ r.slug }}/">{{ r.headline }}</a></h3>
       <p class="meta"><time datetime="{{ r.date|isodate }}" data-rel>{{ r.date|shortdate }}</time></p>
     </article>
@@ -125,9 +125,9 @@
 </section>
 {% endif %}
 {% if more %}
-<section class="sect cat-{{ post.category }}">
-  <header class="sect-head"><h2><a href="{{ root }}{{ post.category }}/">More in {{ post.category_label }}</a></h2>
-    <a class="more" href="{{ root }}{{ post.category }}/">See all <span aria-hidden="true">→</span></a></header>
+<section class="sect area-more">
+  <header class="sect-head"><h2><a href="{{ root }}{{ post.area }}/">More in {{ post.area_info.long or post.area_info.name }}</a></h2>
+    <a class="more" href="{{ root }}{{ post.area }}/">See all <span aria-hidden="true">→</span></a></header>
   <div class="row three">{{ cardrow(more) }}</div>
 </section>
 {% endif %}

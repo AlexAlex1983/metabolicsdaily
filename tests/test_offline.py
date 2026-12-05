@@ -628,6 +628,19 @@ assert "Jane Expert" not in [e["name"] for e in _c2]   # suggested 3 weeks ago: 
 _txt = _qi.compose(_c[:1], "https://metabolicsdaily.com", _dt.date(2026, 12, 4))
 assert "Dear Jane Expert" in _txt and "4 December 2026" in _txt and "in chronic kidney disease most" in _txt and "https://x.com/jane" in _txt
 assert _qi.run() is False         # no SMTP in tests: composed only, state not marked as sent
+# the four area sections (config/areas.yaml) and the front-page board
+from metabolicsdaily import portal as _pa
+import yaml as _ya
+_hb = {h["slug"]: h for h in _ya.safe_load(open("tests/fixtures/metabolics-hubs.yaml"))["hubs"]}   # this site's own hubs
+_al = _pa.areas()[0]
+assert _pa.area_of({"headline": "New CKD drug cuts dialysis need", "dek": "", "tags": ["kidney", "trial"]}, _al, _hb) == "kidney"
+assert _pa.area_of({"headline": "Sugar tax adopted", "dek": "", "tags": ["food-policy"]}, _al, _hb) == "across"
+assert _pa.area_of({"headline": "Tirzepatide and fatty liver", "dek": "", "tags": ["masld", "liver", "glp-1"]}, _al, _hb) == "liver"
+build.build()
+for _a in ("diabetes", "obesity", "kidney", "liver", "across"):
+    assert (site / _a / "index.html").exists(), _a
+assert 'class="board"' in (site / "index.html").read_text() and 'class="area-tab' in (site / "index.html").read_text()
+print("OK area sections")
 print("OK — articles built:", n, "| example:", slug)
 '''
 
@@ -641,6 +654,7 @@ def main() -> int:
         (dst / d).mkdir(parents=True)
     # The engine is shared with LungDaily: these end-to-end checks run on LungDaily's own configuration
     # (tests/fixtures/engine-config), so they test the code, not this site's editorial choices.
+    shutil.copy(dst / "config" / "hubs.yaml", dst / "tests" / "fixtures" / "metabolics-hubs.yaml")
     for f in (PROJECT / "tests" / "fixtures" / "engine-config").glob("*.yaml"):
         shutil.copy(f, dst / "config" / f.name)
     opt = dst / "config" / "optout.yaml"

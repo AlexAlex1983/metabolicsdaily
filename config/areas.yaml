@@ -1,0 +1,46 @@
+# The four areas of Metabolics Daily — the four quarters of the logo. Every article gets ONE area
+# (the hub in hubs.yaml with the same slug that matches it best: tags count double, then keywords);
+# articles that match none are "Across metabolism". Order = position in the mark:
+# top-left, top-right, bottom-left, bottom-right.
+# colour: the quarter's colour in the mark. deep: background behind white text (contrast >= 4.5:1). ink: a darker shade for text on white (contrast >= 4.5:1).
+areas:
+  - slug: diabetes
+    name: "Diabetes"
+    long: "Diabetes"
+    strap: "Type 1, type 2 and gestational diabetes, insulin, CGMs and new treatments"
+    colour: "#0B6E73"
+    deep: "#0B6E73"
+    ink: "#0B6E73"
+    tint: "#E7F2F2"
+  - slug: obesity
+    name: "Obesity"
+    long: "Obesity"
+    strap: "GLP-1 and other obesity medicines, surgery, prevention and policy"
+    colour: "#5B2A5E"
+    deep: "#5B2A5E"
+    ink: "#5B2A5E"
+    tint: "#F1EAF1"
+  - slug: kidney
+    name: "Kidney"
+    long: "Chronic kidney disease"
+    strap: "CKD, dialysis and transplantation: research, treatments and care"
+    colour: "#3FA3A6"
+    deep: "#237E81"
+    ink: "#1E6F72"
+    tint: "#E6F4F4"
+  - slug: liver
+    name: "Liver"
+    long: "Liver disease"
+    strap: "Fatty liver (MASLD/MASH), cirrhosis, viral hepatitis and liver cancer"
+    colour: "#9A5A9E"
+    deep: "#844A88"
+    ink: "#7A3E7E"
+    tint: "#F4ECF4"
+across:
+  slug: across
+  name: "Across metabolism"
+  strap: "Stories that span the four areas: cardiometabolic health, food policy, access and AI"
+  colour: "#E4572E"
+  deep: "#10242B"
+  ink: "#B23E1A"
+  tint: "#FDEEE8"

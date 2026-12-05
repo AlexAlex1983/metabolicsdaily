@@ -3,8 +3,9 @@
 <a class="thumb" href="{{ root }}news/{{ p.slug }}/" tabindex="-1" aria-hidden="true"><img src="{{ root }}thumbs/{{ p.slug }}.png?v={{ build_id }}" alt="" loading="lazy" width="1200" height="630"></a>
 {%- endmacro %}
 {% macro kicker(p) -%}
-<a class="kicker" href="{{ root }}{{ p.category }}/">{{ p.category_label }}</a>
+<span class="chips-k"><a class="achip" href="{{ root }}{{ p.area }}/" style="--a:{{ p.area_info.colour }};--ai:{{ p.area_info.ink }}"><span class="dot" aria-hidden="true"></span>{{ p.area_info.name }}</a><a class="kicker" href="{{ root }}{{ p.category }}/">{{ p.category_label }}</a></span>
 {%- endmacro %}
+{% macro av(a) -%}style="--a:{{ a.colour }};--ad:{{ a.deep or a.colour }};--ai:{{ a.ink }};--at:{{ a.tint }}"{%- endmacro %}
 {% macro when(p) -%}
 <time datetime="{{ p.date|isodate }}" data-rel>{{ p.date|shortdate }}</time>
 {%- endmacro %}
@@ -31,61 +32,89 @@
 
 {% elif not heading and front %}
   <h1 class="visually-hidden">{{ site.name }}: {{ site.tagline }}</h1>
-  {% set lead = front.lead %}
-  <section class="front">
-    <article class="lead cat-{{ lead.category }}">
-      {{ thumb(lead) }}
-      <div class="lead-body">
-        {{ kicker(lead) }}
-        <h2><a href="{{ root }}news/{{ lead.slug }}/">{{ lead.headline }}</a></h2>
-        <p class="dek">{{ lead.dek }}</p>
-        <p class="meta">{{ when(lead) }} · {{ lead.read_min }} min read</p>
-      </div>
+
+  {# ---- the board: four quarters around the coral sun, like the logo ---- #}
+  <section class="board" aria-label="The latest in each area">
+    {% for q in front.quad %}
+    <article class="quad quad{{ loop.index }}" {{ av(q.area) }}>
+      <a class="quad-area" href="{{ root }}{{ q.area.slug }}/"><span class="q q{{ loop.index }}" aria-hidden="true"></span>{{ q.area.long }} <span aria-hidden="true">→</span></a>
+      {% if q.post %}
+        <a class="kicker" href="{{ root }}{{ q.post.category }}/">{{ q.post.category_label }}</a>
+        <h2><a href="{{ root }}news/{{ q.post.slug }}/">{{ q.post.headline }}</a></h2>
+        <p class="dek">{{ q.post.dek }}</p>
+        <p class="meta">{{ when(q.post) }}</p>
+      {% else %}
+        <p class="dek">{{ q.area.strap }}</p>
+      {% endif %}
     </article>
-    {% if front.latest %}
-    <aside class="latest" aria-labelledby="latest-h">
-      <h2 id="latest-h" class="rail-title"><span class="pulse" aria-hidden="true"></span>Latest</h2>
+    {% endfor %}
+    <a class="sun" href="{{ root }}today/">
+      <span class="sun-label">Today</span>
+      <span class="sun-n">{{ front.top|length }}</span>
+      <span class="sun-sub">top stories</span>
+    </a>
+  </section>
+
+  <section class="pulse-row">
+    <div class="stream" aria-labelledby="stream-h">
+      <h2 id="stream-h" class="rail-title"><span class="pulse" aria-hidden="true"></span>Latest from all four</h2>
       <ol>
-      {% for p in front.latest %}
-        <li class="cat-{{ p.category }}">{{ when(p) }} {{ kicker(p) }}
-          <a class="hl" href="{{ root }}news/{{ p.slug }}/">{{ p.headline }}</a></li>
+      {% for p in front.stream %}
+        <li style="--a:{{ p.area_info.colour }}"><span class="tick" aria-hidden="true"></span>
+          <div><p class="meta">{{ when(p) }} · <a href="{{ root }}{{ p.area }}/">{{ p.area_info.name }}</a> · {{ p.category_label }}</p>
+          <a class="hl" href="{{ root }}news/{{ p.slug }}/">{{ p.headline }}</a></div></li>
       {% endfor %}
       </ol>
+    </div>
+    <aside class="top5" aria-labelledby="top5-h">
+      <h2 id="top5-h" class="rail-title">Today's top 5</h2>
+      <ol>
+      {% for p in front.top %}
+        <li><span class="n">{{ loop.index }}</span><div>{{ kicker(p) }}<a class="hl" href="{{ root }}news/{{ p.slug }}/">{{ p.headline }}</a></div></li>
+      {% endfor %}
+      </ol>
+      <a class="more" href="{{ root }}today/">Why these five <span aria-hidden="true">→</span></a>
     </aside>
-    {% endif %}
   </section>
-
-  {% if front.secondary %}
-  <section class="row three">
-  {% for p in front.secondary %}
-    <article class="card cat-{{ p.category }}">
-      {{ thumb(p) }}
-      {{ kicker(p) }}
-      <h3><a href="{{ root }}news/{{ p.slug }}/">{{ p.headline }}</a></h3>
-      <p class="dek">{{ p.dek }}</p>
-      <p class="meta">{{ when(p) }}</p>
-    </article>
-  {% endfor %}
-  </section>
-  {% endif %}
 
   {% for s in front.sections %}
-  <section class="sect cat-{{ s.key }}" aria-labelledby="s-{{ s.key }}">
-    <header class="sect-head">
-      <h2 id="s-{{ s.key }}"><a href="{{ root }}{{ s.key }}/">{{ s.label }}</a></h2>
-      <a class="more" href="{{ root }}{{ s.key }}/">See all <span aria-hidden="true">→</span></a>
+  <section class="area-band" {{ av(s.area) }} aria-labelledby="a-{{ s.area.slug }}">
+    <header class="band-head">
+      <span class="q q{{ loop.index }} q-lg" aria-hidden="true"></span>
+      <div><h2 id="a-{{ s.area.slug }}"><a href="{{ root }}{{ s.area.slug }}/">{{ s.area.long }}</a></h2>
+      <p>{{ s.area.strap }}</p></div>
+      <a class="more" href="{{ root }}{{ s.area.slug }}/">All {{ s.area.name|lower }} news{% if s.count %} ({{ s.count }}){% endif %} <span aria-hidden="true">→</span></a>
     </header>
-    <div class="row four">
+    {% if s.posts %}
+    <div class="row three">
     {% for p in s.posts %}
-      <article class="card compact cat-{{ p.category }}">
+      <article class="card tile">
         {{ thumb(p) }}
+        <a class="kicker" href="{{ root }}{{ p.category }}/">{{ p.category_label }}</a>
         <h3><a href="{{ root }}news/{{ p.slug }}/">{{ p.headline }}</a></h3>
         <p class="meta">{{ when(p) }}</p>
       </article>
     {% endfor %}
     </div>
+    {% else %}<p class="empty">More {{ s.area.name|lower }} stories appear here as they are published.</p>{% endif %}
   </section>
   {% endfor %}
+
+  {% if front.across.posts %}
+  <section class="area-band across" {{ av(front.across.area) }} aria-labelledby="a-across">
+    <header class="band-head">
+      <img class="mark-sm" src="{{ root }}static/metabolicsdaily-mark.svg" alt="" width="36" height="36">
+      <div><h2 id="a-across"><a href="{{ root }}across/">{{ front.across.area.name }}</a></h2><p>{{ front.across.area.strap }}</p></div>
+      <a class="more" href="{{ root }}across/">See all <span aria-hidden="true">→</span></a>
+    </header>
+    <div class="row four">
+    {% for p in front.across.posts %}
+      <article class="card tile compact"><a class="kicker" href="{{ root }}{{ p.category }}/">{{ p.category_label }}</a>
+        <h3><a href="{{ root }}news/{{ p.slug }}/">{{ p.headline }}</a></h3><p class="meta">{{ when(p) }}</p></article>
+    {% endfor %}
+    </div>
+  </section>
+  {% endif %}
 
   {% include "_newsletter.html" %}
 
@@ -98,6 +127,7 @@
   <article class="lead lead-solo cat-{{ lead.category }}">
     {{ thumb(lead) }}
     <div class="lead-body">
+      {{ kicker(lead) }}
       <h2><a href="{{ root }}news/{{ lead.slug }}/">{{ lead.headline }}</a></h2>
       <p class="dek">{{ lead.dek }}</p>
       <p class="meta">{{ when(lead) }} · {{ lead.read_min }} min read</p>
@@ -105,8 +135,9 @@
   </article>
   <div class="row three">
   {% for p in posts[1:] %}
-    <article class="card cat-{{ p.category }}">
+    <article class="card tile cat-{{ p.category }}">
       {{ thumb(p) }}
+      {{ kicker(p) }}
       <h3><a href="{{ root }}news/{{ p.slug }}/">{{ p.headline }}</a></h3>
       <p class="dek">{{ p.dek }}</p>
       <p class="meta">{{ when(p) }}</p>

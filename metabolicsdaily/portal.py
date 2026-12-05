@@ -64,6 +64,30 @@ def hub_matches(hub: dict, p: dict) -> bool:
     return False
 
 
+def areas() -> tuple[list[dict], dict]:
+    """The four areas (config/areas.yaml) and the 'across' fallback."""
+    cfg = load_yaml("areas.yaml")
+    return list(cfg.get("areas") or []), dict(cfg.get("across") or {"slug": "across", "name": "Across metabolism"})
+
+
+def area_of(p: dict, area_list: list[dict] | None = None, hub_by_slug: dict | None = None) -> str:
+    """Slug of the one area an article belongs to: the matching area hub with the most evidence
+    (writer tags count 2, headline/dek keywords 1; ties go to the order in areas.yaml), else 'across'."""
+    if area_list is None:
+        area_list = areas()[0]
+    if hub_by_slug is None:
+        hub_by_slug = {h["slug"]: h for h in hubs()}
+    best, best_score = "across", 0
+    tags, t = set(p.get("tags") or []), _text(p).lower()
+    for a in area_list:
+        h = hub_by_slug.get(a["slug"]) or {}
+        score = 2 * len(tags & set(h.get("tags") or []))
+        score += sum(1 for k in h.get("keywords") or [] if k.strip().lower() in t)
+        if score > best_score:
+            best, best_score = a["slug"], score
+    return best
+
+
 def hubs() -> list[dict]:
     return list(load_yaml("hubs.yaml").get("hubs") or [])
 

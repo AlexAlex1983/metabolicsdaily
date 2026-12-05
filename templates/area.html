@@ -1,0 +1,73 @@
+{% extends "base.html" %}
+{% block description %}{{ area.long or area.name }} news from {{ site.name }}: {{ area.strap }}.{% endblock %}
+{% block head %}<link rel="canonical" href="{{ base }}/{{ area.slug }}/">
+<meta property="og:title" content="{{ area.long or area.name }} — {{ site.name }}">
+<meta property="og:description" content="{{ area.strap }}">
+<meta property="og:image" content="{{ base }}/static/icons/logo-512.png">{% endblock %}
+{% macro when(p) -%}<time datetime="{{ p.date|isodate }}" data-rel>{{ p.date|shortdate }}</time>{%- endmacro %}
+{% macro thumb(p) -%}<a class="thumb" href="{{ root }}news/{{ p.slug }}/" tabindex="-1" aria-hidden="true"><img src="{{ root }}thumbs/{{ p.slug }}.png?v={{ build_id }}" alt="" loading="lazy" width="1200" height="630"></a>{%- endmacro %}
+{% block content %}
+{% set idx = {"diabetes": 1, "obesity": 2, "kidney": 3, "liver": 4}.get(area.slug, 0) %}
+<div class="area-page" style="--a:{{ area.colour }};--ad:{{ area.deep or area.colour }};--ai:{{ area.ink }};--at:{{ area.tint }}">
+<header class="area-hero">
+  <svg class="area-mark" viewBox="0 0 120 120" aria-hidden="true">
+    <mask id="am"><rect width="120" height="120" fill="#fff"/><rect x="53.6" width="12.8" height="120" fill="#000"/><rect y="53.6" width="120" height="12.8" fill="#000"/><circle cx="60" cy="60" r="22" fill="#000"/></mask>
+    <g mask="url(#am)">
+      <path d="M60 60V2A58 58 0 0 0 2 60Z" fill="#fff" fill-opacity="{{ 1 if idx in (0, 1) else 0.22 }}"/>
+      <path d="M60 60V2A58 58 0 0 1 118 60Z" fill="#fff" fill-opacity="{{ 1 if idx in (0, 2) else 0.22 }}"/>
+      <path d="M60 60H2A58 58 0 0 0 60 118Z" fill="#fff" fill-opacity="{{ 1 if idx in (0, 3) else 0.22 }}"/>
+      <path d="M60 60H118A58 58 0 0 1 60 118Z" fill="#fff" fill-opacity="{{ 1 if idx in (0, 4) else 0.22 }}"/>
+    </g><circle cx="60" cy="60" r="14.8" fill="#E4572E"/>
+  </svg>
+  <div class="area-hero-text">
+    <p class="area-eyebrow">{% if idx %}One of our four areas{% else %}Where the four areas meet{% endif %}</p>
+    <h1>{{ area.long or area.name }}</h1>
+    <p class="area-strap">{{ area.strap }}</p>
+    <p class="area-stats"><b>{{ own|length }}</b> {{ "story" if own|length == 1 else "stories" }}{% if hub.papers %} · <b>{{ hub.papers|length }}</b> new papers{% endif %}{% if hub.approvals %} · <b>{{ hub.approvals|length }}</b> approvals &amp; trials{% endif %}</p>
+  </div>
+</header>
+
+{% if by_cat %}<nav class="chips area-chips" aria-label="Jump to">{% for c in by_cat %}<a href="#t-{{ c.key }}">{{ c.label }} <span>{{ c.posts|length }}</span></a>{% endfor %}</nav>{% endif %}
+
+<div class="area-grid">
+  <div class="area-main">
+  {% if own %}
+    {% set lead = own[0] %}
+    <article class="area-lead">
+      {{ thumb(lead) }}
+      <div><a class="kicker" href="{{ root }}{{ lead.category }}/">{{ lead.category_label }}</a>
+      <h2><a href="{{ root }}news/{{ lead.slug }}/">{{ lead.headline }}</a></h2>
+      <p class="dek">{{ lead.dek }}</p>
+      {% if lead.for_patients %}<p class="area-plain"><b>In plain words:</b> {{ lead.for_patients }}</p>{% endif %}
+      <p class="meta">{{ when(lead) }} · {{ lead.read_min }} min read</p></div>
+    </article>
+    {% for c in by_cat %}
+    <section class="area-sect" id="t-{{ c.key }}">
+      <h2 class="rail-title">{{ c.label }}</h2>
+      <div class="row two">
+      {% for p in c.posts %}
+        <article class="card tile compact"><h3><a href="{{ root }}news/{{ p.slug }}/">{{ p.headline }}</a></h3><p class="dek">{{ p.dek }}</p><p class="meta">{{ when(p) }}</p></article>
+      {% endfor %}
+      </div>
+    </section>
+    {% endfor %}
+  {% else %}
+    <p class="empty">No {{ (area.long or area.name)|lower }} stories yet — the first ones appear after the next pipeline run.</p>
+  {% endif %}
+  </div>
+
+  <aside class="area-side">
+    {% if hub.facts %}<section class="side-box"><h2>Key facts</h2><ul class="facts-list">{% for f in hub.facts %}<li><b>{{ f.figure }}</b> {{ f.text }} <a href="{{ f.url }}" rel="noopener">{{ f.source }}</a></li>{% endfor %}</ul></section>{% endif %}
+    {% if hub.days %}<section class="side-box"><h2>On the calendar</h2><ul>{% for d in hub.days %}<li><a href="{{ root }}days/{{ d.slug }}/">{{ d.name }}</a>{% if d.when_label %} · {{ d.when_label }}{% endif %}</li>{% endfor %}</ul></section>{% endif %}
+    {% if hub.resources %}<section class="side-box"><h2>Reference</h2><ul>{% for r in hub.resources %}<li><a href="{{ r.url }}" rel="noopener">{{ r.title }}</a> <span class="small">{{ r.org }}</span></li>{% endfor %}</ul></section>{% endif %}
+    <section class="side-box"><h2>Go deeper</h2><ul>
+      {% if hub.slug %}<li><a href="{{ root }}topics/{{ hub.slug }}/">Topic hub: papers, guidelines, voices</a></li>{% endif %}
+      <li><a href="{{ root }}trials/{% if idx %}#{{ area.slug }}{% endif %}">Recruiting trials</a></li>
+      <li><a href="{{ root }}trackers/approvals/">Approvals tracker</a></li>
+      <li><a href="{{ root }}living-with/">For patients and carers</a></li>
+    </ul></section>
+    {% if also %}<section class="side-box"><h2>Also touches {{ area.name|lower }}</h2><ul class="also">{% for p in also %}<li><a href="{{ root }}news/{{ p.slug }}/">{{ p.headline }}</a> <span class="small">{{ p.area_info.name }}</span></li>{% endfor %}</ul></section>{% endif %}
+  </aside>
+</div>
+</div>
+{% endblock %}

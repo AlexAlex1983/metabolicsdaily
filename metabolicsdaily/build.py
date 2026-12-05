@@ -22,6 +22,9 @@ CATEGORY_LABELS = {
 
 def load_posts() -> list[dict]:
     takedown = set(load_yaml("optout.yaml").get("takedown") or [])
+    area_list, across = portal.areas()
+    area_by_slug = {a["slug"]: a for a in area_list}
+    hub_by_slug = {h["slug"]: h for h in portal.hubs()}
     posts = []
     for p in POSTS.glob("*.json"):
         rec = read_json(p, {})
@@ -36,6 +39,8 @@ def load_posts() -> list[dict]:
         rec["x_embed_url"] = emb.get("url") if emb.get("type") == "x" else None
         rec["read_min"] = max(1, round(len(rec["body"].split()) / 200))
         rec["source_type"] = portal.source_type(rec)
+        rec["area"] = portal.area_of(rec, area_list, hub_by_slug)
+        rec["area_info"] = area_by_slug.get(rec["area"], across)
         posts.append(rec)
     posts.sort(key=lambda r: r["date"], reverse=True)
     return posts
@@ -70,7 +75,8 @@ def build() -> int:
     ctx = {"site": site, "base": base, "categories": CATEGORY_LABELS, "year": now().year,
            "build_id": now().strftime("%Y%m%d%H%M"),
            "today": f"{now().strftime('%A')}, {now().day} {now().strftime('%B %Y')}",
-           "awareness_banner": awareness.active(), "newsletter": cfg.get("newsletter") or {}}
+           "awareness_banner": awareness.active(), "newsletter": cfg.get("newsletter") or {},
+           "areas": portal.areas()[0], "across": portal.areas()[1]}
 
     _write(OUT / "index.html", env.get_template("index.html").render(
         **ctx, root="./", posts=posts[:40], front=front_page(posts),
@@ -111,10 +117,10 @@ def build() -> int:
             except Exception as e:
                 log.warning("Featured card failed for %s: %s", p["slug"], e)
         related = [r for r in posts if r is not p and set(r["tags"]) & set(p["tags"])][:4]
-        same_cat = [r for r in posts if r is not p and r["category"] == p["category"] and r not in related][:3]
+        same_cat = [r for r in posts if r is not p and r["area"] == p["area"] and r not in related][:3]   # "More in <area>"
         _write(OUT / "news" / p["slug"] / "index.html", env.get_template("article.html").render(
             **ctx, root="../../", post=p, related=related, more=same_cat,
-            latest=[r for r in posts[:9] if r is not p][:8], title=f"{p['headline']} — {site['name']}", active=p["category"]))
+            latest=[r for r in posts[:9] if r is not p][:8], title=f"{p['headline']} — {site['name']}", active=p["area"]))
     page_titles = {"submit-news": "Send us your news", "featured": "Featured in Metabolics Daily",
                    "share-your-story": "Share your story",
                    "newsletter": "The Week in Metabolic Health — newsletter"}
@@ -228,6 +234,16 @@ def build_portal(env, ctx, posts, site, base, days_by_slug) -> list[str]:
         page(f"topics/{h['slug']}", "topic.html", h["name"], 2, hub=h, active="topics")
         _write(OUT / "topics" / h["slug"] / "rss.xml", rss(h["posts"][:30], dict(site, name=f"{name} — {h['name']}"), base))
     page("topics", "topics.html", "Topics", 1, hubs=hub_list, active="topics")
+    # the four area sections: /diabetes/, /obesity/, /kidney/, /liver/ (+ /across/)
+    hub_by_slug = {h["slug"]: h for h in hub_list}
+    area_list, across = portal.areas()
+    for a in area_list + [across]:
+        own = [p for p in posts if p["area"] == a["slug"]]
+        h = hub_by_slug.get(a["slug"]) or {}
+        also = [p for p in (h.get("posts") or []) if p["area"] != a["slug"]][:6]
+        by_cat = [{"key": k, "label": v, "posts": [p for p in own if p["category"] == k][:4]} for k, v in CATEGORY_LABELS.items()]
+        page(a["slug"], "area.html", a.get("long") or a["name"], 1, area=a, hub=h, own=own, also=also,
+             by_cat=[c for c in by_cat if c["posts"]], active=a["slug"])
 
     voices = portal.voice_pages(posts)
     for v in voices:
@@ -311,21 +327,31 @@ def redirect_page(url: str) -> str:
 
 
 def front_page(posts: list[dict]) -> dict:
-    """Split the newest posts into a newspaper-style front page.
+    """The "four quarters" front page.
 
-    lead = newest article; secondary = next 3; latest = headline list; sections = up to
-    4 per category that are not already shown above, in CATEGORY_LABELS order.
+    quad = the newest article in each of the four areas (the 2x2 board around the coral sun);
+    top = the five best-scored articles of the last 36 hours (the sun); stream = the newest
+    articles not on the board; areas = up to 3 more per area; across = stories spanning the areas.
     """
-    lead, secondary = (posts[:1] or [None])[0], posts[1:4]
-    shown = {p["slug"] for p in posts[:4]}
-    latest = posts[4:12]
+    import datetime as dt
+    area_list, across = portal.areas()
+    quad, shown = [], set()
+    for a in area_list:
+        p = next((p for p in posts if p["area"] == a["slug"]), None)
+        quad.append({"area": a, "post": p})
+        if p:
+            shown.add(p["slug"])
+    recent = [p for p in posts if now() - p["date"] <= dt.timedelta(hours=36)] or posts[:12]
+    top = sorted(recent, key=lambda p: -(p.get("score") or 0))[:5]
+    stream = [p for p in posts if p["slug"] not in shown][:8]
     sections = []
-    for cat, label in CATEGORY_LABELS.items():
-        sel = [p for p in posts if p["category"] == cat and p["slug"] not in shown][:4]
-        if sel:
-            sections.append({"key": cat, "label": label, "posts": sel})
-            shown.update(p["slug"] for p in sel)
-    return {"lead": lead, "secondary": secondary, "latest": latest, "sections": sections}
+    for a in area_list:
+        sel = [p for p in posts if p["area"] == a["slug"] and p["slug"] not in shown][:3]
+        sections.append({"area": a, "posts": sel, "count": sum(1 for p in posts if p["area"] == a["slug"])})
+    shown.update(p["slug"] for s_ in sections for p in s_["posts"])
+    across_posts = [p for p in posts if p["area"] == "across" and p["slug"] not in shown][:4]
+    return {"lead": posts[0] if posts else None, "quad": quad, "top": top, "stream": stream,
+            "sections": sections, "across": {"area": across, "posts": across_posts}}
 
 
 def rss(posts, site, base) -> str:

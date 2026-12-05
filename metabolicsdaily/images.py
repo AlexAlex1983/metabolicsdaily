@@ -28,6 +28,12 @@ CATEGORY_BG = {
     "events": (138, 44, 58),
 }
 
+# Article cards take the colour of the article's area (the quarters of the mark); kidney and liver
+# use deeper shades than the mark so white text stays readable. "across" = navy.
+AREA_BG = {"diabetes": (11, 110, 115), "obesity": (91, 42, 94), "kidney": (35, 126, 129),
+           "liver": (132, 74, 136), "across": (16, 36, 43)}
+AREA_QUARTER = {"diabetes": 0, "obesity": 1, "kidney": 2, "liver": 3}
+
 _font_cache: dict = {}
 
 
@@ -95,13 +101,16 @@ def source_label(rec: dict) -> str:
 
 def render(rec: dict, out: Path, category_label: str, variant: str = "share") -> Path:
     """variant "share": headline card for X/LinkedIn. variant "thumb": source-name card for the site."""
-    bg = CATEGORY_BG.get(rec.get("category"), CATEGORY_BG["voices"])
+    area = rec.get("area")
+    bg = AREA_BG.get(area) or CATEGORY_BG.get(rec.get("category"), CATEGORY_BG["voices"])
     img = Image.new("RGB", (W, H), bg)
 
-    # large faint watermark mark, bottom right
+    # large watermark mark, bottom right: the article's own quarter stands out, plus the coral sun
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     ld = ImageDraw.Draw(layer)
-    draw_mark(ld, 1080, 520, 300, fill=(255, 255, 255, 22), bg=(0, 0, 0, 0), accent=(255, 255, 255, 0))
+    q = AREA_QUARTER.get(area)
+    fills = tuple((255, 255, 255, 64 if i == q else 20) for i in range(4))
+    draw_mark(ld, 1080, 520, 300, fill=fills, bg=(0, 0, 0, 0), accent=(228, 87, 46, 200 if q is not None else 0))
     img.paste(layer, (0, 0), layer)
     d = ImageDraw.Draw(img)
 
@@ -207,7 +216,7 @@ def render_custom(rec: dict, src: Path, out: Path, category_label: str, variant:
     # portrait pictures: keep the upper part (faces sit near the top); landscape: near centre
     cy = 0.15 if base.height > base.width else 0.4
     img = ImageOps.fit(base, (W, H), method=Image.LANCZOS, centering=(0.5, cy))
-    bg = CATEGORY_BG.get(rec.get("category"), CATEGORY_BG["voices"])
+    bg = AREA_BG.get(rec.get("area")) or CATEGORY_BG.get(rec.get("category"), CATEGORY_BG["voices"])
     if variant == "thumb":
         # site thumbnail: the picture alone — category and brand are shown by the page itself
         out.parent.mkdir(parents=True, exist_ok=True)
