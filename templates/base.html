@@ -24,47 +24,44 @@
 {% if site.goatcounter %}<script data-goatcounter="https://{{ site.goatcounter }}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>{% endif %}
 </head>
 <body>
-<header class="masthead">
-  <div class="topline">
-    <div class="wrap topline-in">
-      <span class="today" data-today>{{ today }}</span>
-      <span class="topline-links">
-        <a href="{{ root }}today/">Today's top 5</a>
-        <a href="{{ root }}search/">Search</a>
-        {% if site.x_handle %}<a class="tl-social" href="https://x.com/{{ site.x_handle }}" rel="noopener">X</a>{% endif %}
-        {% if site.linkedin_url %}<a class="tl-social" href="{{ site.linkedin_url }}" rel="noopener">LinkedIn</a>{% endif %}
-        {% if site.bluesky_handle %}<a class="tl-social" href="https://bsky.app/profile/{{ site.bluesky_handle }}" rel="noopener">Bluesky</a>{% endif %}
-        <a class="tl-social" href="{{ root }}rss.xml">RSS</a>
-        <a href="{{ root }}submit-news/">Send us news</a>
-      </span>
-    </div>
+<div class="shell">
+<aside class="rail" aria-label="Site navigation">
+  <div class="rail-top">
+    <a class="rail-brand" href="{{ root }}"><img class="mark" src="{{ root }}static/metabolicsdaily-mark.svg" alt="" width="56" height="56"><span class="rail-word"><b>Metabolics</b>Daily</span></a>
+    <p class="rail-tag">{{ site.tagline }}</p>
+    <details class="rail-menu" open>
+      <summary><span class="today" data-today>{{ today }}</span><span class="rail-burger">Menu</span></summary>
+      <nav class="rail-nav">
+        <p class="rail-h">The four areas</p>
+        <ul class="rail-areas">
+        {% for a in areas %}
+          <li><a class="rail-area{% if active == a.slug %} on{% endif %}" href="{{ root }}{{ a.slug }}/" style="--a:{{ a.colour }};--ad:{{ a.deep or a.colour }};--at:{{ a.tint }}"{% if active == a.slug %} aria-current="page"{% endif %}><span class="q q{{ loop.index }}" aria-hidden="true"></span>{{ a.long }}</a></li>
+        {% endfor %}
+          <li><a class="rail-area rail-across{% if active == 'across' %} on{% endif %}" href="{{ root }}across/"><span class="rail-dot" aria-hidden="true"></span>Across metabolism</a></li>
+        </ul>
+        <p class="rail-h">Sections</p>
+        <ul class="rail-cats">
+          <li><a href="{{ root }}" {% if not active %}class="on"{% endif %}>Front page</a></li>
+          {% for key, label in categories.items() %}<li><a href="{{ root }}{{ key }}/" {% if active == key %}class="on"{% endif %}>{{ label }}</a></li>{% endfor %}
+          <li><a href="{{ root }}trackers/" {% if active == "trackers" %}class="on"{% endif %}>Trackers</a></li>
+          <li><a href="{{ root }}living-with/" {% if active in ("living-with", "caregivers") %}class="on"{% endif %}>Patients &amp; carers</a></li>
+        </ul>
+        <div class="rail-tools">
+          <a href="{{ root }}today/">Today's top 5</a>
+          <a href="{{ root }}search/">Search</a>
+          <a href="{{ root }}submit-news/">Send us news</a>
+        </div>
+        <div class="rail-follow">
+          {% if site.x_handle %}<a href="https://x.com/{{ site.x_handle }}" rel="noopener">X</a>{% endif %}
+          {% if site.linkedin_url %}<a href="{{ site.linkedin_url }}" rel="noopener">LinkedIn</a>{% endif %}
+          {% if site.bluesky_handle %}<a href="https://bsky.app/profile/{{ site.bluesky_handle }}" rel="noopener">Bluesky</a>{% endif %}
+          <a href="{{ root }}rss.xml">RSS</a>
+        </div>
+      </nav>
+    </details>
   </div>
-  <div class="wrap bar">
-    <a class="brand" href="{{ root }}"><img class="mark" src="{{ root }}static/metabolicsdaily-mark.svg" alt="" width="44" height="44"><span><b>Metabolics</b>Daily</span></a>
-    <span class="tagline">{{ site.tagline }}</span>
-  </div>
-  <nav class="areas-nav" aria-label="Areas">
-    <div class="wrap areas-row">
-    {% for a in areas %}
-      <a class="area-tab area-{{ a.slug }}{% if active == a.slug %} on{% endif %}" href="{{ root }}{{ a.slug }}/" style="--a:{{ a.colour }};--ai:{{ a.ink }};--at:{{ a.tint }}"{% if active == a.slug %} aria-current="page"{% endif %}>
-        <span class="q q{{ loop.index }}" aria-hidden="true"></span><span class="area-tab-name">{{ a.long }}</span>
-      </a>
-    {% endfor %}
-    </div>
-  </nav>
-  <nav class="cats-wrap" aria-label="Sections">
-    <div class="wrap cats">
-    <a href="{{ root }}" {% if not active %}class="on"{% endif %}>Front page</a>
-    {% for key, label in categories.items() %}
-    <a href="{{ root }}{{ key }}/" {% if active == key %}class="on"{% endif %}>{{ label }}</a>
-    {% endfor %}
-    <span class="cats-sep" aria-hidden="true"></span>
-    <a href="{{ root }}across/" {% if active == "across" %}class="on"{% endif %}>Across metabolism</a>
-    <a href="{{ root }}trackers/" {% if active == "trackers" %}class="on"{% endif %}>Trackers</a>
-    <a href="{{ root }}living-with/" {% if active in ("living-with", "caregivers") %}class="on"{% endif %}>Patients &amp; carers</a>
-    </div>
-  </nav>
-</header>
+</aside>
+<div class="main-col">
 {% for d in awareness_banner or [] %}
 <div class="awareness"><div class="wrap awareness-in">
   <span><b>{% if d.until %}{{ d.name }}{% if d.days_to_go > 0 %} starts {{ d.date.strftime('%A') }} {{ d.date.day }} {{ d.date.strftime('%B') }}{% elif d.until >= d.today %} is on now, until {{ d.until.day }} {{ d.until.strftime('%B') }}{% else %} ended on {{ d.until.day }} {{ d.until.strftime('%B') }}{% endif %}{% if d.city %} · {{ d.city }}{% endif %}{% elif d.is_today %}Today is {{ d.name }}{% elif d.days_to_go > 0 %}{{ d.name }} is on {{ d.date.strftime('%A') }} {{ d.date.day }} {{ d.date.strftime('%B') }}{% else %}{{ d.name }} was on {{ d.date.strftime('%A') }} {{ d.date.day }} {{ d.date.strftime('%B') }}{% endif %}</b>{% if d.hashtag %} · {{ d.hashtag }}{% endif %}</span>
@@ -122,6 +119,8 @@
     <p>© {{ year }} {{ site.name }} · Not medical advice.</p>
   </div>
 </footer>
+</div>
+</div>
 <script>
 (function(){
   var d=new Date(), t=document.querySelector('[data-today]');
@@ -132,6 +131,7 @@
     if(m<0||m>=1440) return;
     el.textContent = m<60 ? (m<=1?'Just now':m+' min ago') : Math.floor(m/60)+' h ago';
   });
+  var m=document.querySelector('.rail-menu'); if(m&&window.matchMedia('(max-width:1079px)').matches){m.removeAttribute('open');}
   var c=document.querySelector('[data-copy]');
   if(c){c.addEventListener('click',function(e){e.preventDefault();
     try{navigator.clipboard.writeText(c.getAttribute('data-copy'));c.textContent='Link copied';}catch(_){}
