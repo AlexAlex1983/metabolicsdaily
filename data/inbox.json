@@ -1,190 +1,10 @@
 [
   {
-    "id": "pubmed:43143529",
-    "source": "pubmed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43143529/",
-    "title": "Pancreas morphology across the lifespan in type 1 diabetes.",
-    "text": "AIMS/HYPOTHESIS: A small pancreas is an established feature of type 1 diabetes. However, beyond organ weight and volume measurements, the detailed structural dimensions, regional specificity, temporal course and genetic contributions to this phenotype remain largely uncharacterised. METHODS: In this cross-sectional study, photogrammetric analysis was used to assess pancreases from organ donors with and without type 1 diabetes. Five morphometric parameters (anterior surface area, length, neck width, tail width and weight) were measured. Non-linear relationships with age, diabetes duration, onset timing, genetic risk and other disease-related factors were modelled. RESULTS: At the median age of all donors in the study (16.7 years), every parameter was lower in those with type 1 diabetes than in those without the disease: area, -12.2 cm2; length, -1.9 cm; neck width, -0.6 cm; tail width, -0.4 cm; weight, -22.0 g. Area and weight differences were larger at older ages (2.4- and 2.8-fold differences, respectively, from age 10 to age 30 years), whereas differences in neck and tail widths and length remained stable. Independently of age at death and sex, diabetes duration explained an additional 11%, 12% and 21% of the variation in area, tail width and weight, respectively (-6.42 cm2, -0.44 cm and -11.76 g for each additional 7 years of disease). These duration associations were greatest early in disease for tail width and weight, but were approximately linear throughout for area. Duration did not account for variance in length or neck width. Detectable C-peptide (level >0.05 ng/ml) was associated with greater weight and tail width, but other disease-related markers were not. Genetics accounted for less than 4% of variance in any parameter. CONCLUSIONS/INTERPRETATION: These findings suggest that morphometric differences in type 1 diabetes are not readily accounted for by genetic risk, and may reflect anatomically selective changes acquired early in the disease process.",
-    "author_name": "Irina Kusmartseva, Ellen Verney, Alexis Meier et al.",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-05T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "journal": "Diabetologia",
-      "doi": "10.1007/s00125-026-06939-4",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "first_author": "Irina Kusmartseva"
-    },
-    "collected_at": "2026-12-06T11:08:20+00:00",
-    "triage": {
-      "score": 7.0,
-      "category": "research",
-      "author_type": "person",
-      "duplicate": false,
-      "reason": "Photogrammetric study of pancreas morphology across the T1D lifespan",
-      "at": "2026-12-06T14:28:23+00:00"
-    }
-  },
-  {
-    "id": "rss:06743d766cfdd0d4",
-    "source": "rss",
-    "url": "https://finance.biggo.com/news/d1ef4b1e-476d-4e0c-9903-e90b00ff7635",
-    "title": "China's first oral GLP-1 weight-loss drug begins commercial supply as Eli Lilly races for share of multibillion-yuan weight management market",
-    "text": "China's first oral GLP-1 weight-loss drug begins commercial supply as Eli Lilly races for share of multibillion-yuan weight management market BigGo Finance\n\nARTICLE PAGE TEXT:\nEli Lilly China announced in early December that it has officially begun commercial supply of its oral GLP-1 weight-loss drug orforglipron (branded Muuyouoda), with the first batches entering medical institutions, retail pharmacies and regulatory-compliant e-commerce platforms across China. Patients can purchase the drug with a doctor's prescription. The drug was approved by China's National Medical Products Administration on November 10, 2026, as a Class 1 new drug for adult weight management, making it the first oral GLP-1 weight-loss drug approved in China.\nLilly thus becomes the first multinational pharmaceutical company to launch an oral GLP-1 weight-loss drug in the Chinese market, opening the window ahead of competitor Novo Nordisk. The small-molecule drug is a once-daily oral formulation. It was previously launched in the United States in April and in the United Kingdom in August, and received Canadian approval earlier this week. Lilly is currently pursuing approvals in more than 40 countries.\nThe significance of the oral formulation goes beyond a change in delivery method. Compared with injectables that require subcutaneous administration, oral GLP-1 drugs are closer to everyday medication habits, reducing patients' psychological burden and lowering the barrier to use — particularly critical for weight-management populations requiring long-term maintenance therapy. The industry has split into two technological pathways in the oral segment: oral peptides represented by oral semaglutide, and oral small molecules represented by orforglipron.\nCompetition in the Chinese market is already crowded. As of October 16, 2026, China had 15 approved GLP-1 drugs, two of which are improved new drugs. More than 20 pipelines have been submitted for market approval in China, 14 of which are improved or generic versions of semaglutide, with particularly intense homogeneous competition in the diabetes segment. However, the strategic position of weight-loss indications is rising, with mazdutide directly adopting weight loss as its lead indication.\nSales data confirm the pace of demand expansion. According to Yaozhi all-channel sales data, GLP-1 drug sales in China reached 13.7 billion yuan (approximately $2.1 billion) in 2025 and already reached 11.1 billion yuan (approximately $1.7 billion) in the first half of 2026, with semaglutide and tirzepatide clearly leading and mazdutide growing rapidly.\nGlobal supply stays tight as API demand could rise nearly tenfold\nAccording to Reuters, Lilly's supply launch in China comes as the global GLP-1 industry enters a super-cycle marked by rapid demand expansion and lagging capacity ramp-up. HSBC Qianhai Securities noted in a special report titled \"GLP-1 Value Chain Analysis\" that GLP-1 drugs became the highest-selling drug class globally last year, with supply expected to remain tight for the next three years.\nThe institution estimates that global GLP-1 sales have expanded at a compound annual growth rate of over 50% since 2018, reaching $77 billion in 2025 and approximately $47 billion in the first half of 2026. But penetration remains early-stage: fewer than 1% of obese patients globally receive branded anti-obesity medications, and GLP-1 accounts for about 7% of total global diabetes prescriptions.\nDemand expansion is driven by indication expansion and formulation iteration. Beyond weight loss and diabetes, indications such as metabolic dysfunction-associated steatohepatitis, cardiovascular risk reduction and obstructive sleep apnea are being explored, with chronic kidney disease and heart failure with preserved ejection fraction pipelines expected to gain approval between 2027 and 2028. The ramp-up of oral formulations directly reshapes the upstream demand structure — because oral formulations have lower gastrointestinal bioavailability, per-dose and annual dosing amounts are significantly higher than injectables.\nNote: Data from HSBC Qianhai Securities estimates; API demand CAGR of 57% from",
-    "author_name": "BigGo Finance",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-06T00:55:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — obesity",
-      "page_fetched": true
-    },
-    "collected_at": "2026-12-06T05:08:24+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "approvals",
-      "author_type": "media",
-      "duplicate": false,
-      "reason": "China's first oral GLP-1 obesity drug begins commercial supply; thin text",
-      "at": "2026-12-06T14:28:23+00:00"
-    }
-  },
-  {
-    "id": "rss:466add150e6fc34b",
-    "source": "rss",
-    "url": "https://www.ema.europa.eu/en/news/ema-welcomes-publication-new-eu-pharmaceutical-legislation",
-    "title": "EMA welcomes publication of new EU pharmaceutical legislation",
-    "text": "EMA welcomes the publication of the new European Union (EU) pharmaceutical legislation (NPL), concluding the legislative process of what is the most significant reform of the…, Today marks the beginning of an exciting new chapter for medicines regulation in Europe. The legislation provides a more agile and patient-centred regulatory framework…, The legislation will modernise how medicines are developed, authorised and made available to patients across the EU. It will simplify structures and procedures which have been…",
-    "author_name": "News and press releases",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T15:38:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "EMA news"
-    },
-    "collected_at": "2026-12-05T21:42:30+00:00",
-    "triage": {
-      "score": 7.0,
-      "category": "policy",
-      "author_type": "organisation",
-      "duplicate": false,
-      "reason": "EMA on publication of new EU pharmaceutical legislation; access relevance",
-      "at": "2026-12-06T14:28:23+00:00"
-    }
-  },
-  {
-    "id": "rss:a91bf8ac43b3774f",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNanRLakNURjhrMVFSallXb1BMcmpCakZlaTFoSlgzLVBUcXR3OG4yRXZjZkhsUzBSaHptTy1NSjBZeTR3RmoxNVZUYU12OUM4VHZ0VHdfbHc0UXBkUEI4dnpBcWllQW9QanBQQXlHQjNQTHFWWlFhVGtKZHlpNm4zX2lHanZNamZyemczNlVDOGtobUUtdDFhOGFVTW9fLURlRWhGWkk1X3pVeHFPYm1RLQ?oc=5",
-    "title": "LUMC study confirms important threshold in chronic kidney disease: kidney function of 60 percent",
-    "text": "LUMC study confirms important threshold in chronic kidney disease: kidney function of 60 percent Leids Universitair Medisch Centrum | LUMC",
-    "author_name": "Leids Universitair Medisch Centrum | LUMC",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T17:12:24+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — kidney disease"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00",
-    "triage": {
-      "score": 7.0,
-      "category": "research",
-      "author_type": "organisation",
-      "duplicate": false,
-      "reason": "LUMC study confirms 60% kidney function threshold in CKD",
-      "at": "2026-12-06T14:28:23+00:00"
-    }
-  },
-  {
-    "id": "rss:5cb46064a71e6f55",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9aNXVzSXBtRmcyY2tmTGxSZ2ptMERVNmNLb1ZVanU2MVNkNGsyWjNJUU1BY044Z1pTSXZPR1RHS1VEN0FPbFhjXzBKSlJSQW8wX0F5MEhZSk83bHBVejZiaEpfbmkzelpKNFhnVE15OA?oc=5",
-    "title": "CSL's drug for rare kidney disease enters use in Denmark with efficacy requirement",
-    "text": "CSL's drug for rare kidney disease enters use in Denmark with efficacy requirement MedWatch",
-    "author_name": "MedWatch",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T07:37:25+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — kidney disease"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "approvals",
-      "author_type": "media",
-      "duplicate": false,
-      "reason": "CSL rare kidney drug reimbursed in Denmark with efficacy conditions",
-      "at": "2026-12-06T14:28:23+00:00"
-    }
-  },
-  {
-    "id": "rss:cbabac15bcd17bea",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTkRyRVFCNV9HZk42MXI4cllJS1pOYmNVMHI0eUIyQzhhWXpJNWIwRUpLWDFTR0p3UWZFeHRYWDBmSzFwck5LUHM1dXJvdDFPMkp0S2NWR0c4SVNqMDBuSHFBZm4yRF9MNzRnSlhEdVJOcjlVOTZGVnlkQzNvMjdoTTh0RzlfN3RSc0VaQUxmMGlob3ZYejN1VGZYVEt1bS1Ndm5PTlNBazRFbEdC?oc=5",
-    "title": "First-Line SGLT2i No Better Than Metformin for Early T2D",
-    "text": "First-Line SGLT2i No Better Than Metformin for Early T2D Medscape",
-    "author_name": "Medscape",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T12:44:13+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — diabetes"
-    },
-    "collected_at": "2026-12-06T08:08:55+00:00",
-    "triage": {
-      "score": 7.0,
-      "category": "research",
-      "author_type": "media",
-      "duplicate": false,
-      "reason": "Trial comparison of first-line SGLT2 inhibitor versus metformin in early T2D",
-      "at": "2026-12-06T14:28:23+00:00"
-    }
-  },
-  {
     "id": "rss:69a866457ec5968c",
     "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNd2VuaUU2eGFSb05Mb3dJWjhEVE5KNW1yQXBXMUtzbGsyWGVqQ2lsV1dkcm1rYzhrLTFoLWZuc21QMm1DdGV0MmNZckgxbnBRb2pVOWtISEkzZFE5S2hHVW9RMGtXYnA3MTR2Z0RDbTQ3bF9pdVJvZUd4b24zRUprS09LUUdwMFFkV3c?oc=5",
+    "url": "https://fortune.com/2026/12/06/glp-1-medicare-cost-oxford-economics-food-spending/",
     "title": "'It's already in our taxes': GLP-1 drugs could cost Medicare $107 billion, three times the CBO's estimate",
-    "text": "'It's already in our taxes': GLP-1 drugs could cost Medicare $107 billion, three times the CBO's estimate Fortune",
+    "text": "'It's already in our taxes': GLP-1 drugs could cost Medicare $107 billion, three times the CBO's estimate Fortune\n\nARTICLE PAGE TEXT:\nGLP-1 weight-loss drugs are moving money around the U.S. economy, and the federal budget is on the paying end.\nHouseholds with a GLP-1 user are expected to cut their combined spending on groceries and eating out by roughly $500 a year, according to a new research briefing from Oxford Economics.\nFor taxpayers, the picture is different. Oxford Economics projects that Medicare coverage of GLP-1s for weight loss, under an illustrative policy covering beneficiaries with obesity and some who are overweight, will cost about $107 billion from 2026 to 2034. That’s roughly three times the Congressional Budget Office’s estimate of about $35 billion .\nThe firm says the gap comes mainly from faster adoption: it expects nearly 60 million Americans to be on the drugs by 2030. Even after lower medical costs and more tax revenue from people returning to work, the drugs would add about $18 billion to the deficit in 2034 alone.\nFamilies keep the grocery savings, and taxpayers pick up the drug bill. Whether that trade ever pays off depends on a question no one can answer yet: how long patients stay on the drugs.\nMany patients don’t stay on the drugs, and when they stop, both the savings and the weight loss tend to disappear .\nMedicare “pays the full cost and sees none of the savings if a patient uses the drug for just three months and then stops,” says Dr. Frank Agullo, a plastic surgeon in El Paso, Texas, who prescribes GLP-1s and treats patients after major weight loss.\nQuitting is common. In a Cornell study of Numerator purchase data from about 150,000 households, roughly a third of users stopped taking the drug, and their food spending went back to where it was before. Their grocery baskets also ended up slightly less healthy than before they started, partly because they bought more candy and chocolate.\n“Their grocery spending goes right back to where it was, and so does their weight,” says Dr. Mikel Daniels, a podiatrist who treats diabetic foot complications and chief medical officer of WeTreatFeet Podiatry.\nCost is often the reason. Some of Agullo’s patients quit because they couldn’t afford the drug, and “for many of them, unfortunately, much of the weight comes back within one year.”\nPatients who stay on the drugs also change what they buy. The Cornell study found that households cut grocery spending by an average of 5.3% within six months of starting a GLP-1. Spending on savory snacks fell about 10%, with similar drops in sweets and baked goods, while yogurt and fresh fruit gained.\nThe snack aisle and the drive-thru feel it first: spending at fast-food chains and coffee shops fell about 8%. Packaged-food makers have tried to turn the shift into an opportunity , but Elina Onitskansky, CEO of Ilant Health, which designs obesity care programs for employers and health plans, sees a bigger group at risk: “companies that are tied to the ongoing growth of chronic disease.”\nDr. Andi Toufexis, a family medicine physician and medical director of SonaWell, a national telehealth practice that prescribes GLP-1s, lists what that care looks like. “It’s already in our taxes,” she says. “We pay for CPAP machines, amputations from diabetes, dialysis for kidney failure, and knee replacements.”\nIf the drugs shrink that bill, the money doesn’t disappear. It moves to the drugmakers. “The obvious (and cynical) winners are Novo Nordisk and Eli Lilly ,” Daniels says. “It is not even close.” Lilly’s revenue jumped 44.7% to about $65.2 billion in fiscal 2025, according to its Fortune 500 profile .\nThe government has started leaning on price. The Medicare GLP-1 Bridge , launched July 1, lets eligible enrollees get certain weight-loss drugs for a $50 monthly copay through the end of 2027. Oxford Economics counts 1.1 million beneficiaries already signed up, though some enrollees with conditions like sleep apnea or diabetes are routed to their regular drug plans instead .\nDaniels says drugmakers agreed to a $245 monthly net price, the Medicare price set in the Trump",
     "author_name": "Fortune",
     "author_handle": "",
     "author_url": "",
@@ -196,7 +16,8 @@
       "comments": 0
     },
     "extra": {
-      "feed": "Google News — GLP-1"
+      "feed": "Google News — GLP-1",
+      "page_fetched": true
     },
     "collected_at": "2026-12-06T08:55:52+00:00",
     "triage": {
@@ -204,16 +25,16 @@
       "category": "policy",
       "author_type": "media",
       "duplicate": false,
-      "reason": "Analysis of GLP-1 Medicare costs versus CBO estimate; policy relevance",
-      "at": "2026-12-06T14:28:23+00:00"
+      "reason": "Analysis of GLP-1 Medicare cost, three times CBO estimate",
+      "at": "2026-12-06T14:36:09+00:00"
     }
   },
   {
     "id": "rss:a40aeedba7c26538",
     "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUVlHRzcwWHlGbXdkeWVqQW9jZzV5cjloeWVqR1NMWmJEeGhJQVlGaDhiN1RXSlJhS1dCM09aWVIza1RkcUloa2xXdGxMOG4tWkJPX3dRUWduSVpEbFc0MWg3andaYTZ6VFdnVXFvdTNXX1g3ZTB5UDB4ZjlUekd1Y3BpQWl1OTNpNnZsZHBTTEdYZUt4RFRzS3o3eE9DRENpWUxlZ3d3?oc=5",
+    "url": "https://www.emjreviews.com/hepatology/news/semaglutide-shows-promise-for-alcohol-related-liver-disease/",
     "title": "Semaglutide Shows Promise for Alcohol-Related Liver Disease",
-    "text": "Semaglutide Shows Promise for Alcohol-Related Liver Disease EMJ",
+    "text": "Semaglutide Shows Promise for Alcohol-Related Liver Disease EMJ\n\nARTICLE PAGE TEXT:\nThis site is intended for healthcare professionals\nLIVER DISEASE may benefit from treatments that address both alcohol exposure and metabolic dysfunction, with new findings demonstrating that semaglutide reduced harmful drinking and body weight in adults with alcohol use disorder (AUD) and obesity.\nAlcohol consumption and metabolic dysfunction are two major, often overlapping, drivers of liver disease.\nReducing alcohol consumption is central to the prevention and treatment of alcohol-related liver disease (ALD), while semaglutide has also demonstrated efficacy in metabolic dysfunction-associated steatohepatitis (MASH).\nHowever, whether reductions in alcohol exposure and metabolic risk translate into improved liver-related outcomes remains uncertain.\nAlcohol consumption and metabolic dysfunction contribute independently and jointly to liver-related outcomes. In a nationwide Danish cohort of nearly 48,000 individuals entering treatment for AUD, the 10-year risk of developing ALD was approximately 7% and almost twice as high in those with Type 2 diabetes.\nSustained abstinence remains the principal treatment goal in advanced ALD. However, treatment uptake for AUD remains low and responses vary, highlighting the need for new therapeutic interventions.\nGlucagon-like peptide-1 receptor agonists (GLP-1RAs), established treatments for obesity and Type 2 diabetes, have emerged as potential treatments for AUD. Preclinical studies suggest GLP-1 receptor agonism modulates alcohol-related reward.\nA 26-week, randomised, double-blind, placebo-controlled trial investigated once-weekly semaglutide in 108 treatment-seeking participants with moderate-to-severe AUD and obesity. Both groups received cognitive behavioural therapy.\nHeavy drinking days decreased by 41.1 percentage points with semaglutide, compared with 26.4 percentage points with placebo. Total alcohol consumption fell by approximately 70% and 45%, respectively.\nSemaglutide also produced greater reductions in drinks per drinking day, craving, and World Health Organization drinking-risk levels.\nBody weight decreased by 11.2 kg with semaglutide compared with 2.2 kg with placebo.\nSemaglutide has demonstrated histological efficacy in MASH, increasing the proportions of patients achieving MASH resolution without worsening fibrosis and fibrosis improvement without worsening steatohepatitis in non-cirrhotic MASH with F2–F3 fibrosis.\nHowever, these findings do not establish efficacy in ALD or metabolic dysfunction-associated alcohol-related liver disease (MetALD). The coexistence of AUD and obesity does not itself establish a diagnosis of MetALD.\nThe trial was not designed to assess liver disease progression or clinical liver-related outcomes. Future trials should determine whether reductions in alcohol exposure and metabolic risk translate into slower fibrosis progression and fewer clinical liver-related events.\nKlausen M et al. Semaglutide targets two major drivers of liver disease. The Lancet.2026; DOI: 10.1016/S0140-6736(2600305-3) .\nFeatured Image: millaf (Nemchinova) on Adobe Stock\nEach article is made available under the terms of the Creative Commons Attribution-Non Commercial 4.0 License .\nRate this content's potential impact on patient outcomes\nNo votes so far! Be the first to rate this content.",
     "author_name": "EMJ",
     "author_handle": "",
     "author_url": "",
@@ -225,7 +46,8 @@
       "comments": 0
     },
     "extra": {
-      "feed": "Google News — GLP-1"
+      "feed": "Google News — GLP-1",
+      "page_fetched": true
     },
     "collected_at": "2026-12-06T11:08:20+00:00",
     "triage": {
@@ -233,37 +55,8 @@
       "category": "research",
       "author_type": "media",
       "duplicate": false,
-      "reason": "Semaglutide shows promise in alcohol-related liver disease study",
-      "at": "2026-12-06T14:28:23+00:00"
-    }
-  },
-  {
-    "id": "rss:f52d1434f9703c2f",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOVZlRGZmTWdkT3VyT2pRWUtiMnpVeWNMVktMY0pnSlR1d01WZUkzWGY5QnNWQzlJeTEzekdrbVJNU2N4ZFEyeXFxcF91UXpkampaTEQ1M0FKSThzTVNfUHhEaTJ4SnVoLUpoR2Z6VEJIWlJVdjBNQjFIejA4LWFOMkpiakpObm9rZG52bXNSTS1jUXNIMkVURE41SnQwNlJTT2phQnJHSXA4cFl5YUxZaGJqc9IBtwFBVV95cUxOcXU2c2lJVWRTSmRqY3o2eGhnMkpsU3hKbjAyOV9ZQkZXN0ZkMkNGR212V05XVkFiMWFSYTJ3SWl1MVFOd2Jtd2tpeko4VF9GeTlEQ3YtN0E3blJZZFVrYjV6TkoxWUZINFRNV2d1Z3BDYUF2NHUwLUMwc1M2a1lBMkxWZGZoUEZxT3FPdGFKTm16NVBWdk9iVWxsZHVpaVZEcGdzc3l4ZEwzR2MwT0NaUXUwRjBZYWM?oc=5",
-    "title": "MoH expands home dialysis, tightens hospital safety rules",
-    "text": "MoH expands home dialysis, tightens hospital safety rules Kuwait Times",
-    "author_name": "Kuwait Times",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-05T20:30:58+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — kidney disease"
-    },
-    "collected_at": "2026-12-06T11:08:20+00:00",
-    "triage": {
-      "score": 7.0,
-      "category": "policy",
-      "author_type": "media",
-      "duplicate": false,
-      "reason": "Kuwait health ministry expands home dialysis and tightens safety rules",
-      "at": "2026-12-06T14:28:23+00:00"
+      "reason": "Semaglutide shows promise in alcohol-related liver disease",
+      "at": "2026-12-06T14:36:09+00:00"
     }
   },
   {
@@ -289,10 +82,10 @@
     "triage": {
       "score": 7.0,
       "category": "research",
-      "author_type": "organisation",
+      "author_type": "media",
       "duplicate": false,
-      "reason": "Notable study on GLP-1 and breast cancer survivor outcomes.",
-      "at": "2026-12-06T14:28:30+00:00"
+      "reason": "GLP-1 use linked to lower breast cancer recurrence and mortality",
+      "at": "2026-12-06T14:36:09+00:00"
     }
   }
 ]

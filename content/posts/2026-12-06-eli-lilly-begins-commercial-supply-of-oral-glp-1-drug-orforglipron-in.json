@@ -1,0 +1,42 @@
+{
+  "slug": "2026-12-06-eli-lilly-begins-commercial-supply-of-oral-glp-1-drug-orforglipron-in",
+  "headline": "Eli Lilly begins commercial supply of oral GLP-1 drug orforglipron in China",
+  "dek": "Lilly China said first batches of the once-daily oral weight-management drug are reaching hospitals, pharmacies and e-commerce platforms, weeks after regulatory approval.",
+  "body": "Eli Lilly China announced in early December that it has begun commercial supply of orforglipron, branded Muuyouoda, with first batches entering medical institutions, retail pharmacies and regulatory-compliant e-commerce platforms. Patients can purchase the drug with a doctor's prescription, according to the report.\n\nChina's National Medical Products Administration approved the once-daily oral small-molecule drug on 10 November 2026 as a Class 1 new drug for adult weight management. It is described as the first oral GLP-1 weight-loss drug approved in China. Lilly is the first multinational company to launch such a product there, ahead of Novo Nordisk. The drug was launched in the United States in April and the United Kingdom in August, and received Canadian approval earlier this week. Lilly is pursuing approvals in more than 40 countries.\n\nThe market is crowded. As of 16 October 2026, China had 15 approved GLP-1 drugs, and more than 20 pipelines had been submitted for approval, 14 of them improved or generic versions of semaglutide. According to Yaozhi all-channel data, GLP-1 sales in China reached 13.7 billion yuan (about $2.1 billion) in 2025 and 11.1 billion yuan (about $1.7 billion) in the first half of 2026.\n\nHSBC Qianhai Securities said in a report that global GLP-1 supply is expected to remain tight for the next three years. It estimated global GLP-1 sales at $77 billion in 2025.",
+  "key_quote": "Patients can purchase the drug with a doctor's prescription.",
+  "tags": [
+    "obesity",
+    "glp-1",
+    "therapeutics",
+    "access"
+  ],
+  "people": [],
+  "for_patients": "An oral once-daily GLP-1 drug for adult weight management, orforglipron, has begun commercial supply in China. It is available by doctor's prescription through hospitals, pharmacies and approved online platforms.",
+  "category": "approvals",
+  "score": 7.0,
+  "created_at": "2026-12-06T14:36:35+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://finance.biggo.com/news/d1ef4b1e-476d-4e0c-9903-e90b00ff7635"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:06743d766cfdd0d4",
+    "source": "rss",
+    "url": "https://finance.biggo.com/news/d1ef4b1e-476d-4e0c-9903-e90b00ff7635",
+    "title": "China's first oral GLP-1 weight-loss drug begins commercial supply as Eli Lilly races for share of multibillion-yuan weight management market",
+    "author_name": "BigGo Finance",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-06T00:55:00+00:00",
+    "extra": {
+      "feed": "Google News — obesity",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

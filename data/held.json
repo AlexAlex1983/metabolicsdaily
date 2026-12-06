@@ -151,5 +151,58 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-06-pancreas-size-differences-in-type-1-diabetes-grow-with-age-and-disease",
+    "headline": "Pancreas size differences in type 1 diabetes grow with age and disease duration, study finds",
+    "dek": "A cross-sectional analysis of donor pancreases found all five measured parameters were lower in type 1 diabetes, with genetic risk explaining under 4% of variance.",
+    "body": "A small pancreas is an established feature of type 1 diabetes, but its detailed structural dimensions, regional specificity, temporal course and genetic contributions have remained largely uncharacterised, according to a study published in Diabetologia.\n\nThe research team, led by Irina Kusmartseva, Ellen Verney and Alexis Meier, used photogrammetric analysis to assess pancreases from organ donors with and without type 1 diabetes. Five parameters were measured: anterior surface area, length, neck width, tail width and weight. The authors modelled non-linear relationships with age, diabetes duration, onset timing, genetic risk and other disease-related factors.\n\nAt the median age of all donors (16.7 years), every parameter was lower in donors with type 1 diabetes: area by 12.2 cm2, length by 1.9 cm, neck width by 0.6 cm, tail width by 0.4 cm and weight by 22.0 g. Differences in area and weight were larger at older ages, with 2.4- and 2.8-fold differences respectively from age 10 to age 30 years. Differences in neck width, tail width and length remained stable.\n\nIndependently of age at death and sex, diabetes duration explained an additional 11%, 12% and 21% of the variation in area, tail width and weight, respectively. Each additional seven years of disease was associated with reductions of 6.42 cm2, 0.44 cm and 11.76 g. The associations were greatest early in disease for tail width and weight, but approximately linear throughout for area. Duration did not account for variance in length or neck width.\n\nDetectable C-peptide (above 0.05 ng/ml) was associated with greater weight and tail width, while other disease-related markers were not. Genetics accounted for less than 4% of variance in any parameter.\n\nThe authors concluded that the morphometric differences are not readily explained by genetic risk and may reflect anatomically selective changes acquired early in the disease process.",
+    "key_quote": "morphometric differences in type 1 diabetes are not readily accounted for by genetic risk, and may reflect anatomically selective changes acquired early in the disease process",
+    "tags": [
+      "type-1",
+      "diabetes",
+      "diagnostics"
+    ],
+    "people": [
+      "Irina Kusmartseva",
+      "Ellen Verney",
+      "Alexis Meier"
+    ],
+    "for_patients": "A study of donated pancreases found that people with type 1 diabetes had smaller pancreases, and the gap grew with age and years with the disease. Genes explained very little of the size difference.",
+    "category": "research",
+    "score": 7.0,
+    "created_at": "2026-12-06T14:36:23+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The article says the team was \"led by Irina Kusmartseva, Ellen Verney and Alexis Meier\". The source only lists them as authors (\"et al.\"), so the leadership roles are not supported.",
+        "The headline says pancreas size differences \"grow with age and disease duration\", which overstates the source. Only the area and weight differences were larger at older ages; the length, neck width and tail width differences stayed stable. Duration explained variance in only area, tail width and weight, and not in length or neck width.",
+        "for_patients: it says the size gap \"grew with age and years with the disease\" for pancreas size in general. The source supports this only for some measures (area and weight, and by duration also tail width), not for length or neck width. This overstates and misleads."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43143529/"
+    },
+    "mentions": [],
+    "source": {
+      "id": "pubmed:43143529",
+      "source": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43143529/",
+      "title": "Pancreas morphology across the lifespan in type 1 diabetes.",
+      "author_name": "Irina Kusmartseva, Ellen Verney, Alexis Meier et al.",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-05T00:00:00+00:00",
+      "extra": {
+        "journal": "Diabetologia",
+        "doi": "10.1007/s00125-026-06939-4",
+        "pub_types": [
+          "Journal Article"
+        ],
+        "first_author": "Irina Kusmartseva"
+      }
+    },
+    "status": "held"
   }
 ]
