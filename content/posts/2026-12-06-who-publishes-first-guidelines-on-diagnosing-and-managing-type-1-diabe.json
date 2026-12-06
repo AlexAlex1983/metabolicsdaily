@@ -1,0 +1,43 @@
+{
+  "slug": "2026-12-06-who-publishes-first-guidelines-on-diagnosing-and-managing-type-1-diabe",
+  "headline": "WHO publishes first guidelines on diagnosing and managing Type 1 diabetes in adults",
+  "dek": "The guidelines cover diagnosis, insulin treatment, clinical monitoring and self-monitoring of blood glucose, and support the WHO's 2030 access target.",
+  "body": "The World Health Organisation has published its first guidelines on the diagnosis and management of Type 1 diabetes in adults, according to India News Network. They were released on November 12 and announced on November 14 to coincide with World Diabetes Day.\n\nThe guidelines cover four areas: diagnosis and classification, insulin treatment, clinical monitoring, and self-monitoring of blood glucose. For diagnosis, they refer to tests such as pancreatic islet autoantibodies, which detect the autoimmune response, and C-peptide tests, which measure how much insulin the body produces.\n\nOn treatment, the WHO recommends multiple daily injections with doses adjusted according to blood glucose levels. Both human insulin and insulin analogues can be used, but human insulin is preferred because it generally costs less. The guidelines also suggest insulin pens rather than syringes.\n\nFor monitoring, the recommendations include regular HbA1c tests, finger-prick blood sugar checks and continuous glucose monitoring. Urine glucose tests may be used when blood glucose testing is not available.\n\nThe recommendations support a commitment under the WHO's Global Diabetes Compact, launched in 2021, that everyone with Type 1 diabetes should have access to affordable insulin and blood glucose self-monitoring by 2030. The report notes that Type 1 diabetes is often associated with children, so adults may be misdiagnosed with Type 2 diabetes, which can delay insulin treatment.",
+  "key_quote": "The World Health Organisation has published its first-ever guidelines on the diagnosis and management of Type 1 diabetes in adults.",
+  "tags": [
+    "type-1",
+    "diabetes",
+    "guidelines",
+    "who",
+    "access"
+  ],
+  "people": [],
+  "for_patients": "The WHO has issued its first guidelines for adults with Type 1 diabetes, covering diagnosis, insulin treatment and blood glucose monitoring. They support its goal of affordable insulin and glucose self-monitoring for everyone with the condition by 2030.",
+  "category": "policy",
+  "score": 9.0,
+  "created_at": "2026-12-06T08:56:27+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.indianewsnetwork.com/en/who-releases-first-guidelines-type-1-diabetes-adults-20261206"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:0184f12f335e80de",
+    "source": "rss",
+    "url": "https://www.indianewsnetwork.com/en/who-releases-first-guidelines-type-1-diabetes-adults-20261206",
+    "title": "WHO releases first guidelines on Type 1 diabetes in adults",
+    "author_name": "India News Network",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-06T07:38:11+00:00",
+    "extra": {
+      "feed": "Google News — diabetes",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
