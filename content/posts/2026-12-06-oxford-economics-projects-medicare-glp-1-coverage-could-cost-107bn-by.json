@@ -1,0 +1,47 @@
+{
+  "slug": "2026-12-06-oxford-economics-projects-medicare-glp-1-coverage-could-cost-107bn-by",
+  "headline": "Oxford Economics projects Medicare GLP-1 coverage could cost $107bn by 2034, triple CBO estimate",
+  "dek": "Oxford Economics says faster uptake explains the gap with the CBO's $35bn figure, while households with a GLP-1 user are expected to spend less on food.",
+  "body": "Medicare coverage of GLP-1 drugs for weight loss could cost about $107bn from 2026 to 2034, according to a research briefing from Oxford Economics. The projection assumes an illustrative policy covering beneficiaries with obesity and some who are overweight. It is roughly three times the Congressional Budget Office's estimate of about $35bn.\n\nThe firm said the gap comes mainly from faster adoption, with nearly 60 million Americans expected to be taking the drugs by 2030. Even after lower medical costs and extra tax revenue from people returning to work, it estimates the drugs would add about $18bn to the deficit in 2034 alone.\n\nOxford Economics also expects households with a GLP-1 user to cut combined spending on groceries and eating out by roughly $500 a year. A Cornell study of Numerator purchase data from about 150,000 households found grocery spending fell by an average of 5.3% within six months of starting a GLP-1. Spending at fast-food chains and coffee shops fell about 8%. Roughly a third of users stopped taking the drug, and their food spending returned to previous levels.\n\nDr Frank Agullo, a plastic surgeon in El Paso, Texas, said Medicare \"pays the full cost and sees none of the savings if a patient uses the drug for just three months and then stops\". The Medicare GLP-1 Bridge, launched on 1 July, gives eligible enrollees certain weight-loss drugs for a $50 monthly copay through the end of 2027. Oxford Economics counts 1.1 million beneficiaries already signed up.",
+  "key_quote": "pays the full cost and sees none of the savings if a patient uses the drug for just three months and then stops",
+  "tags": [
+    "glp-1",
+    "obesity",
+    "policy",
+    "access"
+  ],
+  "people": [
+    "Frank Agullo",
+    "Mikel Daniels",
+    "Andi Toufexis",
+    "Elina Onitskansky"
+  ],
+  "for_patients": "A Medicare scheme launched on 1 July lets eligible enrollees get certain weight-loss drugs for a $50 monthly copay through the end of 2027. Some people with conditions such as sleep apnoea or diabetes are directed to their regular drug plans instead.",
+  "category": "policy",
+  "score": 7.0,
+  "created_at": "2026-12-06T17:09:29+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://fortune.com/2026/12/06/glp-1-medicare-cost-oxford-economics-food-spending/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:69a866457ec5968c",
+    "source": "rss",
+    "url": "https://fortune.com/2026/12/06/glp-1-medicare-cost-oxford-economics-food-spending/",
+    "title": "'It's already in our taxes': GLP-1 drugs could cost Medicare $107 billion, three times the CBO's estimate",
+    "author_name": "Fortune",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-06T08:46:00+00:00",
+    "extra": {
+      "feed": "Google News — GLP-1",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

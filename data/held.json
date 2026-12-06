@@ -204,5 +204,53 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-06-semaglutide-cut-heavy-drinking-and-body-weight-in-adults-with-alcohol",
+    "headline": "Semaglutide cut heavy drinking and body weight in adults with alcohol use disorder and obesity",
+    "dek": "A 26-week randomised trial of 108 participants found greater reductions in drinking and weight with semaglutide than placebo, though liver outcomes were not assessed.",
+    "body": "Semaglutide reduced harmful drinking and body weight in adults with alcohol use disorder (AUD) and obesity, according to findings published in The Lancet and summarised by EMJ.\n\nThe 26-week, randomised, double-blind, placebo-controlled trial investigated once-weekly semaglutide in 108 treatment-seeking participants with moderate-to-severe AUD and obesity. Both groups received cognitive behavioural therapy. Heavy drinking days decreased by 41.1 percentage points with semaglutide, compared with 26.4 percentage points with placebo. Total alcohol consumption fell by approximately 70% and 45%, respectively. Semaglutide also produced greater reductions in drinks per drinking day, craving and World Health Organization drinking-risk levels. Body weight decreased by 11.2 kg with semaglutide versus 2.2 kg with placebo.\n\nThe summary notes that alcohol consumption and metabolic dysfunction are two major, often overlapping, drivers of liver disease. In a nationwide Danish cohort of nearly 48,000 people entering treatment for AUD, the 10-year risk of developing alcohol-related liver disease (ALD) was approximately 7% and almost twice as high in those with type 2 diabetes. Semaglutide has also shown histological efficacy in metabolic dysfunction-associated steatohepatitis (MASH).\n\nThe authors caution that these findings do not establish efficacy in ALD or metabolic dysfunction-associated alcohol-related liver disease (MetALD), and that having AUD and obesity does not in itself establish a MetALD diagnosis. The trial was not designed to assess liver disease progression or clinical liver-related outcomes. Future trials should determine whether reductions in alcohol exposure and metabolic risk lead to slower fibrosis progression and fewer clinical liver-related events.",
+    "key_quote": "The trial was not designed to assess liver disease progression or clinical liver-related outcomes.",
+    "tags": [
+      "glp-1",
+      "obesity",
+      "liver",
+      "trial",
+      "therapeutics"
+    ],
+    "people": [
+      "Klausen M"
+    ],
+    "for_patients": "In a 26-week trial of 108 people with alcohol use disorder and obesity, those given semaglutide drank less and lost more weight than those given placebo. The trial did not test whether it improves liver disease.",
+    "category": "research",
+    "score": 7.0,
+    "created_at": "2026-12-06T17:09:41+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The article says \"The authors caution that these findings do not establish efficacy in ALD or MetALD...\", but the source gives these caveats without attributing them to any authors. The attribution is unsupported.",
+        "The article says the trial findings were \"published in The Lancet\". The source cites only Klausen M et al., \"Semaglutide targets two major drivers of liver disease\" (The Lancet 2026), which may be a commentary rather than the trial report. The source never says that this paper reports the trial, so the publication claim is not clearly supported."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://www.emjreviews.com/hepatology/news/semaglutide-shows-promise-for-alcohol-related-liver-disease/"
+    },
+    "mentions": [],
+    "source": {
+      "id": "rss:a40aeedba7c26538",
+      "source": "rss",
+      "url": "https://www.emjreviews.com/hepatology/news/semaglutide-shows-promise-for-alcohol-related-liver-disease/",
+      "title": "Semaglutide Shows Promise for Alcohol-Related Liver Disease",
+      "author_name": "EMJ",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-06T10:04:09+00:00",
+      "extra": {
+        "feed": "Google News — GLP-1",
+        "page_fetched": true
+      }
+    },
+    "status": "held"
   }
 ]
