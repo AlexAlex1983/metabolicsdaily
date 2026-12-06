@@ -1,0 +1,50 @@
+{
+  "slug": "2026-12-06-higher-life-course-blood-pressure-load-linked-to-advanced-cardiovascul",
+  "headline": "Higher life-course blood pressure load linked to advanced cardiovascular-kidney-metabolic syndrome in midlife",
+  "dek": "A 36-year Chinese cohort study found that greater cumulative blood pressure exposure from childhood onwards was associated with higher odds of advanced CKM syndrome stages at around age 48.",
+  "body": "Higher cumulative exposure to elevated blood pressure from childhood through adulthood was associated with advanced cardiovascular-kidney-metabolic (CKM) syndrome in midlife, according to a prospective cohort study published in JAMA Network Open.\n\nThe analysis used data from the Hanzhong Adolescent Hypertension Study, which enrolled participants aged 6 to 18 years in 1987 from 20 primary and middle schools across 26 rural sites in northwestern China, and followed them for 36 years through 2023. Among 1803 participants (mean age 48.1 years at follow-up; 54.9% male), 91.8% had CKM syndrome stage 1 or higher and 26.1% had advanced stages (3-4), classified using the 2023 American Heart Association framework.\n\nCumulative blood pressure load was calculated as the percentage of total area under the curve above age-, sex- and height-specific 90th percentiles in childhood and at or above 130/80 mm Hg in adulthood. Participants with no load formed the reference group, and the rest were split into tertiles. Compared with the reference group, adjusted odds ratios for advanced CKM syndrome across increasing systolic load were 1.60, 2.10 and 3.75. For diastolic load they were 2.83, 3.17 and 6.79. Results for mean arterial pressure load were similar.\n\nHigher cumulative load was also associated with left ventricular diastolic dysfunction, left ventricular hypertrophy, subclinical kidney damage, albuminuria, central obesity, diabetes and hypertriglyceridemia. The authors concluded that cumulative blood pressure exposure from early life may help identify individuals with higher odds of adverse CKM syndrome outcomes.",
+  "key_quote": "higher life-course cumulative BP load was associated with advanced CKM syndrome stages and cardiac, kidney, and metabolic abnormalities in midlife",
+  "tags": [
+    "cardiometabolic",
+    "kidney",
+    "diabetes",
+    "paediatrics"
+  ],
+  "people": [
+    "Yang Wang",
+    "Ke-Xin Li",
+    "Gui-Lin Hu"
+  ],
+  "for_patients": "A long-running study in rural China found that people who had higher blood pressure over many years, starting in childhood, were more likely to have combined heart, kidney and metabolic problems by their late 40s. The study shows an association, not proof of cause.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-06T14:28:52+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43137950/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43137950",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43137950/",
+    "title": "Life-Course Cumulative Blood Pressure Load and Cardiovascular-Kidney-Metabolic Syndrome in Midlife.",
+    "author_name": "Yang Wang, Ke-Xin Li, Gui-Lin Hu et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "extra": {
+      "journal": "JAMA network open",
+      "doi": "10.1001/jamanetworkopen.2026.45306",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Yang Wang"
+    }
+  },
+  "status": "ready"
+}

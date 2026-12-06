@@ -99,5 +99,57 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-06-real-time-cgm-with-alerts-linked-to-sustained-glycaemic-gains-over-30",
+    "headline": "Real-time CGM with alerts linked to sustained glycaemic gains over 30 months in adults with type 1 diabetes",
+    "dek": "A 30-month follow-up of the ALERTT1 trial found higher time in range and lower HbA1c after 249 adults switched to real-time CGM with alerts, without a significant rise in severe lows.",
+    "body": "A 30-month follow-up of the ALERTT1 trial (NCT03772600), published in Diabetes, Obesity & Metabolism, assessed glycaemic management, person-reported outcomes and alarm settings in adults with type 1 diabetes using real-time continuous glucose monitoring (rtCGM).\n\nThe analysis included 249 participants who had previously used first-generation intermittently scanned CGM without alerts. They were followed for 30 months after switching to rtCGM with alerts. The primary endpoint was the within-group change in time in range (3.9-10 mmol/L) compared with the start of rtCGM.\n\nTime in range rose from 52.1% at rtCGM start to 61.6% after 30 months, a change of 9.41 percentage points (95% CI 7.69-11.13; p < 0.0001). Time in tight range (3.9-7.8 mmol/L) increased from 30.2% to 38.8%. HbA1c fell from 7.4% to 7.0%. Time below 3.0 mmol/L did not change significantly, and the Hypoglycaemia Fear Survey worry score changed by -3.34 points.\n\nPost hoc analyses examined alarm settings. A low alarm threshold of 3.3 mmol/L was associated with more time below 3.9 and below 3.0 mmol/L than thresholds of 3.9 or 4.4 mmol/L. A high alarm threshold of 10 mmol/L was associated with higher time in range and tight range, lower HbA1c and less time above 10 mmol/L than higher thresholds (all p < 0.001).\n\nThe authors concluded that long-term rtCGM with alerts was associated with sustained improvements in glycaemic management and hypoglycaemia-related distress, without an observed increase in hypoglycaemia. They said the findings support rtCGM as a sustainable strategy and point to the potential importance of individualised alert settings.",
+    "key_quote": "Long-term rtCGM with alerts was associated with sustained improvements in glycaemic management and hypoglycaemia-related distress, without an observed increase in hypoglycaemia",
+    "tags": [
+      "type-1",
+      "diabetes",
+      "technology",
+      "trial"
+    ],
+    "people": [
+      "Margaretha M Visser",
+      "Sara Charleer",
+      "Steffen Fieuws"
+    ],
+    "for_patients": "In a 30-month study of 249 adults with type 1 diabetes, switching to a glucose sensor with real-time alerts was linked to more time in the target glucose range, lower HbA1c and less worry about low glucose.",
+    "category": "research",
+    "score": 7.0,
+    "created_at": "2026-12-06T14:28:42+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The dek says \"without a significant rise in severe lows\". The source reports only that time <3.0 mmol/L did not change significantly and that there was no observed increase in hypoglycaemia. It does not mention severe hypoglycaemia events, so \"severe lows\" is unsupported and overstates what the source reports."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43121081/"
+    },
+    "mentions": [],
+    "source": {
+      "id": "pubmed:43121081",
+      "source": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43121081/",
+      "title": "The Impact of Real-Time Continuous Glucose Monitoring and Its Alarm Settings on Glycaemic Management and Person-Reported Outcomes in Adults With Type 1 Diabetes: A 30-Month Follow-Up From the ALERTT1 Trial.",
+      "author_name": "Margaretha M Visser, Sara Charleer, Steffen Fieuws et al.",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-01T00:00:00+00:00",
+      "extra": {
+        "journal": "Diabetes, obesity & metabolism",
+        "doi": "10.1111/dom.71635",
+        "pub_types": [
+          "Journal Article"
+        ],
+        "first_author": "Margaretha M Visser"
+      }
+    },
+    "status": "held"
   }
 ]

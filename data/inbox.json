@@ -1,201 +1,5 @@
 [
   {
-    "id": "pubmed:43121081",
-    "source": "pubmed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43121081/",
-    "title": "The Impact of Real-Time Continuous Glucose Monitoring and Its Alarm Settings on Glycaemic Management and Person-Reported Outcomes in Adults With Type 1 Diabetes: A 30-Month Follow-Up From the ALERTT1 Trial.",
-    "text": "AIMS: 30-month follow-up of the ALERTT1 trial (NCT03772600) assessed glycaemic management, person-reported outcomes (PROs) and alarm settings in adults with Type 1 diabetes (T1D) using real-time continuous glucose monitoring (rtCGM). MATERIALS AND METHODS: A total of 249 participants, previously using first-generation intermittently scanned continuous glucose monitoring (isCGM) without alerts, were followed for 30 months after switching to rtCGM with alerts. The primary endpoint was within-group change in time in range (TIR; 3.9-10 mmol/L) versus rtCGM start. Post hoc analyses evaluated correlations between alarm settings and glycaemic management and PROs. RESULTS: TIR increased from 52.1% (95% CI: 50.25-54.03) at rtCGM start to 61.6% (59.43-63.67) after 30 months (change 9.41 percentage points [pp] [7.69-11.13; p < 0.0001]) and time in tight range (TITR; 3.9-7.8 mmol/L) from 30.2% (28.67-31.77) to 38.8% (36.88-40.72; change 8.58 pp [6.95-10.22; p < 0.0001]). HbA1c decreased from 7.4% (7.31-7.52) to 7.0% (6.85-7.08; change -0.45 pp [-0.53 to -0.37; p < 0.0001]). Time < 3.0 mmol/L did not change significantly. Hypoglycaemia Fear Survey worry score changed by -3.34 points (-4.95 to -2.09; p < 0.0001). A 3.3 mmol/L low alarm threshold was associated with higher time < 3.9 and < 3.0 mmol/L than thresholds of 3.9 or 4.4 mmol/L. A 10 mmol/L high alarm threshold was associated with higher TIR/TITR, lower HbA1c and lower time > 10 mmol/L than thresholds > 10 mmol/L (all p < 0.001). CONCLUSIONS: Long-term rtCGM with alerts was associated with sustained improvements in glycaemic management and hypoglycaemia-related distress, without an observed increase in hypoglycaemia, supporting rtCGM as sustainable strategy and highlighting the potential importance of individualised alert settings. TRIAL REGISTRATION: ClinicalTrials.gov NCT03772600.",
-    "author_name": "Margaretha M Visser, Sara Charleer, Steffen Fieuws et al.",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-01T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "journal": "Diabetes, obesity & metabolism",
-      "doi": "10.1111/dom.71635",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "first_author": "Margaretha M Visser"
-    },
-    "collected_at": "2026-12-05T21:42:30+00:00",
-    "triage": {
-      "score": 7.0,
-      "category": "research",
-      "author_type": "person",
-      "duplicate": false,
-      "reason": "ALERTT1 30-month follow-up of rtCGM with alerts in type 1 diabetes.",
-      "at": "2026-12-06T11:08:34+00:00"
-    }
-  },
-  {
-    "id": "pubmed:43131128",
-    "source": "pubmed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43131128/",
-    "title": "Fat-free mass and cardiometabolic health in humans: genetic evidence for a beneficial effect.",
-    "text": "BACKGROUND AND AIMS: Fat-free mass (FFM), particularly skeletal muscle, is widely considered protective against cardiovascular disease (CVD). However, its independent role remains uncertain due to confounding by other cardiometabolically relevant anthropometric traits, namely fat mass (FM), fat distribution, and height. This study applied two complementary genetic approaches to disentangle the independent effects of FFM on CVD and related metabolic risk factors. METHODS: Multivariable Mendelian randomization (MVMR) was used to estimate the effect of FFM while accounting for FM, fat distribution, and height. In parallel, an FFM-specific polygenic score (PGS) was derived by excluding variants associated with these traits. The FFM-specific PGS (58 variants) was validated in an independent dual-energy X-ray absorptiometry-measured sample and an external lean mass genome-wide association study (GWAS). Associations with cardiometabolic outcomes were tested using large-scale GWAS meta-analyses and FinnGen (combined n ≈ 1.8 million), with fixed-effects or random-effects meta-analysis selected based on heterogeneity. RESULTS: Both MVMR and the FFM-specific PGS indicated that higher genetically predicted FFM was associated with lower risk of stroke (MVMR: odds ratio [OR] 0.84, 95% confidence interval [CI] 0.77-0.92; PGS: OR 0.79, 95% CI 0.70-0.90) and type 2 diabetes (MVMR: OR 0.83, 95% CI 0.76-0.91; PGS: OR 0.81, 95% CI 0.74-0.88), and with improved postprandial glucose tolerance and insulin sensitivity. For myocardial infarction, both approaches yielded directionally consistent inverse associations, though the PGS estimate did not reach statistical significance (MVMR: OR 0.89, 95% CI 0.81-0.98; PGS: OR 0.89, 95% CI 0.76-1.05). CONCLUSIONS: Genetic evidence supports an independent beneficial role of FFM in cardiometabolic health, underscoring the value of preserving or increasing FFM in CVD and type 2 diabetes prevention.",
-    "author_name": "Xuye Jiang, Mario García-Ureña, César Cunha et al.",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-03T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "journal": "European heart journal",
-      "doi": "10.1093/eurheartj/ehag891",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "first_author": "Xuye Jiang"
-    },
-    "collected_at": "2026-12-05T21:48:07+00:00",
-    "triage": {
-      "score": 7.0,
-      "category": "research",
-      "author_type": "person",
-      "duplicate": false,
-      "reason": "Mendelian randomisation on fat-free mass and cardiometabolic disease risk.",
-      "at": "2026-12-06T11:08:34+00:00"
-    }
-  },
-  {
-    "id": "pubmed:43137950",
-    "source": "pubmed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43137950/",
-    "title": "Life-Course Cumulative Blood Pressure Load and Cardiovascular-Kidney-Metabolic Syndrome in Midlife.",
-    "text": "IMPORTANCE: Cardiovascular-kidney-metabolic (CKM) syndrome reflects interconnected cardiovascular, kidney, and metabolic dysfunction. It is uncertain whether cumulative exposure to elevated blood pressure (BP) from childhood through adulthood is associated with advanced CKM syndrome stages in midlife. OBJECTIVE: To examine the association of life-course cumulative BP load with advanced CKM syndrome stages and individual cardiac, kidney, and metabolic abnormalities in midlife. DESIGN, SETTING, AND PARTICIPANTS: This prospective cohort study used data from the ongoing Hanzhong Adolescent Hypertension Study, which enrolled participants aged 6 to 18 years in 1987 and followed them for 36 years through 2023. Participants were recruited from 20 primary and middle schools across 26 rural sites in 3 towns (Qili, Shayang, and Laojun) in northwestern China. Analyses were conducted from March to August 2025. EXPOSURES: Cumulative systolic BP (SBP), diastolic BP (DBP), and mean arterial pressure (MAP) loads. Loads were calculated as the percentage of total area under the curve above age-, sex-, and height-specific 90th percentiles in childhood and BP of 130/80 mm Hg or higher in adulthood. For each BP measure, participants with no cumulative load formed the reference group (group 0), and participants with a nonzero load were divided into tertiles (groups 1, 2, and 3). MAIN OUTCOMES AND MEASURES: The primary outcomes were the associations of cumulative SBP, DBP, and MAP loads with advanced CKM syndrome stages. Stages were classified according to the 2023 American Heart Association framework as early (stages 0-2) or advanced (stages 3-4). Multivariable logistic regression was used to evaluate advanced stages of CKM syndrome and its cardiac, kidney, and metabolic components. RESULTS: Among 1803 participants (mean [SD] age, 12.5 [3.1] years at baseline and 48.1 [3.2] years at follow-up; 989 males [54.9%]), 1655 (91.8%) had CKM syndrome stage 1 or higher and 470 (26.1%) had advanced CKM syndrome stages. Compared with participants with no cumulative load, the adjusted odds ratios (AORs) for advanced CKM syndrome across increasing cumulative SBP load were 1.60 (95% CI, 1.16-2.21) for group 1, 2.10 (95% CI, 1.54-2.88) for group 2, and 3.75 (95% CI, 2.77-5.09) for group 3; the corresponding AORs for cumulative DBP load were 2.83 (95% CI, 1.88-4.33), 3.17 (95% CI, 2.11-4.86), and 6.79 (95% CI, 4.54-10.41), respectively. Higher cumulative BP load was associated with left ventricular diastolic dysfunction, left ventricular hypertrophy, subclinical kidney damage, albuminuria, central obesity, diabetes, and hypertriglyceridemia. Similar results were observed for MAP load. CONCLUSIONS AND RELEVANCE: In this cohort study, higher life-course cumulative BP load was associated with advanced CKM syndrome stages and cardiac, kidney, and metabolic abnormalities in midlife. Cumulative BP exposure from early life may help identify individuals with higher odds of adverse CKM syndrome outcomes.",
-    "author_name": "Yang Wang, Ke-Xin Li, Gui-Lin Hu et al.",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-01T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "journal": "JAMA network open",
-      "doi": "10.1001/jamanetworkopen.2026.45306",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "first_author": "Yang Wang"
-    },
-    "collected_at": "2026-12-05T21:48:07+00:00",
-    "triage": {
-      "score": 7.0,
-      "category": "research",
-      "author_type": "person",
-      "duplicate": false,
-      "reason": "Life-course blood pressure load and CKM syndrome in midlife cohort.",
-      "at": "2026-12-06T11:08:34+00:00"
-    }
-  },
-  {
-    "id": "rss:06743d766cfdd0d4",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ZbDY5amRLa2pVTmdfVkRRTWlJTlpXdVpqNXMwMUExc3UtMDZaVHp3NXlCWXdwVGtKbkJQZHE0X0VMLUNoOWFqNTRCNV9qT0ZCMm9Xa1lIQ2x4dWV5QlZsNXlfYWs2UGxGWXF1Y2M2QjM3MXRsNFE?oc=5",
-    "title": "China's first oral GLP-1 weight-loss drug begins commercial supply as Eli Lilly races for share of multibillion-yuan weight management market",
-    "text": "China's first oral GLP-1 weight-loss drug begins commercial supply as Eli Lilly races for share of multibillion-yuan weight management market BigGo Finance",
-    "author_name": "BigGo Finance",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-06T00:55:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — obesity"
-    },
-    "collected_at": "2026-12-06T05:08:24+00:00",
-    "triage": {
-      "score": 7.0,
-      "category": "approvals",
-      "author_type": "media",
-      "duplicate": false,
-      "reason": "China's first oral GLP-1 weight-loss drug reaches commercial supply.",
-      "at": "2026-12-06T11:08:34+00:00"
-    }
-  },
-  {
-    "id": "rss:e7f8076b872e6fc0",
-    "source": "rss",
-    "url": "https://www.biopharminternational.com/view/aro-alk7-tirzepatide-weight-loss-obesity-type-2-diabetes",
-    "title": "ARO-ALK7 Plus Tirzepatide Cuts Weight About 11% in Obesity With T2DM",
-    "text": "ARO-ALK7 Plus Tirzepatide Cuts Weight About 11% in Obesity With T2DM BioPharm International\n\nARTICLE PAGE TEXT:\nArrowhead reported about 32% visceral fat reduction and a 1.6% HbA1c drop at week 24 in the combination arm, versus 1.1% with tirzepatide alone.\nArrowhead Pharmaceuticals announced on December 3, 2026, interim results from Part 2 of a phase 1/2a trial of ARO-ALK7, which the company said is the first RNA interference (RNAi) therapeutic candidate to show knockdown in humans of a gene expressed in adipocytes.¹ In adults with obesity and type 2 diabetes mellitus (T2DM), ARO-ALK7 combined with the glucagon-like peptide-1/glucose-dependent insulinotropic polypeptide receptor co-agonist tirzepatide produced greater weight loss, greater fat loss, and larger reductions in HbA1c than tirzepatide alone.¹ The data were presented December 4 at the World Congress of Insulin Resistance, Diabetes, and Cardiovascular Disease.¹\n\"ARO-ALK7 drove robust visceral fat and total fat reductions and promising improvements in weight loss versus tirzepatide alone in patients with T2DM,\" said James Hamilton , MD, chief medical officer and head of R&D at Arrowhead, in a company press release.¹\nMean reduction in subcutaneous adipose ALK7 mRNA reached up to 89%, with a duration of effect the company said supports quarterly dosing.¹ At week 24, participants receiving 200 mg ARO-ALK7 plus tirzepatide achieved about 11% body weight reduction versus about 5% on tirzepatide alone, and at week 36 the figures were about 12% versus about 7%.¹ At week 24, 13 of 14 participants receiving pooled 200 mg and 400 mg doses plus tirzepatide achieved more than 5% weight loss, compared with 4 of 9 on tirzepatide alone.¹\nAt week 24, the 200 mg combination group showed a 1.6% reduction in HbA1c versus 1.1% with tirzepatide alone, a roughly 32% reduction in visceral adipose tissue versus about 11%, and a roughly 19% reduction in total adipose tissue versus about 8%.¹ Arrowhead said the larger fat reductions were not accompanied by greater total lean tissue loss. Most treatment-emergent adverse events were mild or moderate, no serious adverse events were reported in the T2DM cohorts, and injection site reactions were the most common event.¹\nThe AROALK7-1001 study (NCT06937203) is a first-in-human, dose-escalating trial in adults aged 18 to 65 years with obesity , defined as a body mass index of 30 to 50 kg/m², and HbA1c of 6.0% to 9.5% at screening.¹ Part 2 compared 200 mg or 400 mg ARO-ALK7, given on day 1 and at week 12, plus tirzepatide 5 mg against placebo plus tirzepatide 5 mg.¹ The primary endpoint is safety, with pharmacokinetic, pharmacodynamic, and efficacy measures as secondary and exploratory endpoints.¹ The trial began in May 2025 and is listed as active and not recruiting, with primary completion estimated for February 2027.²\nARO-ALK7 silences adipocyte expression of ACVR1C , reducing production of activin receptor-like kinase 7, a receptor in a pathway regulating energy homeostasis in adipose tissue.¹ An exome-wide study of 405,569 UK Biobank participants identified 4 ACVR1C variants associated with lower waist-to-hip ratio adjusted for body mass index, and pooling across them, a 0.2-SD decrease in that ratio through ACVR1C corresponded to a 30% lower risk of T2DM (odds ratio, 0.70; 95% CI, 0.63-0.77).³\nThese are interim data from a small, early-phase trial , with 14 participants in the pooled combination arms and 9 on tirzepatide alone, and no p values were reported. The comparator was tirzepatide 5 mg, below the doses used in registration trials. In SURMOUNT-2, tirzepatide 10 mg and 15 mg reduced body weight by 12.8% and 14.7% over 72 weeks in adults with obesity and T2DM, so the figures are not directly comparable.⁴ Results have not been peer-reviewed, and weight and fat measures were secondary or exploratory endpoints.",
-    "author_name": "BioPharm International",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-04T17:24:30+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — obesity",
-      "page_fetched": true
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00",
-    "triage": {
-      "score": 7.0,
-      "category": "approvals",
-      "author_type": "media",
-      "duplicate": false,
-      "reason": "Phase 1/2a interim data: ARO-ALK7 with tirzepatide in obesity and T2DM.",
-      "at": "2026-12-06T11:08:34+00:00"
-    }
-  },
-  {
-    "id": "pubmed:43123036",
-    "source": "pubmed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43123036/",
-    "title": "AASLD-EASL Delphi consensus statement on surrogate endpoints and real-world evidence in primary biliary cholangitis.",
-    "text": "Drug development in primary biliary cholangitis (PBC) has led to the conditional approval of three second-line therapies, yet the transition to full regulatory approval remains challenging due to (1) the reliance on liver biochemistry and non-invasive measures of liver fibrosis as biomarkers of clinical outcomes, which are not accepted by regulatory authorities as validated efficacy endpoints; (2) the limited integration of real-world data and real-world evidence to complement clinical trials; and (3) the absence of harmonised and standardised use of patient-reported outcomes (PROs). To address these limitations, the European Association for the Study of the Liver (EASL) and the American Association for the Study of Liver Diseases (AASLD) commissioned an international, multi-stakeholder consensus panel to conduct a modified Delphi process to review current evidence, identify unmet research needs, and create a framework aligned with regulatory expectations to guide ongoing and future research in PBC. A total of 62 panellists, including clinicians, methodologists, regulators, industry partners, and patient representatives, were divided into three working groups and participated in regular online meetings, one in-person conference, and two online Delphi voting rounds. Response rates across the two voting sessions were 88% and 60%, respectively. The Delphi process resulted in agreement on 16 statements and 42 recommendations across the three thematic domains. Collectively, these consensus recommendations provide a comprehensive and pragmatic framework to support and expand the existing regulatory pathway for the development and approval of new therapies in PBC.",
-    "author_name": "",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-09-01T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "journal": "Hepatology (Baltimore, Md.)",
-      "doi": "10.1097/HEP.0000000000001791",
-      "pub_types": [
-        "Journal Article",
-        "Consensus Statement"
-      ],
-      "first_author": ""
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00",
-    "triage": {
-      "score": 8.0,
-      "category": "research",
-      "author_type": "organisation",
-      "duplicate": false,
-      "reason": "AASLD-EASL Delphi consensus on PBC surrogate endpoints and regulatory evidence.",
-      "at": "2026-12-06T11:08:34+00:00"
-    }
-  },
-  {
     "id": "pubmed:43143529",
     "source": "pubmed",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43143529/",
@@ -225,8 +29,38 @@
       "category": "research",
       "author_type": "person",
       "duplicate": false,
-      "reason": "Diabetologia donor study on pancreas morphology in type 1 diabetes",
-      "at": "2026-12-06T11:08:44+00:00"
+      "reason": "Photogrammetric study of pancreas morphology across the T1D lifespan",
+      "at": "2026-12-06T14:28:23+00:00"
+    }
+  },
+  {
+    "id": "rss:06743d766cfdd0d4",
+    "source": "rss",
+    "url": "https://finance.biggo.com/news/d1ef4b1e-476d-4e0c-9903-e90b00ff7635",
+    "title": "China's first oral GLP-1 weight-loss drug begins commercial supply as Eli Lilly races for share of multibillion-yuan weight management market",
+    "text": "China's first oral GLP-1 weight-loss drug begins commercial supply as Eli Lilly races for share of multibillion-yuan weight management market BigGo Finance\n\nARTICLE PAGE TEXT:\nEli Lilly China announced in early December that it has officially begun commercial supply of its oral GLP-1 weight-loss drug orforglipron (branded Muuyouoda), with the first batches entering medical institutions, retail pharmacies and regulatory-compliant e-commerce platforms across China. Patients can purchase the drug with a doctor's prescription. The drug was approved by China's National Medical Products Administration on November 10, 2026, as a Class 1 new drug for adult weight management, making it the first oral GLP-1 weight-loss drug approved in China.\nLilly thus becomes the first multinational pharmaceutical company to launch an oral GLP-1 weight-loss drug in the Chinese market, opening the window ahead of competitor Novo Nordisk. The small-molecule drug is a once-daily oral formulation. It was previously launched in the United States in April and in the United Kingdom in August, and received Canadian approval earlier this week. Lilly is currently pursuing approvals in more than 40 countries.\nThe significance of the oral formulation goes beyond a change in delivery method. Compared with injectables that require subcutaneous administration, oral GLP-1 drugs are closer to everyday medication habits, reducing patients' psychological burden and lowering the barrier to use — particularly critical for weight-management populations requiring long-term maintenance therapy. The industry has split into two technological pathways in the oral segment: oral peptides represented by oral semaglutide, and oral small molecules represented by orforglipron.\nCompetition in the Chinese market is already crowded. As of October 16, 2026, China had 15 approved GLP-1 drugs, two of which are improved new drugs. More than 20 pipelines have been submitted for market approval in China, 14 of which are improved or generic versions of semaglutide, with particularly intense homogeneous competition in the diabetes segment. However, the strategic position of weight-loss indications is rising, with mazdutide directly adopting weight loss as its lead indication.\nSales data confirm the pace of demand expansion. According to Yaozhi all-channel sales data, GLP-1 drug sales in China reached 13.7 billion yuan (approximately $2.1 billion) in 2025 and already reached 11.1 billion yuan (approximately $1.7 billion) in the first half of 2026, with semaglutide and tirzepatide clearly leading and mazdutide growing rapidly.\nGlobal supply stays tight as API demand could rise nearly tenfold\nAccording to Reuters, Lilly's supply launch in China comes as the global GLP-1 industry enters a super-cycle marked by rapid demand expansion and lagging capacity ramp-up. HSBC Qianhai Securities noted in a special report titled \"GLP-1 Value Chain Analysis\" that GLP-1 drugs became the highest-selling drug class globally last year, with supply expected to remain tight for the next three years.\nThe institution estimates that global GLP-1 sales have expanded at a compound annual growth rate of over 50% since 2018, reaching $77 billion in 2025 and approximately $47 billion in the first half of 2026. But penetration remains early-stage: fewer than 1% of obese patients globally receive branded anti-obesity medications, and GLP-1 accounts for about 7% of total global diabetes prescriptions.\nDemand expansion is driven by indication expansion and formulation iteration. Beyond weight loss and diabetes, indications such as metabolic dysfunction-associated steatohepatitis, cardiovascular risk reduction and obstructive sleep apnea are being explored, with chronic kidney disease and heart failure with preserved ejection fraction pipelines expected to gain approval between 2027 and 2028. The ramp-up of oral formulations directly reshapes the upstream demand structure — because oral formulations have lower gastrointestinal bioavailability, per-dose and annual dosing amounts are significantly higher than injectables.\nNote: Data from HSBC Qianhai Securities estimates; API demand CAGR of 57% from",
+    "author_name": "BigGo Finance",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-06T00:55:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — obesity",
+      "page_fetched": true
+    },
+    "collected_at": "2026-12-06T05:08:24+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "approvals",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "China's first oral GLP-1 obesity drug begins commercial supply; thin text",
+      "at": "2026-12-06T14:28:23+00:00"
     }
   },
   {
@@ -254,37 +88,8 @@
       "category": "policy",
       "author_type": "organisation",
       "duplicate": false,
-      "reason": "EMA marks publication of major EU pharmaceutical legislation reform.",
-      "at": "2026-12-06T11:08:34+00:00"
-    }
-  },
-  {
-    "id": "rss:f2f4d3eab3ffd952",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUFpiVF85V1R6em5XODc2OGNOOVkxZUdBQTJEX2JoVmpnVGFaUTRxSjc5TDZFelA0TlNYV19ybWxSZUlaOWliU3h0NHpxakdhdGRDbWRFcDdrX2laLVRROTRpNE5RYXhCU2VVVmRTNFFob3BnUDR2QzZCZHd5VXV4ZTJ0Z2xvMFJMMjVuUWtYLVJaeTN4TU1lbXFkN1g0eU1NXzZkYlQ5ZXNLbzdoQUVLWGNZa3B5SlpOTDBBQ21vTzlJbDhDenc?oc=5",
-    "title": "People with chronic kidney disease account for one-fifth of hospital inpatient deaths – study",
-    "text": "People with chronic kidney disease account for one-fifth of hospital inpatient deaths – study Irish Medical Times",
-    "author_name": "Irish Medical Times",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-05T08:08:14+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — kidney disease"
-    },
-    "collected_at": "2026-12-05T21:21:05+00:00",
-    "triage": {
-      "score": 7.0,
-      "category": "research",
-      "author_type": "media",
-      "duplicate": false,
-      "reason": "Study on CKD share of inpatient deaths; notable kidney data",
-      "at": "2026-12-06T11:08:44+00:00"
+      "reason": "EMA on publication of new EU pharmaceutical legislation; access relevance",
+      "at": "2026-12-06T14:28:23+00:00"
     }
   },
   {
@@ -312,8 +117,8 @@
       "category": "research",
       "author_type": "organisation",
       "duplicate": false,
-      "reason": "LUMC study confirming 60% kidney function CKD threshold",
-      "at": "2026-12-06T11:08:44+00:00"
+      "reason": "LUMC study confirms 60% kidney function threshold in CKD",
+      "at": "2026-12-06T14:28:23+00:00"
     }
   },
   {
@@ -341,8 +146,8 @@
       "category": "approvals",
       "author_type": "media",
       "duplicate": false,
-      "reason": "Rare kidney drug reimbursement in Denmark with efficacy conditions",
-      "at": "2026-12-06T11:08:44+00:00"
+      "reason": "CSL rare kidney drug reimbursed in Denmark with efficacy conditions",
+      "at": "2026-12-06T14:28:23+00:00"
     }
   },
   {
@@ -370,8 +175,8 @@
       "category": "research",
       "author_type": "media",
       "duplicate": false,
-      "reason": "Comparison of SGLT2i versus metformin first-line in early T2D",
-      "at": "2026-12-06T11:08:44+00:00"
+      "reason": "Trial comparison of first-line SGLT2 inhibitor versus metformin in early T2D",
+      "at": "2026-12-06T14:28:23+00:00"
     }
   },
   {
@@ -399,8 +204,8 @@
       "category": "policy",
       "author_type": "media",
       "duplicate": false,
-      "reason": "Projected Medicare GLP-1 costs versus CBO estimate; policy relevance",
-      "at": "2026-12-06T11:08:44+00:00"
+      "reason": "Analysis of GLP-1 Medicare costs versus CBO estimate; policy relevance",
+      "at": "2026-12-06T14:28:23+00:00"
     }
   },
   {
@@ -428,8 +233,8 @@
       "category": "research",
       "author_type": "media",
       "duplicate": false,
-      "reason": "Semaglutide signal in alcohol-related liver disease; notable liver data",
-      "at": "2026-12-06T11:08:44+00:00"
+      "reason": "Semaglutide shows promise in alcohol-related liver disease study",
+      "at": "2026-12-06T14:28:23+00:00"
     }
   },
   {
@@ -457,8 +262,37 @@
       "category": "policy",
       "author_type": "media",
       "duplicate": false,
-      "reason": "Kuwait health ministry expands home dialysis; national policy decision",
-      "at": "2026-12-06T11:08:44+00:00"
+      "reason": "Kuwait health ministry expands home dialysis and tightens safety rules",
+      "at": "2026-12-06T14:28:23+00:00"
+    }
+  },
+  {
+    "id": "rss:08907f99447dc6b8",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMFBLTVFDTWxSZjNzczZObnc0M0lpcjJRa04xVmtldGtob3VscnViSGRzYTNoTGdIUEptWTNid0FrRldETS1yWVZ0M1Y0dExuaThLZ3RfU0E2NVR0cG1aNDNOZzJGOVYxUUFaNTg3ZWU0ZlBhd0FGbDBrX0I1aUhkLTlOSDhfT1lmRWlZOF8yN2hvTGs2RGVlUlg5bndNcko3WFVMZjZQbnVqdw?oc=5",
+    "title": "GLP-1 Lowers Recurrence and Mortality in Breast Cancer Survivors",
+    "text": "GLP-1 Lowers Recurrence and Mortality in Breast Cancer Survivors EMJ",
+    "author_name": "EMJ",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-04T14:38:08+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — cardiometabolic"
+    },
+    "collected_at": "2026-12-06T14:28:12+00:00",
+    "triage": {
+      "score": 7.0,
+      "category": "research",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "Notable study on GLP-1 and breast cancer survivor outcomes.",
+      "at": "2026-12-06T14:28:30+00:00"
     }
   }
 ]

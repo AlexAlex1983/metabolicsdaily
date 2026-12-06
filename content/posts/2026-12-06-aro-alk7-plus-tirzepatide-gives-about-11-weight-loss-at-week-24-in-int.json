@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-06-aro-alk7-plus-tirzepatide-gives-about-11-weight-loss-at-week-24-in-int",
+  "headline": "ARO-ALK7 plus tirzepatide gives about 11% weight loss at week 24 in interim phase 1/2a data",
+  "dek": "Arrowhead reported interim results in adults with obesity and type 2 diabetes, with greater weight, fat and HbA1c reductions than tirzepatide alone in a small early-phase trial.",
+  "body": "Arrowhead Pharmaceuticals announced interim results from Part 2 of its phase 1/2a trial of ARO-ALK7 on 3 December 2026, with the data presented on 4 December at the World Congress of Insulin Resistance, Diabetes, and Cardiovascular Disease. The company described ARO-ALK7 as the first RNA interference candidate to show knockdown in humans of a gene expressed in adipocytes.\n\nAt week 24, participants given 200 mg ARO-ALK7 plus tirzepatide achieved about 11% body weight reduction, versus about 5% on tirzepatide alone. At week 36 the figures were about 12% and about 7%. HbA1c fell by 1.6% in the 200 mg combination group versus 1.1% with tirzepatide alone. Visceral adipose tissue fell by roughly 32% versus about 11%, and total adipose tissue by roughly 19% versus about 8%. Arrowhead said the larger fat reductions did not come with greater total lean tissue loss. Most adverse events were mild or moderate, no serious adverse events were reported in the T2DM cohorts, and injection site reactions were the most common event.\n\nThe AROALK7-1001 study (NCT06937203) enrolled adults aged 18 to 65 with obesity and HbA1c of 6.0% to 9.5%. Part 2 compared 200 mg or 400 mg ARO-ALK7, given on day 1 and at week 12, plus tirzepatide 5 mg against placebo plus tirzepatide 5 mg. The primary endpoint is safety.\n\nThe data come from 14 participants in the pooled combination arms and 9 on tirzepatide alone, and no p values were reported. The comparator dose is below those used in registration trials, and the results have not been peer-reviewed. Weight and fat measures were secondary or exploratory endpoints.",
+  "key_quote": "ARO-ALK7 drove robust visceral fat and total fat reductions and promising improvements in weight loss versus tirzepatide alone in patients with T2DM",
+  "tags": [
+    "obesity",
+    "type-2",
+    "trial",
+    "therapeutics",
+    "glp-1"
+  ],
+  "people": [
+    "James Hamilton"
+  ],
+  "for_patients": "An early, small trial in adults with obesity and type 2 diabetes found that adding an experimental injection, ARO-ALK7, to tirzepatide led to more weight and fat loss than tirzepatide alone. The results are interim and have not yet been peer-reviewed.",
+  "category": "approvals",
+  "score": 7.0,
+  "created_at": "2026-12-06T14:29:06+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.biopharminternational.com/view/aro-alk7-tirzepatide-weight-loss-obesity-type-2-diabetes"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:e7f8076b872e6fc0",
+    "source": "rss",
+    "url": "https://www.biopharminternational.com/view/aro-alk7-tirzepatide-weight-loss-obesity-type-2-diabetes",
+    "title": "ARO-ALK7 Plus Tirzepatide Cuts Weight About 11% in Obesity With T2DM",
+    "author_name": "BioPharm International",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-04T17:24:30+00:00",
+    "extra": {
+      "feed": "Google News — obesity",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

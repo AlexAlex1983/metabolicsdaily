@@ -1,0 +1,47 @@
+{
+  "slug": "2026-12-06-aasld-easl-delphi-panel-agrees-16-statements-and-42-recommendations-on",
+  "headline": "AASLD-EASL Delphi panel agrees 16 statements and 42 recommendations on PBC endpoints and real-world evidence",
+  "dek": "An international panel of 62 experts has produced a consensus framework to support regulatory approval of new primary biliary cholangitis therapies, published in Hepatology.",
+  "body": "A consensus statement published in Hepatology sets out a framework for the development and approval of new therapies in primary biliary cholangitis (PBC), according to the study abstract. It was produced through a modified Delphi process commissioned by the European Association for the Study of the Liver (EASL) and the American Association for the Study of Liver Diseases (AASLD).\n\nThe authors note that three second-line therapies for PBC have received conditional approval, but that moving to full regulatory approval remains challenging. They cite three reasons: reliance on liver biochemistry and non-invasive measures of liver fibrosis as biomarkers of clinical outcomes, which regulators do not accept as validated efficacy endpoints; limited integration of real-world data and real-world evidence alongside clinical trials; and the lack of harmonised, standardised use of patient-reported outcomes (PROs).\n\nThe international, multi-stakeholder panel comprised 62 panellists, including clinicians, methodologists, regulators, industry partners and patient representatives. They were split into three working groups and took part in regular online meetings, one in-person conference and two online Delphi voting rounds. Response rates were 88% for the first voting round and 60% for the second.\n\nThe process produced agreement on 16 statements and 42 recommendations across three thematic domains. According to the authors, the recommendations offer a comprehensive and pragmatic framework to support and expand the existing regulatory pathway for new PBC therapies, and to guide ongoing and future research.",
+  "key_quote": "Collectively, these consensus recommendations provide a comprehensive and pragmatic framework to support and expand the existing regulatory pathway for the development and approval of new therapies in PBC.",
+  "tags": [
+    "liver",
+    "guidelines",
+    "therapeutics",
+    "policy"
+  ],
+  "people": [],
+  "for_patients": "Liver specialists, regulators, industry and patient representatives agreed recommendations on how future treatments for primary biliary cholangitis should be tested and assessed, including using patient-reported outcomes and real-world evidence.",
+  "category": "research",
+  "score": 8.0,
+  "created_at": "2026-12-06T14:29:14+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43123036/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43123036",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43123036/",
+    "title": "AASLD-EASL Delphi consensus statement on surrogate endpoints and real-world evidence in primary biliary cholangitis.",
+    "author_name": "",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-09-01T00:00:00+00:00",
+    "extra": {
+      "journal": "Hepatology (Baltimore, Md.)",
+      "doi": "10.1097/HEP.0000000000001791",
+      "pub_types": [
+        "Journal Article",
+        "Consensus Statement"
+      ],
+      "first_author": ""
+    }
+  },
+  "status": "ready"
+}
