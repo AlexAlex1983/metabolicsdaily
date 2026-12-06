@@ -63,5 +63,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-06T10:30:19+00:00"
+  },
+  "2026-12-06-aro-alk7-plus-tirzepatide-gives-about-11-weight-loss-at-week-24-in-int": {
+    "kind": "readout",
+    "body": "Arrowhead Pharmaceuticals",
+    "subject": "ARO-ALK7",
+    "condition": "obesity and type 2 diabetes",
+    "country": "",
+    "outcome": "results reported",
+    "date": "2026-12-03",
+    "date_basis": "event",
+    "v": 1,
+    "at": "2026-12-06T16:30:17+00:00"
   }
 }
