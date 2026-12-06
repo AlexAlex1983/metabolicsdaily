@@ -39,5 +39,17 @@
     "date_basis": "event",
     "v": 1,
     "at": "2026-12-06T09:00:16+00:00"
+  },
+  "2026-12-06-nice-recommends-wegovy-for-some-adults-with-mash-in-final-draft-guidan": {
+    "kind": "approval",
+    "body": "National Institute for Health and Care Excellence (NICE)",
+    "subject": "Wegovy",
+    "condition": "non-cirrhotic MASH",
+    "country": "UK",
+    "outcome": "recommended for approval",
+    "date": "2026-12-06",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-06T09:30:17+00:00"
   }
 }
