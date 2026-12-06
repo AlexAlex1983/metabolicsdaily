@@ -193,6 +193,17 @@ def run(stats: dict | None = None) -> None:
     acfg, base = cfg["amplify"], cfg["site"]["base_url"].rstrip("/")
     queue = read_json(AMPLIFY_QUEUE, [])
     done = []
+    # X pay-per-use: a post with a link costs about $0.20, so cap posts over any 24 hours.
+    x_cap = int(acfg.get("x_max_per_day", 0) or 0)   # 0 = no cap
+    x_24h = 0
+    if x_cap:
+        import datetime as dt
+        from .util import now, parse_date
+        day_ago = now() - dt.timedelta(hours=24)
+        for p in POSTS.glob("*.json"):
+            at = parse_date(((read_json(p, {}) or {}).get("shared") or {}).get("x_at"))
+            if at and at > day_ago:
+                x_24h += 1
     for slug in queue:
         path = POSTS / f"{slug}.json"
         rec = read_json(path, None)
@@ -202,10 +213,15 @@ def run(stats: dict | None = None) -> None:
         url = f"{base}/news/{slug}/"
         shared = rec.setdefault("shared", {})
         retry = False
-        if acfg["x_post"] and "x" not in shared:
+        if acfg["x_post"] and "x" not in shared and x_cap and x_24h >= x_cap:
+            log.info("X: daily cap of %d reached, %s is not posted on X", x_cap, slug)
+        elif acfg["x_post"] and "x" not in shared:
             tid = post_x(rec, url, acfg)
             if tid:
                 shared["x"] = tid
+                from .util import now as _now
+                shared["x_at"] = _now().isoformat(timespec="seconds")
+                x_24h += 1
             elif os.environ.get("X_ACCESS_TOKEN"):
                 attempts = rec.get("x_attempts", 0) + 1
                 rec["x_attempts"] = attempts
