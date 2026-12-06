@@ -1,5 +1,5 @@
 {
-  "slug": "2026-12-05-semaglutide-lowers-postprandial-glucose-and-empagliflozin-lowers-prepr",
+  "slug": "2026-12-06-semaglutide-lowers-postprandial-glucose-and-empagliflozin-lowers-prepr",
   "headline": "Semaglutide lowers postprandial glucose and empagliflozin lowers preprandial glucose in type 1 diabetes on AID",
   "dek": "A post hoc analysis of two crossover trials found the two adjunct drugs affected different parts of the meal-time glucose profile in adults using automated insulin delivery.",
   "body": "Empagliflozin and semaglutide, used as adjuncts to automated insulin delivery (AID), appear to improve different aspects of meal-time glucose control in adults with type 1 diabetes, according to a post hoc analysis published in Diabetologia.\n\nThe researchers analysed data from two randomised crossover trials (NCT03979352 and NCT05205928). The first compared empagliflozin 25 mg with placebo for 4 weeks. The second compared semaglutide at up to 1 mg with placebo for 4 weeks, after an 11-week titration to maximum tolerated dose. In total, 3283 meals were analysed, and outcomes were placebo-corrected and summarised as medians of participant-level results.\n\nCarbohydrate per meal was not reduced with empagliflozin (difference -2 g; p=0.44) but was reduced with semaglutide (-7 g; p<0.001). Preprandial glucose was lower with empagliflozin (-0.9 mmol/l; p=0.0029) but not with semaglutide (0.2 mmol/l; p=0.38).\n\nPostprandial results went the other way. Glucose excursion and 4-hour incremental area under the curve were lower with semaglutide (-0.6 mmol/l; p=0.0017, and -2.4 mmol/l × h; p=0.0014), but not with empagliflozin (-0.2 mmol/l; p=0.81, and 1.2 mmol/l × h; p=0.3). Total 4-hour insulin delivery, covering preprandial and postprandial periods, was lower with both empagliflozin (-1.1 U; p<0.001) and semaglutide (-3.0 U; p<0.001).\n\nThe authors concluded that empagliflozin improves preprandial glucose levels while semaglutide improves postprandial glucose levels.",
@@ -47,5 +47,7 @@
       "first_author": "Adnan Jafar"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-06T10:45:12+00:00",
+  "shared": {}
 }
