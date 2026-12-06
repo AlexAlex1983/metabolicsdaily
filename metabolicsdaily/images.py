@@ -7,6 +7,7 @@ Only pictures the editor has the right to use go in that folder.
 """
 from __future__ import annotations
 
+import re
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont, ImageOps
@@ -91,11 +92,29 @@ def fit_headline(text: str, max_w: int, max_h: int):
     return f, lines, lh
 
 
+_SMALL = {"and", "of", "the", "in", "for", "on", "&"}
+
+
+def journal_name(title: str) -> str:
+    """PubMed's catalogue title as people say it: "Hepatology (Baltimore, Md.)" -> "Hepatology",
+    "The Lancet. Diabetes & endocrinology" -> "The Lancet Diabetes & Endocrinology",
+    "BMJ (Clinical research ed.)" -> "BMJ", "JAMA network open" -> "JAMA Network Open"."""
+    t = re.sub(r"\s*\([^)]*\)\s*$", "", title or "").strip()
+    t = re.sub(r"\.\s+", " ", t).rstrip(". ")
+    words = t.split()
+    out = []
+    for i, w in enumerate(words):
+        if w.islower() and (i == 0 or w not in _SMALL):
+            w = w[0].upper() + w[1:]
+        out.append(w)
+    return " ".join(out)
+
+
 def source_label(rec: dict) -> str:
     src = rec.get("source") or {}
     extra = src.get("extra") or {}
     if src.get("source") == "pubmed" and extra.get("journal"):
-        return extra["journal"]
+        return journal_name(extra["journal"])
     return src.get("author_name") or "Metabolics Daily"
 
 
