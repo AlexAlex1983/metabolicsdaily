@@ -1,5 +1,5 @@
 {
-  "slug": "2026-12-05-single-islet-proteomics-links-matrix-remodelling-to-immune-activation",
+  "slug": "2026-12-06-single-islet-proteomics-links-matrix-remodelling-to-immune-activation",
   "headline": "Single-islet proteomics links matrix remodelling to immune activation in presymptomatic type 1 diabetes",
   "dek": "Proteomic profiling of 439 islet sections from three autoantibody-positive donors suggests islet immune activation and beta cell changes follow distinct or phase-shifted paths.",
   "body": "Researchers have used single-islet proteomics to examine how islets differ within the same donor in early type 1 diabetes, according to a study in Diabetologia. The work, led by Shane S Kelly, Soumyadeep Sarkar, Sarai M Williams and colleagues, covered three multiple autoantibody-positive donors representing the transition from stage 1 to stage 2 type 1 diabetes, alongside three matched non-diabetic control donors.\n\nThe team isolated 439 individual islet sections by laser microdissection after multiplex immunohistochemistry for insulin, glucagon and CD3. Proteomic profiles were generated with nanoPOTS coupled with mass spectrometry. Unsupervised clustering and machine learning identified two molecular signatures of about 40 proteins each: an islet immune response signature (IIRS) and a beta cell profile (BCP). These allowed the authors to resolve separate pseudo-time trajectories of immune activation and altered beta cell states.\n\nExtracellular matrix remodelling and mRNA processing pathways were closely associated with progressive immune activation and altered beta cell states. Hyaluronan metabolism was tightly linked to immune activation. The hyaluronan stabiliser ITIH5 correlated positively with IIRS in non-diabetic donors (mean r=0.37), but this was lost in autoantibody-positive donors (mean r=-0.07). The lysosomal hyaluronan-degrading enzymes HEXA and HEXB correlated positively with IIRS (mean r=0.50) only in the autoantibody-positive group, which the authors said signals a shift towards matrix degradation alongside immune activation.\n\nMatrix-degrading proteins, including QSOX1, FBLN7, FAP and DPP4, correlated negatively with BCP. IIRS and BCP themselves correlated only weakly (r=0.13), indicating that local immune activation is largely uncoupled from beta cell alterations across individual islets. The authors concluded that the two processes progress along distinct or phase-shifted trajectories.",
@@ -45,5 +45,7 @@
       "first_author": "Shane S Kelly"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-06T13:00:13+00:00",
+  "shared": {}
 }
