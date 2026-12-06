@@ -1,0 +1,51 @@
+{
+  "slug": "2026-12-06-bariatric-surgery-linked-to-39-lower-myocardial-infarction-risk-in-met",
+  "headline": "Bariatric surgery linked to 39% lower myocardial infarction risk in meta-analysis of 21 cohort studies",
+  "dek": "A systematic review in Obesity Reviews found bariatric surgery was associated with a lower risk of myocardial infarction, with a consistent benefit in people with type 2 diabetes.",
+  "body": "A systematic review and meta-analysis has found that bariatric surgery is associated with a significantly lower risk of myocardial infarction among people with obesity. The work was published in Obesity Reviews, the journal of the International Association for the Study of Obesity.\n\nFollowing the 2020 PRISMA guidelines, the authors analysed 21 cohort studies encompassing 1,121,335 participants. Bariatric surgery was associated with a hazard ratio of 0.61 for myocardial infarction (95% CI: 0.51-0.72; p < 0.00001).\n\nIn subgroup analysis, the benefit was consistent among individuals with type 2 diabetes. In the subgroup with morbid obesity, the association did not reach statistical significance.\n\nThe authors, led by Belia Nurmaulida Anindito Putri, Alfatih Muhammad Ismail and Ali Mustofa, suggested that the protective association may be explained by improvements in metabolic profile, reduced systemic and local vascular inflammation, and enhanced coronary microvascular function after surgery. They concluded that bariatric surgery is associated with a reduced risk of myocardial infarction among individuals with obesity, particularly those with type 2 diabetes.\n\nThe analysis was based on cohort studies, and the findings describe an association.",
+  "key_quote": "bariatric surgery is associated with a reduced risk of myocardial infarction among individuals with obesity, particularly those with type 2 diabetes",
+  "tags": [
+    "obesity",
+    "type-2",
+    "cardiometabolic",
+    "diabetes"
+  ],
+  "people": [
+    "Belia Nurmaulida Anindito Putri",
+    "Alfatih Muhammad Ismail",
+    "Ali Mustofa"
+  ],
+  "for_patients": "A large review of 21 studies found that people with obesity who had weight-loss (bariatric) surgery had a lower risk of heart attack, and the benefit was consistent in those with type 2 diabetes. The studies show an association, not proof of cause.",
+  "category": "research",
+  "score": 8.0,
+  "created_at": "2026-12-06T08:09:14+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43126496/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43126496",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43126496/",
+    "title": "Bariatric Surgery and Risk of Myocardial Infarction: A Systematic Review and Meta-Analysis.",
+    "author_name": "Belia Nurmaulida Anindito Putri, Alfatih Muhammad Ismail, Ali Mustofa et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "extra": {
+      "journal": "Obesity reviews : an official journal of the International Association for the Study of Obesity",
+      "doi": "10.1111/obr.70266",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "first_author": "Belia Nurmaulida Anindito Putri"
+    }
+  },
+  "status": "ready"
+}
