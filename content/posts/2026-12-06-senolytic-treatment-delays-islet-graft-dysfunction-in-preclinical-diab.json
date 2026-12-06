@@ -46,5 +46,7 @@
       "first_author": "Kanako Iwasaki"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-06T14:00:15+00:00",
+  "shared": {}
 }
