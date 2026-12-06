@@ -1,0 +1,41 @@
+{
+  "slug": "2026-12-06-five-year-mortality-reached-62-3-after-major-lower-limb-amputation-in",
+  "headline": "Five-year mortality reached 62.3% after major lower-limb amputation in Austrian patients with diabetes",
+  "dek": "A study in Cardiovascular Diabetology reports a median survival of 25.9 months after major lower-extremity amputation in patients with diabetes in Austria between 2018 and 2023.",
+  "body": "Mortality remains substantially high among patients with diabetes after major lower-extremity amputation, according to a study published in Cardiovascular Diabetology.\n\nAmong patients in Austria who underwent these procedures between 2018 and 2023, the cumulative five-year all-cause mortality rate was 62.3%. Median survival was 25.9 months.\n\nThe study identified older age, above-knee amputation, heart failure and a higher overall comorbidity burden as major predictors of mortality. These factors predicted death both in the early postoperative period and over the longer term.\n\nAccording to the report, the findings highlight the poor long-term prognosis in this high-risk population and the importance of comprehensive cardiovascular and comorbidity management.",
+  "key_quote": "the cumulative five-year all-cause mortality rate was 62.3%, with a median survival of just 25.9 months",
+  "tags": [
+    "diabetes",
+    "cardiometabolic",
+    "trial"
+  ],
+  "people": [],
+  "for_patients": "A study in Austria found that many people with diabetes who had a major leg amputation died within five years. Older age, heart failure and having several other health conditions were linked to higher risk of death.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-06T20:09:09+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://medicaldialogues.in/amp/diabetes-endocrinology/news/high-five-year-mortality-following-major-lower-extremity-amputation-substantially-high-in-diabetes-patients-study-184583"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:38c141619f1d5bd1",
+    "source": "rss",
+    "url": "https://medicaldialogues.in/amp/diabetes-endocrinology/news/high-five-year-mortality-following-major-lower-extremity-amputation-substantially-high-in-diabetes-patients-study-184583",
+    "title": "High Five-Year Mortality Following Major Lower-Extremity Amputation Substantially High in Diabetes...",
+    "author_name": "Medical Dialogues",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-05T03:30:01+00:00",
+    "extra": {
+      "feed": "Google News — metabolic approvals",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

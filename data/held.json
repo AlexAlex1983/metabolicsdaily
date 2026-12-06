@@ -252,5 +252,52 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-06-serious-liver-disease-ranked-second-among-major-type-2-diabetes-compli",
+    "headline": "Serious liver disease ranked second among major type 2 diabetes complications in Swedish study",
+    "dek": "A Diabetes Care analysis of 539,914 people found major adverse liver outcomes were the second most frequent serious complication after cardiovascular events over five years.",
+    "body": "Serious liver disease may deserve greater attention during routine type 2 diabetes care, according to a population study published in Diabetes Care. Researchers used Sweden's national diabetes and healthcare registers to examine how often people with type 2 diabetes experienced major health complications. The study included 539,914 people registered between 2002 and 2022.\n\nRather than examining liver disease in isolation, the researchers compared its frequency with several other recognised diabetes-related complications. Over five years, major cardiovascular events remained the most frequently recorded outcome, affecting approximately 11.2% of participants. Major adverse liver outcomes ranked second.\n\nThe figures relate to the specific serious outcomes defined by the researchers. They do not mean that liver disease is generally more common than all forms of kidney disease, neuropathy or retinopathy.\n\nRoutine diabetes care already includes monitoring for kidney disease, diabetic retinopathy and cardiovascular disease. The researchers argue that serious liver disease should receive appropriate attention alongside these established complications.\n\nThe study was observational and used Swedish healthcare records, so differences in diagnostic practices, treatment and how complications were recorded could influence the comparisons. It also did not test whether introducing a new liver-screening programme would prevent serious disease or improve survival.",
+    "key_quote": "Serious liver disease may deserve greater attention during routine type 2 diabetes care",
+    "tags": [
+      "type-2",
+      "liver",
+      "masld",
+      "cardiometabolic",
+      "screening"
+    ],
+    "people": [],
+    "for_patients": "A large Swedish study of people with type 2 diabetes found that serious liver problems were the second most commonly recorded major complication over five years, after cardiovascular events such as heart attack or stroke.",
+    "category": "research",
+    "score": 7.0,
+    "created_at": "2026-12-06T20:08:56+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "for_patients: it says cardiovascular events are \"such as heart attack or stroke\". The source never says which events were counted as major cardiovascular events, so this is an added fact.",
+        "for_patients: it says liver problems were \"the second most commonly recorded major complication\" without the source's caveat. The source says the ranking covers only the specific serious outcomes the researchers selected, and the plain-language box could mislead without that.",
+        "The dek and headline present the ranking as general (\"second most frequent serious complication\"). The source limits it to the researchers' selected, defined outcomes, so this slightly overstates it."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://www.diabetes.co.uk/news/2026/dec/serious-liver-disease-ranks-second-among-major-complications-in-study-of-540000-people-with-type-2-diabetes.html"
+    },
+    "mentions": [],
+    "source": {
+      "id": "rss:b57ae8db656fdf54",
+      "source": "rss",
+      "url": "https://www.diabetes.co.uk/news/2026/dec/serious-liver-disease-ranks-second-among-major-complications-in-study-of-540000-people-with-type-2-diabetes.html",
+      "title": "Serious liver disease ranks second among major complications in study of 540,000 people with type 2 diabetes",
+      "author_name": "Diabetes.co.uk",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-05T05:12:11+00:00",
+      "extra": {
+        "feed": "Google News — diabetes",
+        "page_fetched": true
+      }
+    },
+    "status": "held"
   }
 ]

@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-06-biykem-bozkurt-synchronize-cvot-confirms-survodutide-s-cardiovascular",
+  "headline": "Biykem Bozkurt: SYNCHRONIZE-CVOT confirms survodutide's cardiovascular safety via noninferiority",
+  "dek": "The trial's principal investigator told HCPLive that a confidence interval crossing 1.0 is expected in a noninferiority design, and that the upper bound of 1.18 sits below regulatory thresholds.",
+  "body": "Biykem Bozkurt, MD, PhD, principal investigator of SYNCHRONIZE-CVOT, discussed the trial's results with HCPLive after presenting them at the American Heart Association Scientific Sessions 2026 in Chicago. Bozkurt is senior dean of faculty, Cain Chair and Professor of Medicine, and Director of the Winters Center for Heart Failure at Baylor College of Medicine.\n\nThe phase 3 trial tested Boehringer Ingelheim's investigational dual glucagon/GLP-1 receptor agonist survodutide, given once weekly at 3.6 mg or 6 mg, against placebo. It enrolled patients with a BMI of 27 kg/m² or above and established cardiovascular disease, or at least two obesity complications or cardiovascular risk factors. A primary endpoint event occurred in 136 of 3,671 patients in the survodutide arms and 76 of 1,836 in the placebo arm (HR, 0.89; 95% CI, 0.67-1.18). Gastrointestinal effects were the most frequent adverse events.\n\nAsked how clinicians should read a confidence interval that includes 1.0, Bozkurt said noninferiority trials are designed to establish safety rather than superiority, so such an interval is not unexpected. She noted that the US Food and Drug Administration's 2008 guidance for type 2 diabetes therapies recommended an upper bound below 1.8, with a stricter 1.3 used for stronger reassurance. The observed upper bound of 1.18 was below both, she said.\n\nBozkurt concluded that, in participants with obesity and established cardiovascular disease, chronic kidney disease or elevated cardiovascular risk, survodutide met its primary endpoint and established cardiovascular safety by showing noninferiority to placebo for major adverse cardiovascular events.",
+  "key_quote": "It is important to recognize that noninferiority trials are designed primarily to establish safety rather than superiority.",
+  "tags": [
+    "obesity",
+    "cardiometabolic",
+    "glp-1",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [
+    "Biykem Bozkurt"
+  ],
+  "for_patients": "In a trial of adults with obesity and heart disease or risk factors, the investigational drug survodutide was shown to be no worse than placebo for serious heart events such as heart attack and stroke. Stomach and gut side effects were the most common.",
+  "category": "voices",
+  "score": 8.0,
+  "created_at": "2026-12-06T20:08:42+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.hcplive.com/view/interpreting-survodutide-s-cv-safety-data-from-synchronize-cvot-with-biykem-bozkurt-md-phd"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:4c5ff0c8879495c1",
+    "source": "rss",
+    "url": "https://www.hcplive.com/view/interpreting-survodutide-s-cv-safety-data-from-synchronize-cvot-with-biykem-bozkurt-md-phd",
+    "title": "Interpreting Survodutide's CV Safety Data From SYNCHRONIZE-CVOT, With Biykem Bozkurt, MD, PhD",
+    "author_name": "HCPLive",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-06T20:05:58+00:00",
+    "extra": {
+      "feed": "Google News — cardiometabolic",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
