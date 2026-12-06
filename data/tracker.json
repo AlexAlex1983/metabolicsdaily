@@ -51,5 +51,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-06T09:30:17+00:00"
+  },
+  "2026-12-06-oral-vk2735-achieved-up-to-12-2-weight-loss-at-13-weeks-in-phase-2-obe": {
+    "kind": "readout",
+    "body": "",
+    "subject": "VENTURE-Oral",
+    "condition": "obesity",
+    "country": "US",
+    "outcome": "results reported",
+    "date": "2026-12-06",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-06T10:30:19+00:00"
   }
 }
