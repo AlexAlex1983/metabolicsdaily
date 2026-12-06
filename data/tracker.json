@@ -27,5 +27,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-06T08:00:16+00:00"
+  },
+  "2026-12-06-who-publishes-first-guidelines-on-diagnosing-and-managing-type-1-diabe": {
+    "kind": "policy",
+    "body": "World Health Organisation",
+    "subject": "first guidelines on the diagnosis and management of Type 1 diabetes in adults",
+    "condition": "Type 1 diabetes",
+    "country": "Global",
+    "outcome": "strategy / report published",
+    "date": "2026-11-12",
+    "date_basis": "event",
+    "v": 1,
+    "at": "2026-12-06T09:00:16+00:00"
   }
 }
