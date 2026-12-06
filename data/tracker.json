@@ -75,5 +75,17 @@
     "date_basis": "event",
     "v": 1,
     "at": "2026-12-06T16:30:17+00:00"
+  },
+  "2026-12-06-eli-lilly-begins-commercial-supply-of-oral-glp-1-drug-orforglipron-in": {
+    "kind": "approval",
+    "body": "National Medical Products Administration",
+    "subject": "",
+    "condition": "weight management",
+    "country": "China",
+    "outcome": "approved",
+    "date": "2026-11-10",
+    "date_basis": "event",
+    "v": 1,
+    "at": "2026-12-06T17:00:13+00:00"
   }
 }
