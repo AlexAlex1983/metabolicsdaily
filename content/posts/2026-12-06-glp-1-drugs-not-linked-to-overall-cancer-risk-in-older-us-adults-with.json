@@ -46,5 +46,7 @@
       "first_author": "Shyfuddin Ahmed"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-06T15:30:14+00:00",
+  "shared": {}
 }
