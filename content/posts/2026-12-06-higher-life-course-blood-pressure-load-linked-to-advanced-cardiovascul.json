@@ -46,5 +46,7 @@
       "first_author": "Yang Wang"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-06T15:45:11+00:00",
+  "shared": {}
 }
