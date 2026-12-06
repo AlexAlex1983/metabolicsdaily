@@ -546,3 +546,5 @@ body{font-size:16.5px}
   .quad h2{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden}
   .quad .dek{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
 }
+/* text in all four quarters starts at the same height (top row and bottom row each line up) */
+@media (min-width:861px){.quad1,.quad2,.quad3,.quad4{justify-content:flex-start}}
