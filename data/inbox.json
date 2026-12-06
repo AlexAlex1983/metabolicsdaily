@@ -362,6 +362,64 @@
     }
   },
   {
+    "id": "rss:06743d766cfdd0d4",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ZbDY5amRLa2pVTmdfVkRRTWlJTlpXdVpqNXMwMUExc3UtMDZaVHp3NXlCWXdwVGtKbkJQZHE0X0VMLUNoOWFqNTRCNV9qT0ZCMm9Xa1lIQ2x4dWV5QlZsNXlfYWs2UGxGWXF1Y2M2QjM3MXRsNFE?oc=5",
+    "title": "China's first oral GLP-1 weight-loss drug begins commercial supply as Eli Lilly races for share of multibillion-yuan weight management market",
+    "text": "China's first oral GLP-1 weight-loss drug begins commercial supply as Eli Lilly races for share of multibillion-yuan weight management market BigGo Finance",
+    "author_name": "BigGo Finance",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-06T00:55:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — obesity"
+    },
+    "collected_at": "2026-12-06T05:08:24+00:00",
+    "triage": {
+      "score": 7.0,
+      "category": "approvals",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "China's first oral GLP-1 weight-loss drug reaches commercial supply",
+      "at": "2026-12-06T05:08:33+00:00"
+    }
+  },
+  {
+    "id": "rss:0bfc9a085107cfe0",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNV9vTG03X2h5UkZxUzBSNUNnc2h4VkcxeHVVR25wLWY3bGFXbXVueGM4ZDRweGRPVHc0M1VwT2pEODg0amhDbzY5MVpHT2lUMUVtQ0VoYW93S0ZFNVdXZlIwclZ6SVhpZG1GMWtWSnpfWTZRcTc0d2M1c2UwdFVWcUxNakFGRUVHQ2Jybg?oc=5",
+    "title": "Arrowhead details updated data for RNAi obesity drug",
+    "text": "Arrowhead details updated data for RNAi obesity drug BioPharma Dive",
+    "author_name": "BioPharma Dive",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-03T16:30:13+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — metabolic approvals"
+    },
+    "collected_at": "2026-12-06T05:08:24+00:00",
+    "triage": {
+      "score": 7.0,
+      "category": "approvals",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "Updated clinical data for RNAi obesity drug; trial readout",
+      "at": "2026-12-06T05:08:45+00:00"
+    }
+  },
+  {
     "id": "pubmed:43123036",
     "source": "pubmed",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43123036/",
@@ -655,6 +713,35 @@
       "duplicate": false,
       "reason": "Mayo Clinic analysis of diagnostic access gaps in MASLD care",
       "at": "2026-12-05T21:48:31+00:00"
+    }
+  },
+  {
+    "id": "rss:67c42f66b7571f56",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQcklfWjNiVVJ6V2VCSzBiR1Z4TXBjWFhxR2EzbU9qUGM5Tzg0OWlhdjc3YzlkaUxRb1g5MGJSSnl4V3I0VjFnOVZtcHN2bF9OX1RDZjdldzZkZl9JenpoT3dEM2FpZERzS3ptaGlyZUV1TC1JY3VPM21MU2hwaksxOWEzV19SMklHZGh2RGZyUUVPSnhwZDJhUlRmVEdfWGg2cnUyblJoM01SQ2lTcVNJYVE1eEluUlZ4QlRMQk5uNGEtUlh2V0Z3TnB3SFd4MVpITHpVMGJJTzA3Z1RkOGFoaW1uVzNNUGtjdkNWd2NxSFpPRTl1NkFRbGZfWdIBggJBVV95cUxNT1lOZW5jaEpnbEJqWUQ3aWpxMTh0T1dYVzVLUjJkUVpxbk9kSVdUc2w0cV93dElLT2Q3VFVITFVrbndGY2hPX1RwMmhnRjlydUlqUVcya01YQlBiRHBCMFR0X05HT05LZ2Y4WjlMdFhvUG9RYUF2S0N6Y1V6Q01FOFlMVE90bk02b3ZZS1YybG9mZGdwLXE1MGlTV0pGQWpycHVEUTVjQzFvQV8wdEMyRExPSV92TkRBVlVadXE2cmNOQ295dVpEMkpTX1UtTDQtODFpVHR6bzVzMFp3dENCb0c3Njh4VGF3VmZhSkllMGVqY0RlRjNIbHNTV1I2bWJncWc?oc=5",
+    "title": "Keralam unveils standardised guidelines for management of Type 1 diabetes in children and adolescents",
+    "text": "Keralam unveils standardised guidelines for management of Type 1 diabetes in children and adolescents The Hindu",
+    "author_name": "The Hindu",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-06T01:30:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — diabetes"
+    },
+    "collected_at": "2026-12-06T05:08:24+00:00",
+    "triage": {
+      "score": 7.0,
+      "category": "policy",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "New state-level standardised guidelines for paediatric type 1 diabetes management",
+      "at": "2026-12-06T05:08:33+00:00"
     }
   }
 ]
