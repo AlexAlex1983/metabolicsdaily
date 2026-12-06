@@ -551,3 +551,8 @@ body{font-size:16.5px}
 /* area pages: picture takes about a third, the article text twice as much */
 .area-lead{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}
 @media (max-width:640px){.area-lead{grid-template-columns:1fr}}
+/* desktop: the picture runs the full height of the article (no white gap under it) */
+@media (min-width:641px){
+  .area-lead .thumb{align-self:stretch;min-height:220px}
+  .area-lead .thumb img{height:100%;aspect-ratio:auto;object-fit:cover;object-position:88% 50%}
+}
