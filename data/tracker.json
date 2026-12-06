@@ -15,5 +15,17 @@
     "kind": "none",
     "v": 1,
     "at": "2026-12-05T21:34:26+00:00"
+  },
+  "2026-12-06-fda-issues-safety-warning-on-rare-vision-loss-condition-for-glp-1-rece": {
+    "kind": "approval",
+    "body": "FDA",
+    "subject": "",
+    "condition": "non-arteritic anterior ischemic optic neuropathy (NAION)",
+    "country": "US",
+    "outcome": "other",
+    "date": "2026-12-06",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-06T08:00:16+00:00"
   }
 }

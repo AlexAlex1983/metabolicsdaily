@@ -1,5 +1,5 @@
 {
-  "slug": "2026-12-05-fda-issues-safety-warning-on-rare-vision-loss-condition-for-glp-1-rece",
+  "slug": "2026-12-06-fda-issues-safety-warning-on-rare-vision-loss-condition-for-glp-1-rece",
   "headline": "FDA issues safety warning on rare vision-loss condition for GLP-1 receptor agonists",
   "dek": "The US regulator's November warning concerns non-arteritic anterior ischemic optic neuropathy (NAION); a neuro-ophthalmologist said the evidence shows an association, not causation.",
   "body": "The US Food and Drug Administration (FDA) issued a safety warning label in November for glucagon-like peptide-1 (GLP-1) receptor agonists and the risk of non-arteritic anterior ischemic optic neuropathy (NAION), a rare vision loss condition, according to a KING5.com report.\n\nDr Bonnie Keung, a physician at Providence Swedish specialising in neuro-ophthalmology, said NAION can cause anything from mild visual field defects to severe, disabling defects that can involve central vision. \"The majority of the time, patients don't recover that vision,\" she said. She explained that NAION is linked with insufficient blood flow to part of the optic nerve, and named diabetes, obesity, sleep apnoea, hypertension, high cholesterol and kidney problems as factors that can increase susceptibility.\n\nAttention to the risk grew after a 2024 study in the Journal of the American Medical Association suggested a low-risk association between GLP-1s and NAION. Keung said the FDA has since carried out further analysis and reviewed available meta-analyses and pre-approval studies. \"It does look like there's a possible two-fold increase in risk of NAION for patients that are diabetic and obese on the GLP-1 agonists,\" she said.\n\nKeung noted that the evidence does not establish causality, that the finding is currently an association, and that cases are very rare. Although the increase is two-fold within a relative group, she said the absolute risk for everyone remains small. She said she is concerned that the warnings could lead patients who need the medication for diabetes and other conditions to stop it unnecessarily. She said patients with overlapping conditions such as high blood pressure and diabetes may face more risk, and that anyone with vision loss symptoms while taking a GLP-1 medicine should seek emergency medical care.",
@@ -41,5 +41,7 @@
       "page_fetched": true
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-06T08:00:13+00:00",
+  "shared": {}
 }
