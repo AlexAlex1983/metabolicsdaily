@@ -548,3 +548,6 @@ body{font-size:16.5px}
 }
 /* text in all four quarters starts at the same height (top row and bottom row each line up) */
 @media (min-width:861px){.quad1,.quad2,.quad3,.quad4{justify-content:flex-start}}
+/* area pages: picture takes about a third, the article text twice as much */
+.area-lead{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}
+@media (max-width:640px){.area-lead{grid-template-columns:1fr}}
