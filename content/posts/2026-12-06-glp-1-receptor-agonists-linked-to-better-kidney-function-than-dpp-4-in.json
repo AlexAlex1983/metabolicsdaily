@@ -1,0 +1,51 @@
+{
+  "slug": "2026-12-06-glp-1-receptor-agonists-linked-to-better-kidney-function-than-dpp-4-in",
+  "headline": "GLP-1 receptor agonists linked to better kidney function than DPP-4 inhibitors in Italian type 2 diabetes cohort",
+  "dek": "A retrospective study across 50 Italian centres found GLP-1RA initiation was associated with better preserved eGFR and lower albuminuria than DPP-4 inhibitors, with and without CKD.",
+  "body": "People with type 2 diabetes who started a GLP-1 receptor agonist (GLP-1RA) had better preservation of kidney function than those who started a dipeptidyl peptidase-4 inhibitor (DPP-4i), according to a multicentre cohort study published in Diabetes, Obesity & Metabolism.\n\nThe retrospective study, led by Gian Paolo Fadini, Benedetta Maria Bonora, Enrico Longato and colleagues, drew on 50 Italian diabetes care centres. New users of either drug class were propensity score matched on demographic, clinical, laboratory and medication variables, separately by chronic kidney disease (CKD) status, after multiple imputation. The matched cohorts comprised 3,335 participants per treatment group without CKD and 1,111 with CKD. Participants were predominantly men, with mean ages of 61 and 65 years and baseline eGFR of 89 and 66 mL/min/1.73 m2 respectively. Median follow-up was 2.2 years without CKD and 2.0 years with CKD.\n\nThe primary outcome was longitudinal change in estimated glomerular filtration rate (eGFR). Without CKD, mean eGFR was 1.19 mL/min/1.73 m2 higher with GLP-1RA (95% CI: 0.37-2.01), with a 0.58 mL/min/1.73 m2 per year slower decline and a lower risk of new-onset G3+ CKD (HR 0.68, 95% CI: 0.58-0.81). In people with CKD, mean eGFR was 2.36 mL/min/1.73 m2 higher (95% CI: 0.27-4.46). Urinary albumin-to-creatinine ratio was lower, and the risks of a 40% or greater eGFR loss (HR 0.49, 95% CI: 0.36-0.68) and of worsening by at least one eGFR category (HR 0.79, 95% CI: 0.69-0.91) were reduced.\n\nHbA1c and body weight also improved more with GLP-1RA in both cohorts. The authors concluded that, in this observational study, GLP-1RA initiation was associated with better preservation of kidney function and lower albuminuria than DPP-4i, regardless of CKD status.",
+  "key_quote": "GLP-1RA initiation was associated with better preservation of kidney function and lower albuminuria than DPP-4i across patients with and without CKD.",
+  "tags": [
+    "type-2",
+    "glp-1",
+    "ckd",
+    "kidney",
+    "trial"
+  ],
+  "people": [
+    "Gian Paolo Fadini",
+    "Benedetta Maria Bonora",
+    "Enrico Longato"
+  ],
+  "for_patients": "In an Italian study of people with type 2 diabetes, those who started a GLP-1 medicine had better kidney function over about two years than those who started a DPP-4 inhibitor. The study was observational, so it shows an association rather than proof of cause.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-06T11:09:16+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43128144/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43128144",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43128144/",
+    "title": "Kidney Function Trajectories After Initiation of GLP-1 Receptor Agonists Versus DPP-4 Inhibitors in People With Type 2 Diabetes With and Without Chronic Kidney Disease. A Multicentre Cohort Study.",
+    "author_name": "Gian Paolo Fadini, Benedetta Maria Bonora, Enrico Longato et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-03T00:00:00+00:00",
+    "extra": {
+      "journal": "Diabetes, obesity & metabolism",
+      "doi": "10.1111/dom.71639",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Gian Paolo Fadini"
+    }
+  },
+  "status": "ready"
+}

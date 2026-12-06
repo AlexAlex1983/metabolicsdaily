@@ -1,0 +1,50 @@
+{
+  "slug": "2026-12-06-senolytic-treatment-delays-islet-graft-dysfunction-in-preclinical-diab",
+  "headline": "Senolytic treatment delays islet graft dysfunction in preclinical diabetes models",
+  "dek": "A Nature Metabolism study reports that senescence in insulin-producing β cells contributes to graft decline, and that dasatinib and quercetin delayed dysfunction in human islet transplant models.",
+  "body": "Senescence in insulin-producing β cells contributes to graft dysfunction after islet transplantation, according to a study published in Nature Metabolism by Kanako Iwasaki, Priscila Carapeto, Jennifer Hollister-Lock and colleagues.\n\nThe authors note that islet transplantation has been shown to reduce exogenous insulin requirements in people with type 1 diabetes, but that graft insulin secretion gradually deteriorates, limiting its sustained clinical efficacy. The mechanisms behind this functional decline remain incompletely understood. Because β cell senescence has a role in the response to stressors and in the pathogenesis of diabetes, the researchers hypothesised that it also contributes to graft dysfunction.\n\nThey report that cellular senescence in β cells contributed to graft dysfunction after human and rodent islet transplantation into both normoglycaemic recipients and recipients with streptozocin-induced hyperglycaemia. In genetically engineered mice, eliminating senescent cells specifically from the graft improved insulin secretion and glucose tolerance.\n\nIn transplantation models using human islets, treatment with the senolytic combination of dasatinib and quercetin delayed graft dysfunction. Hypoxic stress was identified as a potential contributor to β cell senescence after transplantation.\n\nThe authors conclude that the results support the therapeutic potential of senolytics to improve islet transplantation outcomes in patients with type 1 diabetes. The work was carried out in preclinical models.",
+  "key_quote": "These results support the therapeutic potential of senolytics to improve islet transplantation outcomes in patients with type 1 diabetes.",
+  "tags": [
+    "type-1",
+    "diabetes",
+    "transplant",
+    "therapeutics"
+  ],
+  "people": [
+    "Kanako Iwasaki",
+    "Priscila Carapeto",
+    "Jennifer Hollister-Lock"
+  ],
+  "for_patients": "In laboratory and animal models, a drug combination that clears ageing (senescent) cells delayed the decline of transplanted islet cells. The findings are preclinical and concern people with type 1 diabetes who may receive islet transplants.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-06T11:09:05+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43139846/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43139846",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43139846/",
+    "title": "Senolytic treatment improves islet transplantation outcomes in preclinical models of diabetes.",
+    "author_name": "Kanako Iwasaki, Priscila Carapeto, Jennifer Hollister-Lock et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-04T00:00:00+00:00",
+    "extra": {
+      "journal": "Nature metabolism",
+      "doi": "10.1038/s42255-026-01667-w",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Kanako Iwasaki"
+    }
+  },
+  "status": "ready"
+}

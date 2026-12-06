@@ -1,1 +1,103 @@
-[]
+[
+  {
+    "slug": "2026-12-06-sankar-dass-navaneethan-houston-va-renal-chief-named-national-kidney-f",
+    "headline": "Sankar Dass Navaneethan: Houston VA renal chief named National Kidney Foundation president-elect",
+    "dek": "Dr Sankar Dass Navaneethan, Chief of the Renal Section at the Michael E. DeBakey VA Medical Center, has been appointed president-elect of the National Kidney Foundation.",
+    "body": "Dr Sankar Dass Navaneethan, Chief of the Renal Section at the Michael E. DeBakey VA Medical Center in Houston, has been named President-Elect of the National Kidney Foundation (NKF). The foundation announced the appointment on 1 December, according to VA.gov.\n\nNavaneethan holds the Garabed Eknoyan, MD, Endowed Professorship of Medicine at Baylor College of Medicine. His research focuses on diabetes and chronic kidney disease, metabolic diseases and the cardiovascular complications of kidney disease. His previous NKF service includes membership of its Scientific Advisory Board and chairing the programme for its 2025 Spring Clinical Meeting. He also serves as an associate editor of the American Journal of Kidney Diseases.\n\n\"The prevalence of chronic kidney disease is particularly high in Veterans, and I am proud to partner with the National Kidney Foundation on awareness and prevention activities,\" Navaneethan said.\n\nHe added that, as promising therapies emerge for kidney disease, early detection, awareness and securing access to treatment and resources are critical, particularly for patients with limited resources. He said these efforts can improve patient-reported outcomes and reduce long-term health care costs.",
+    "key_quote": "I am honored to serve those who have served, and I look forward to making a difference in this role",
+    "tags": [
+      "kidney",
+      "ckd",
+      "diabetes",
+      "access"
+    ],
+    "people": [
+      "Sankar Dass Navaneethan",
+      "Maureen Dyman"
+    ],
+    "for_patients": "",
+    "category": "people",
+    "score": 8.0,
+    "created_at": "2026-12-06T11:08:58+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The article says Navaneethan \"also serves as an associate editor of the American Journal of Kidney Diseases.\" The source lists this role under his \"previous NKF service\" (\"serving as an associate editor\"). It does not say he currently holds the role, so the present tense is unsupported."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://www.va.gov/houston-health-care/stories/houston-va-renal-chief-named-president-elect-of-national-kidney-foundation/"
+    },
+    "mentions": [],
+    "source": {
+      "id": "rss:f928d35270b86709",
+      "source": "rss",
+      "url": "https://www.va.gov/houston-health-care/stories/houston-va-renal-chief-named-president-elect-of-national-kidney-foundation/",
+      "title": "Houston VA Renal Chief Named President-Elect of National Kidney Foundation",
+      "author_name": "VA.gov",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-04T17:32:12+00:00",
+      "extra": {
+        "feed": "Google News — metabolic appointments",
+        "page_fetched": true
+      }
+    },
+    "status": "held"
+  },
+  {
+    "slug": "2026-12-06-glp-1-drug-initiation-linked-to-lower-2-year-fragility-fracture-risk-i",
+    "headline": "GLP-1 drug initiation linked to lower 2-year fragility fracture risk in large US cohort",
+    "dek": "A retrospective TriNetX analysis of 298,441 matched pairs found a 20% lower fracture hazard, though a sensitivity analysis was attenuated and not significant.",
+    "body": "Starting a glucagon-like peptide-1 receptor agonist (GLP-1 RA) was associated with a lower risk of fragility fracture over two years, according to a retrospective cohort study published in Diabetes, Obesity & Metabolism. The authors, led by Joshua M Wiener, noted that the skeletal effects of these drugs remain uncertain despite increasing prescribing for type 2 diabetes and obesity.\n\nThe researchers used the TriNetX Research Network to study adults aged 50-90 years who initiated tirzepatide, semaglutide, liraglutide or dulaglutide between 2015 and 2023. Initiators were risk-set matched to noninitiators on index date, age, sex and prior recorded care, and propensity-score overlap weighting was applied to address measured confounding. The primary outcome was first fragility fracture within two years.\n\nAmong 298,441 matched pairs, GLP-1 RA initiation was associated with a lower fracture hazard than no initiation (HR 0.80, 95% CI 0.77-0.84). Molecule-specific hazard ratios ranged from 0.64 for tirzepatide to 0.85 for dulaglutide, without significant global heterogeneity (p for interaction = 0.057). Interactions by diabetes status (p = 0.195) and brand (p = 0.158) were not significant. Compared with initiation of a DPP-4 inhibitor, the hazard ratio was 0.76 (95% CI 0.72-0.79).\n\nA sensitivity analysis using a four-fill landmark produced an attenuated, non-significant estimate (HR 0.91, 95% CI 0.81-1.02). The authors concluded that the attenuated landmark result and residual confounding warrant cautious interpretation, and that formal tests did not establish heterogeneity by diabetes status, molecule or brand.",
+    "key_quote": "GLP-1 RA initiation was associated with lower 2-year fragility fracture risk in primary and active-comparator analyses.",
+    "tags": [
+      "glp-1",
+      "diabetes",
+      "obesity",
+      "therapeutics"
+    ],
+    "people": [
+      "Joshua M Wiener",
+      "Christopher D Hamad",
+      "Autreen Golzar"
+    ],
+    "for_patients": "In a large records-based study of adults aged 50-90, people who started GLP-1 medicines had fewer fragility fractures over two years than similar people who did not. The authors say the finding needs cautious interpretation, as the study cannot prove cause.",
+    "category": "research",
+    "score": 7.0,
+    "created_at": "2026-12-06T11:09:26+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The headline says \"large US cohort\", but the source only names the TriNetX Research Network and never says the cohort is from the US. The geography is unsupported.",
+        "for_patients: it says \"The authors say ... the study cannot prove cause\". The authors only say that the attenuated landmark result and residual confounding warrant cautious interpretation. They do not say the study cannot prove cause, so this wording is attributed to them without support.",
+        "The article says the study was \"led by Joshua M Wiener\". The source only lists him as first author, so \"led by\" is a minor unsupported characterization."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43127806/"
+    },
+    "mentions": [],
+    "source": {
+      "id": "pubmed:43127806",
+      "source": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43127806/",
+      "title": "GLP-1 Receptor Agonist Initiation and Fragility Fracture Risk: A Risk-Set Matched and Overlap-Weighted Study.",
+      "author_name": "Joshua M Wiener, Christopher D Hamad, Autreen Golzar et al.",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "extra": {
+        "journal": "Diabetes, obesity & metabolism",
+        "doi": "10.1111/dom.71594",
+        "pub_types": [
+          "Journal Article"
+        ],
+        "first_author": "Joshua M Wiener"
+      }
+    },
+    "status": "held"
+  }
+]

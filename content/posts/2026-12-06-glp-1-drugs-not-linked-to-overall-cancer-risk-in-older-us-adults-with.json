@@ -1,0 +1,50 @@
+{
+  "slug": "2026-12-06-glp-1-drugs-not-linked-to-overall-cancer-risk-in-older-us-adults-with",
+  "headline": "GLP-1 drugs not linked to overall cancer risk in older US adults with diabetes, but thyroid cancer odds higher",
+  "dek": "A SEER-Medicare case-control study found no overall association between GLP-1 receptor agonist use and cancer, but reported higher odds of thyroid cancer.",
+  "body": "GLP-1 receptor agonist use was not associated with higher overall cancer risk among older Americans with type 2 diabetes, but it was associated with increased thyroid cancer risk, according to a study in Diabetes, Obesity & Metabolism.\n\nShyfuddin Ahmed, Cari M Kitahara and Eric A Engels conducted a case-control study using the US SEER-Medicare database for 2011-2019. The study included 325,640 cancer cases and 989,579 controls, all aged 70 or older with type 2 diabetes and with at least five years of Medicare coverage before cancer diagnosis or control selection. Exposure was defined as two or more prescription claims for a GLP-1 receptor agonist separated by at least six months. The analysis covered overall cancer and 34 site-specific cancers, using generalised linear mixed models adjusted for sociodemographic factors and medical comorbidities, including obesity.\n\nGLP-1 receptor agonist use was observed in 3.3% of cases and 3.0% of controls (overall odds ratio 1.02, 95% CI 0.99-1.05). Thyroid cancer risk was elevated (3,232 cases; OR 1.36, 95% CI 1.14-1.64), including papillary adenocarcinoma (OR 1.33) and follicular adenocarcinoma (OR 1.93). Associations were also seen for localised-stage (OR 1.42) and distant-stage thyroid cancer (OR 1.78).\n\nThe authors reported nominally significant positive associations for melanoma and cancers of the anus, uterus, prostate, bladder and renal pelvis/ureter, and inverse associations for rectal, liver and pancreatic cancers. None remained significant after correction for multiple comparisons.\n\nThe authors concluded that the association with distant-stage thyroid cancer suggests the finding is not simply due to overdiagnosis from increased screening.",
+  "key_quote": "the association with distant stage cancer suggests this association is not simply due to overdiagnosis from increased screening",
+  "tags": [
+    "glp-1",
+    "type-2",
+    "diabetes",
+    "therapeutics"
+  ],
+  "people": [
+    "Shyfuddin Ahmed",
+    "Cari M Kitahara",
+    "Eric A Engels"
+  ],
+  "for_patients": "A large US study of adults aged 70 and over with type 2 diabetes found no link between GLP-1 medicines and cancer overall, but found higher odds of thyroid cancer among people who used them.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-06T11:09:35+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43126814/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43126814",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43126814/",
+    "title": "GLP-1 Receptor Agonists and Cancer Risk Among Older Americans With Diabetes Mellitus.",
+    "author_name": "Shyfuddin Ahmed, Cari M Kitahara, Eric A Engels",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "extra": {
+      "journal": "Diabetes, obesity & metabolism",
+      "doi": "10.1111/dom.71554",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Shyfuddin Ahmed"
+    }
+  },
+  "status": "ready"
+}
