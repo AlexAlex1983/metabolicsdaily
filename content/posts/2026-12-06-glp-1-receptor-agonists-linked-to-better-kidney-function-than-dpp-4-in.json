@@ -47,5 +47,7 @@
       "first_author": "Gian Paolo Fadini"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-06T15:00:11+00:00",
+  "shared": {}
 }
