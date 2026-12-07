@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-07-unintentional-weight-loss-linked-to-worse-outcomes-in-ckd-under-standa",
+  "headline": "Unintentional weight loss linked to worse outcomes in CKD under standard care, FROM-J 10 analysis finds",
+  "dek": "A secondary analysis of 1,610 people with chronic kidney disease found greater early weight loss was tied to higher risk of adverse outcomes in standard care but not in multidisciplinary care.",
+  "body": "Weight loss in people with chronic kidney disease (CKD) was associated with poorer outcomes when it occurred under standard care, but not when it followed multidisciplinary care, according to a secondary analysis of the FROM-J 10 trial published in the Journal of Nephrology.\n\nThe researchers, led by Mineaki Kitamura, noted that weight loss through behavioural modification is recommended for people living with obesity and CKD, whereas unintentional weight loss may reflect malnutrition or sarcopenia and be linked to poor outcomes. The study assessed the prognostic impact of weight loss with and without multidisciplinary interventions.\n\nThe analysis used data from 1,610 participants in the cluster-randomised trial (age 62.6 ± 8.3 years; 71.8% male; eGFR 59.1 ± 22.0 mL/min/1.73m²). Participants were divided into quintiles by body weight change over the first six months. In the original study, they had been allocated to Group A (standard care) or Group B (multidisciplinary care). The primary outcome was a composite of cardiovascular events, initiation of kidney replacement therapy, or a decline in eGFR of at least 50%.\n\nLow serum total protein and assignment to Group B were independently associated with early weight loss. Patients in the quintile with the greatest weight reduction (mean -5.0%) had a significantly higher risk of adverse outcomes in Group A, but not in Group B. No significant associations were seen for renal outcomes alone.\n\nThe authors concluded that weight loss resulting from multidisciplinary care was not associated with better outcomes, while unintentional weight loss in standard care was associated with poor outcomes in patients with CKD.",
+  "key_quote": "unintentional body weight loss in standard care was associated with poor outcomes in patients with CKD",
+  "tags": [
+    "ckd",
+    "kidney",
+    "obesity",
+    "trial",
+    "nutrition"
+  ],
+  "people": [
+    "Mineaki Kitamura",
+    "Tomoya Nishino",
+    "Kenta Torigoe"
+  ],
+  "for_patients": "In a study of 1,610 people with chronic kidney disease, unintentional weight loss under standard care was linked to worse outcomes. This link was not seen in people receiving multidisciplinary care.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-07T11:09:20+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43137048/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43137048",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43137048/",
+    "title": "Weight loss with or without behavioral intervention and clinical outcomes in chronic kidney disease: insights from the FROM-J 10 study.",
+    "author_name": "Mineaki Kitamura, Tomoya Nishino, Kenta Torigoe et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-04T00:00:00+00:00",
+    "extra": {
+      "journal": "Journal of nephrology",
+      "doi": "10.1093/joneph/aajag024",
+      "pub_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "first_author": "Mineaki Kitamura"
+    }
+  },
+  "status": "ready"
+}

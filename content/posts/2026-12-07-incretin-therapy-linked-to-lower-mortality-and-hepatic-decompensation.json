@@ -1,0 +1,53 @@
+{
+  "slug": "2026-12-07-incretin-therapy-linked-to-lower-mortality-and-hepatic-decompensation",
+  "headline": "Incretin therapy linked to lower mortality and hepatic decompensation in alcohol use disorder, meta-analysis finds",
+  "dek": "A systematic review of ten reports found incretin therapies were associated with lower odds of all-cause mortality and hepatic decompensation in people with alcohol use disorder, harmful alcohol use or alcohol-related liver disease.",
+  "body": "A systematic review and meta-analysis published in Liver International has examined whether incretin therapies, including GLP-1 receptor agonists and dual agonists, are associated with clinically relevant outcomes in alcohol use disorder (AUD), harmful alcohol use and alcohol-related liver disease. The authors, led by Nicole Ann Tesoro, Frederick Berro Rivera and Gabriel Tangco, wrote that these drugs may influence alcohol-related behaviour through metabolic, hepatic and central reward pathways.\n\nThe PRISMA-guided review included ten reports. Primary outcomes were all-cause mortality and liver-related outcomes, including hepatic decompensation, with alcohol-related clinical outcomes assessed as secondary outcomes. Compatible event-count data were pooled using random-effects models, while noncomparable outcomes and effect measures were summarised separately.\n\nIncretin therapy was associated with lower odds of all-cause mortality (odds ratio 0.34, 95% confidence interval 0.20-0.56) and of hepatic decompensation in the primary analysis (odds ratio 0.57, 95% CI 0.45-0.73). No statistical heterogeneity was observed in either analysis. Sensitivity analyses of hepatic decompensation were less precise.\n\nAlcohol-related clinical outcomes generally favoured incretin therapy, including lower risks of alcohol-related emergency visits or hospitalisation and of incident alcohol-related liver disease. However, differences in endpoint definitions and analytic approaches meant a single pooled estimate was not possible.\n\nThe authors described the findings as observational and said they support prospective randomised trials evaluating hepatic, alcohol-related, cardiovascular, mortality and sex-specific outcomes. The review was registered with PROSPERO (CRD420251229635).",
+  "key_quote": "Incretin therapy was associated with lower mortality and a favourable primary hepatic-decompensation signal",
+  "tags": [
+    "glp-1",
+    "liver",
+    "cirrhosis",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [
+    "Nicole Ann Tesoro",
+    "Frederick Berro Rivera",
+    "Gabriel Tangco"
+  ],
+  "for_patients": "A review of ten studies found that people with alcohol use disorder or alcohol-related liver disease who took GLP-1-type medicines had lower odds of death and of serious liver decline. These were observational findings, and the authors say trials are needed.",
+  "category": "research",
+  "score": 8.0,
+  "created_at": "2026-12-07T11:08:49+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43136621/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43136621",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43136621/",
+    "title": "Incretin Therapies and Cardio-Hepatic-Metabolic Outcomes in Alcohol Use Disorder: A Systematic Review and Meta-Analysis.",
+    "author_name": "Nicole Ann Tesoro, Frederick Berro Rivera, Gabriel Tangco et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2027-01-01T00:00:00+00:00",
+    "extra": {
+      "journal": "Liver international : official journal of the International Association for the Study of the Liver",
+      "doi": "10.1111/liv.70981",
+      "pub_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis"
+      ],
+      "first_author": "Nicole Ann Tesoro"
+    }
+  },
+  "status": "ready"
+}

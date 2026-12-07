@@ -299,5 +299,113 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-07-diabetes-independently-raises-15-year-heart-attack-risk-with-larger-ab",
+    "headline": "Diabetes independently raises 15-year heart attack risk, with larger absolute effect when coronary disease is present",
+    "dek": "A Danish registry study of 167,774 angiography patients found diabetes was linked to higher myocardial infarction risk with and without coronary artery disease.",
+    "body": "Diabetes was independently associated with a higher long-term risk of myocardial infarction (MI), both in patients with coronary artery disease (CAD) and in those without it, according to a cohort study published in Diabetes, Obesity & Metabolism.\n\nThe researchers, led by Agnete Odgaard, Christine Gyldenkerne and Karoline R Kristensen, analysed 167,774 consecutive patients who underwent coronary angiography in Western Denmark between 2003 and 2021. Patients were grouped by diabetes and CAD status and followed for up to 15 years. Median follow-up was 7.7 years (interquartile range 4.0-12.0). Patients with diabetes were more frequently treated with statins, antihypertensive agents and antithrombotic medications.\n\nThe 15-year absolute MI risk was 4.1% in patients with neither diabetes nor CAD, 5.8% with diabetes only, 14.5% with CAD only, and 19.4% with both conditions. The absolute risk difference between patients with and without diabetes was 4.9% (95% CI: 3.7-6.1) in the presence of CAD, compared with 1.7% (95% CI: 0.8-2.6) in its absence.\n\nAfter adjustment for age, sex, hypertension, smoking, previous stroke, peripheral artery disease and statin use, diabetes remained associated with higher MI risk. The adjusted hazard ratio was 1.30 (95% CI: 1.13-1.50) without CAD and 1.40 (95% CI: 1.32-1.47) with CAD.\n\nThe authors concluded that diabetes confers independent MI risk even without obstructive CAD, but that its absolute contribution is substantially amplified when CAD is also present. They said the findings reinforce the need for integrated prevention strategies targeting both conditions.",
+    "key_quote": "Diabetes confers independent MI risk even in the absence of obstructive CAD, yet its absolute contribution is substantially amplified by coexisting CAD.",
+    "tags": [
+      "diabetes",
+      "cardiometabolic",
+      "type-2",
+      "diagnostics"
+    ],
+    "people": [
+      "Agnete Odgaard",
+      "Christine Gyldenkerne",
+      "Karoline R Kristensen"
+    ],
+    "for_patients": "A large Danish study of people who had heart artery scans found that diabetes was linked to a higher risk of heart attack over 15 years, with the biggest increase in people who also had coronary artery disease.",
+    "category": "research",
+    "score": 7.0,
+    "created_at": "2026-12-07T11:09:00+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The tag 'type-2' is not supported. The source never specifies the type of diabetes, so the tag implies a fact the source does not give.",
+        "The tag 'diagnostics' is not supported. The study is an observational risk analysis, not a diagnostic study.",
+        "The article says the researchers were 'led by' Odgaard, Gyldenkerne and Kristensen. The source only lists them as the first three authors ('et al.') and says nothing about who led the study."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43145613/"
+    },
+    "mentions": [],
+    "source": {
+      "id": "pubmed:43145613",
+      "source": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43145613/",
+      "title": "Diabetes and Long-Term Myocardial Infarction Risk Across the Spectrum of Coronary Artery Disease: Fifteen-Year Follow-Up in the Western Denmark Heart Registry.",
+      "author_name": "Agnete Odgaard, Christine Gyldenkerne, Karoline R Kristensen et al.",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-06T00:00:00+00:00",
+      "extra": {
+        "journal": "Diabetes, obesity & metabolism",
+        "doi": "10.1111/dom.71656",
+        "pub_types": [
+          "Journal Article"
+        ],
+        "first_author": "Agnete Odgaard"
+      }
+    },
+    "status": "held"
+  },
+  {
+    "slug": "2026-12-07-meta-analysis-of-55-studies-finds-dementia-prevalence-of-5-18-to-9-81",
+    "headline": "Meta-analysis of 55 studies finds dementia prevalence of 5.18% to 9.81% in type 2 diabetes",
+    "dek": "A systematic review in Current Alzheimer Research examines dementia prevalence, diagnosis and management in people with diabetes, and cautions that the evidence is heterogeneous.",
+    "body": "A systematic review and meta-analysis published in Current Alzheimer Research has assessed the prevalence, etiological factors, diagnostic methods and management strategies for dementia among people with diabetes. The authors, led by Syed Abbas Raza, Ibrar Ahmad and Aisha Sheikh, searched PubMed, EMBASE and the Cochrane Library in line with PRISMA guidelines and assessed study quality using the GRADE framework.\n\nIn total, 55 studies met the inclusion criteria: 13 cross-sectional studies, 34 cohort studies and 8 randomised controlled trials. Across the six prevalence studies in type 2 diabetes, reported dementia prevalence ranged from 5.18% to 9.81%, which the authors said reflected variation across the study populations.\n\nThe Mini-Mental State Examination and the Montreal Cognitive Assessment were the most frequently used screening tools, with the latter showing superior sensitivity for mild cognitive impairment. MRI, SPECT and PET provided structural and functional diagnostic information, while cerebrospinal fluid and blood biomarkers contributed to confirmatory diagnosis. Cost and limited accessibility remain barriers in resource-limited settings, the authors noted.\n\nManagement strategies identified in the review focus on maintaining glycaemic stability, preserving vascular health and treating sleep disorders. Pharmacological agents included pioglitazone, metformin, DPP-4 inhibitors and GLP-1 receptor agonists, alongside structured lifestyle modifications. The authors said these interventions have been associated with dementia-related outcomes, but the evidence is heterogeneous and does not establish uniform causal effects.\n\nSeveral world regions, including South Asia, remain substantially underrepresented. The authors called for large-scale, standardised, longitudinal studies in diverse populations, and said the heterogeneity and variable certainty of the evidence warrant cautious interpretation.",
+    "key_quote": "the available evidence is heterogeneous and does not establish uniform causal effects",
+    "tags": [
+      "type-2",
+      "diabetes",
+      "glp-1",
+      "diagnostics",
+      "equity"
+    ],
+    "people": [
+      "Syed Abbas Raza",
+      "Ibrar Ahmad",
+      "Aisha Sheikh"
+    ],
+    "for_patients": "A review of 55 studies found that between about 5% and 10% of people with type 2 diabetes in the prevalence studies had dementia. The authors said the evidence on treatments and lifestyle changes is mixed and should be interpreted cautiously.",
+    "category": "research",
+    "score": 7.0,
+    "created_at": "2026-12-07T11:09:34+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The headline says a \"meta-analysis of 55 studies\" found the 5.18% to 9.81% prevalence range. The source says that range came from only six T2DM prevalence studies. The other studies were cross-sectional, cohort and trial designs addressing diagnosis, management and other questions. The headline overstates the evidence base for the prevalence figure, even though the body states it correctly."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43145911/"
+    },
+    "mentions": [],
+    "source": {
+      "id": "pubmed:43145911",
+      "source": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43145911/",
+      "title": "Alzheimer's Disease, Vascular Dementia, and Cognitive Impairment Disorder in Patients with Diabetes Mellitus: 4 D - A Systematic Review and Meta-Analysis.",
+      "author_name": "Syed Abbas Raza, Ibrar Ahmad, Aisha Sheikh et al.",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-11-30T00:00:00+00:00",
+      "extra": {
+        "journal": "Current Alzheimer research",
+        "doi": "10.2174/0115672050531865261113052433",
+        "pub_types": [
+          "Journal Article",
+          "Meta-Analysis"
+        ],
+        "first_author": "Syed Abbas Raza"
+      }
+    },
+    "status": "held"
   }
 ]

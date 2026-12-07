@@ -1,0 +1,50 @@
+{
+  "slug": "2026-12-07-nurse-led-clinic-in-jersey-reports-12-9-weight-loss-at-six-months-most",
+  "headline": "Nurse-led clinic in Jersey reports 12.9% weight loss at six months, mostly with tirzepatide at 5 mg or less",
+  "dek": "A retrospective evaluation of 136 adults found fat made up 74% of weight lost, with skeletal-muscle mass falling proportionally less than body weight.",
+  "body": "A retrospective service evaluation of a nurse-led weight-management clinic in Jersey, Channel Islands, has reported weight loss close to that seen in trials, with most of the loss coming from fat. The findings were published in Diabetes, Obesity & Metabolism.\n\nThe authors, led by Imogen G Mitchell, assessed 136 consecutive adults seen between February 2025 and July 2026. Mean BMI was 32.9 kg/m2, and 96% of patients received tirzepatide and 4% semaglutide. Weight and multi-frequency bioelectrical impedance (InBody 580) were measured at each visit. The authors noted that 25%-45% of weight lost in trials can be lean tissue, and that the largest UK real-world tirzepatide cohorts have not measured body composition.\n\nOf 119 patients able to reach the six-month window before data-lock, 74 attended. Mean total body-weight loss was 12.9% (95% CI: -14.3 to -11.6), and 93% lost at least 5%. Among 123 patients with paired composition data, at a median interval of 8.0 months, fat accounted for 74.0% (95% CI: 71.4%-76.7%) of weight lost, giving a fat-free fraction of 26.0%. The figure was 27.7% when all 124 pairs were retained.\n\nSkeletal-muscle mass fell by 1.9 kg, or 6.0% of baseline, compared with a 13.3% fall in body weight. By six months, waist circumference had fallen by 12.5 cm and systolic blood pressure by 10.9 mmHg. At last review, 68% of patients were receiving tirzepatide at 5 mg or less.\n\nThe authors concluded that in routine nurse-led practice, predominantly tirzepatide therapy achieved near-trial weight loss with preferential fat loss and less-than-proportional skeletal-muscle loss, mostly at doses of 5 mg or less.",
+  "key_quote": "In routine nurse-led practice, predominantly tirzepatide therapy achieved near-trial weight loss with preferential fat loss and less-than-proportional skeletal-muscle loss, mostly at ≤ 5 mg.",
+  "tags": [
+    "obesity",
+    "glp-1",
+    "primary-care",
+    "therapeutics"
+  ],
+  "people": [
+    "Imogen G Mitchell",
+    "Angela Hall",
+    "John A Henry"
+  ],
+  "for_patients": "A review of 136 adults at a nurse-led clinic in Jersey, mostly taking tirzepatide, found an average weight loss of about 13% at six months. Around three-quarters of the weight lost was fat.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-07T11:09:10+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43145603/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43145603",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43145603/",
+    "title": "Weight and Body-Composition Outcomes in a Nurse-Led Weight-Management Service: A Real-World Retrospective Evaluation.",
+    "author_name": "Imogen G Mitchell, Angela Hall, John A Henry et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-06T00:00:00+00:00",
+    "extra": {
+      "journal": "Diabetes, obesity & metabolism",
+      "doi": "10.1111/dom.71645",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Imogen G Mitchell"
+    }
+  },
+  "status": "ready"
+}

@@ -1,1 +1,32 @@
-[]
+[
+  {
+    "id": "rss:8ac22f659aa4651b",
+    "source": "rss",
+    "url": "https://www.nature.com/articles/s41366-026-02274-1",
+    "title": "Increased fat oxidation: a common mechanism of GLP-1 receptor agonist and ketogenic diet treatments for obesity?",
+    "text": "International Journal of Obesity, Published online: 07 December 2026; doi:10.1038/s41366-026-02274-1 Increased fat oxidation: a common mechanism of GLP-1 receptor agonist and ketogenic diet treatments for obesity?\n\nARTICLE PAGE TEXT:\nThank you for visiting nature.com. You are using a browser version with limited support for CSS. To obtain the best experience, we recommend you use a more up to date browser (or turn off compatibility mode in Internet Explorer). In the meantime, to ensure continued support, we are displaying the site without styles and JavaScript.\nWith the advent of incretin-based drugs for treatment of overweight and obesity, interest has been growing in whether better outcomes accrue from combining pharmaceutical therapy with nutritional interventions, including reduced-carbohydrate, ketogenic diets [ 1 ]. Here we summarize results from recent studies that examined the combined effects of incretin-based therapies with ketogenic diets. As recognized by the authors of the papers describing this work, these trials must be recognized as preliminary or pilot studies with the expected design issues and limitations, which we elaborate in our review. However, despite these limitations, the results are largely consistent, and therefore intriguing, in suggesting potentially beneficial effects of combined treatment. Clearly, more research using robust designs is needed. Important to this effort is a framework that addresses potential mechanistic links between the effects of incretin receptor agonists and co-agonists with those of ketogenic diets. In short, how might the two treatment modalities interact? Keeping that question in mind will affect the design and choice of outcome measurements of future studies and could provide insight into development of new treatment strategies.\nIn a pilot study of 60 patients with obesity treated with tirzepatide for 12 weeks [ 2 ], those eating a low-calorie (1200 kcal/day) ketogenic diet, compared with those consuming an equicaloric standard diet, showed greater loss of body fat along with preservation of fat free mass. Circulating ketone body concentrations, a marker of elevated fatty acid oxidation, increased markedly after tirzepatide treatment in patients eating the ketogenic diet, whereas no change was observed in those eating the standard diet. Despite these positive results, the lack of randomization of participants and placebo groups preclude causal inference. Another study with similar limitations followed patients consuming a very low-calorie ketogenic diet with or without liraglutide treatment for 4 months [ 3 ]. Compared with patients given only the ketogenic diet, those given the combination had greater weight loss and reduction in BMI after treatment. Reduction in weight appeared greater than that previously observed with liraglutide. Patients given both liraglutide and the ketogenic diet also showed a larger increase in circulating ketone body concentrations at the end of treatment.\nAnalysis of results from an uncontrolled case series of 7 patients maintained on personalized combinations of low-dose semaglutide and ketogenic diet protocols [ 4 ], found loses of total body fat and visceral fat along with preservation of muscle mass that were substantial and notable in the context of previous trials. The authors suggested that future studies might examine short-term, low-dose GLP-1 receptor agonists (GLP-1RAs) as a means to transition patients to a chronic dietary regimen for weight loss. Interestingly, along these lines, two retrospective analyses of data from participants in different low-carbohydrate/ketogenic diet telemedicine programs found that, after deprescription of GLP-1RA treatment, patients maintained or continued to lose body weight [ 5 , 6 ]. This stands in contrast to the well-documented rapid and marked weight gain observed after discontinuation of GLP-1RA treatment.\nThe results of these early investigations of combined incretin-based therapies with low-carbohydrate, ketogenic diets suggest a relationship between the two modalities, whether additive, synergistic or, in the case of the deprescription results, substitutive. Such effects raise the possibility of a common mechanism of",
+    "author_name": "International Journal of Obesity, Published online: 2026-12-07; | doi:10.1038/s41366-026-02274-1",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "International Journal of Obesity",
+      "page_fetched": true
+    },
+    "collected_at": "2026-12-07T11:08:11+00:00",
+    "triage": {
+      "score": 7.0,
+      "category": "research",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "Mechanistic study comparing GLP-1 and ketogenic diet fat oxidation",
+      "at": "2026-12-07T11:08:34+00:00"
+    }
+  }
+]
