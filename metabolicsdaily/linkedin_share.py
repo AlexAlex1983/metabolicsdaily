@@ -386,13 +386,15 @@ def send_test() -> bool:
     return bool(ok)
 
 
-# --- Learning people's LinkedIn ids from the editor's own "Featured: @name" comments -------------
+# --- Learning people's LinkedIn ids from the editor's own "Featured: @name" tags -----------------
 # LinkedIn only turns "@Name" into a real tag when the post carries the person's hidden member id
 # (urn:li:person:...), and there is no public way to look that id up. But every time the editor tags
-# someone by hand, LinkedIn stores that id inside the comment. A Make scenario that reads the comments
-# under recent page posts (secret MAKE_LINKEDIN_READ_WEBHOOK, answered with a "Webhook response")
-# hands them back here; each person found is saved in data/linkedin_people.json, and from then on
-# every article that names them tags them automatically, like the voices.yaml people.
+# someone by hand, LinkedIn stores that id with the text. Make's LinkedIn connection may NOT read
+# comments (403, tested 7 Dec 2026), but it can read the page's own posts. So the editor adds a
+# "Featured: @Name" line to the post itself (Edit post), and the Make reader scenario
+# "Metabolics tag reader (posts)" (secret MAKE_LINKEDIN_READ_WEBHOOK, answers with a Webhook response)
+# returns the page's recent posts. Each person found is saved in data/linkedin_people.json, and from
+# then on every article that names them tags them automatically, like the voices.yaml people.
 
 PEOPLE_FILE = "linkedin_people.json"
 _LITTLE = re.compile(r"@\[((?:\\.|[^\]\\])+)\]\((urn:li:person:(?:\\.|[^)\\])+)\)")
@@ -525,6 +527,14 @@ def learn_tags(source: str | None = None) -> int:
     hook = _env("MAKE_LINKEDIN_READ_WEBHOOK")
     if not hook or not acfg.get("linkedin_learn_tags", True):
         return 0
+    # each call costs Make credits (~4) and the pipeline runs many times a day, so only every few hours
+    import datetime as dt
+    from .util import DATA, now, parse_date, read_json, write_json
+    state_path = DATA / "linkedin_learn.json"
+    last = parse_date(read_json(state_path, {}).get("last"))
+    if last and now() - last < dt.timedelta(hours=float(acfg.get("linkedin_learn_every_hours", 6))):
+        return 0
+    write_json(state_path, {"last": now().isoformat(timespec="seconds")})
     try:
         r = requests.post(hook, json={"org_urn": f"urn:li:organization:{org_id()}",
                                       "posts": int(acfg.get("linkedin_learn_posts", 20))}, timeout=120)
