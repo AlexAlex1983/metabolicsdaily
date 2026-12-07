@@ -246,7 +246,8 @@ _tg = linkedin_share.parse_tags(_cm, "Featured")
 assert _tg == [("Prof. John Smith, PhD", "urn:li:person:Js_1"), ("Ann Lee", "urn:li:person:AL2"),
                ("Kim Park, MD", "urn:li:person:KP_5")], _tg   # not other people's comments, not one-word tags
 assert linkedin_share.parse_tags(json.dumps(_cm), "Featured") == _tg      # Make may send the JSON as a string
-_sd["amplify"]["linkedin_never_tag"] = ["Ann Lee"]
+import hashlib as _hl
+_sd["amplify"]["linkedin_never_tag"] = [_hl.sha256(b"Ann Lee").hexdigest()[:16]]   # hashed form
 _sp.write_text(_y.safe_dump(_sd))
 assert linkedin_share.remember_tags(_tg) == 2
 assert linkedin_share.remember_tags(_tg) == 0, "no duplicates"

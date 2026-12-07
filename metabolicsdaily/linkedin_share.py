@@ -489,6 +489,13 @@ def parse_tags(obj, marker: str = "") -> list[tuple[str, str]]:
     return out
 
 
+def _tag_hash(value: str) -> str:
+    """First 16 hex chars of sha256(value): lets linkedin_never_tag list someone (e.g. the owner)
+    without writing their name or LinkedIn id in this public repository."""
+    import hashlib
+    return hashlib.sha256(value.encode("utf-8")).hexdigest()[:16]
+
+
 def remember_tags(tags: list[tuple[str, str]]) -> int:
     """Save new people (skips opt-outs and amplify.linkedin_never_tag). Returns how many are new."""
     from .util import DATA, load_yaml, now, read_json, settings, write_json
@@ -499,7 +506,8 @@ def remember_tags(tags: list[tuple[str, str]]) -> int:
     people = read_json(path, {})
     new = 0
     for name, urn in tags:
-        if urn.lower() in blocked or name.lower() in blocked or match_name(name).lower() in blocked:
+        keys = {urn, name, match_name(name)}
+        if {k.lower() for k in keys} & blocked or {_tag_hash(k) for k in keys} & blocked:
             continue
         if urn in people:
             if people[urn].get("linkedin_name") != name:     # profile renamed: keep the newest exact name
