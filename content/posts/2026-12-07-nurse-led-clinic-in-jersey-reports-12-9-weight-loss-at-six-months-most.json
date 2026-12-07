@@ -46,5 +46,7 @@
       "first_author": "Imogen G Mitchell"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-07T14:00:13+00:00",
+  "shared": {}
 }
