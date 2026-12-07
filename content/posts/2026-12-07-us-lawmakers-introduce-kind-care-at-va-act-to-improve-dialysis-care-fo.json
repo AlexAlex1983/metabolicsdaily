@@ -1,0 +1,47 @@
+{
+  "slug": "2026-12-07-us-lawmakers-introduce-kind-care-at-va-act-to-improve-dialysis-care-fo",
+  "headline": "US lawmakers introduce KiND Care at VA Act to improve dialysis care for veterans",
+  "dek": "Senator Richard Blumenthal and Senator Adam Schiff introduced the bill, with a House companion from Delia Ramirez and Zoe Lofgren, covering oversight, labour rights and VA capacity.",
+  "body": "Senate Veterans' Affairs Committee Ranking Member Richard Blumenthal (D-CT) and Senator Adam Schiff (D-CA) have introduced the Kidney, Nephrology, and Dialysis (KiND) Care at VA Act, according to a release from the committee. The legislation aims to improve dialysis care for veterans and strengthen labour rights for the health care providers who treat them. Representatives Delia Ramirez (D-IL) and Zoe Lofgren (D-CA) introduced a companion version in the House.\n\nThe bill would require the Department of Veterans Affairs (VA) to hold all non-VA providers to the same standards for timely, quality access to care, ending carve-outs for dialysis providers. It would also create more opportunities to report patient care concerns to VA and require contractors to certify compliance with labour law. In addition, VA would be required to look into expanding its capacity to provide dialysis care internally.\n\nThe release said more than 40,000 veterans receive dialysis. It cited a 2023 VA Office of Inspector General report finding that 95% of veterans who need dialysis access it through community providers under the National Dialysis Services Contract (NDSC), primarily provided by DaVita and Fresenius. The release said the NDSC is not currently subject to the same quality and oversight standards as other VA community care contracts.\n\nThe release also stated that, among new dialysis patients, veterans who start care at a VA facility have a 13% lower risk of death in the first year than those who start at a community care provider's facility. It described whistleblower reports of poor labour conditions and staffing shortages at facilities run by the two companies. Blumenthal said the bill would improve quality of care, protect workers and strengthen oversight of the companies.",
+  "key_quote": "Our legislation will make much-needed changes to improve veterans' quality of dialysis care, deliver stronger protections for the workers who serve them, and strengthen oversight over these companies",
+  "tags": [
+    "dialysis",
+    "kidney",
+    "policy",
+    "access"
+  ],
+  "people": [
+    "Richard Blumenthal",
+    "Adam Schiff",
+    "Delia Ramirez",
+    "Zoe Lofgren"
+  ],
+  "for_patients": "New US legislation proposes to apply the same quality standards to all non-VA dialysis providers treating veterans and to look at expanding dialysis care within the VA. It is a proposed bill and has not become law.",
+  "category": "policy",
+  "score": 7.0,
+  "created_at": "2026-12-07T20:09:16+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.veterans.senate.gov/2026/12/blumenthal-schiff-ramirez-lofgren-lead"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:9e69e2411a0ed2c5",
+    "source": "rss",
+    "url": "https://www.veterans.senate.gov/2026/12/blumenthal-schiff-ramirez-lofgren-lead",
+    "title": "Blumenthal, Schiff, Ramirez, Lofgren Lead Effort to Improve Dialysis Care for Ve...",
+    "author_name": "Senate Committee on Veterans' Affairs (.gov)",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-07T05:00:00+00:00",
+    "extra": {
+      "feed": "Google News — kidney disease",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

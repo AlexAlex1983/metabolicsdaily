@@ -1,1 +1,32 @@
-[]
+[
+  {
+    "id": "rss:8fbd256d49a5b8ee",
+    "source": "rss",
+    "url": "https://medicalxpress.com/news/2026-12-dietary-exposure-common-food-contaminants.html",
+    "title": "Dietary exposure to common food contaminants linked to hypertension, diabetes and cardiovascular disease",
+    "text": "Dietary exposure to common food contaminants linked to hypertension, diabetes and cardiovascular disease Medical Xpress\n\nARTICLE PAGE TEXT:\nedited by Sadie Harley , reviewed by Robert Egan\nThis article has been reviewed according to Science X's editorial process and policies . Editors have highlighted the following attributes while ensuring the content's credibility:\nIn a prospective cohort, higher dietary exposure to acrylamide and brominated flame retardants was associated with hypertension. One flame retardant subclass was associated with type 2 diabetes, while brominated flame retardants and polycyclic aromatic hydrocarbons were associated with cardiovascular disease. These observational associations do not establish causality.\nThis summary was automatically generated using AI. Full disclaimer\nDietary exposure to several contaminants associated with food processing and food packaging materials was linked to a higher incidence of hypertension, type 2 diabetes and cardiovascular disease, according to a large prospective cohort study published by Xuân Le Folcalvez from the French National Institute for Health and Medical Research (Inserm), France, and colleagues in the open-access journal PLOS Medicine .\nFood processing and packaging materials can introduce a number of contaminants into the food people eat, including acrylamide, polycyclic aromatic hydrocarbons (PAHs), brominated flame retardants (BFRs) and per- and polyfluoroalkyl substances (PFAS). While experimental and epidemiological studies have suggested that such contaminants can negatively affect cardiometabolic health, prospective epidemiological studies on dietary exposure to a broad range of contaminants are limited.\nResearchers analyzed data from 108,758 adults participating in the French NutriNet-Santé cohort between 2009 and 2024. Participants were invited to complete three 24-hour dietary records every six months, which researchers matched with the contamination database from the French Food Safety Agency (ANSES) using the automated Matching-core tool developed by the National Institute for Agricultural Research (INRAe). The researchers were then able to estimate exposure to 51 contaminants associated with food processing or packaging.\nAfter a median follow-up of eight years, higher exposure to acrylamide, BFRs and three BFR subclasses was associated with higher hypertension incidence; exposure to one BFR subclass was associated with higher type 2 diabetes incidence.\nExposure to BFRs and the eight main PAHs was associated with higher cardiovascular disease incidence. Mixtures composed primarily of BFRs and PAHs were also associated with higher incidence of hypertension and cardiovascular disease.\nThe findings add prospective evidence linking food contaminants with cardiometabolic health. Because the study was observational, it cannot, on its own, establish a causal relationship; however, the results are consistent with previous research demonstrating that some food contaminants may have metabolism-disrupting or cardiotoxic potential. Altogether, the study provides additional evidence to inform policies aimed at reducing exposure to food contaminants.\nDr. Mathilde Touvier, senior coordinator of the study, adds, \"Over a median follow-up of eight years, we found that higher dietary exposure to several widespread contaminants was associated with an increased risk of hypertension, type 2 diabetes and cardiovascular disease.\n\"More specifically, acrylamide and several groups of brominated flame retardants were associated with hypertension; one group of brominated flame retardants with type 2 diabetes; and brominated flame retardants and polycyclic aromatic hydrocarbons with cardiovascular disease.\n\"These findings suggest that widespread contaminants present in our food may play a role in the development of cardiometabolic diseases, highlighting a potentially important and still insufficiently explored public health concern.\"\nLe Folcalvez states, \"Together with existing experimental and biomarker-based epidemiological evidence, our findings reinforce the need for stronger public health policies",
+    "author_name": "Medical Xpress",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-07T19:00:06+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — cardiometabolic",
+      "page_fetched": true
+    },
+    "collected_at": "2026-12-07T20:08:20+00:00",
+    "triage": {
+      "score": 7.0,
+      "category": "research",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "Food contaminant exposure linked to diabetes and CVD; notable study",
+      "at": "2026-12-07T20:08:43+00:00"
+    }
+  }
+]
