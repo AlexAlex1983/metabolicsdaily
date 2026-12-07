@@ -104,5 +104,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-07T09:30:16+00:00"
+  },
+  "2026-12-07-olix-s-lilly-licensed-rnai-candidate-olx702a-meets-phase-1-safety-goal": {
+    "kind": "readout",
+    "body": "OliX",
+    "subject": "",
+    "condition": "obesity and MASH",
+    "country": "",
+    "outcome": "met primary endpoint",
+    "date": "2026-12-07",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-07T10:45:26+00:00"
   }
 }
