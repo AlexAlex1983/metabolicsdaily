@@ -50,5 +50,7 @@
       "first_author": "Brenda Bongaerts"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-07T18:56:01+00:00",
+  "shared": {}
 }
