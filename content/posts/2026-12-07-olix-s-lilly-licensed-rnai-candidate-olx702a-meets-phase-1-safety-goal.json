@@ -1,0 +1,43 @@
+{
+  "slug": "2026-12-07-olix-s-lilly-licensed-rnai-candidate-olx702a-meets-phase-1-safety-goal",
+  "headline": "OliX's Lilly-licensed RNAi candidate OLX702A meets phase 1 safety goals for obesity and MASH",
+  "dek": "The Korean biotech said the siRNA therapeutic met its primary safety and tolerability endpoints, with no drug-related serious adverse events reported.",
+  "body": "OliX said on Monday that OLX702A, its RNA interference (RNAi) drug candidate under development for obesity and metabolic dysfunction-associated steatohepatitis (MASH), met its primary safety and tolerability endpoints in a phase 1 clinical trial.\n\nThe Korean biotech has received the clinical study report for the trial, which evaluated single and multiple ascending doses in healthy volunteers and in patients with nonalcoholic fatty liver disease. No drug-related serious adverse events were reported, and no treatment-emergent adverse events led to death, treatment discontinuation or withdrawal from the trial.\n\nOLX702A is a small interfering RNA (siRNA) therapeutic that targets the MARC1 gene. It is being developed under a licensing and collaboration agreement with Eli Lilly worth up to $630 million, signed in February 2025. The company said the results mark the first clinical milestone for its proprietary OASIS-Liver RNAi platform.\n\nOliX told Korea Biomedical Review that the trial met both its primary and secondary endpoints. It declined to disclose exploratory efficacy data, including changes in body weight or liver fat, citing Lilly's ownership of the global rights to OLX702A and its clinical data. The company also said discussions on further development were ongoing.",
+  "key_quote": "No drug-related serious adverse events were reported",
+  "tags": [
+    "obesity",
+    "masld",
+    "trial",
+    "therapeutics",
+    "cardiometabolic"
+  ],
+  "people": [],
+  "for_patients": "An early-stage trial of an experimental gene-silencing drug for obesity and MASH met its safety goals, with no drug-related serious adverse events reported. It involved healthy volunteers and people with fatty liver disease.",
+  "category": "approvals",
+  "score": 6.0,
+  "created_at": "2026-12-07T08:09:44+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34118"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:a01bf3e496f0f560",
+    "source": "rss",
+    "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34118",
+    "title": "OliX’s Lilly-licensed obesity and MASH drug candidate meets phase 1 safety goals",
+    "author_name": "Korea Biomedical Review",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-07T08:01:15+00:00",
+    "extra": {
+      "feed": "Google News — obesity",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

@@ -1,0 +1,54 @@
+{
+  "slug": "2026-12-07-semaglutide-and-tirzepatide-linked-to-better-health-status-and-weight",
+  "headline": "Semaglutide and tirzepatide linked to better health status and weight in obesity-related HFpEF",
+  "dek": "A meta-analysis of six randomised trials found improvements in obesity-related HFpEF, while evidence in HFrEF was limited and showed no consistent benefit.",
+  "body": "A systematic review and meta-analysis published in Cardiovascular Therapeutics examined GLP-1-based therapies in adults with established heart failure, stratified by phenotype. The authors, led by Naiyuan Zhang, included six randomised controlled trials involving 2,474 participants.\n\nThe review covered four prespecified agents: semaglutide, tirzepatide, liraglutide and albiglutide. PubMed, Embase, Web of Science and CENTRAL were searched, and ClinicalTrials.gov, reference lists and forward citations were also screened. Effects were synthesised separately for heart failure with preserved ejection fraction (HFpEF) and with reduced ejection fraction (HFrEF), using random-effects models or narrative synthesis as appropriate.\n\nIn obesity-related HFpEF, GLP-1-based therapies improved health status measured by KCCQ-CSS (mean difference 7.38 points; DL 95% CI 5.51 to 9.26; modified HK 95% CI 3.26 to 11.51). They also improved exercise capacity measured by 6MWD (mean difference 17.60 m; DL 95% CI 11.86 to 23.35; modified HK 95% CI 5.00 to 30.21). Body-weight change was -9.56 percentage points (DL 95% CI -12.75 to -6.38; modified HK 95% CI -16.47 to -2.65).\n\nEstimates for worsening heart failure favoured treatment but were synthesised narratively because event definitions and follow-up differed between trials. In HFrEF, the evidence was limited and heterogeneous, without consistent clinical or functional benefit.\n\nThe authors concluded that semaglutide and tirzepatide were associated with improvements in health status, exercise capacity and body weight in obesity-related HFpEF, whereas evidence for liraglutide and albiglutide in HFrEF remains limited and heterogeneous.",
+  "key_quote": "These findings should not be generalized to all GLP-1-based therapies.",
+  "tags": [
+    "glp-1",
+    "cardiometabolic",
+    "obesity",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [
+    "Naiyuan Zhang",
+    "Qian Sun",
+    "Bokun Chen"
+  ],
+  "for_patients": "A review of six trials found that semaglutide and tirzepatide were linked to better health status, walking distance and weight in people with obesity-related heart failure with preserved ejection fraction. Evidence in heart failure with reduced ejection fraction was limited and showed no consistent benefit.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-07T08:09:30+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43140309/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43140309",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43140309/",
+    "title": "GLP-1-Based Therapies in Established Heart Failure: A Phenotype-Stratified Systematic Review and Meta-Analysis.",
+    "author_name": "Naiyuan Zhang, Qian Sun, Bokun Chen et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-01-01T00:00:00+00:00",
+    "extra": {
+      "journal": "Cardiovascular therapeutics",
+      "doi": "10.1155/cdr/7347139",
+      "pub_types": [
+        "Systematic Review",
+        "Journal Article",
+        "Meta-Analysis",
+        "Review"
+      ],
+      "first_author": "Naiyuan Zhang"
+    }
+  },
+  "status": "ready"
+}

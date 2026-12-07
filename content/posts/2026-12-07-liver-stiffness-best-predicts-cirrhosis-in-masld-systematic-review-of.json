@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-07-liver-stiffness-best-predicts-cirrhosis-in-masld-systematic-review-of",
+  "headline": "Liver stiffness best predicts cirrhosis in MASLD, systematic review of 17 studies finds",
+  "dek": "A qualitative synthesis in the Egyptian Liver Journal links type 2 diabetes, obesity and hypertension to cirrhosis in MASLD, with elastography the strongest non-invasive predictor.",
+  "body": "Cirrhosis in patients with metabolic dysfunction-associated steatotic liver disease (MASLD) reflects the combined influence of older age, frailty and cumulative metabolic burden rather than any single factor, according to a systematic review published on 7 December 2026 in the Egyptian Liver Journal.\n\nMansour Alourfi and colleagues synthesised 17 studies published between January 2015 and December 2025. They found that type 2 diabetes mellitus, obesity and hypertension were strongly linked to the onset and progression of cirrhosis. Elastography-derived liver stiffness consistently gave the strongest non-invasive prediction of cirrhosis and liver-related complications. Blood-based fibrosis scores offered useful early risk stratification, although their accuracy shifted with age and comorbidities. Because the studies varied widely in how cirrhosis and predictors were defined and analysed, the authors carried out a qualitative synthesis rather than a quantitative meta-analysis.\n\nThe review followed PRISMA 2020 guidelines with a PROSPERO-registered protocol (CRD420261429546). It searched PubMed, Web of Science and Scopus for English-language human studies. Eligible studies enrolled patients with MASLD or NAFLD, with or without MASH, reported cirrhosis (F4 fibrosis) separately and provided quantitative metrics such as hazard ratios, odds ratios or AUROC values. Cirrhosis could be defined by histology, validated scores such as FIB-4, NFS and Hepascore, vibration-controlled transient elastography or magnetic resonance elastography, or administrative coding.\n\nThe search retrieved 3,117 records, and 17 studies were included after screening. These were predominantly retrospective cohorts from North America, Europe, Asia and Australia, with sample sizes ranging from 272 to over 18 million participants.\n\nThe authors note that MASLD, formerly known as NAFLD, affects roughly 25% of the global population, and that the determinants of progression to cirrhosis remain only partially understood.",
+  "key_quote": "elastography-derived liver stiffness consistently provided the strongest non-invasive prediction of cirrhosis and liver-related complications",
+  "tags": [
+    "masld",
+    "cirrhosis",
+    "liver",
+    "type-2",
+    "diagnostics"
+  ],
+  "people": [
+    "Mansour Alourfi"
+  ],
+  "for_patients": "A review of 17 studies found that type 2 diabetes, obesity and high blood pressure were strongly linked to cirrhosis in people with fatty liver disease (MASLD). A scan that measures liver stiffness was the best non-invasive predictor of cirrhosis.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-07T08:09:56+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://bioengineer.org/liver-stiffness-best-predicts-masld-cirrhosis-in-17-study-systematic-review/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:09b20c0dd0c3bafc",
+    "source": "rss",
+    "url": "https://bioengineer.org/liver-stiffness-best-predicts-masld-cirrhosis-in-17-study-systematic-review/",
+    "title": "Liver Stiffness Best Predicts MASLD Cirrhosis in 17-Study Systematic Review",
+    "author_name": "Bioengineer.org",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-07T07:47:05+00:00",
+    "extra": {
+      "feed": "Google News — liver disease",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
