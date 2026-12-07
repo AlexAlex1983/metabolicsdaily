@@ -238,13 +238,14 @@ _cm = {"elements": [
     {"message": {"text": "Featured: Prof. John Smith, PhD and Ann Lee",
                  "attributes": [{"start": 10, "length": 21, "value": {"person": {"person": "urn:li:person:Js_1"}}},
                                 {"start": 36, "length": 7, "value": {"com.linkedin.common.MemberAttributedEntity": {"member": "urn:li:person:AL2"}}}]}},
-    {"message": {"text": "Great work @Mia Wong", "attributes": [{"start": 11, "length": 8, "value": {"person": {"person": "urn:li:person:MW3"}}}]}},
+    {"message": {"text": "Great work @Mia Wong", "attributes": [{"start": 12, "length": 8, "value": {"person": {"person": "urn:li:person:MW3"}}}]}},
     {"message": {"text": "Featured: @Bob", "attributes": [{"start": 11, "length": 3, "value": {"person": {"person": "urn:li:person:B4"}}}]}},
     {"commentary": "Featured: @[Kim Park, MD](urn:li:person:KP\\_5)"}]}
-_tg = linkedin_share.parse_tags(_cm)
+assert ("Mia Wong", "urn:li:person:MW3") in linkedin_share.parse_tags(_cm), "no marker: every tag counts"
+_tg = linkedin_share.parse_tags(_cm, "Featured")
 assert _tg == [("Prof. John Smith, PhD", "urn:li:person:Js_1"), ("Ann Lee", "urn:li:person:AL2"),
                ("Kim Park, MD", "urn:li:person:KP_5")], _tg   # not other people's comments, not one-word tags
-assert linkedin_share.parse_tags(json.dumps(_cm)) == _tg      # Make may send the JSON as a string
+assert linkedin_share.parse_tags(json.dumps(_cm), "Featured") == _tg      # Make may send the JSON as a string
 _sd["amplify"]["linkedin_never_tag"] = ["Ann Lee"]
 _sp.write_text(_y.safe_dump(_sd))
 assert linkedin_share.remember_tags(_tg) == 2

@@ -138,8 +138,8 @@ amplify:
   linkedin_hashtags: 3            # topic hashtags per LinkedIn post (clickable)
   linkedin_max_mentions: 3        # pages/people tagged per LinkedIn post (voices.yaml linkedin_id / linkedin_person_urn)
   linkedin_tag_people: true       # true = also tag people (voices.yaml linkedin_person_urn + exact linkedin_name)
-  linkedin_learn_tags: true       # learn people's LinkedIn ids from "Featured: @name" lines the editor adds to page posts (Make reader "Metabolics tag reader (posts)": MAKE_LINKEDIN_READ_WEBHOOK) -> data/linkedin_people.json
-  linkedin_learn_marker: "Featured"   # only post texts containing this word teach tags
+  linkedin_learn_tags: true       # learn people's LinkedIn ids from anyone the editor tags in page posts (Make reader "Metabolics tag reader (posts)": MAKE_LINKEDIN_READ_WEBHOOK) -> data/linkedin_people.json
+  linkedin_learn_marker: ""       # "" = learn everyone tagged in a page post (Alex, 7 Dec 2026); a word here = only posts containing it
   linkedin_learn_posts: 30        # sent to Make for information; the reader scenario itself asks LinkedIn for the last 30 posts
   linkedin_learn_every_hours: 6   # ~4 Make credits per read, so not every run
   linkedin_never_tag: []          # names or urn:li:person ids never to tag (e.g. the owner's own profile)

@@ -202,7 +202,7 @@ def linkedin_mentions(rec: dict, limit: int = 3) -> list[tuple[str, str, bool]]:
     Organisations need voices.yaml linkedin_id; people need linkedin_person_urn (the member id from
     LinkedIn's vanity-URL lookup, urn:li:person:...) and linkedin_name EXACTLY as on their profile
     (LinkedIn shows a mismatched name as plain text). People learned from the editor's own
-    "Featured: @name" comments (data/linkedin_people.json, see learn_tags) count too. People are tagged only when
+    page-post tags (data/linkedin_people.json, see learn_tags) count too. People are tagged only when
     settings.yaml amplify.linkedin_tag_people is true. Returns [(name, urn, is_source)]."""
     from .util import load_yaml, settings
     people_on = bool((settings().get("amplify") or {}).get("linkedin_tag_people"))
@@ -391,7 +391,7 @@ def send_test() -> bool:
 # (urn:li:person:...), and there is no public way to look that id up. But every time the editor tags
 # someone by hand, LinkedIn stores that id with the text. Make's LinkedIn connection may NOT read
 # comments (403, tested 7 Dec 2026), but it can read the page's own posts. So the editor adds a
-# "Featured: @Name" line to the post itself (Edit post), and the Make reader scenario
+# @Name tag to the post itself (e.g. "Featured: @Name") (Edit post), and the Make reader scenario
 # "Metabolics tag reader (posts)" (secret MAKE_LINKEDIN_READ_WEBHOOK, answers with a Webhook response)
 # returns the page's recent posts. Each person found is saved in data/linkedin_people.json, and from
 # then on every article that names them tags them automatically, like the voices.yaml people.
@@ -441,10 +441,10 @@ def _maybe_json(s: str):
     return None
 
 
-def parse_tags(obj, marker: str = "Featured") -> list[tuple[str, str]]:
+def parse_tags(obj, marker: str = "") -> list[tuple[str, str]]:
     """[(exact LinkedIn name, urn:li:person:...)] from whatever Make sends back: LinkedIn comment
     objects (message.text + attributes with start/length) or text in LinkedIn's @[Name](urn) form.
-    Only texts that contain `marker` count (so other people's comments teach nothing)."""
+    With a `marker`, only texts that contain it count; empty = every tag in the page's posts."""
     found: list[tuple[str, str]] = []
     mk = marker.lower()
 
@@ -515,10 +515,10 @@ def remember_tags(tags: list[tuple[str, str]]) -> int:
 
 def learn_tags(source: str | None = None) -> int:
     """Ask the Make reader scenario for recent comments (or read a saved JSON/text file) and remember
-    the people tagged in "Featured" comments. Returns the number of new people."""
+    the people tagged in page posts. Returns the number of new people."""
     from .util import settings
     acfg = settings().get("amplify") or {}
-    marker = str(acfg.get("linkedin_learn_marker") or "Featured")
+    marker = str(acfg.get("linkedin_learn_marker") or "")
     if source:
         from pathlib import Path
         raw = Path(source).read_text(encoding="utf-8")
