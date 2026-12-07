@@ -50,5 +50,7 @@
       "first_author": "Naiyuan Zhang"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-07T10:00:18+00:00",
+  "shared": {}
 }
