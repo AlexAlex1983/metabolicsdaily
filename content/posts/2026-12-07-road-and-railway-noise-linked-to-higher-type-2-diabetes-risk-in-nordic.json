@@ -1,5 +1,5 @@
 {
-  "slug": "2026-12-06-road-and-railway-noise-linked-to-higher-type-2-diabetes-risk-in-nordic",
+  "slug": "2026-12-07-road-and-railway-noise-linked-to-higher-type-2-diabetes-risk-in-nordic",
   "headline": "Road and railway noise linked to higher type 2 diabetes risk in Nordic cohort analysis",
   "dek": "A pooled analysis of 142,309 Danish and Swedish adults found each 10 dB rise in road traffic noise was associated with a 6% higher type 2 diabetes risk, including below 50 dB.",
   "body": "Long-term exposure to road traffic and railway noise at home was associated with a higher risk of type 2 diabetes over roughly two decades of follow-up, according to a pooled analysis of eight Danish and Swedish cohorts published in Environmental Health Perspectives. The associations were seen at noise levels below current health-based guidelines.\n\nThe analysis used harmonised data from the NordSOUND project. Among 142,309 participants, researchers identified 12,761 incident type 2 diabetes cases over a median follow-up of 20.7 years. Median age at baseline was 55, and women made up about two-thirds of participants. Noise was estimated at each participant's home address, accounting for moves, and expressed as a five-year time-weighted average in Lden. The main model adjusted for socioeconomic factors, smoking, physical activity, other noise sources and air pollution.\n\nEach 10 dB increase in road traffic noise was associated with a hazard ratio of 1.06 (95% CI, 1.03 to 1.08), and each 10 dB increase in railway noise with a hazard ratio of 1.04 (95% CI, 1.01 to 1.07). Exposure-response modelling showed no significant departure from linearity for either source, and statistically significant increases in risk appeared below 50 dB Lden. Aircraft noise was not associated with type 2 diabetes, although only 5% of participants were exposed above 40 dB Lden, which the authors said limited their power.\n\nThe road traffic association was hazard ratio 1.00 in participants of normal weight and 1.07 in those with overweight or obesity. Among those in the highest quartile of fine particulate matter exposure, the hazard ratio was 1.14 per 10 dB. No clear effect modification was found for railway noise. The authors pointed to possible pathways including sleep disturbance and stress responses that raise cortisol, impair glucose uptake and contribute to central obesity.\n\nLimitations included varying associations across cohorts and a lack of dietary data for the full population. The road traffic association weakened to a hazard ratio of 1.03 when cases were restricted to those identified through registers alone. First author Jessica Edstorp of Karolinska Institutet wrote that the findings indicate the current WHO guideline for road traffic noise is too high.",
@@ -41,5 +41,10 @@
       "page_fetched": true
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-07T08:00:17+00:00",
+  "shared": {
+    "x": "2129848478063120643",
+    "x_at": "2026-12-07T08:00:22+00:00"
+  }
 }
