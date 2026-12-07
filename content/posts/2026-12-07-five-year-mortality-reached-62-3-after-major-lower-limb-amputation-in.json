@@ -1,5 +1,5 @@
 {
-  "slug": "2026-12-06-five-year-mortality-reached-62-3-after-major-lower-limb-amputation-in",
+  "slug": "2026-12-07-five-year-mortality-reached-62-3-after-major-lower-limb-amputation-in",
   "headline": "Five-year mortality reached 62.3% after major lower-limb amputation in Austrian patients with diabetes",
   "dek": "A study in Cardiovascular Diabetology reports a median survival of 25.9 months after major lower-extremity amputation in patients with diabetes in Austria between 2018 and 2023.",
   "body": "Mortality remains substantially high among patients with diabetes after major lower-extremity amputation, according to a study published in Cardiovascular Diabetology.\n\nAmong patients in Austria who underwent these procedures between 2018 and 2023, the cumulative five-year all-cause mortality rate was 62.3%. Median survival was 25.9 months.\n\nThe study identified older age, above-knee amputation, heart failure and a higher overall comorbidity burden as major predictors of mortality. These factors predicted death both in the early postoperative period and over the longer term.\n\nAccording to the report, the findings highlight the poor long-term prognosis in this high-risk population and the importance of comprehensive cardiovascular and comorbidity management.",
@@ -37,5 +37,7 @@
       "page_fetched": true
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-07T09:00:15+00:00",
+  "shared": {}
 }
