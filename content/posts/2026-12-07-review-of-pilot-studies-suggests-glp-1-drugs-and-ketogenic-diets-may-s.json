@@ -1,0 +1,43 @@
+{
+  "slug": "2026-12-07-review-of-pilot-studies-suggests-glp-1-drugs-and-ketogenic-diets-may-s",
+  "headline": "Review of pilot studies suggests GLP-1 drugs and ketogenic diets may share a fat-oxidation mechanism",
+  "dek": "A review in the International Journal of Obesity summarises early, limited studies combining incretin-based drugs with ketogenic diets and calls for more robust research.",
+  "body": "A review published in the International Journal of Obesity on 7 December 2026 examines whether combining incretin-based obesity drugs with reduced-carbohydrate, ketogenic diets could improve outcomes. The authors summarise recent studies of the combination and ask how the two approaches might interact.\n\nThe authors stress that the trials are preliminary or pilot studies with design limitations. They write that the results are \"largely consistent\" and therefore intriguing, but that more research using robust designs is needed.\n\nIn a pilot study of 60 patients with obesity treated with tirzepatide for 12 weeks, those on a 1,200 kcal/day ketogenic diet showed greater loss of body fat and preservation of fat-free mass compared with those on an equicaloric standard diet. Ketone body concentrations, a marker of elevated fatty acid oxidation, rose markedly in the ketogenic group but did not change in the standard-diet group. The review notes that the lack of randomisation and placebo groups precludes causal inference.\n\nAnother study followed patients on a very low-calorie ketogenic diet, with or without liraglutide, for four months. The combination group had greater weight and BMI reductions and a larger rise in ketone bodies. A case series of seven patients on personalised combinations of low-dose semaglutide and ketogenic diets reported losses of total and visceral fat with preserved muscle mass. Two retrospective analyses of low-carbohydrate telemedicine programmes found that patients maintained or continued to lose weight after GLP-1 receptor agonist treatment was deprescribed.\n\nThe authors say these findings suggest a relationship between the two approaches, whether additive, synergistic or substitutive, and raise the possibility of a common mechanism of action. They argue that a mechanistic framework should guide the design and outcome measures of future studies.",
+  "key_quote": "these trials must be recognized as preliminary or pilot studies with the expected design issues and limitations",
+  "tags": [
+    "obesity",
+    "glp-1",
+    "nutrition",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [],
+  "for_patients": "A review of small, early studies found that combining GLP-1-type weight-loss drugs with a ketogenic (very low-carbohydrate) diet may lead to greater fat loss. The studies were limited, and the authors say larger, better-designed trials are needed.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-07T14:29:57+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.nature.com/articles/s41366-026-02274-1"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:8ac22f659aa4651b",
+    "source": "rss",
+    "url": "https://www.nature.com/articles/s41366-026-02274-1",
+    "title": "Increased fat oxidation: a common mechanism of GLP-1 receptor agonist and ketogenic diet treatments for obesity?",
+    "author_name": "International Journal of Obesity, Published online: 2026-12-07; | doi:10.1038/s41366-026-02274-1",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "extra": {
+      "feed": "International Journal of Obesity",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

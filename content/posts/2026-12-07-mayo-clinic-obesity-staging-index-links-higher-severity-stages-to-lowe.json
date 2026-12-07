@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-07-mayo-clinic-obesity-staging-index-links-higher-severity-stages-to-lowe",
+  "headline": "Mayo Clinic obesity staging index links higher severity stages to lower weight loss after bariatric surgery",
+  "dek": "In a retrospective study of 3,192 bariatric surgery patients, higher Mayo Obesity Staging Index stages were associated with a lower likelihood of reaching 20% total body weight loss at one year.",
+  "body": "Mayo Clinic researchers have developed the Mayo Obesity Staging Index (MOSI), a framework for assessing obesity severity that goes beyond body mass index (BMI) to consider organ damage and whole-system impairment. It is intended to give clinicians a shared language for describing how obesity affects a patient's health and could support more personalised treatment planning.\n\nMOSI combines three types of information that can be taken from electronic health records: BMI class, the number of specified metabolic conditions a person has, and the extent of organ involvement. The systemic assessment ranges from no documented involvement to diabetes-related damage to small blood vessels, major organ dysfunction such as cirrhosis, and dialysis-dependent kidney failure or solid-organ transplant status. These measures are combined to assign one of four stages.\n\nThe retrospective study, published in Obesity Surgery, reviewed 3,192 adults who underwent primary bariatric surgery at a single centre between 2008 and 2023. One-year weight-loss data were available for 2,939 patients. The proportion who lost at least 20% of total body weight fell from 91.6% in stage 1 to 87.4% in stage 2, 80.3% in stage 3 and 58.5% in stage 4. The trend remained statistically significant after adjustment for procedure type, age and sex.\n\nThe researchers noted that these figures show the proportion reaching the weight-loss threshold, not average weight lost. The framework is meant to classify disease severity rather than predict an individual's results, and the findings do not establish that one procedure should be preferred at a given stage.\n\n\"Two people can have the same BMI but very different health conditions and treatment needs,\" said Simon Laplante, M.D., a metabolic surgeon at Mayo Clinic in Rochester and senior author. He described the study as \"a foundational step\". The team plans to test MOSI in other patient populations and prospectively in clinical practice, and to explore its use across obesity treatments including anti-obesity medications and endoscopic therapies.",
+  "key_quote": "Two people can have the same BMI but very different health conditions and treatment needs",
+  "tags": [
+    "obesity",
+    "trial",
+    "cardiometabolic",
+    "diagnostics"
+  ],
+  "people": [
+    "Simon Laplante"
+  ],
+  "for_patients": "Mayo Clinic researchers have created a way to stage obesity by how much it affects the body's organs, not just BMI. In people who had weight-loss surgery, those at higher stages were less likely to lose at least 20% of their body weight after one year.",
+  "category": "research",
+  "score": 8.0,
+  "created_at": "2026-12-07T14:29:44+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.newswise.com/articles/mayo-clinic-develops-obesity-staging-system-to-assess-disease-severity-beyond-bmi"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:b8dd9963500975a7",
+    "source": "rss",
+    "url": "https://www.newswise.com/articles/mayo-clinic-develops-obesity-staging-system-to-assess-disease-severity-beyond-bmi",
+    "title": "Mayo Clinic develops obesity staging system to assess disease severity beyond BMI | Newswise",
+    "author_name": "Newswise",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-07T14:05:00+00:00",
+    "extra": {
+      "feed": "Google News — obesity",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
