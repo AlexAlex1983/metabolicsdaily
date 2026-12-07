@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-07-ro-and-weight-watchers-loosen-glp-1-prescribing-standards-clinicians-t",
+  "headline": "Ro and Weight Watchers loosen GLP-1 prescribing standards, clinicians tell STAT",
+  "dek": "A STAT investigation reports that current and former clinicians say two large GLP-1 telehealth companies are cutting costs and relaxing prescription requirements.",
+  "body": "Ro and Weight Watchers, two of the largest GLP-1 telehealth companies, have been cutting costs and loosening requirements for prescriptions, according to a STAT investigation by Elaine Chen. Current and former clinicians told the outlet that this risks safe and responsible treatment.\n\nContractors told STAT that Ro cut the rate it pays contract clinicians in September, which they said encourages them to see more patients more quickly with less oversight. Pay for nurse practitioners was reduced by as much as 36%, to $4.50 for each patient case reviewed. Ro will also introduce a new \"condensed\" process that would pay $1.25 per review, STAT reported.\n\nClinicians also said Ro has increasingly allowed prescriptions for people without overweight or obesity, raising concerns that these customers could lose harmful amounts of weight. According to internal protocols viewed by STAT, customers paying on their own without insurance with a body mass index as low as 22, which is not considered overweight, are eligible for medication.\n\nThe full report is behind the STAT+ subscription paywall.",
+  "key_quote": "have been cutting costs and loosening requirements for prescriptions, risking safe and responsible treatment, current and former clinicians say",
+  "tags": [
+    "glp-1",
+    "obesity",
+    "policy",
+    "access"
+  ],
+  "people": [
+    "Elaine Chen"
+  ],
+  "for_patients": "A STAT investigation reports clinicians saying that two large online GLP-1 providers have loosened prescribing requirements, including allowing medication for some self-paying customers who are not overweight.",
+  "category": "policy",
+  "score": 7.0,
+  "created_at": "2026-12-07T17:09:57+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.statnews.com/2026/12/07/inside-ro-weight-watchers-glp1-profits-vs-patient-care/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:714f47b5cc2ffda5",
+    "source": "rss",
+    "url": "https://www.statnews.com/2026/12/07/inside-ro-weight-watchers-glp1-profits-vs-patient-care/",
+    "title": "Inside Ro and Weight Watchers, race for profits is putting patients at risk, clinicians say",
+    "author_name": "STAT",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-07T09:34:08+00:00",
+    "extra": {
+      "feed": "Google News — GLP-1",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

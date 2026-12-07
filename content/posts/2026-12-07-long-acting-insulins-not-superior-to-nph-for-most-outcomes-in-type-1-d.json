@@ -1,0 +1,54 @@
+{
+  "slug": "2026-12-07-long-acting-insulins-not-superior-to-nph-for-most-outcomes-in-type-1-d",
+  "headline": "Long-acting insulins not superior to NPH for most outcomes in type 1 diabetes, Cochrane review finds",
+  "dek": "A network meta-analysis of 31 randomised trials found long-acting and ultra-long-acting insulin analogues were non-inferior, rather than superior, to NPH insulin for most patient-important outcomes.",
+  "body": "A network meta-analysis in The Cochrane Database of Systematic Reviews compared long-acting and ultra-long-acting insulin analogues with neutral protamine Hagedorn (NPH) insulin in people with type 1 diabetes. The authors, led by Brenda Bongaerts, searched databases and trial registries up to 4 October 2025.\n\nThe review included 31 randomised controlled trials of at least 24 weeks, with 10,235 participants. Of these, 20 trials were in adults, 10 in children and one in both; about 22% of participants were children. Insulins compared were detemir, glargine, degludec and icodec.\n\nIn adults, detemir, glargine, degludec and icodec did not reduce HbA1c compared with NPH insulin, with evidence of moderate to high certainty. Degludec likely reduced fasting blood glucose (mean difference -1.63 mmol/L; moderate certainty). Detemir may have reduced severe or serious hypoglycaemia (risk ratio 0.77; low certainty), while icodec may have increased mild or moderate nocturnal hypoglycaemia (risk ratio 1.23; low certainty). Evidence was very uncertain for many other hypoglycaemia comparisons.\n\nIn children and adolescents, detemir and glargine did not reduce HbA1c (high certainty). Detemir may have reduced severe or serious hypoglycaemia (risk ratio 0.59; low certainty). Only one death occurred among 2175 participants, which the authors said prevents conclusions on all-cause mortality.\n\nThe authors concluded that the evidence supports non-inferiority rather than superiority for most outcomes at 24 to 52 weeks, and said the results underscore the need for longer trials and standardised outcome definitions. The review was funded by the World Health Organization.",
+  "key_quote": "the evidence supports the non-inferiority rather than superiority of long-acting and ultra-long-acting insulins over NPH insulin for most patient-important outcomes at 24 to 52 weeks",
+  "tags": [
+    "type-1",
+    "diabetes",
+    "therapeutics",
+    "paediatrics",
+    "trial"
+  ],
+  "people": [
+    "Brenda Bongaerts",
+    "Yang Guo",
+    "Maria-Inti Metzendorf"
+  ],
+  "for_patients": "A review of 31 trials in people with type 1 diabetes found newer long-acting insulins generally did not lower HbA1c or improve most outcomes compared with older NPH insulin over 24 to 52 weeks.",
+  "category": "research",
+  "score": 8.0,
+  "created_at": "2026-12-07T17:09:43+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43146975/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43146975",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43146975/",
+    "title": "(Ultra-)long-acting insulin analogues for people with type 1 diabetes mellitus: a network meta-analysis.",
+    "author_name": "Brenda Bongaerts, Yang Guo, Maria-Inti Metzendorf et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "extra": {
+      "journal": "The Cochrane database of systematic reviews",
+      "doi": "10.1002/14651858.CD013498.pub3",
+      "pub_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Network Meta-Analysis",
+        "Review"
+      ],
+      "first_author": "Brenda Bongaerts"
+    }
+  },
+  "status": "ready"
+}

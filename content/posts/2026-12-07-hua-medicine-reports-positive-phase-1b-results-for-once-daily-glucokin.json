@@ -1,0 +1,42 @@
+{
+  "slug": "2026-12-07-hua-medicine-reports-positive-phase-1b-results-for-once-daily-glucokin",
+  "headline": "Hua Medicine reports positive Phase 1b results for once-daily glucokinase activator HMS1005 in type 2 diabetes",
+  "dek": "The company said its US multiple ascending dose trial of HMS1005 showed general tolerability and improved glucose control over 14 days in adults with type 2 diabetes.",
+  "body": "Hua Medicine (HKEX: 2552) announced positive topline results from its US Phase 1b multiple ascending dose trial of HMS1005, a second-generation glucokinase activator (GKA) and a prodrug of dorzagliatin. Unlike twice-daily dorzagliatin, HMS1005 is designed for once-daily dosing.\n\nThe study enrolled 48 adults with type 2 diabetes across six cohorts, 83% of them White, and tested once-daily doses from 123 mg to 492 mg. According to the company, HMS1005 was efficiently converted to dorzagliatin at all doses. The once-daily extended-release formulation showed a favourable dose–exposure profile compared with a prior multiple ascending dose study of twice-daily dorzagliatin.\n\nHua Medicine said HMS1005 was generally safe and well tolerated at doses up to 492 mg once daily. No serious adverse events or episodes of severe hypoglycaemia were reported, and no clinically meaningful hypoglycaemia (blood glucose below 54 mg/dL, or 3.0 mmol/L) was observed. Continuous glucose monitoring showed no increase in time below range at 123 mg to 369 mg, and 369 mg was identified as the maximum tolerated dose.\n\nOver the 14-day treatment period, continuous glucose monitoring showed improvements in glucose management indicator (GMI) and time in range. The largest observed GMI reduction was 1.48%, in the cohort with high impaired beta-cell function. The highest observed time in range rose from about 35% at baseline to more than 80% after treatment.\n\nThe company said the exposure profiles support a waiver of a long-term GLP toxicity study and, if the regulator confirms this, would greatly accelerate development. It said the findings support further evaluation in Phase 2 trials.",
+  "key_quote": "HMS1005 was generally safe and well tolerated at doses up to 492 mg once daily.",
+  "tags": [
+    "type-2",
+    "diabetes",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [],
+  "for_patients": "A small early-stage trial in 48 adults with type 2 diabetes found that a once-daily medicine, HMS1005, was generally well tolerated and improved glucose measures over 14 days, according to the company. It is still being evaluated and is not yet approved.",
+  "category": "approvals",
+  "score": 6.0,
+  "created_at": "2026-12-07T17:10:51+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://en.antaranews.com/news/447991/hua-medicine-announces-positive-topline-results-from-us-phase-1b-multiple-ascending-dose-trial-of-once-daily-hms1005"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:0d85d754fac7cab5",
+    "source": "rss",
+    "url": "https://en.antaranews.com/news/447991/hua-medicine-announces-positive-topline-results-from-us-phase-1b-multiple-ascending-dose-trial-of-once-daily-hms1005",
+    "title": "Hua Medicine Announces Positive Topline Results from U.S. Phase 1b Multiple Ascending Dose Trial of Once-Daily HMS1005",
+    "author_name": "ANTARA News",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-07T04:56:28+00:00",
+    "extra": {
+      "feed": "Google News — metabolic trial results",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
