@@ -138,6 +138,10 @@ amplify:
   linkedin_hashtags: 3            # topic hashtags per LinkedIn post (clickable)
   linkedin_max_mentions: 3        # pages/people tagged per LinkedIn post (voices.yaml linkedin_id / linkedin_person_urn)
   linkedin_tag_people: true       # true = also tag people (voices.yaml linkedin_person_urn + exact linkedin_name)
+  linkedin_learn_tags: true       # learn people's LinkedIn ids from the editor's hand-tagged "Featured: @name" comments (Make reader: MAKE_LINKEDIN_READ_WEBHOOK) -> data/linkedin_people.json
+  linkedin_learn_marker: "Featured"   # only comments containing this word teach tags
+  linkedin_learn_posts: 20        # how many recent page posts the Make reader looks at
+  linkedin_never_tag: []          # names or urn:li:person ids never to tag (e.g. the owner's own profile)
   linkedin_api_version: "202610"  # LinkedIn-Version header (YYYYMM); LinkedIn retires versions after ~1 year
   bluesky_post: true              # mirror articles to Bluesky (needs BLUESKY_HANDLE + BLUESKY_APP_PASSWORD secrets)
   bluesky_max_per_run: 3          # posted after deploy; at most this many per run (so a backlog trickles out)

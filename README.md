@@ -76,7 +76,16 @@ Payload fields: `text` (headline, summary, source, "Read more" link, hashtags), 
 
 Setup: Make scenario = **Webhooks › Custom webhook** → **HTTP › Download a file** (`image_url`) → **LinkedIn › Create a Company Image Post** (Metabolics Daily page, text = `text`, image = the downloaded file). Put the webhook URL in the GitHub secret `MAKE_LINKEDIN_WEBHOOK`. To let Make learn the data structure, run the workflow with `linkedin-test` (sends the newest article once, marks nothing).
 
-**Tagging organisations on LinkedIn:** add `linkedin_id` (the page's numeric id) to a voice in `config/voices.yaml`, and optionally `linkedin_name` (the exact page name). The post then tags the source organisation ("Source: @…") and up to 2 more organisations named in the article ("Featuring: @…"). LinkedIn's API cannot tag individual people. To find a page's id: open the page, click "See all … employees", and copy the number in the address after `currentCompany=%5B%22`.
+**Tagging organisations on LinkedIn:** add `linkedin_id` (the page's numeric id) to a voice in `config/voices.yaml`, and optionally `linkedin_name` (the exact page name). The post then tags the source organisation ("Source: @…") and up to 2 more organisations named in the article ("Featuring: @…"). To find a page's id: open the page, click "See all … employees", and copy the number in the address after `currentCompany=%5B%22`.
+
+**Tagging people on LinkedIn:** a tag on a person needs their hidden LinkedIn member id (`urn:li:person:…`) plus their name exactly as on their profile; there is no public lookup for the id. Tags only show if the Make post module's text is `text_escaped` (LinkedIn's @[Name](urn) format), not `text`. People come from two places:
+
+1. `config/voices.yaml`: `linkedin_person_urn` + `linkedin_name` on a person.
+2. Learned automatically from the editor's own hand tags: when you comment **"Featured: @Name"** under a page post and pick the person from LinkedIn's list, LinkedIn stores their id in that comment. Each `social` run asks a second Make scenario (secret `MAKE_LINKEDIN_READ_WEBHOOK`) for the comments under recent page posts, and every full-name tag in a comment containing "Featured" is saved to `data/linkedin_people.json`. From then on, any article that names that person tags them in the post itself. One-word (shortened) tags are skipped, because LinkedIn shows a name that does not match the profile as plain text. Never-tag list: `amplify.linkedin_never_tag` (names or urns) and `config/optout.yaml` names.
+
+   Make reader scenario: **Webhooks › Custom webhook** (gets `org_urn`, `posts`) → **LinkedIn › Make an API call** `GET /rest/posts?q=author&author={org_urn}&count={posts}` → **Iterator** over `elements` → **LinkedIn › Make an API call** `GET /rest/socialActions/{encoded post id}/comments` → **Array aggregator** (body) → **Webhooks › Webhook response** (status 200, body = the aggregated array as JSON). The engine accepts any JSON that contains LinkedIn comment objects (`message.text` + `attributes`) or `@[Name](urn:li:person:…)` text, so the exact shape does not matter. Without the secret nothing happens.
+
+   Manual alternative: save the comments JSON (or any text with `@[Name](urn:li:person:…)`) to a file and run `python -m metabolicsdaily.run linkedin-learn that-file.json`.
 
 ### Posting via our own LinkedIn app (alternative; needs LinkedIn approval of a registered business)
 
