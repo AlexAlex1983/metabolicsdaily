@@ -218,5 +218,27 @@
     "title": "Most seniors still don’t know about Medicare’s GLP-1 pilot, survey finds",
     "url": "https://www.biopharmadive.com/news/medicare-glp1-bridge-program-wegovy-zepbound-foundayo/876528/",
     "why": "source too thin (16 words of text)"
+  },
+  {
+    "at": "2026-12-08T17:08:43+00:00",
+    "id": "rss:b4ac0a448f8010aa",
+    "kind": "thin",
+    "score": 9.0,
+    "source": "rss",
+    "author": "JAMA",
+    "title": "Updated Guidance Released for Type 2 Diabetes Care",
+    "url": "https://jamanetwork.com/journals/jama/fullarticle/2856884",
+    "why": "source too thin (28 words of text)"
+  },
+  {
+    "at": "2026-12-08T17:08:44+00:00",
+    "id": "rss:b0e151720c46d25f",
+    "kind": "thin",
+    "score": 7.0,
+    "source": "rss",
+    "author": "Diabetologia",
+    "title": "Socioeconomic inequalities in the prevalence of type 2 diabetes in 28 European countries in 2021–2022",
+    "url": "https://link.springer.com/article/10.1007/s00125-026-06950-9",
+    "why": "source too thin (2 words of text)"
   }
 ]
