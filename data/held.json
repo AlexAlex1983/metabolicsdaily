@@ -407,5 +407,107 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-08-week-52-weight-loss-not-linked-to-later-cv-or-kidney-events-in-semaglu",
+    "headline": "Week 52 weight loss not linked to later CV or kidney events in semaglutide-treated type 2 diabetes",
+    "dek": "Post hoc analyses of the SOUL and FLOW trials found no statistically significant association between early weight loss on semaglutide and subsequent cardiovascular or kidney outcomes.",
+    "body": "Weight loss achieved in the first 52 weeks of semaglutide treatment was not significantly associated with subsequent cardiovascular or kidney events in people with type 2 diabetes, according to post hoc analyses published in Diabetes, Obesity & Metabolism.\n\nThe authors, led by Angelo Navas, Anders Bo Bojensen and Minseon Chung, ran retrospective landmark analyses among participants randomised to semaglutide in the Phase 3 SOUL and FLOW trials. They included only participants who were event-free at the Week 52 visit and had body weight data. Percentage weight change from baseline to Week 52 was grouped as no weight loss or gain, loss of 5% or less, more than 5% to 10%, and more than 10%. Outcomes after Week 52 were assessed over a further year of follow-up.\n\nIn SOUL, the endpoint was 3-point major adverse cardiovascular events (MACE). Incidence was 3.13 per 100 person-years overall, with no significant association across weight loss categories (p = 0.235). In FLOW, the endpoint was a composite chronic kidney disease outcome: kidney failure, a sustained decline in estimated glomerular filtration rate of at least 50%, or kidney or cardiovascular death. Incidence was 7.70 per 100 person-years overall, again with no significant association (p = 0.232).\n\nCumulative incidence curves showed similar temporal patterns in both trials. The authors concluded that, among semaglutide-treated people with type 2 diabetes, the separate analyses detected no statistically significant association between Week 52 weight loss and later cardiovascular or kidney events.",
+    "key_quote": "separate post hoc analyses of SOUL and FLOW detected no statistically significant association between weight loss at Week 52 and subsequent CV or kidney events, respectively.",
+    "tags": [
+      "type-2",
+      "glp-1",
+      "cardiometabolic",
+      "ckd",
+      "trial"
+    ],
+    "people": [
+      "Angelo Navas",
+      "Anders Bo Bojensen",
+      "Minseon Chung"
+    ],
+    "for_patients": "Researchers looked at people with type 2 diabetes taking semaglutide in two large trials. They found no statistically significant link between how much weight people lost in the first year and their heart or kidney outcomes over the following year.",
+    "category": "research",
+    "score": 7.0,
+    "created_at": "2026-12-08T11:09:34+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The headline says weight loss was \"not linked\" to later CV or kidney events. The source only reports no statistically significant association in post hoc analyses (p = 0.235 and p = 0.232). It does not show that no link exists, so the headline overstates the finding. The body and dek are worded more carefully.",
+        "for_patients: it describes \"two large trials\", but the source never says the trials were large. This is a small unsupported addition.",
+        "The article says the authors were \"led by\" Navas, Bojensen and Chung. The source lists these as the first three of several authors and does not say who led the work."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43150772/"
+    },
+    "mentions": [],
+    "source": {
+      "id": "pubmed:43150772",
+      "source": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43150772/",
+      "title": "Association Between Weight Loss and Cardiovascular and Kidney Outcomes in People With Type 2 Diabetes Treated With Semaglutide: SOUL and FLOW Post Hoc Analyses by Weight Loss Category.",
+      "author_name": "Angelo Navas, Anders Bo Bojensen, Minseon Chung et al.",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "extra": {
+        "journal": "Diabetes, obesity & metabolism",
+        "doi": "10.1111/dom.71628",
+        "pub_types": [
+          "Journal Article"
+        ],
+        "first_author": "Angelo Navas"
+      }
+    },
+    "status": "held"
+  },
+  {
+    "slug": "2026-12-08-stopping-glp-1-therapy-linked-to-roughly-double-the-risk-of-heart-atta",
+    "headline": "Stopping GLP-1 therapy linked to roughly double the risk of heart attack, stroke or death in type 2 diabetes",
+    "dek": "A retrospective Italian cohort study found that adults with type 2 diabetes who discontinued GLP-1 receptor agonists had higher rates of cardiovascular events and death than those who continued.",
+    "body": "Adults with type 2 diabetes who stopped taking glucagon-like peptide-1 receptor agonists (GLP-1 RAs) had higher risks of heart attack, stroke and death than those who continued treatment, according to a retrospective cohort study published in The Lancet Regional Health – Europe.\n\nResearchers analysed data from 80,302 adults with type 2 diabetes and no established cardiovascular disease who received care at 301 diabetes clinics across Italy between 2004 and 2024. Of these, 48,615 (60.5%) discontinued GLP-1 RA treatment. After matching to balance baseline characteristics, the researchers compared two groups of 28,713 people each.\n\nDiscontinuation was associated with approximately twice the risk of the primary outcome of nonfatal heart attack, nonfatal stroke or death from any cause (hazard ratio 2.03). The association with all-cause death was stronger, with a hazard ratio of 4.81. For the primary outcome, the association was more pronounced in participants with obesity (hazard ratio 2.27) than in those without (1.61).\n\nChanges in conventional cardiovascular risk factors, including blood sugar, weight, blood pressure and cholesterol, did not fully explain the differences in outcomes. These changes were generally modest among those who stopped treatment.\n\nThe study has limitations. Its observational design cannot establish that stopping treatment directly causes cardiovascular events or death, and unmeasured health changes or other factors may have influenced both treatment decisions and outcomes. The findings apply to adults with type 2 diabetes without established cardiovascular disease and should not automatically be extended to people taking these medications solely for obesity or to those using tirzepatide. The authors, led by Ceriello, support further investigation into the cardiovascular consequences of discontinuation.",
+    "key_quote": "Its observational design cannot establish that stopping treatment directly causes cardiovascular events or death.",
+    "tags": [
+      "type-2",
+      "glp-1",
+      "cardiometabolic",
+      "diabetes",
+      "therapeutics"
+    ],
+    "people": [
+      "Ceriello A"
+    ],
+    "for_patients": "In a large Italian study of adults with type 2 diabetes, people who stopped GLP-1 medicines had more heart attacks, strokes and deaths than those who kept taking them. The study cannot prove that stopping was the cause.",
+    "category": "research",
+    "score": 7.0,
+    "created_at": "2026-12-08T11:10:22+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The article says \"The authors, led by Ceriello, support further investigation.\" The source says only \"The results support further investigation\", which is EMJ's own framing, not a stated position of the authors. The source also lists \"Ceriello A, et al.\" as the first author and never says Ceriello led the study. Both the attribution and the \"led by\" role are unsupported."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://www.emjreviews.com/cardiology/news/stopping-glp-1-treatment-linked-to-higher-cardiovascular-risk/"
+    },
+    "mentions": [],
+    "source": {
+      "id": "rss:e8b4d46b5ab156e5",
+      "source": "rss",
+      "url": "https://www.emjreviews.com/cardiology/news/stopping-glp-1-treatment-linked-to-higher-cardiovascular-risk/",
+      "title": "Stopping GLP-1 Treatment Linked to Higher Cardiovascular Risk",
+      "author_name": "EMJ",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-08T10:04:44+00:00",
+      "extra": {
+        "feed": "Google News — GLP-1",
+        "page_fetched": true
+      }
+    },
+    "status": "held"
   }
 ]

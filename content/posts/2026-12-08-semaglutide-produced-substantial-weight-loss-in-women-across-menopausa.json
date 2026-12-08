@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-08-semaglutide-produced-substantial-weight-loss-in-women-across-menopausa",
+  "headline": "Semaglutide produced substantial weight loss in women across menopausal stages, Lancet analyses report",
+  "dek": "Analyses of STEP trial data in women with overweight or obesity found average weight loss of 16.5-22.6% with semaglutide before, during and after menopause, according to Novo.",
+  "body": "New analyses published in The Lancet examined weight loss, other health measures and quality of life in women taking semaglutide (Wegovy) across three menopausal stages: premenopause, perimenopause and postmenopause. The analyses included women with overweight or obesity who did not have diabetes, according to a release from Novo.\n\nWomen taking semaglutide 2.4 mg lost an average of 16.5-17.8% of their starting weight after 68 weeks. Women taking 7.2 mg lost an average of 19.7-22.6% after 72 weeks in the separate STEP UP analysis. The analyses did not compare the two doses directly. In the combined STEP results, at least 74% of women in every menopausal group lost 10% or more of their starting weight after 68 weeks, and those on 2.4 mg lost more weight than those on placebo at all three stages.\n\nSelected STEP analyses also reported improvements from baseline in waist circumference, blood pressure, blood lipids, blood sugar and physical function measures. In STEP 1, scores measuring how weight affected quality of life, and physical function measures, improved across all three menopausal groups. In a further exploratory STEP 1 analysis, some women who frequently experienced urinary incontinence at the start reported fewer episodes after 68 weeks.\n\nDr Emilia Huvinen, a specialist in obstetrics and gynaecology, said the findings \"give clinicians more evidence to draw on when discussing treatment options with women before, during and after the menopause transition.\" Tina Vilsbøll, senior medical officer for Diabetes & Obesity at Novo, described the analyses as exploratory and said they help broaden the conversation beyond how much weight women lose.",
+  "key_quote": "The scale tells only part of the improvement seen with Wegovy®, and weight-related quality-of-life scores also improved across all three menopausal stages.",
+  "tags": [
+    "obesity",
+    "glp-1",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [
+    "Emilia Huvinen",
+    "Tina Vilsbøll"
+  ],
+  "for_patients": "In analyses of clinical trial data, women with overweight or obesity but without diabetes lost substantial weight on semaglutide before, during and after menopause. Quality-of-life scores also improved in the trial analyses.",
+  "category": "research",
+  "score": 8.0,
+  "created_at": "2026-12-08T11:09:59+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.manilatimes.net/2026/12/08/tmt-newswire/globenewswire/novos-wegovy-shows-substantial-weight-loss-before-during-and-after-menopause-according-to-new-analyses-published-in-the-lancet/2485498/amp"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:0d164232c90561c6",
+    "source": "rss",
+    "url": "https://www.manilatimes.net/2026/12/08/tmt-newswire/globenewswire/novos-wegovy-shows-substantial-weight-loss-before-during-and-after-menopause-according-to-new-analyses-published-in-the-lancet/2485498/amp",
+    "title": "Novo’s Wegovy® shows substantial weight loss before, during and after menopause, according to new analyses published in The Lancet",
+    "author_name": "The Manila Times",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-08T07:15:07+00:00",
+    "extra": {
+      "feed": "Google News — cardiometabolic",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

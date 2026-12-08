@@ -1,62 +1,32 @@
 [
   {
-    "id": "rss:8fbd256d49a5b8ee",
+    "id": "rss:5132e4639090b4a9",
     "source": "rss",
-    "url": "https://medicalxpress.com/news/2026-12-dietary-exposure-common-food-contaminants.html",
-    "title": "Dietary exposure to common food contaminants linked to hypertension, diabetes and cardiovascular disease",
-    "text": "Dietary exposure to common food contaminants linked to hypertension, diabetes and cardiovascular disease Medical Xpress\n\nARTICLE PAGE TEXT:\nedited by Sadie Harley , reviewed by Robert Egan\nThis article has been reviewed according to Science X's editorial process and policies . Editors have highlighted the following attributes while ensuring the content's credibility:\nIn a prospective cohort, higher dietary exposure to acrylamide and brominated flame retardants was associated with hypertension. One flame retardant subclass was associated with type 2 diabetes, while brominated flame retardants and polycyclic aromatic hydrocarbons were associated with cardiovascular disease. These observational associations do not establish causality.\nThis summary was automatically generated using AI. Full disclaimer\nDietary exposure to several contaminants associated with food processing and food packaging materials was linked to a higher incidence of hypertension, type 2 diabetes and cardiovascular disease, according to a large prospective cohort study published by Xuân Le Folcalvez from the French National Institute for Health and Medical Research (Inserm), France, and colleagues in the open-access journal PLOS Medicine .\nFood processing and packaging materials can introduce a number of contaminants into the food people eat, including acrylamide, polycyclic aromatic hydrocarbons (PAHs), brominated flame retardants (BFRs) and per- and polyfluoroalkyl substances (PFAS). While experimental and epidemiological studies have suggested that such contaminants can negatively affect cardiometabolic health, prospective epidemiological studies on dietary exposure to a broad range of contaminants are limited.\nResearchers analyzed data from 108,758 adults participating in the French NutriNet-Santé cohort between 2009 and 2024. Participants were invited to complete three 24-hour dietary records every six months, which researchers matched with the contamination database from the French Food Safety Agency (ANSES) using the automated Matching-core tool developed by the National Institute for Agricultural Research (INRAe). The researchers were then able to estimate exposure to 51 contaminants associated with food processing or packaging.\nAfter a median follow-up of eight years, higher exposure to acrylamide, BFRs and three BFR subclasses was associated with higher hypertension incidence; exposure to one BFR subclass was associated with higher type 2 diabetes incidence.\nExposure to BFRs and the eight main PAHs was associated with higher cardiovascular disease incidence. Mixtures composed primarily of BFRs and PAHs were also associated with higher incidence of hypertension and cardiovascular disease.\nThe findings add prospective evidence linking food contaminants with cardiometabolic health. Because the study was observational, it cannot, on its own, establish a causal relationship; however, the results are consistent with previous research demonstrating that some food contaminants may have metabolism-disrupting or cardiotoxic potential. Altogether, the study provides additional evidence to inform policies aimed at reducing exposure to food contaminants.\nDr. Mathilde Touvier, senior coordinator of the study, adds, \"Over a median follow-up of eight years, we found that higher dietary exposure to several widespread contaminants was associated with an increased risk of hypertension, type 2 diabetes and cardiovascular disease.\n\"More specifically, acrylamide and several groups of brominated flame retardants were associated with hypertension; one group of brominated flame retardants with type 2 diabetes; and brominated flame retardants and polycyclic aromatic hydrocarbons with cardiovascular disease.\n\"These findings suggest that widespread contaminants present in our food may play a role in the development of cardiometabolic diseases, highlighting a potentially important and still insufficiently explored public health concern.\"\nLe Folcalvez states, \"Together with existing experimental and biomarker-based epidemiological evidence, our findings reinforce the need for stronger public health policies",
-    "author_name": "Medical Xpress",
+    "url": "https://www.nature.com/articles/s41366-026-02262-5",
+    "title": "Obesity documentation in hospitalized patients: a repeated cross-sectional study",
+    "text": "International Journal of Obesity, Published online: 08 December 2026; doi:10.1038/s41366-026-02262-5 Obesity documentation in hospitalized patients: a repeated cross-sectional study\n\nARTICLE PAGE TEXT:\nThank you for visiting nature.com. You are using a browser version with limited support for CSS. To obtain the best experience, we recommend you use a more up to date browser (or turn off compatibility mode in Internet Explorer). In the meantime, to ensure continued support, we are displaying the site without styles and JavaScript.\nThis study aimed to evaluate temporal changes in the formal documentation of obesity in the electronic medical record problem list of hospitalized individuals in 2019 and 2025.\nRetrospective cross-sectional study at two time points evaluating medical records of hospitalization that occurred between January 1st and December 31st of 2019 and 2025, respectively. Adults aged ≥18 years with body mass index ≥30.0 kg/m² were included. Patients without documented weight and height were excluded. Obesity documentation was considered present only when obesity was formally recorded in the electronic medical record problem list, at any time between admission and discharge. Mentions in clinical notes, discharge summaries, or diagnostic coding fields were not considered part of the primary outcome. Prevalence ratios comparing 2019 and 2025 were estimated using Poisson regression with robust variance, adjusted for demographic variables (age, sex, race, marital status) and medical specialty of admission, and subgroup analyses were performed.\nA total of 2668 participants were randomly selected according to sample size calculation, including 1334 hospitalized in 2019 and 1334 in 2025. Mean age was 60.7 ± 17.2 years, 61.7% were male, and 85.5% were white, with a mean body mass index of 35.8 ± 5.7 kg/m². Only 16.1% of participants had obesity documented in the problem list in 2019 compared with 15.2% in 2025 (PR 0.89; 95% CI 0.75–1.06; p = 0.195). Obesity documentation was more frequent among women (PR 2.43; 95% CI 1.88–3.16; p < 0.001) and in clinical specialties compared to surgical specialties (PR 1.47; 95% CI 1.10–1.96; p < 0.05).\nObesity documentation remained low and unchanged between 2019 and 2025 in a healthcare setting where problem-list documentation is not linked to reimbursement. The similarity between our findings and rates reported in other studies suggests that low obesity documentation may persist across healthcare systems with distinct documentation incentives, highlighting the need to investigate workflow- and documentation-related barriers to systematic obesity documentation.\nObesity did not gain its status as a disease overnight, and its recognition unfolded slowly and only under the weight of overwhelming evidence. In 1948, the World Health Organization included obesity in the International Classification of Diseases, formally establishing it as a medical condition, although with limited impact on clinical practice at that [ 1 ]. In 1997, the World Health Organization further characterized obesity as a global epidemic, highlighting its relevance as a major public health problem [ 2 ]. Subsequently, between 2011 and 2012, medical societies such as the American Association of Clinical Endocrinologists explicitly defined obesity as a chronic disease, reinforcing its multifactorial nature [ 3 , 4 ]. In 2013, the American Medical Association officially recognized obesity as a disease with multiple pathophysiological mechanisms requiring structured medical management, consolidating the current understanding of obesity as a chronic, relapsing, and complex condition [ 4 ].\nDespite this evolving conceptualization, the implementation of evidence-based recommendations into routine clinical practice remains a substantial challenge. The uneven implementation of clinical practice guidelines is widely recognized across healthcare systems, reflecting barriers operating at multiple levels, including healthcare professionals, healthcare organizations, and the broader health system [ 5 ]. Putera et al. demonstrated that even the highest-level guideline recommendations for acute coronary syndromes required a median",
+    "author_name": "International Journal of Obesity, Published online: 2026-12-08; | doi:10.1038/s41366-026-02262-5",
     "author_handle": "",
     "author_url": "",
     "author_headline": "",
-    "published_at": "2026-12-07T19:00:06+00:00",
+    "published_at": "2026-12-08T00:00:00+00:00",
     "metrics": {
       "likes": 0,
       "reposts": 0,
       "comments": 0
     },
     "extra": {
-      "feed": "Google News — cardiometabolic",
+      "feed": "International Journal of Obesity",
       "page_fetched": true
     },
-    "collected_at": "2026-12-07T20:08:20+00:00",
+    "collected_at": "2026-12-08T11:09:00+00:00",
     "triage": {
       "score": 7.0,
       "category": "research",
-      "author_type": "media",
+      "author_type": "organisation",
       "duplicate": false,
-      "reason": "Prospective cohort links food contaminants to hypertension and diabetes; observational",
-      "at": "2026-12-08T05:08:31+00:00"
-    }
-  },
-  {
-    "id": "rss:2f7333e38dfe3ca8",
-    "source": "rss",
-    "url": "https://www.cbs8.com/article/news/nation-world/new-eli-lilly-drug-clinical-trial/507-502b5b87-031c-47c9-9403-82447f8226a1",
-    "title": "New Eli Lilly drug helped patients lose up to 25.7% of body weight in clinical trial",
-    "text": "New Eli Lilly drug helped patients lose up to 25.7% of body weight in clinical trial cbs8.com\n\nARTICLE PAGE TEXT:\nWASHINGTON — An experimental weight loss drug from Eli Lilly helped patients lose significantly more weight than Zepbound in a late-stage clinical trial, the pharmaceutical company said.\nThe drug, retatrutide, helped participants with obesity lose an average of 67.9 pounds, or 25.7% of their body weight, over 80 weeks, compared with 52.9 pounds, or 20.3%, among those taking Zepbound.\nThe phase 3 clinical trial involved 863 adults with obesity across the United States, Argentina, Germany and Poland. About half of the participants also had Type 2 diabetes.\nAmong participants without Type 2 diabetes, those that took retatrutide lost an average of 77.4 pounds, compared with 62.2 pounds for those taking Zepbound. Participants with Type 2 diabetes lost an average of 59.1 pounds on retatrutide, compared with 44.5 pounds on Zepbound.\nBy the end of the trial, half of the participants taking retatrutide no longer met the body mass index, or BMI, criteria for obesity, compared with 32.7% of those taking Zepbound.\n“The approval of Zepbound was an inflection point in cardiometabolic health and has changed what patients and physicians thought was possible. Yet many people still need another option that can help them reach their treatment goals,” Kenneth Custer, president of Lilly Cardiometabolic Health, said .\nBoth medications are administered through once-weekly injections. However, while Zepbound targets two hormone receptors, GIP and GLP-1, retatrutide targets three: GIP, GLP-1 and glucagon.\nThe most common side effects reported during the trial included nausea, diarrhea, vomiting, constipation and decreased appetite.\nAbout 7.9% of participants taking retatrutide stopped treatment because of side effects, compared with 3.9% of those taking Zepbound.\nThe reported weight loss figures reflect estimated results if all participants had remained on their assigned treatment.\nRetatrutide has not been approved by the U.S. Food and Drug Administration or any other regulatory agency and cannot legally be sold to consumers.\nEli Lilly said it plans to submit an application to the FDA for approval to treat obesity by the first quarter of 2027. The company did not announce a potential release date for the medication.\nExample video title will go here for this video",
-    "author_name": "cbs8.com",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-07T16:40:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — cardiometabolic",
-      "page_fetched": true
-    },
-    "collected_at": "2026-12-08T05:08:19+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "approvals",
-      "author_type": "media",
-      "duplicate": false,
-      "reason": "Lilly trial weight-loss readout; may overlap retatrutide coverage",
-      "at": "2026-12-08T05:08:56+00:00"
+      "reason": "New International Journal of Obesity study on obesity documentation in hospitals",
+      "at": "2026-12-08T11:09:20+00:00"
     }
   }
 ]

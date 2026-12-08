@@ -1,0 +1,51 @@
+{
+  "slug": "2026-12-08-visceral-fat-shows-strongest-link-to-glycaemic-status-among-adiposity-2",
+  "headline": "Visceral fat shows strongest link to glycaemic status among adiposity measures in German cohort MRI study",
+  "dek": "A cross-sectional NAKO analysis of nearly 25,000 participants found MRI-measured visceral adipose tissue more strongly associated with glycaemic status than four other anthropometric measures.",
+  "body": "Visceral adipose tissue (VAT) measured by MRI showed the strongest association with glycaemic status among several adiposity measures, according to a cross-sectional analysis within the German National Cohort (NAKO), published in the International Journal of Obesity.\n\nOf more than 205,000 men and women aged 19 to 74, 30,920 eligible individuals underwent full-body MRI. VAT and subcutaneous adipose tissue volumes were estimated from standardised fat-water imaging at 3T. Participants were sorted into five categories by self-reported type 2 diabetes (T2D) status and HbA1c: no T2D with HbA1c below 39 mmol/mol, no T2D with HbA1c from 39 to below 48, no T2D with HbA1c of 48 or above, T2D with HbA1c below 48, and T2D with HbA1c of 48 or above.\n\nAmong 24,594 participants with complete information, 17.3% were classified as having prediabetes and 0.7% as having undiagnosed T2D. A total of 908 individuals (3.7%) had T2D, half with high and half with low HbA1c values.\n\nAll anthropometric measures were statistically significantly associated with glycaemic status, but VAT showed the strongest association according to the Akaike Information Criterion. Compared with normoglycaemia, the prevalence odds ratios for high versus low VAT were 9.19 (95% CI 5.06, 16.68) for those without T2D but with HbA1c of 48 or above, and 10.27 (95% CI 7.03, 15.00) for those with T2D and HbA1c of 48 or above. For people with T2D and HbA1c below 48 mmol/mol, the figure was 2.85 (95% CI 2.26, 3.59).\n\nAfter stratification, associations were stronger among older than younger participants, women than men, and overweight than normal-weight individuals. The authors concluded that VAT has a stronger association with glycaemic status than the other measures, more so with HbA1c levels than with a T2D diagnosis alone.",
+  "key_quote": "VAT has a stronger association with glycemic status, more so with HbA1c levels than a T2D diagnosis alone, than other anthropometric measures.",
+  "tags": [
+    "type-2",
+    "obesity",
+    "diabetes",
+    "screening",
+    "cardiometabolic"
+  ],
+  "people": [
+    "Gertraud Maskarinec",
+    "Rebecca Klapp",
+    "Ute Nöthlings"
+  ],
+  "for_patients": "A large German study using MRI scans found that fat stored deep in the abdomen was more closely linked to blood sugar levels than other body measurements. It describes an association and does not show cause.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-08T11:09:45+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43149640/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43149640",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43149640/",
+    "title": "The association of abdominal visceral adipose fat and other adiposity measures with glycemic status among NAKO participants with and without known type 2 diabetes.",
+    "author_name": "Gertraud Maskarinec, Rebecca Klapp, Ute Nöthlings et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "extra": {
+      "journal": "International journal of obesity (2005)",
+      "doi": "10.1038/s41366-026-02278-x",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Gertraud Maskarinec"
+    }
+  },
+  "status": "ready"
+}
