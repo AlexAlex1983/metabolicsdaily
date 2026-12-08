@@ -47,5 +47,7 @@
       "first_author": "Zhengxian Fan"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-08T09:00:17+00:00",
+  "shared": {}
 }
