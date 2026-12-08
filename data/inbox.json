@@ -1,73 +1,5 @@
 [
   {
-    "id": "pubmed:43147578",
-    "source": "pubmed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43147578/",
-    "title": "SGLT2 Inhibitors Across Heart Failure Risk in Type 2 Diabetes.",
-    "text": "IMPORTANCE: Sodium-glucose cotransporter 2 inhibitors (SGLT2is) are recommended as preventive therapy for selected patients at risk of heart failure (HF). Whether predicted HF risk can help target their use remains uncertain. OBJECTIVE: To assess whether the relative and absolute benefits and harms associated with SGLT2i initiation vary by predicted HF risk. DESIGN, SETTING, AND PARTICIPANTS: This active-comparator, new-user cohort study used UK Clinical Practice Research Datalink Aurum data linked to hospital and mortality records. Adults with type 2 diabetes and no prior cardiovascular disease who initiated treatment between January 1, 2013, and January 1, 2020, were included. Data were analyzed from February 2026 to September 2026. EXPOSURES: Initiation of SGLT2i vs dipeptidyl peptidase 4 inhibitor (DPP-4i) therapy. MAIN OUTCOMES AND MEASURES: The primary outcome was incident HF. Secondary outcomes were myocardial infarction, stroke, and major adverse cardiovascular events (MACEs); safety outcomes were genital infection, diabetic ketoacidosis, and peripheral arterial disease. Intention-to-treat analyses used inverse probability of treatment weighting. Relative associations were estimated as cause-specific hazard ratios (HRs) using weighted Cox models. Absolute risk differences were calculated from weighted Aalen-Johansen estimates of 3-year cumulative incidence, accounting for competing deaths. Wald tests assessed heterogeneity on both scales across 10-year Predicting Risk of Cardiovascular Disease Events-Heart Failure (PREVENT-HF) risk groups: low (<5%), intermediate (5% to <10%), and high (≥10%). RESULTS: The analysis included 107 419 patients (34 499 SGLT2i and 72 920 DPP-4i initiators; mean [SD] age, 58.0 [12.2] years; 60 457 [56.3%] men and 46 962 [43.7%] women; median [IQR] follow-up, 3.2 [1.9-4.8] years). The weighted 3-year cumulative incidence of HF was 2.11% with SGLT2is and 2.86% with DPP-4is. SGLT2i initiation was associated with lower hazards of HF (HR, 0.76; 95% CI, 0.69-0.84), stroke (HR, 0.80; 95% CI, 0.72-0.91), and MACE (HR, 0.84; 95% CI, 0.79-0.90), and higher hazards of genital infection (HR, 1.67; 95% CI, 1.59-1.76) and diabetic ketoacidosis (HR, 1.24; 95% CI, 1.03-1.50). There were no clear associations for myocardial infarction (HR, 1.01; 95% CI, 0.90-1.12) or peripheral arterial disease (HR, 0.90; 95% CI, 0.80-1.01). Heterogeneity in HRs across HF risk groups was observed only for genital infection. Genital infection HRs increased from 1.49 (95% CI, 1.35-1.65) in the low-risk group to 1.61 (95% CI, 1.47-1.76) and 1.88 (95% CI, 1.74-2.03) in the intermediate- and high-risk groups (P for heterogeneity < .001). Absolute risk reductions (ARRs) for HF were greater at higher predicted HF risk (low-risk group ARR, -0.01; 95% CI, -0.31 to 0.29 percentage points [pp]; intermediate-risk group ARR, 0.25; 95% CI, -0.12 to 0.61 pp; high-risk group ARR, 0.96; 95% CI, 0.49 to 1.42 pp; P = .003), and ARRs for MACEs were greater at higher predicted HF risk (low-risk group ARR, -0.16; 95% CI, -0.63 to 0.31 pp; intermediate-risk group ARR, 0.77; 95% CI, 0.22-1.32 pp; high-risk group ARR, 1.03; 95% CI, 0.35-1.72 pp; P = .005). Absolute risk differences for safety outcomes did not vary significantly across groups. CONCLUSIONS AND RELEVANCE: In this cohort study, relative associations were largely consistent across HF risk groups, whereas absolute cardiovascular benefits were greater at higher predicted HF risk, supporting a risk-based approach to primary prevention with SGLT2i therapy. This approach is further supported by the absence of greater absolute safety risks at higher predicted HF risk levels.",
-    "author_name": "Zhengxian Fan, Zeinab Bidel, Guyu Zeng et al.",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-07T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "journal": "JAMA internal medicine",
-      "doi": "10.1001/jamainternmed.2026.6432",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "first_author": "Zhengxian Fan"
-    },
-    "collected_at": "2026-12-08T05:08:19+00:00",
-    "triage": {
-      "score": 8.0,
-      "category": "research",
-      "author_type": "person",
-      "duplicate": false,
-      "reason": "JAMA Internal Medicine cohort: SGLT2i heart failure benefit by predicted risk",
-      "at": "2026-12-08T05:08:31+00:00"
-    }
-  },
-  {
-    "id": "pubmed:43147780",
-    "source": "pubmed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43147780/",
-    "title": "Stability and Transitions of Phenotypic Diabetes Clusters During Glucose-Lowering Therapy in the GRADE Clinical Trial.",
-    "text": "OBJECTIVE: Phenotype-based clustering of type 2 diabetes offers promise for precision medicine, but whether cluster assignments remain stable and respond differentially to treatment is unclear. We examined cluster stability and treatment effects on transitions in the Glycemia Reduction Approaches in Diabetes: A Comparative Effectiveness Study (GRADE) clinical trial. RESEARCH DESIGN AND METHODS: We performed a post hoc analysis of trial data from GRADE, which randomly assigned participants with type 2 diabetes treated with metformin to glargine, glimepiride, liraglutide, or sitagliptin. Using age at diabetes diagnosis, BMI, islet autoantibodies, HbA1c, and HOMA2 indices, participants were classified at baseline and year 3 into five subtypes: severe autoimmune diabetes (SAID), severe insulin-deficient diabetes (SIDD), severe insulin-resistant diabetes (SIRD), mild obesity-related diabetes (MOD), and mild age-related diabetes (MARD). We assessed cluster stability, treatment effects on transitions, and accompanying metabolic changes. RESULTS: Among 3,818 participants, 79.4% remained in their baseline cluster at year 3, with stability varying markedly: 88.1% in MARD, 80.7% in MOD, 52.2% in SIRD, 20.2% in SIDD (SAID stable by definition). Year-3 cluster distribution differed across treatments (P = 8.7 × 10-13). Glargine was associated with more frequent SIRD-to-MOD transitions versus liraglutide (odds ratio [OR] 3.28, false discovery rate [FDR]-adjusted P = 0.044) and SIRD-to-MARD transitions versus glimepiride (OR 4.98, FDR-adjusted P = 0.012) and with lower odds of MOD-to-SIRD transition than glimepiride (OR 0.12, FDR-adjusted P = 3.4 × 10-7) or liraglutide (OR 0.15, FDR-adjusted P = 1.4 × 10-5). Liraglutide showed the highest rate of SIDD transitions toward milder phenotypes (92.3%). Transitions reflected predictable shifts: SIDD to MARD by improved HbA1c and β-cell function and SIRD to MOD/MARD by reduced insulin resistance. CONCLUSIONS: Phenotypic diabetes clusters show meaningful, but variable stability, with severe clusters more dynamic under treatment. Treatment significantly influenced transitions, consistent with expected pharmacodynamic effects.",
-    "author_name": "Lukasz Szczerbinski, Thinley Y Wangden, Ionut Bebu et al.",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-07T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "journal": "Diabetes care",
-      "doi": "10.2337/dc26-1635",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "first_author": "Lukasz Szczerbinski"
-    },
-    "collected_at": "2026-12-08T05:08:19+00:00",
-    "triage": {
-      "score": 7.0,
-      "category": "research",
-      "author_type": "person",
-      "duplicate": false,
-      "reason": "Post hoc GRADE analysis of diabetes subtype stability and treatment response",
-      "at": "2026-12-08T05:08:31+00:00"
-    }
-  },
-  {
     "id": "rss:8fbd256d49a5b8ee",
     "source": "rss",
     "url": "https://medicalxpress.com/news/2026-12-dietary-exposure-common-food-contaminants.html",
@@ -98,40 +30,11 @@
     }
   },
   {
-    "id": "rss:1c4c93a06ffd4c5f",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZW92LTFvclhRVVcxQjNkTHlVT0dHQS1tTG02VFNNQVphZkc1LUM2SEpRWDB5V2dZbEkzeVRSamdOcUt2bHFIcE5ycWlkMkdDTi1mdUZCYWlTblNRemZVdFc3cHA0UEJ0UkgtekhFWTgyNV9ZUkV5M3RwOW55eVFIMHozNUV3WUd5UXBqRTJ6X0lIamNUdk9xODh0TWlZQldoRkZXQTU4UG1hVzNESUZKZDJnVXV4SVZFLTlhWXRYS3NuRjJ0RWJrOXZBa3RLZlU2bTNn?oc=5",
-    "title": "Historic Milestone for Pig Kidney Transplants as First Recipient Reaches One Year Without Dialysis",
-    "text": "Historic Milestone for Pig Kidney Transplants as First Recipient Reaches One Year Without Dialysis Discover Magazine",
-    "author_name": "Discover Magazine",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-07T23:18:19+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — kidney disease"
-    },
-    "collected_at": "2026-12-08T05:08:19+00:00",
-    "triage": {
-      "score": 7.0,
-      "category": "research",
-      "author_type": "media",
-      "duplicate": false,
-      "reason": "Pig kidney xenotransplant recipient reaches one year off dialysis",
-      "at": "2026-12-08T05:08:41+00:00"
-    }
-  },
-  {
     "id": "rss:2f7333e38dfe3ca8",
     "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVDJFQktDbVNSdEEzZXpNTUZLc2IxT0I2ZnJSMUtZWTRxYWNsM0Y1YVJDQk02SUFSM2p4MTUzblNjNkZ5TE1EaDRuT0pPVEJ0bWQ3U0tmUnRnTVJmWWxtUl8zSjM5N2hRMjVoeHR0Skt0YjItVFl2N3VBM0lvR3Z2aE9ib1Q4WUh5ZVl3M3NseXFPZWYtSDRmLVpNVGxuMTNseHg1SHNhZTNGemhLWTFFRHZRc2Q5Rk0ycVo5OE9R?oc=5",
+    "url": "https://www.cbs8.com/article/news/nation-world/new-eli-lilly-drug-clinical-trial/507-502b5b87-031c-47c9-9403-82447f8226a1",
     "title": "New Eli Lilly drug helped patients lose up to 25.7% of body weight in clinical trial",
-    "text": "New Eli Lilly drug helped patients lose up to 25.7% of body weight in clinical trial cbs8.com",
+    "text": "New Eli Lilly drug helped patients lose up to 25.7% of body weight in clinical trial cbs8.com\n\nARTICLE PAGE TEXT:\nWASHINGTON — An experimental weight loss drug from Eli Lilly helped patients lose significantly more weight than Zepbound in a late-stage clinical trial, the pharmaceutical company said.\nThe drug, retatrutide, helped participants with obesity lose an average of 67.9 pounds, or 25.7% of their body weight, over 80 weeks, compared with 52.9 pounds, or 20.3%, among those taking Zepbound.\nThe phase 3 clinical trial involved 863 adults with obesity across the United States, Argentina, Germany and Poland. About half of the participants also had Type 2 diabetes.\nAmong participants without Type 2 diabetes, those that took retatrutide lost an average of 77.4 pounds, compared with 62.2 pounds for those taking Zepbound. Participants with Type 2 diabetes lost an average of 59.1 pounds on retatrutide, compared with 44.5 pounds on Zepbound.\nBy the end of the trial, half of the participants taking retatrutide no longer met the body mass index, or BMI, criteria for obesity, compared with 32.7% of those taking Zepbound.\n“The approval of Zepbound was an inflection point in cardiometabolic health and has changed what patients and physicians thought was possible. Yet many people still need another option that can help them reach their treatment goals,” Kenneth Custer, president of Lilly Cardiometabolic Health, said .\nBoth medications are administered through once-weekly injections. However, while Zepbound targets two hormone receptors, GIP and GLP-1, retatrutide targets three: GIP, GLP-1 and glucagon.\nThe most common side effects reported during the trial included nausea, diarrhea, vomiting, constipation and decreased appetite.\nAbout 7.9% of participants taking retatrutide stopped treatment because of side effects, compared with 3.9% of those taking Zepbound.\nThe reported weight loss figures reflect estimated results if all participants had remained on their assigned treatment.\nRetatrutide has not been approved by the U.S. Food and Drug Administration or any other regulatory agency and cannot legally be sold to consumers.\nEli Lilly said it plans to submit an application to the FDA for approval to treat obesity by the first quarter of 2027. The company did not announce a potential release date for the medication.\nExample video title will go here for this video",
     "author_name": "cbs8.com",
     "author_handle": "",
     "author_url": "",
@@ -143,7 +46,8 @@
       "comments": 0
     },
     "extra": {
-      "feed": "Google News — cardiometabolic"
+      "feed": "Google News — cardiometabolic",
+      "page_fetched": true
     },
     "collected_at": "2026-12-08T05:08:19+00:00",
     "triage": {

@@ -1,0 +1,50 @@
+{
+  "slug": "2026-12-08-type-2-diabetes-clusters-shift-during-treatment-in-grade-trial-analysi",
+  "headline": "Type 2 diabetes clusters shift during treatment in GRADE trial analysis, with severe subtypes least stable",
+  "dek": "A post hoc analysis of 3,818 GRADE participants found 79.4% stayed in their baseline cluster at year 3, while treatment influenced how patients moved between subtypes.",
+  "body": "A post hoc analysis of the GRADE clinical trial has found that phenotype-based subtypes of type 2 diabetes are only partly stable during glucose-lowering therapy. The study was published in Diabetes Care by Lukasz Szczerbinski, Thinley Y Wangden, Ionut Bebu and colleagues.\n\nGRADE randomly assigned participants with type 2 diabetes treated with metformin to add glargine, glimepiride, liraglutide or sitagliptin. Using age at diagnosis, BMI, islet autoantibodies, HbA1c and HOMA2 indices, the researchers classified participants at baseline and at year 3 into five subtypes: severe autoimmune diabetes (SAID), severe insulin-deficient diabetes (SIDD), severe insulin-resistant diabetes (SIRD), mild obesity-related diabetes (MOD) and mild age-related diabetes (MARD).\n\nAmong 3,818 participants, 79.4% remained in their baseline cluster at year 3. Stability varied markedly: 88.1% in MARD, 80.7% in MOD, 52.2% in SIRD and 20.2% in SIDD. SAID was stable by definition. The year-3 cluster distribution differed across treatments (P = 8.7 × 10-13).\n\nGlargine was associated with more frequent SIRD-to-MOD transitions than liraglutide (odds ratio 3.28, FDR-adjusted P = 0.044) and more SIRD-to-MARD transitions than glimepiride (OR 4.98, FDR-adjusted P = 0.012). It was also linked to lower odds of MOD-to-SIRD transition than glimepiride (OR 0.12) or liraglutide (OR 0.15). Liraglutide showed the highest rate of SIDD transitions towards milder phenotypes, at 92.3%.\n\nThe authors reported that transitions reflected predictable shifts: SIDD to MARD through improved HbA1c and β-cell function, and SIRD to MOD or MARD through reduced insulin resistance. They concluded that clusters show meaningful but variable stability, with severe clusters more dynamic under treatment, and that treatment significantly influenced transitions, consistent with expected pharmacodynamic effects.",
+  "key_quote": "Phenotypic diabetes clusters show meaningful, but variable stability, with severe clusters more dynamic under treatment.",
+  "tags": [
+    "type-2",
+    "diabetes",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [
+    "Lukasz Szczerbinski",
+    "Thinley Y Wangden",
+    "Ionut Bebu"
+  ],
+  "for_patients": "In a large trial of people with type 2 diabetes, many people's diabetes subtype changed over three years of treatment, especially the more severe subtypes. The type of added medicine was linked to how people moved between subtypes.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-08T08:08:47+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43147780/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43147780",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43147780/",
+    "title": "Stability and Transitions of Phenotypic Diabetes Clusters During Glucose-Lowering Therapy in the GRADE Clinical Trial.",
+    "author_name": "Lukasz Szczerbinski, Thinley Y Wangden, Ionut Bebu et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "extra": {
+      "journal": "Diabetes care",
+      "doi": "10.2337/dc26-1635",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Lukasz Szczerbinski"
+    }
+  },
+  "status": "ready"
+}
