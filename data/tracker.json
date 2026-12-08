@@ -160,5 +160,17 @@
     "kind": "none",
     "v": 1,
     "at": "2026-12-08T10:45:25+00:00"
+  },
+  "2026-12-08-hua-medicine-reports-positive-phase-1b-results-for-once-daily-glucokin": {
+    "kind": "readout",
+    "body": "Hua Medicine",
+    "subject": "HMS1005",
+    "condition": "type 2 diabetes",
+    "country": "US",
+    "outcome": "results reported",
+    "date": "2026-12-08",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-08T15:45:19+00:00"
   }
 }
