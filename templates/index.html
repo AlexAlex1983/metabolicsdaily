@@ -33,6 +33,19 @@
 {% elif not heading and front %}
   <h1 class="visually-hidden">{{ site.name }}: {{ site.tagline }}</h1>
 
+  {% if front.lead %}{% set lead = front.lead %}
+  <article class="lead lead-solo lead-pinned cat-{{ lead.category }}">
+    {{ thumb(lead) }}
+    <div class="lead-body">
+      <p class="lead-flag">Lead story</p>
+      {{ kicker(lead) }}
+      <h2><a href="{{ root }}news/{{ lead.slug }}/">{{ lead.headline }}</a></h2>
+      <p class="dek">{{ lead.dek }}</p>
+      <p class="meta">{% if lead.updated %}Updated <time datetime="{{ lead.updated|isodate }}">{{ lead.updated|shortdate }}</time>{% else %}{{ when(lead) }}{% endif %} · {{ lead.read_min }} min read</p>
+    </div>
+  </article>
+  {% endif %}
+
   {# ---- the board: four quarters around the coral sun, like the logo ---- #}
   <section class="board" aria-label="The latest in each area">
     {% for q in front.quad %}

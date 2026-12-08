@@ -14,7 +14,7 @@
 {% if site.x_handle %}<meta name="twitter:site" content="@{{ site.x_handle }}">{% endif %}
 <script type="application/ld+json">
 {{ {"@context": "https://schema.org", "@type": "NewsArticle", "headline": post.headline, "description": post.dek,
-    "datePublished": post.date|isodate, "dateModified": post.date|isodate, "url": base ~ "/news/" ~ post.slug ~ "/",
+    "datePublished": post.date|isodate, "dateModified": (post.updated or post.date)|isodate, "url": base ~ "/news/" ~ post.slug ~ "/",
     "mainEntityOfPage": {"@type": "WebPage", "@id": base ~ "/news/" ~ post.slug ~ "/"},
     "author": {"@type": "Organization", "name": site.name, "url": base ~ "/"},
     "articleSection": post.category_label, "inLanguage": site.language or "en",
@@ -32,9 +32,10 @@
     <p class="chips-k"><a class="achip" href="{{ root }}{{ post.area }}/"><span class="dot" aria-hidden="true"></span>{{ post.area_info.long or post.area_info.name }}</a><a class="kicker" href="{{ root }}{{ post.category }}/">{{ post.category_label }}</a></p>
     <h1>{{ post.headline }}</h1>
     <p class="dek">{{ post.dek }}</p>
+    {% if post.update_note %}<p class="update-note">{{ post.update_note }}</p>{% endif %}
     <div class="byline">
-      <p class="meta"><span class="by">By {{ site.name }}</span> · <time datetime="{{ post.date|isodate }}">{{ post.date|datefmt }}</time> · {{ post.read_min }} min read<br>
-        Source: <a href="{{ post.source.url }}" rel="nofollow noopener" target="_blank">{{ post.source.author_name or "original" }}</a>{% if post.source_type %} · <span class="stype stype-{{ post.source_type.key }}" title="What this article is based on">{{ post.source_type.label }}</span>{% endif %}</p>
+      <p class="meta"><span class="by">By {{ site.name }}</span> · <time datetime="{{ post.date|isodate }}">{{ post.date|datefmt }}</time>{% if post.updated %} · Updated <time datetime="{{ post.updated|isodate }}">{{ post.updated|datefmt }}</time>{% endif %} · {{ post.read_min }} min read<br>
+        Source: <a href="{{ post.source.url }}" rel="nofollow noopener" target="_blank">{{ post.source.author_name or "original" }}</a>{% if post.source.extra and post.source.extra.first_seen_via %} · first reported by <a href="{{ post.source.extra.first_seen_via.url }}" rel="nofollow noopener" target="_blank">{{ post.source.extra.first_seen_via.author_name }}</a>{% endif %}{% if post.source_type %} · <span class="stype stype-{{ post.source_type.key }}" title="What this article is based on">{{ post.source_type.label }}</span>{% endif %}</p>
       <p class="share" aria-label="Share">
         <a href="https://x.com/intent/post?text={{ post.headline|urlencode }}&url={{ url|urlencode }}{% if site.x_handle %}&via={{ site.x_handle }}{% endif %}" target="_blank" rel="noopener">Share on X</a>
         <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ url|urlencode }}" target="_blank" rel="noopener">LinkedIn</a>

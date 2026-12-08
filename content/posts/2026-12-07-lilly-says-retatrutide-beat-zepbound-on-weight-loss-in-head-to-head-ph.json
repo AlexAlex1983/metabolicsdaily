@@ -1,8 +1,8 @@
 {
   "slug": "2026-12-07-lilly-says-retatrutide-beat-zepbound-on-weight-loss-in-head-to-head-ph",
-  "headline": "Lilly says retatrutide beat Zepbound on weight loss in head-to-head Phase 3 trial",
-  "dek": "Eli Lilly reported that its triple-hormone obesity drug produced greater weight loss than Zepbound at 80 weeks, and plans to seek US approval in the first quarter of 2027.",
-  "body": "Eli Lilly said on Monday that retatrutide, its next-generation obesity drug, is the first medication to deliver more weight loss than Zepbound in a head-to-head late-stage trial, according to CNBC. The Phase 3 study followed patients with obesity, with or without type 2 diabetes.\n\nAcross all participants, those taking retatrutide lost 25.7% of their body weight (almost 68 pounds) at 80 weeks, compared with 20.3% (nearly 53 pounds) on Zepbound. The results assumed patients stayed on treatment. In patients without diabetes, weight loss was 28.9% on retatrutide and 23.5% on Zepbound. In those with diabetes, it was 22.8% and 17.3% respectively.\n\nHalf of those on retatrutide no longer met the BMI criterion for obesity (30 or higher) by the end of treatment, against 32.7% on Zepbound. Lilly also said 18.6% on retatrutide reached a BMI below 25, compared with around 9% on Zepbound.\n\nLilly described the side effects as consistent with earlier studies of the two drugs and other incretin treatments, mostly mild to moderate. Nausea affected 34.2% on retatrutide and 31.8% on Zepbound; diarrhoea 33% and 27%; vomiting 18.6% and 13.7%. Overall, 7.9% on retatrutide stopped treatment because of side effects, compared with 3.9% on Zepbound.\n\nRetatrutide targets GLP-1, GIP and glucagon. Tirzepatide, the active ingredient in Zepbound, mimics GLP-1 and GIP. Lilly plans to file for US Food and Drug Administration approval for obesity in the first quarter of 2027, and detailed results will be presented at a medical meeting and published in a peer-reviewed journal.",
+  "headline": "Retatrutide beats Zepbound in first head-to-head Phase 3 trial: 25.7% vs 20.3% weight loss",
+  "dek": "In Lilly's TRIUMPH-5 trial of 863 adults with obesity, the triple-hormone drug led tirzepatide at 80 weeks, though twice as many people stopped it for side effects. Lilly plans to file with the FDA by early 2027.",
+  "body": "Eli Lilly announced on 7 December topline results from TRIUMPH-5, the first Phase 3 trial to compare its investigational drug retatrutide directly with Zepbound (tirzepatide). Retatrutide met the primary and all key secondary endpoints, making it the first therapy to show significantly greater weight loss than Zepbound in a head-to-head Phase 3 trial.\n\nThe double-blind trial randomised 863 adults with class 2 or 3 obesity (BMI of 35 or more), about half of them with type 2 diabetes, in the US, Argentina, Germany and Poland. Participants took the maximum tolerated dose of retatrutide (up to 12 mg) or Zepbound (up to 15 mg).\n\nAt 80 weeks, people on retatrutide had lost an average of 25.7% of their body weight (30.8 kg), against 20.3% (24.0 kg) on Zepbound. In people without type 2 diabetes the figures were 28.9% and 23.5%; in those with type 2 diabetes, 22.8% and 17.3%. Half of those on retatrutide reached a BMI below 30, against 32.7% on Zepbound, and 18.6% reached a BMI below 25, against 9.2%. Lilly notes these two BMI measures were not controlled for multiple testing.\n\nSide effects were mostly gastrointestinal and more frequent on retatrutide: nausea 34.2% vs 31.8%, diarrhoea 33.0% vs 26.9%, vomiting 18.6% vs 13.7%. Dysaesthesia, an abnormal skin sensation, affected 9.1% vs 2.6%, and low blood pressure 5.6% vs 2.8%. Lilly said most events were mild to moderate, but 7.9% of people on retatrutide stopped treatment because of side effects, against 3.9% on Zepbound.\n\nRetatrutide acts on GIP, GLP-1 and glucagon receptors; tirzepatide acts on GIP and GLP-1. Lilly plans to apply to the US Food and Drug Administration for approval in obesity by the first quarter of 2027. Full results will be presented at a medical meeting and published in a peer-reviewed journal. Retatrutide is not approved anywhere.",
   "key_quote": "could be another major advance in obesity care",
   "tags": [
     "obesity",
@@ -25,21 +25,25 @@
   },
   "embed": {
     "type": "link",
-    "url": "https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html"
+    "url": "https://investor.lilly.com/news-releases/news-release-details/lillys-retatrutide-first-therapy-deliver-superior-weight-loss-vs"
   },
   "mentions": [],
   "source": {
     "id": "rss:224cc9af6d2567b4",
     "source": "rss",
-    "url": "https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html",
-    "title": "Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial",
-    "author_name": "CNBC",
+    "url": "https://investor.lilly.com/news-releases/news-release-details/lillys-retatrutide-first-therapy-deliver-superior-weight-loss-vs",
+    "title": "Lilly's retatrutide is the first therapy to deliver superior weight loss vs. Zepbound (tirzepatide) in head-to-head Phase 3 trial",
+    "author_name": "Eli Lilly",
     "author_handle": "",
     "author_url": "",
-    "published_at": "2026-12-07T11:30:01+00:00",
+    "published_at": "2026-12-07T11:30:00+00:00",
     "extra": {
       "feed": "Google News — obesity",
-      "page_fetched": true
+      "page_fetched": true,
+      "first_seen_via": {
+        "author_name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html"
+      }
     }
   },
   "status": "published",
@@ -47,5 +51,7 @@
   "shared": {
     "linkedin": "make",
     "linkedin_at": "2026-12-07T14:33:47+00:00"
-  }
+  },
+  "updated_at": "2026-12-08T08:00:00+00:00",
+  "update_note": "Updated on 8 December with details from Lilly's own announcement, which is now the cited source."
 }

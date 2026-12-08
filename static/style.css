@@ -551,3 +551,8 @@ body{font-size:16.5px}
 /* area pages: top article = whole picture above, text underneath (all screen sizes) */
 .area-lead{grid-template-columns:1fr;gap:18px}
 .area-lead .thumb{align-self:start}
+
+/* ---------- pinned lead story above the board ---------- */
+.lead-pinned{border-top:4px solid var(--accent);padding-top:22px;margin-top:4px}
+.lead-flag{display:inline-block;margin:0 0 10px;padding:3px 10px;background:var(--accent);color:#fff;font:700 .72rem var(--sans);letter-spacing:.12em;text-transform:uppercase}
+.update-note{font-size:.9rem;color:var(--muted,#555);border-left:3px solid var(--accent);padding:4px 0 4px 10px;margin:0 0 12px}

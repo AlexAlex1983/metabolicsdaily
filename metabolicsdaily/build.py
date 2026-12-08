@@ -31,6 +31,7 @@ def load_posts() -> list[dict]:
         if rec.get("status") != "published" or rec["slug"] in takedown:
             continue
         rec["date"] = parse_date(rec["published_at"])
+        rec["updated"] = parse_date(rec["updated_at"]) if rec.get("updated_at") else None
         rec["html"] = markdown.markdown(html.escape(rec["body"], quote=False))
         rec["category_label"] = CATEGORY_LABELS.get(rec["category"], rec["category"].title())
         rec["has_picture"] = images.custom_image(rec["slug"]) is not None
@@ -350,7 +351,13 @@ def front_page(posts: list[dict]) -> dict:
         sections.append({"area": a, "posts": sel, "count": sum(1 for p in posts if p["area"] == a["slug"])})
     shown.update(p["slug"] for s_ in sections for p in s_["posts"])
     across_posts = [p for p in posts if p["area"] == "across" and p["slug"] not in shown][:4]
-    return {"lead": posts[0] if posts else None, "quad": quad, "top": top, "stream": stream,
+    pin = settings().get("front_lead") or {}
+    lead = next((p for p in posts if pin.get("slug") and p["slug"] == pin["slug"]), None)
+    if lead and pin.get("until") and now() > parse_date(pin["until"]):
+        lead = None
+    if lead:   # the pinned story also heads Today's top 5
+        top = [lead] + [p for p in top if p["slug"] != lead["slug"]][:4]
+    return {"lead": lead, "quad": quad, "top": top, "stream": stream,
             "sections": sections, "across": {"area": across, "posts": across_posts}}
 
 
