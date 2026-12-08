@@ -1,5 +1,5 @@
 {
-  "slug": "2026-12-07-glp-1-drugs-linked-to-22-lower-risk-of-death-or-heart-failure-hospital",
+  "slug": "2026-12-08-glp-1-drugs-linked-to-22-lower-risk-of-death-or-heart-failure-hospital",
   "headline": "GLP-1 drugs linked to 22% lower risk of death or heart failure hospital stays in veterans",
   "dek": "A Case Western Reserve study of US veterans with type 2 diabetes, obesity and HFpEF found lower risks of death or heart failure hospitalisation among GLP-1 starters than among those starting other diabetes drugs.",
   "body": "Veterans with type 2 diabetes who started a GLP-1 drug had a 22% lower risk of dying or being hospitalised for heart failure than those who started other common diabetes medications, according to researchers at Case Western Reserve University. The study was published in the Journal of the American Heart Association, and the results were based on monitoring patients for about 18 months.\n\nThe work focused on heart failure with preserved ejection fraction (HFpEF), in which the heart pumps normally but does not fill with blood properly. The university said the condition is closely linked to obesity, is becoming more common as obesity rates rise, and has limited effective treatment options.\n\nThe team used health records from the US Department of Veterans Affairs hospital system, which includes about 170 locations. They analysed more than 179,000 veterans with type 2 diabetes and HFpEF, then compared two groups of patients with obesity who were starting a new diabetes medication: 1,024 who started a GLP-1 drug and 796 who started other commonly used diabetes pills. The researchers concluded that the findings suggest the heart benefits may not be mediated by weight loss alone.\n\n\"Improvement in survival and heart failure hospitalization has not been confirmed in prior studies,\" said Padmini Selvaganesan, a postdoctoral researcher at Case Western Reserve School of Medicine who led the study.\n\nSenior author Varun Sundaram, associate professor at the school, noted that the patients were mostly men (96%) with an average age of about 70, reflecting the VA patient population. \"The findings may therefore not apply equally to women,\" he said. Selvaganesan and colleagues plan future studies that include more women and non-veterans.\n\nInvestigators came from Case Western Reserve, the Louis Stokes Cleveland VA Medical Center, University Hospitals Harrington Heart and Vascular Institute, King's College London, the University of Utah and the Mayo Clinic.",
@@ -42,5 +42,10 @@
       "page_fetched": true
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-08T08:00:15+00:00",
+  "shared": {
+    "x": "2130210874128523695",
+    "x_at": "2026-12-08T08:00:24+00:00"
+  }
 }
