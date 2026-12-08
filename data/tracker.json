@@ -172,5 +172,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-08T15:45:19+00:00"
+  },
+  "2026-12-08-biolexis-doses-first-patients-in-phase-1b-trial-of-oral-glp-1-candidat": {
+    "kind": "readout",
+    "body": "Biolexis Therapeutics",
+    "subject": "BLX-7006",
+    "condition": "",
+    "country": "",
+    "outcome": "trial started",
+    "date": "2026-12-08",
+    "date_basis": "event",
+    "v": 1,
+    "at": "2026-12-08T20:00:24+00:00"
   }
 }
