@@ -1,0 +1,48 @@
+{
+  "slug": "2026-12-08-later-born-swedish-cohorts-show-higher-bmi-peaks-and-earlier-late-life",
+  "headline": "Later-born Swedish cohorts show higher BMI peaks and earlier late-life BMI decline, pooled study finds",
+  "dek": "A pooled analysis of 11 Swedish aging cohorts found that people born later had higher midlife BMI, higher peaks and earlier declines, while waist circumference stayed higher across ages.",
+  "body": "Later-born cohorts reached higher body mass index (BMI) peaks and began losing BMI earlier in late life than earlier-born cohorts, according to a study published in the International Journal of Obesity.\n\nThe researchers pooled longitudinal data from 11 Swedish aging cohorts. The BMI analysis covered 25,625 individuals with 61,154 observations, and the waist circumference (WC) analysis covered 17,137 individuals with 36,427 observations. Participants were born between 1900 and 1956 and were aged 52 to 98 years. Mixed-effects growth-curve models were adjusted for sex and study membership, and additionally for smoking and education.\n\nOverall, BMI rose in midlife, peaked and then declined in late life, whereas WC increased and then plateaued. Birth cohort significantly modified the trajectories of both BMI and WC. Later-born cohorts had higher midlife BMI and higher peaks: 25.2 kg/m² (95% CI 25.0–25.4) in the 1915-born cohort versus 26.1 kg/m² (95% CI 25.9–26.3) in the 1940-born cohort. The decline began earlier, at age 75 in the 1915-born cohort versus 69 in the 1940-born cohort, and was steeper. WC was consistently higher across ages in later-born cohorts.\n\nThe authors suggest that the findings point to longer exposure to obesogenic environments and potentially earlier adverse health processes. They note that WC remained elevated even as BMI declined, indicating that a lower BMI may not reflect reduced central adiposity. They conclude that BMI alone may underestimate the lifetime adiposity burden in older adults, and that longitudinal BMI history alongside WC may give a more informative assessment in ageing populations.",
+  "key_quote": "BMI alone may underestimate the lifetime adiposity burden in older adults",
+  "tags": [
+    "obesity",
+    "cardiometabolic",
+    "diagnostics"
+  ],
+  "people": [],
+  "for_patients": "A study of Swedish older adults found that people born later had higher body mass index and waist size at the same ages. Waist size stayed high even when BMI fell in late life.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-08T14:28:43+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.nature.com/articles/s41366-026-02263-4"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:6e1083fff0f07b00",
+    "source": "rss",
+    "url": "https://www.nature.com/articles/s41366-026-02263-4",
+    "title": "Birth-cohort differences in adiposity trajectories from midlife to late life across 11 aging cohorts",
+    "author_name": "International Journal of Obesity, Published online: 2026-12-08; | doi:10.1038/s41366-026-02263-4",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-08T00:00:00+00:00",
+    "extra": {
+      "feed": "International Journal of Obesity",
+      "page_fetched": true
+    }
+  },
+  "figure": {
+    "file": "2026-12-08-later-born-swedish-cohorts-show-higher-bmi-peaks-and-earlier-late-life.jpg",
+    "caption": "Fig. 1 : Birth cohorts, periods, and age ranges of the 11 aging cohorts included in the study.",
+    "credit": "International Journal of Obesity, Published online: 2026-12-08; | doi:10.1038/s41366-026-02263-4",
+    "licence": "CC BY 4.0",
+    "source_url": "https://www.nature.com/articles/s41366-026-02263-4"
+  },
+  "status": "ready"
+}
