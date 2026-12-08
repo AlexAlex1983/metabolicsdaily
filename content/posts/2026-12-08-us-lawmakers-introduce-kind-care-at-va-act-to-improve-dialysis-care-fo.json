@@ -1,5 +1,5 @@
 {
-  "slug": "2026-12-07-us-lawmakers-introduce-kind-care-at-va-act-to-improve-dialysis-care-fo",
+  "slug": "2026-12-08-us-lawmakers-introduce-kind-care-at-va-act-to-improve-dialysis-care-fo",
   "headline": "US lawmakers introduce KiND Care at VA Act to improve dialysis care for veterans",
   "dek": "Senator Richard Blumenthal and Senator Adam Schiff introduced the bill, with a House companion from Delia Ramirez and Zoe Lofgren, covering oversight, labour rights and VA capacity.",
   "body": "Senate Veterans' Affairs Committee Ranking Member Richard Blumenthal (D-CT) and Senator Adam Schiff (D-CA) have introduced the Kidney, Nephrology, and Dialysis (KiND) Care at VA Act, according to a release from the committee. The legislation aims to improve dialysis care for veterans and strengthen labour rights for the health care providers who treat them. Representatives Delia Ramirez (D-IL) and Zoe Lofgren (D-CA) introduced a companion version in the House.\n\nThe bill would require the Department of Veterans Affairs (VA) to hold all non-VA providers to the same standards for timely, quality access to care, ending carve-outs for dialysis providers. It would also create more opportunities to report patient care concerns to VA and require contractors to certify compliance with labour law. In addition, VA would be required to look into expanding its capacity to provide dialysis care internally.\n\nThe release said more than 40,000 veterans receive dialysis. It cited a 2023 VA Office of Inspector General report finding that 95% of veterans who need dialysis access it through community providers under the National Dialysis Services Contract (NDSC), primarily provided by DaVita and Fresenius. The release said the NDSC is not currently subject to the same quality and oversight standards as other VA community care contracts.\n\nThe release also stated that, among new dialysis patients, veterans who start care at a VA facility have a 13% lower risk of death in the first year than those who start at a community care provider's facility. It described whistleblower reports of poor labour conditions and staffing shortages at facilities run by the two companies. Blumenthal said the bill would improve quality of care, protect workers and strengthen oversight of the companies.",
@@ -43,5 +43,7 @@
       "page_fetched": true
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-08T10:00:12+00:00",
+  "shared": {}
 }

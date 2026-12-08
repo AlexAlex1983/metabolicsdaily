@@ -143,5 +143,17 @@
     "kind": "none",
     "v": 1,
     "at": "2026-12-08T09:30:15+00:00"
+  },
+  "2026-12-08-us-lawmakers-introduce-kind-care-at-va-act-to-improve-dialysis-care-fo": {
+    "kind": "policy",
+    "body": "",
+    "subject": "KiND Care at VA Act",
+    "condition": "dialysis care",
+    "country": "",
+    "outcome": "proposed / consultation",
+    "date": "2026-12-08",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-08T10:00:15+00:00"
   }
 }
