@@ -34,6 +34,7 @@ PICS = ROOT / "content" / "source-pics"
 STATE = ROOT / "data" / "source_pics.json"
 SIZE = (1200, 630)           # same size as our cards (Alex, 9 Dec 2026: not small)
 MIN_W, MIN_H = 400, 200
+VERSION = 2                  # bump to re-check every article (2: agency check + card size, 9 Dec 2026)
 SKIP_SOURCES = {"pubmed", "x", "linkedin", "qa", "story"}
 SKIP_HOSTS = ("pubmed.ncbi.nlm.nih.gov", "ncbi.nlm.nih.gov", "news.google.com", "doi.org", "x.com",
               "twitter.com", "linkedin.com", "youtube.com", "youtu.be")
@@ -201,14 +202,17 @@ def backfill(posts: list[dict], limit: int | None = None) -> int:
     for p in posts:
         if done >= limit:
             break
-        if p["slug"] in state:
+        if (state.get(p["slug"]) or {}).get("v", 1) >= VERSION:
             continue
         try:
             got = grab(p)
         except Exception as e:   # noqa: BLE001 - a picture is a bonus, never a reason to fail the build
             log.info("Source picture skipped for %s: %s", p["slug"], e)
             got = None
-        state[p["slug"]] = dict(got or {}, tried=now().isoformat(timespec="seconds"))
+        old = PICS / ((state.get(p["slug"]) or {}).get("file") or "-")
+        if not got and old.is_file():
+            old.unlink()     # an earlier picture that fails the current rules (e.g. an agency photo)
+        state[p["slug"]] = dict(got or {}, tried=now().isoformat(timespec="seconds"), v=VERSION)
         done += 1
     if done:
         write_json(STATE, state)
