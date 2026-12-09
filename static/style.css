@@ -551,3 +551,32 @@ body{font-size:16.5px}
 /* area pages: top article = whole picture above, text underneath (all screen sizes) */
 .area-lead{grid-template-columns:1fr;gap:18px}
 .area-lead .thumb{align-self:start}
+
+/* ---- trust signals, source pictures, events (Dec 2026) ---- */
+.via{color:var(--muted)}
+.ai-flag{display:inline-block;margin-top:4px;font:600 .72rem var(--sans);letter-spacing:.03em;color:var(--brand);
+  background:#f1eaf1;border-radius:999px;padding:2px 10px;text-decoration:none}
+.ai-flag:hover{text-decoration:underline}
+.hero-wrap .credit a{color:inherit}
+.thumb img{object-fit:cover}
+.howto h2{font:700 1.2rem/1.3 var(--serif);margin:1.6em 0 .4em}
+.ev-title{margin-top:28px}
+.ev-mini{list-style:none;margin:0 0 8px;padding:0}
+.ev-mini li{padding:8px 0 8px 12px;border-bottom:1px solid var(--line);border-left:3px solid var(--a,var(--brand));font-size:.92rem}
+.ev-mini a{font-weight:600;text-decoration:none}.ev-mini a:hover{text-decoration:underline}
+.ev-when{display:block;font:600 .72rem var(--sans);text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+.ev-city{color:var(--muted);font-size:.82rem}
+.ev-key{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}
+.ev-month-h{font:700 .85rem var(--sans);letter-spacing:.1em;text-transform:uppercase;margin:28px 0 8px;padding-bottom:8px;border-bottom:2px solid var(--ink)}
+.ev-list{list-style:none;margin:0;padding:0}
+.ev{display:flex;gap:18px;padding:16px 0;border-bottom:1px solid var(--line)}
+.ev-date{flex:0 0 74px;text-align:center;background:var(--at,#f1eaf1);border-top:4px solid var(--a,var(--brand));border-radius:6px;padding:8px 4px;align-self:flex-start}
+.ev-d{display:block;font:700 1.15rem/1.1 var(--serif);color:var(--ai,var(--brand))}
+.ev-m{display:block;font:600 .72rem var(--sans);text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.ev-body h3{font:700 1.2rem/1.25 var(--serif);margin:4px 0}.ev-body h3 a{text-decoration:none}.ev-body h3 a:hover{text-decoration:underline}
+.ev-meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0;font-size:.8rem;color:var(--muted)}
+.ev-now,.ev-soon{color:var(--accent)}
+.ev-detail,.ev-links{margin:2px 0;font-size:.92rem}
+.ev-note{margin-top:28px;color:var(--muted)}
+.quad .via{color:inherit}
+.ev-crosslink{margin:0 0 18px;font-weight:600}

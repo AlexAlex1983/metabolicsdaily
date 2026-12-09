@@ -100,6 +100,7 @@ def journal_name(title: str) -> str:
     "The Lancet. Diabetes & endocrinology" -> "The Lancet Diabetes & Endocrinology",
     "BMJ (Clinical research ed.)" -> "BMJ", "JAMA network open" -> "JAMA Network Open"."""
     t = re.sub(r"\s*\([^)]*\)\s*$", "", title or "").strip()
+    t = t.split(" : ")[0].strip()   # "Liver international : official journal of ..." -> "Liver international"
     t = re.sub(r"\.\s+", " ", t).rstrip(". ")
     words = t.split()
     out = []
@@ -115,7 +116,11 @@ def source_label(rec: dict) -> str:
     extra = src.get("extra") or {}
     if src.get("source") == "pubmed" and extra.get("journal"):
         return journal_name(extra["journal"])
-    return src.get("author_name") or "Metabolics Daily"
+    feed = extra.get("feed") or ""
+    if src.get("source") == "rss" and feed and not feed.startswith("Google News"):
+        return feed      # a journal's own feed: "International Journal of Obesity", not "..., Published online: ..."
+    name = re.split(r",\s*Published online", src.get("author_name") or "")[0].strip()
+    return name or "Metabolics Daily"
 
 
 def render(rec: dict, out: Path, category_label: str, variant: str = "share") -> Path:

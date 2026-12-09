@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block description %}Upcoming congresses and awareness days in diabetes, obesity, kidney and liver health, with dates, cities and links.{% endblock %}
+{% block content %}
+<header class="section-head"><h1 class="section-title">Upcoming events</h1>
+<p class="section-intro">The main congresses and awareness days across diabetes, obesity, kidney and liver health for the year ahead. Dates come from the organisers' own websites; always check there before you travel. <a href="{{ root }}events.ics">Add the calendar to your calendar app</a> · <a href="{{ root }}days/">Our coverage pages</a></p></header>
+
+<p class="ev-key">{% for a in areas %}<span class="achip" style="--a:{{ a.colour }};--ai:{{ a.ink }}"><span class="dot" aria-hidden="true"></span>{{ a.name }}</span>{% endfor %}</p>
+
+{% for m in months %}
+<section class="ev-month" aria-labelledby="m-{{ loop.index }}">
+  <h2 id="m-{{ loop.index }}" class="ev-month-h">{{ m.label }}</h2>
+  <ul class="ev-list">
+  {% for e in m.events %}
+    <li class="ev ev-{{ e.kind }}"{% if e.area_info %} style="--a:{{ e.area_info.colour }};--ai:{{ e.area_info.ink }};--at:{{ e.area_info.tint }}"{% endif %}>
+      <div class="ev-date"><span class="ev-d">{{ e.date.day }}{% if e.until %}–{{ e.until.day if e.until.month == e.date.month else e.until.strftime('%-d %b') }}{% endif %}</span><span class="ev-m">{{ e.date.strftime('%b') }}</span></div>
+      <div class="ev-body">
+        <p class="ev-meta">{% if e.area_info %}<span class="achip"><span class="dot" aria-hidden="true"></span>{{ e.area_info.name }}</span>{% endif %}
+          <span class="ev-kind">{{ "Congress" if e.kind == "congress" else "Awareness day" }}</span>
+          {% if e.is_on %}<b class="ev-now">On now</b>{% elif 0 < e.days_to_go <= 30 %}<b class="ev-soon">In {{ e.days_to_go }} day{{ "s" if e.days_to_go != 1 }}</b>{% endif %}</p>
+        <h3><a href="{{ root }}days/{{ e.slug }}/">{{ e.name }}</a></h3>
+        <p class="ev-detail">{{ e.when }}{% if e.city %} · {{ e.city }}{% endif %}{% if e.organiser %} · {{ e.organiser }}{% endif %}{% if e.long_name and e.long_name != e.name %}<br>{{ e.long_name }}{% endif %}</p>
+        <p class="ev-links"><a href="{{ root }}days/{{ e.slug }}/">Our coverage</a>{% if e.url %} · <a href="{{ e.url }}" rel="noopener" target="_blank">Official site</a>{% endif %}</p>
+      </div>
+    </li>
+  {% endfor %}
+  </ul>
+</section>
+{% else %}
+<p class="empty">No upcoming events listed yet.</p>
+{% endfor %}
+
+<p class="ev-note">Organising a congress, meeting or awareness day in metabolic health? Send the dates and link to <a href="mailto:{{ site.contact_email }}?subject=Event%20for%20the%20calendar">{{ site.contact_email }}</a>.</p>
+{% endblock %}

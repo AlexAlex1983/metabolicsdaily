@@ -4,8 +4,8 @@
 <meta property="og:title" content="{{ area.long or area.name }} — {{ site.name }}">
 <meta property="og:description" content="{{ area.strap }}">
 <meta property="og:image" content="{{ base }}/static/icons/logo-512.png">{% endblock %}
-{% macro when(p) -%}<time datetime="{{ p.date|isodate }}" data-rel>{{ p.date|shortdate }}</time>{%- endmacro %}
-{% macro thumb(p) -%}<a class="thumb" href="{{ root }}news/{{ p.slug }}/" tabindex="-1" aria-hidden="true"><img src="{{ root }}thumbs/{{ p.slug }}.png?v={{ build_id }}" alt="" loading="lazy" width="1200" height="630"></a>{%- endmacro %}
+{% macro when(p) -%}<time datetime="{{ p.date|isodate }}" data-rel>{{ p.date|shortdate }}</time>{% if p.source_name %} · <span class="via">via {{ p.source_name }}</span>{% endif %}{%- endmacro %}
+{% macro thumb(p) -%}<a class="thumb" href="{{ root }}news/{{ p.slug }}/" tabindex="-1" aria-hidden="true"><img src="{{ root }}{{ p.thumb }}" alt="" loading="lazy" width="1200" height="630"></a>{%- endmacro %}
 {% block content %}
 {% set idx = {"diabetes": 1, "obesity": 2, "kidney": 3, "liver": 4}.get(area.slug, 0) %}
 <div class="area-page" style="--a:{{ area.colour }};--ad:{{ area.deep or area.colour }};--ai:{{ area.ink }};--at:{{ area.tint }}">
@@ -58,7 +58,9 @@
 
   <aside class="area-side">
     {% if hub.facts %}<section class="side-box"><h2>Key facts</h2><ul class="facts-list">{% for f in hub.facts %}<li><b>{{ f.figure }}</b> {{ f.text }} <a href="{{ f.url }}" rel="noopener">{{ f.source }}</a></li>{% endfor %}</ul></section>{% endif %}
-    {% if hub.days %}<section class="side-box"><h2>On the calendar</h2><ul>{% for d in hub.days %}<li><a href="{{ root }}days/{{ d.slug }}/">{{ d.name }}</a>{% if d.when_label %} · {{ d.when_label }}{% endif %}</li>{% endfor %}</ul></section>{% endif %}
+    {% set evs = (all_events or [])|selectattr("area", "defined")|selectattr("area", "equalto", area.slug)|list %}
+    {% if evs %}<section class="side-box"><h2>On the calendar</h2><ul>{% for d in evs[:5] %}<li><a href="{{ root }}days/{{ d.slug }}/">{{ d.name }}</a> · {{ d.when }}{% if d.city %} · {{ d.city }}{% endif %}</li>{% endfor %}</ul><a class="more" href="{{ root }}calendar/">Full events calendar <span aria-hidden="true">→</span></a></section>
+    {% elif hub.days %}<section class="side-box"><h2>On the calendar</h2><ul>{% for d in hub.days %}<li><a href="{{ root }}days/{{ d.slug }}/">{{ d.name }}</a>{% if d.when_label %} · {{ d.when_label }}{% endif %}</li>{% endfor %}</ul></section>{% endif %}
     {% if hub.resources %}<section class="side-box"><h2>Reference</h2><ul>{% for r in hub.resources %}<li><a href="{{ r.url }}" rel="noopener">{{ r.title }}</a> <span class="small">{{ r.org }}</span></li>{% endfor %}</ul></section>{% endif %}
     <section class="side-box"><h2>Go deeper</h2><ul>
       {% if hub.slug %}<li><a href="{{ root }}topics/{{ hub.slug }}/">Topic hub: papers, guidelines, voices</a></li>{% endif %}

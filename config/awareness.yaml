@@ -14,6 +14,7 @@ days_after: 1
 
 days:
   - slug: world-diabetes-day
+    area: diabetes
     name: "World Diabetes Day"
     date: "11-14"
     organiser: "IDF"
@@ -22,6 +23,7 @@ days:
     match: ["diabetes", "WorldDiabetesDay", "World Diabetes Day", "insulin"]
     news_query: '"World Diabetes Day" OR diabetes'
   - slug: world-obesity-day
+    area: obesity
     name: "World Obesity Day"
     date: "03-04"
     organiser: "World Obesity Federation"
@@ -29,6 +31,7 @@ days:
     match: ["obesity", "WorldObesityDay", "World Obesity Day"]
     news_query: '"World Obesity Day" OR obesity'
   - slug: world-kidney-day
+    area: kidney
     name: "World Kidney Day"
     date: "second thursday of march"
     organiser: "ISN and IFKF"
@@ -36,12 +39,14 @@ days:
     match: ["kidney", "CKD", "renal", "dialysis", "WorldKidneyDay", "World Kidney Day"]
     news_query: '"World Kidney Day" OR "kidney disease"'
   - slug: world-liver-day
+    area: liver
     name: "World Liver Day"
     date: "04-19"
     hashtag: "#WorldLiverDay"
     match: ["liver", "MASLD", "MASH", "fatty liver", "cirrhosis", "WorldLiverDay", "World Liver Day"]
     news_query: '"World Liver Day" OR "liver disease"'
   - slug: world-hepatitis-day
+    area: liver
     name: "World Hepatitis Day"
     date: "07-28"
     organiser: "WHO"
@@ -51,6 +56,105 @@ days:
 
 # Congresses: live coverage mode for the meeting (same machinery, a date range).
 # date/until = first and last congress day (YYYY-MM-DD, from the organisers' sites).
-# TO ADD once dates are checked: ADA Scientific Sessions 2027, EASL Congress 2027, ERA Congress 2027,
-# EASD 2027, ASN Kidney Week 2027, ObesityWeek / European Congress on Obesity 2027.
-congresses: []
+# area = which of the four areas it belongs to (events calendar colour); url = official site.
+# Dates checked on the organisers' own pages on 9 Dec 2026 (ATTD: conference listings).
+# Still to add when announced: AASLD The Liver Meeting 2027, IDF World Diabetes Congress 2027.
+congresses:
+  - slug: attd-2027
+    name: "ATTD 2027"
+    long_name: "Advanced Technologies & Treatments for Diabetes"
+    date: "2027-03-03"
+    until: "2027-03-06"
+    city: "Paris"
+    area: diabetes
+    url: "https://attd.kenes.com/"
+    match: ["ATTD"]
+    news_query: '"ATTD 2027" OR "ATTD" diabetes technology'
+  - slug: wcn-2027
+    name: "World Congress of Nephrology 2027"
+    long_name: "ISN World Congress of Nephrology (WCN'27)"
+    date: "2027-04-01"
+    until: "2027-04-04"
+    city: "Kuala Lumpur"
+    organiser: "ISN"
+    area: kidney
+    url: "https://www.theisn.org/wcn27/"
+    match: ["WCN27", "WCN 2027", "World Congress of Nephrology"]
+    news_query: '"World Congress of Nephrology" OR WCN27'
+  - slug: eco-2027
+    name: "European Congress on Obesity 2027"
+    long_name: "34th European Congress on Obesity (ECO 2027)"
+    date: "2027-05-18"
+    until: "2027-05-21"
+    city: "Munich"
+    organiser: "EASO"
+    area: obesity
+    url: "https://easo.org/"
+    match: ["ECO2027", "ECO 2027", "European Congress on Obesity"]
+    news_query: '"European Congress on Obesity" OR ECO2027'
+  - slug: era-2027
+    name: "ERA Congress 2027"
+    long_name: "64th European Renal Association Congress"
+    date: "2027-06-03"
+    until: "2027-06-06"
+    city: "Rotterdam"
+    organiser: "European Renal Association"
+    area: kidney
+    url: "https://www.era-online.org/events/rotterdam-2027/"
+    match: ["ERA Congress", "ERA27", "European Renal Association"]
+    news_query: '"ERA Congress" OR "European Renal Association"'
+  - slug: easl-2027
+    name: "EASL Congress 2027"
+    long_name: "EASL Congress 2027"
+    date: "2027-06-16"
+    until: "2027-06-19"
+    city: "London"
+    organiser: "EASL"
+    area: liver
+    url: "https://www.easlcongress.eu/"
+    match: ["EASL Congress", "EASL2027", "EASL 2027"]
+    news_query: '"EASL Congress" OR EASL2027'
+  - slug: ada-2027
+    name: "ADA Scientific Sessions 2027"
+    long_name: "American Diabetes Association 87th Scientific Sessions"
+    date: "2027-06-18"
+    until: "2027-06-21"
+    city: "Washington, D.C."
+    organiser: "American Diabetes Association"
+    area: diabetes
+    url: "https://professional.diabetes.org/scientific-sessions"
+    match: ["ADA Scientific Sessions", "ADASciSessions", "ADA 2027"]
+    news_query: '"Scientific Sessions" "American Diabetes Association"'
+  - slug: easd-2027
+    name: "EASD 2027"
+    long_name: "63rd EASD Annual Meeting"
+    date: "2027-09-21"
+    until: "2027-09-24"
+    city: "Budapest"
+    organiser: "EASD"
+    area: diabetes
+    url: "https://www.easd.org/annual-meeting.html"
+    match: ["EASD"]
+    news_query: '"EASD 2027" OR "EASD Annual Meeting"'
+  - slug: kidney-week-2027
+    name: "ASN Kidney Week 2027"
+    long_name: "ASN Kidney Week 2027"
+    date: "2027-10-27"
+    until: "2027-10-31"
+    city: "San Diego"
+    organiser: "American Society of Nephrology"
+    area: kidney
+    url: "https://www.asn-online.org/education/kidneyweek/"
+    match: ["Kidney Week", "KidneyWk"]
+    news_query: '"Kidney Week" ASN'
+  - slug: obesityweek-2027
+    name: "ObesityWeek 2027"
+    long_name: "ObesityWeek 2027 (The Obesity Society)"
+    date: "2027-11-07"
+    until: "2027-11-10"
+    city: "Orlando"
+    organiser: "The Obesity Society"
+    area: obesity
+    url: "https://obesityweek.org/"
+    match: ["ObesityWeek"]
+    news_query: '"ObesityWeek"'
