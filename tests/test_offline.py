@@ -525,6 +525,10 @@ _xt = _am.x_text({"headline": "Short headline", "tags": [], "slug": "s", "source
 assert "Free weekly digest: " + _cfg["site"]["base_url"].rstrip("/") + "/newsletter/?utm_source=x" in _xt and _xt.endswith("/news/s/"), _xt
 _xl = _am.x_text({"headline": "H" * 250, "tags": [], "slug": "s", "source": {}}, "https://metabolicsdaily.com/news/s/", _cfg["amplify"])
 assert "Free weekly digest" not in _xl and "H" * 250 in _xl          # never cut the headline for it
+_xn = _am.x_text({"headline": "Short headline", "tags": [], "slug": "s", "source": {}}, "https://metabolicsdaily.com/news/s/", dict(_cfg["amplify"], x_links=False))
+assert "http" not in _xn and "Free weekly digest" not in _xn and _xn.startswith("Short headline"), _xn   # X without links
+_xn = _am.x_text({"headline": "H" * 400, "tags": [], "slug": "s", "source": {}}, "u", dict(_cfg["amplify"], x_links=False))
+assert len(_xn) <= 280 and _xn.endswith("…")
 assert "utm_source=linkedin" in _ls.plain_text({"headline": "H", "dek": "D", "source": {}}, "https://u", [])
 assert "ATS 2027 is on now, until 19 May" in _home and "New Orleans" in _home, "congress banner"
 assert (site / "days" / "ats-2027" / "index.html").exists()

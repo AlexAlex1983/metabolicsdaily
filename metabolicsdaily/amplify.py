@@ -89,8 +89,10 @@ def mentions_for(rec: dict, cfg: dict, site: dict) -> list[str]:
 
 
 def x_text(rec: dict, url: str, cfg: dict, site: dict | None = None) -> str:
-    """Headline, tags, hashtags and link, fitted to 280 characters (links count as 23)."""
+    """Headline, tags, hashtags and link, fitted to 280 characters (links count as 23).
+    With amplify.x_links false: no article link and no sign-up line (X charges far more for posts with a URL)."""
     site = site or {}
+    with_links = cfg.get("x_links", True)
     tags = " ".join(f"@{h}" for h in mentions_for(rec, cfg, site))
     from .awareness import hashtags_for
     hashtags = hashtags_for(rec)[:1]   # awareness day hashtag first (e.g. #WorldDiabetesDay)
@@ -100,7 +102,7 @@ def x_text(rec: dict, url: str, cfg: dict, site: dict | None = None) -> str:
     hashtags = hashtags[: int(cfg.get("x_hashtags", 2))]
 
     from .util import signup_line
-    signup = signup_line("x")   # "Free weekly digest: <link>"; the article link stays last (it makes the card)
+    signup = signup_line("x") if with_links else ""   # "Free weekly digest: <link>"; the article link stays last (it makes the card)
 
     def compose(head, hs):
         parts = [head]
@@ -113,6 +115,18 @@ def x_text(rec: dict, url: str, cfg: dict, site: dict | None = None) -> str:
             label, link = signup.split("https://", 1)
             return text + label + "x" * 23 + "\n\n", text + signup + "\n\n" + url
         return text, text + url
+
+    if not with_links:
+        head = rec["headline"]
+        while True:
+            parts = [head] + ([tags] if tags else []) + ([" ".join(hashtags)] if hashtags else [])
+            text = "\n\n".join(parts)
+            if len(text) <= 280:
+                return text
+            if hashtags:
+                hashtags = hashtags[:-1]
+                continue
+            head = head[: max(20, len(head) - (len(text) - 280) - 1)].rstrip() + "…"
 
     head = rec["headline"]
     while True:
