@@ -1,0 +1,42 @@
+{
+  "slug": "2026-12-09-retatrutide-group-lost-30-8-kg-versus-24-kg-with-tirzepatide-in-lilly",
+  "headline": "Retatrutide group lost 30.8 kg versus 24 kg with tirzepatide in Lilly phase 3 head-to-head trial",
+  "dek": "Eli Lilly reported phase 3 results comparing its triple agonist retatrutide with tirzepatide, and plans to file with the US FDA in the first quarter of next year.",
+  "body": "Eli Lilly and Company has disclosed phase 3 results from a study directly comparing retatrutide with tirzepatide, the active ingredient in Mounjaro, according to DongA Science. The company released the data on the 7th (local time). The trial used tirzepatide as the comparator rather than a placebo.\n\nAccording to the report, the tirzepatide group lost 24 kg and the retatrutide group lost 30.8 kg, an additional average weight loss of 6.8 kg. The article described this degree of weight reduction as comparable to that achieved with bariatric metabolic surgery.\n\nRetatrutide is a triple agonist. In addition to the GLP-1 and GIP receptors targeted by tirzepatide, it acts on the glucagon receptor. DongA Science wrote that activating the glucagon receptor promotes fat breakdown in the liver and raises basal energy expenditure, adding to the reduction in food intake achieved through GLP-1 and GIP signalling. The article noted that the market is currently led by Novo Nordisk's Wegovy (semaglutide) and Mounjaro, and that the industry expects triple agonists may take the lead among next-generation obesity treatments.\n\nBased on the phase 3 results, Eli Lilly plans to file for marketing authorisation for retatrutide with the US Food and Drug Administration in the first quarter of next year. The article said that, if the review proceeds smoothly, the drug is expected to reach the market sometime next year.",
+  "key_quote": "In other words, retatrutide led to an additional average weight loss of 6.8 kg compared with Mounjaro.",
+  "tags": [
+    "obesity",
+    "glp-1",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [],
+  "for_patients": "Eli Lilly reports that in a phase 3 trial, people taking retatrutide lost more weight on average than those taking tirzepatide (Mounjaro). The company plans to apply to the US FDA for approval.",
+  "category": "approvals",
+  "score": 6.0,
+  "created_at": "2026-12-09T14:28:50+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.dongascience.com/en/news/81336"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:6eb3e51e02bf3c6d",
+    "source": "rss",
+    "url": "https://www.dongascience.com/en/news/81336",
+    "title": "Eli Lilly triple agonist retatrutide cuts 30.8 kg in phase 3 trial",
+    "author_name": "DongA Science",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-09T07:07:00+00:00",
+    "extra": {
+      "feed": "Google News — metabolic trial results",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
