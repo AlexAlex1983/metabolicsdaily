@@ -37,28 +37,35 @@
     "file": "2026-12-08-later-born-swedish-cohorts-show-higher-bmi-peaks-and-earlier-late-life.jpg",
     "credit": "International Journal of Obesity",
     "url": "https://www.nature.com/articles/s41366-026-02263-4",
-    "tried": "2026-12-09T14:23:18+00:00"
+    "tried": "2026-12-09T15:00:21+00:00",
+    "v": 2
   },
   "2026-12-08-at-the-same-bmi-body-fat-differs-by-ethnicity-in-malaysian-adults-dexa": {
-    "tried": "2026-12-09T14:28:52+00:00"
+    "tried": "2026-12-09T15:00:23+00:00",
+    "v": 2
   },
   "2026-12-08-higher-dietary-exposure-to-food-contaminants-linked-to-hypertension-ty": {
     "file": "2026-12-08-higher-dietary-exposure-to-food-contaminants-linked-to-hypertension-ty.jpg",
     "credit": "Medical Xpress",
     "url": "https://medicalxpress.com/news/2026-12-dietary-exposure-common-food-contaminants.html",
-    "tried": "2026-12-09T14:28:53+00:00"
+    "tried": "2026-12-09T15:00:24+00:00",
+    "v": 2
   },
   "2026-12-08-visceral-fat-shows-strongest-link-to-glycaemic-status-among-adiposity-2": {
-    "tried": "2026-12-09T14:28:53+00:00"
+    "tried": "2026-12-09T15:00:24+00:00",
+    "v": 2
   },
   "2026-12-08-semaglutide-produced-substantial-weight-loss-in-women-across-menopausa": {
-    "tried": "2026-12-09T14:28:53+00:00"
+    "tried": "2026-12-09T15:00:25+00:00",
+    "v": 2
   },
   "2026-12-08-western-trust-first-in-northern-ireland-to-deliver-teplizumab-to-delay": {
-    "tried": "2026-12-09T14:28:55+00:00"
+    "tried": "2026-12-09T15:00:27+00:00",
+    "v": 2
   },
   "2026-12-08-type-2-diabetes-clusters-shift-during-treatment-in-grade-trial-analysi": {
-    "tried": "2026-12-09T14:28:55+00:00"
+    "tried": "2026-12-09T15:00:27+00:00",
+    "v": 2
   },
   "2026-12-08-us-lawmakers-introduce-kind-care-at-va-act-to-improve-dialysis-care-fo": {
     "file": "2026-12-08-us-lawmakers-introduce-kind-care-at-va-act-to-improve-dialysis-care-fo.jpg",
@@ -138,5 +145,12 @@
   },
   "2026-12-07-semaglutide-and-tirzepatide-linked-to-better-health-status-and-weight": {
     "tried": "2026-12-09T14:44:10+00:00"
+  },
+  "2026-12-09-retatrutide-group-lost-30-8-kg-versus-24-kg-with-tirzepatide-in-lilly": {
+    "file": "2026-12-09-retatrutide-group-lost-30-8-kg-versus-24-kg-with-tirzepatide-in-lilly.jpg",
+    "credit": "DongA Science",
+    "url": "https://www.dongascience.com/en/news/81336",
+    "tried": "2026-12-09T15:00:20+00:00",
+    "v": 2
   }
 }

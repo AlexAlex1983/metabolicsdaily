@@ -201,5 +201,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-09T14:31:30+00:00"
+  },
+  "2026-12-09-retatrutide-group-lost-30-8-kg-versus-24-kg-with-tirzepatide-in-lilly": {
+    "kind": "readout",
+    "body": "Eli Lilly and Company",
+    "subject": "",
+    "condition": "obesity",
+    "country": "",
+    "outcome": "results reported",
+    "date": "2026-12-09",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-09T15:00:17+00:00"
   }
 }
