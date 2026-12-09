@@ -47,5 +47,7 @@
       "first_author": "Jordi Trapé-Ubeda"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-09T06:00:14+00:00",
+  "shared": {}
 }
