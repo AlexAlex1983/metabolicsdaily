@@ -692,6 +692,12 @@ assert _got and _got["credit"] == "Example News" and _got["url"] == "https://new
 assert _Img.open(_sp.PICS / _got["file"]).size == _sp.SIZE
 assert _sp.grab(_rec, fetch=lambda u: _Page(), download=lambda u: _png(500, 500)) is None, "square logo kept"
 assert _sp.grab(dict(_rec, source={"source": "pubmed", "url": "https://pubmed.ncbi.nlm.nih.gov/1/"})) is None
+_AgPage = type("_AgPage", (_Page,), {"text": _Page.text + '<figcaption class="image-credit">Photo: J. Doe/Getty Images</figcaption>'})
+assert _sp.grab(_rec, fetch=lambda u: _AgPage(), download=lambda u: _png(1600, 900)) is None, "agency photo kept"
+assert _sp.agency_credit("", "https://media.gettyimages.com/photos/x.jpg") and not _sp.agency_credit('<span class="caption">A clinic in Texas</span>', "https://s.com/a.jpg")
+_ex = _Img.new("RGB", (1600, 900)); _exif = _ex.getexif(); _exif[0x8298] = "REUTERS/Jane Doe"
+_b = _io.BytesIO(); _ex.save(_b, "JPEG", exif=_exif.tobytes())
+assert _sp.grab(_rec, fetch=lambda u: _Page(), download=lambda u: _b.getvalue()) is None, "agency credit in EXIF kept"
 assert _sp.find_image('<meta property="og:image" content="https://x.org/static/logo.png">', "https://x.org/") == ""
 assert _sp.blocked("https://www.ncbi.nlm.nih.gov/pmc/x") and not _sp.blocked("https://statnews.com/a")
 # events calendar: page + .ics + front-page box

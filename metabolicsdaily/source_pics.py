@@ -2,7 +2,10 @@
 story (og:image / twitter:image) shown as a small, credited thumbnail that links back to the source.
 
 - Taken only from the article's own source page, never from image search.
-- Saved small (cover-cropped to 960x504, JPEG) in content/source-pics/<slug>.jpg with a credit line
+- Skipped when the picture is credited to a photo agency (Getty, Reuters, AP, AFP, Shutterstock,
+  Alamy, ...): checked in the picture's address, its captions/credits on the page and the
+  copyright/credit fields inside the image file. Agencies license their photos and do pursue claims.
+- Saved at full card size (cover-cropped to 1200x630, JPEG) in content/source-pics/<slug>.jpg with a credit line
   naming the publisher; the full share card (og:image of our page, LinkedIn/X posts) stays our own
   branded card, so a publisher's picture is never re-posted on social media.
 - Skipped for PubMed, X and LinkedIn sources, generic logos, tiny pictures and any domain in
@@ -29,13 +32,68 @@ from .util import ROOT, log, now, read_json, settings, write_json
 
 PICS = ROOT / "content" / "source-pics"
 STATE = ROOT / "data" / "source_pics.json"
-SIZE = (960, 504)            # same shape as the 1200x630 cards, so layouts don't change
+SIZE = (1200, 630)           # same size as our cards (Alex, 9 Dec 2026: not small)
 MIN_W, MIN_H = 400, 200
 SKIP_SOURCES = {"pubmed", "x", "linkedin", "qa", "story"}
 SKIP_HOSTS = ("pubmed.ncbi.nlm.nih.gov", "ncbi.nlm.nih.gov", "news.google.com", "doi.org", "x.com",
               "twitter.com", "linkedin.com", "youtube.com", "youtu.be")
 GENERIC = re.compile(r"(?i)(logo|favicon|default[-_]?(share|og|image)|placeholder|site[-_]?image|"
                      r"apple-touch|sprite|blank|spacer|brand)")
+
+
+# Photo agencies and stock libraries (credit lines, image hosts). settings source_pictures.agencies adds more.
+AGENCIES = ["getty images", "gettyimages", "getty", "reuters", "associated press", "ap photo", "apimages", "ap images",
+            "afp", "agence france-presse", "shutterstock", "alamy", "istock", "istockphoto", "epa", "epa-efe",
+            "bloomberg", "corbis", "adobe stock", "stock.adobe", "dreamstime", "123rf", "depositphotos", "pa images",
+            "pa wire", "press association", "zuma", "sipa", "anadolu", "xinhua", "imago", "dpa", "picture alliance",
+            "picture-alliance", "science photo library", "sciencephoto", "bridgeman", "sopa images", "nurphoto",
+            "abaca", "polaris", "redux", "the image bank", "westend61", "keystone", "newscom", "aap"]
+CREDIT_BLOCKS = re.compile(
+    r"(?is)<(figcaption|small|span|p|div|cite)\b[^>]*(?:class|id|itemprop)\s*=\s*[\"'][^\"']*"
+    r"(?:credit|caption|copyright|byline|attribution|source|courtesy)[^\"']*[\"'][^>]*>(.{0,400}?)</\1>")
+
+
+def _agency_in(text: str, extra: list[str] | None = None) -> str:
+    t = " " + re.sub(r"[^a-z0-9.\-]+", " ", (text or "").lower()) + " "
+    for a in AGENCIES + [x.lower() for x in (extra or [])]:
+        if re.search(rf"(?<![a-z0-9]){re.escape(a)}(?![a-z0-9])", t):
+            return a
+    return ""
+
+
+def agency_credit(page_html: str, img_url: str, img: Image.Image | None = None, extra: list[str] | None = None) -> str:
+    """Name of the photo agency the preview picture is credited to, or "" if none is found."""
+    hit = _agency_in(urlparse(img_url).netloc + " " + urlparse(img_url).path.replace("/", " ").replace("_", " "), extra)
+    if hit:
+        return hit
+    texts = [m.group(2) for m in CREDIT_BLOCKS.finditer(page_html or "")]
+    texts += re.findall(r'(?is)<meta\b[^>]*(?:og:image:alt|twitter:image:alt)[^>]*content\s*=\s*["\']([^"\']+)', page_html or "")
+    texts += re.findall(r'(?is)"(?:creditText|copyrightHolder|copyrightNotice|creator|author)"\s*:\s*(?:\{[^}]*?"name"\s*:\s*)?"([^"]{1,200})"', page_html or "")
+    for t in texts:
+        hit = _agency_in(re.sub(r"<[^>]+>", " ", html.unescape(t)), extra)
+        if hit:
+            return hit
+    if img is not None:      # credit/copyright written into the file itself (EXIF, IPTC)
+        fields = []
+        try:
+            ex = img.getexif()
+            fields += [str(ex.get(k, "")) for k in (0x8298, 0x013B, 0x010E)]   # Copyright, Artist, ImageDescription
+        except Exception:   # noqa: BLE001
+            pass
+        try:
+            from PIL import IptcImagePlugin
+            info = IptcImagePlugin.getiptcinfo(img) or {}
+            for k in ((2, 80), (2, 110), (2, 115), (2, 116), (2, 120)):   # by-line, credit, source, copyright, caption
+                v = info.get(k)
+                v = b" ".join(v) if isinstance(v, list) else v
+                if v:
+                    fields.append(v.decode("utf-8", "ignore") if isinstance(v, bytes) else str(v))
+        except Exception:   # noqa: BLE001
+            pass
+        hit = _agency_in(" ".join(fields), extra)
+        if hit:
+            return hit
+    return ""
 
 
 def cfg() -> dict:
@@ -106,10 +164,17 @@ def grab(rec: dict, fetch=None, download=None) -> dict | None:
     img_url = find_image(r.text, page_url)
     if not img_url:
         return None
+    extra = cfg().get("agencies") or []
+    if agency_credit(r.text, img_url, extra=extra):
+        log.info("Source picture skipped (agency photo) for %s", rec["slug"])
+        return None
     download = download or (lambda u: requests.get(u, timeout=30, headers={"User-Agent": UA, "Referer": page_url}).content)
     data = download(img_url)
     img = Image.open(io.BytesIO(data))
     img.load()
+    if agency_credit("", img_url, img, extra):
+        log.info("Source picture skipped (agency credit in file) for %s", rec["slug"])
+        return None
     if img.width < MIN_W or img.height < MIN_H or img.width / max(img.height, 1) < 1.2:
         return None      # tiny, or square/portrait (logos, headshots; cropping would cut them badly)
     out = PICS / f"{rec['slug']}.jpg"

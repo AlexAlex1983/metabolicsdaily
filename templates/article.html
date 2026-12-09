@@ -45,7 +45,7 @@
   </header>
 
   <figure class="hero-wrap">
-    {% if post.source_pic %}<a href="{{ post.source_pic.url or post.source.url }}" rel="nofollow noopener" target="_blank" tabindex="-1"><img class="hero" src="{{ root }}{{ post.thumb }}" alt="" width="960" height="504"></a>
+    {% if post.source_pic %}<a href="{{ post.source_pic.url or post.source.url }}" rel="nofollow noopener" target="_blank" tabindex="-1"><img class="hero" src="{{ root }}{{ post.thumb }}" alt="" width="1200" height="630"></a>
     <figcaption class="credit">Picture: {{ post.source_pic.credit }}, from the <a href="{{ post.source_pic.url or post.source.url }}" rel="nofollow noopener" target="_blank">original story</a></figcaption>
     {% else %}<img class="hero" src="{{ root }}{{ post.thumb }}" alt="" width="1200" height="630">
     {% if post.has_picture and post.picture_credit %}<figcaption class="credit">Image: {{ post.picture_credit }}</figcaption>{% endif %}{% endif %}
