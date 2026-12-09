@@ -1,0 +1,51 @@
+{
+  "slug": "2026-12-09-educational-inequalities-in-type-2-diabetes-across-europe-are-larger-a",
+  "headline": "Educational inequalities in type 2 diabetes across Europe are larger among women than men, study finds",
+  "dek": "A Diabetologia analysis of 22,605 adults aged 50-64 in 28 countries found steeper education-related gaps in type 2 diabetes prevalence among women, only partly explained by obesity, depression and behaviours.",
+  "body": "Socioeconomic inequalities in type 2 diabetes remain substantial across Europe, particularly among women, according to a cross-sectional study published in Diabetologia.\n\nThe researchers, led by Jordi Trapé-Ubeda, Marina Bosque-Prous and Alberto Goday, used data from 22,605 adults aged 50-64 years who took part in wave 9 (2021-2022) of the Survey of Health, Ageing and Retirement in Europe (SHARE) across 28 countries. Educational attainment served as the indicator of socioeconomic position, and inequalities were quantified with the relative index of inequality (RII).\n\nOverall prevalence of type 2 diabetes was higher among men than women (9.8% vs 7.5%). Inequalities were nevertheless substantially larger among women (RII 3.29; 95% CI 2.62, 4.12) than men (RII 1.74; 95% CI 1.39, 2.19). Among men, prevalence fell from 12.0% in those with no formal, primary or lower secondary education to 8.0% in those with university education. Among women, the corresponding fall was from 11.5% to 4.5%.\n\nThe team then adjusted sequentially for obesity, depression, smoking, binge drinking, physical activity, and fruit and vegetable consumption. Obesity produced the largest attenuation of the RII among women, while obesity and depression did so among men. With all factors included, the RII was attenuated by 34.5% among women and 20.6% among men, but significant disparities persisted (RII 2.15 among women and 1.39 among men).\n\nThere was no detectable between-country heterogeneity in the RII among women (I2=0%), and low to moderate heterogeneity among men (I2=27%).\n\nThe authors concluded that the measured factors explained only part of the disparities, suggesting that other factors, including structural social determinants not measured in the study, may be involved. They wrote that policies addressing both behavioural risk factors and broader structural social determinants of health are needed to reduce the unequal burden of type 2 diabetes.",
+  "key_quote": "Socioeconomic inequalities in type 2 diabetes remain substantial across Europe, particularly among women.",
+  "tags": [
+    "type-2",
+    "diabetes",
+    "equity",
+    "obesity",
+    "policy"
+  ],
+  "people": [
+    "Jordi Trapé-Ubeda",
+    "Marina Bosque-Prous",
+    "Alberto Goday"
+  ],
+  "for_patients": "A study of adults aged 50-64 in 28 European countries found type 2 diabetes was less common among people with higher education, with a bigger gap among women. Weight, depression and lifestyle explained only part of the difference.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-09T05:09:39+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43153014/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43153014",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43153014/",
+    "title": "Socioeconomic inequalities in the prevalence of type 2 diabetes in 28 European countries in 2021-2022.",
+    "author_name": "Jordi Trapé-Ubeda, Marina Bosque-Prous, Alberto Goday et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-08T00:00:00+00:00",
+    "extra": {
+      "journal": "Diabetologia",
+      "doi": "10.1007/s00125-026-06950-9",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Jordi Trapé-Ubeda"
+    }
+  },
+  "status": "ready"
+}

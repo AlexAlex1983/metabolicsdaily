@@ -240,5 +240,38 @@
     "title": "Socioeconomic inequalities in the prevalence of type 2 diabetes in 28 European countries in 2021–2022",
     "url": "https://link.springer.com/article/10.1007/s00125-026-06950-9",
     "why": "source too thin (2 words of text)"
+  },
+  {
+    "at": "2026-12-09T05:09:32+00:00",
+    "id": "rss:ff365a0aa5f35d3c",
+    "kind": "thin",
+    "score": 7.0,
+    "source": "rss",
+    "author": "New India Abroad",
+    "title": "Sandeep Mallipattu appointed Chair of Medicine at Stony Brook University",
+    "url": "https://www.newindiaabroad.com/english/people/sandeep-mallipattu-appointed-chair-of-medicine-at-stony-brook-university",
+    "why": "source too thin (13 words of text)"
+  },
+  {
+    "at": "2026-12-09T05:09:33+00:00",
+    "id": "rss:d646935d9e292b29",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "TradingView",
+    "title": "Inventiva Provides Update On Phase 3 NATiV3 Clinical Trial Of Lanifibranor In MASH",
+    "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_TUA3TYSP:0-inventiva-provides-update-on-phase-3-nativ3-clinical-trial-of-lanifibranor-in-mash/",
+    "why": "source too thin (14 words of text)"
+  },
+  {
+    "at": "2026-12-09T05:09:42+00:00",
+    "id": "rss:fbf23d8cbaad489e",
+    "kind": "writer",
+    "score": 7.0,
+    "source": "rss",
+    "author": "STAT",
+    "title": "French biotech Inventiva says data on closely watched MASH treatment ‘cannot be reliably interpreted’",
+    "url": "https://www.statnews.com/2026/12/08/inventiva-mash-lanifibranor-clinical-trial-failure/",
+    "why": "writer: Paywalled teaser; lacks trial details needed for a useful article"
   }
 ]
