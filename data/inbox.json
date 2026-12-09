@@ -1,1 +1,23 @@
-[]
+[
+  {
+    "id": "rss:6eb3e51e02bf3c6d",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE52T0c0OGVhTU1rcVhIWDZvNG1kS0pvaVJta3dRUGtMOE13a1NJWE5LTG5YQzBKQndWbmphbldHblN2emhSNmNla1l6bnUwQzNRRU5jcQ?oc=5",
+    "title": "Eli Lilly triple agonist retatrutide cuts 30.8 kg in phase 3 trial",
+    "text": "Eli Lilly triple agonist retatrutide cuts 30.8 kg in phase 3 trial DongA Science",
+    "author_name": "DongA Science",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-09T07:07:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — metabolic trial results"
+    },
+    "collected_at": "2026-12-09T11:08:15+00:00"
+  }
+]

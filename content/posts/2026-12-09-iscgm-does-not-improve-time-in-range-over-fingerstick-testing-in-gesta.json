@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-09-iscgm-does-not-improve-time-in-range-over-fingerstick-testing-in-gesta",
+  "headline": "isCGM does not improve time in range over fingerstick testing in gestational diabetes, Korean trial finds",
+  "dek": "In a randomised trial of 100 women, intermittently scanned glucose monitoring matched self-monitoring on time in range but raised monitoring frequency and treatment satisfaction.",
+  "body": "Intermittently scanned continuous glucose monitoring (isCGM) did not improve time in range compared with self-monitoring of blood glucose (SMBG) in women with gestational diabetes, according to a randomised clinical trial published in JAMA Network Open.\n\nThe multicentre, open-label trial was conducted at four Korean hospitals. Women diagnosed with gestational diabetes at 24 to 28 weeks of gestation were enrolled between January 2022 and January 2024 and followed until 6 to 12 weeks post partum. The authors noted that earlier trials relied on SMBG-based outcomes rather than metrics derived from continuous glucose monitoring. Of 100 women randomised 1:1, 93 were included in the modified intention-to-treat analysis (50 using isCGM, 43 using SMBG).\n\nThe primary outcome was time in range of 63 to 140 mg/dL at 36 weeks of gestation. It did not differ between groups: 94.8% with isCGM versus 94.4% with SMBG (adjusted mean difference 0.70 percentage points; 95% CI, -1.22 to 2.62).\n\nThe isCGM group achieved glucose monitoring at least four times daily more often (97.9% vs 79.0%; adjusted mean difference 18.5 percentage points) and reported higher scores on the Diabetes Treatment Satisfaction Questionnaire (30.6 vs 28.1). Pregnancy, neonatal and postpartum metabolic outcomes were generally similar. Infants small for gestational age were numerically less frequent with isCGM (1 [2.0%] vs 4 [9.3%]), but the difference was not significant in unadjusted or sensitivity analyses.\n\nPost hoc exploratory analyses showed higher time in range of 70 to 140 mg/dL and less time below 70 mg/dL with isCGM in covariate-adjusted but not unadjusted analyses. The authors described these findings and the small-for-gestational-age result as hypothesis-generating, and noted that participants had achieved excellent glycaemic control overall.",
+  "key_quote": "isCGM did not improve TIR of 63 to 140 mg/dL vs SMBG but increased monitoring frequency and treatment satisfaction.",
+  "tags": [
+    "diabetes",
+    "pregnancy",
+    "technology",
+    "trial"
+  ],
+  "people": [
+    "Sun-Joon Moon",
+    "Kyung-Wook Kim",
+    "Kyung-Soo Kim"
+  ],
+  "for_patients": "In a trial of 100 women with gestational diabetes in Korea, a scanned glucose sensor kept blood sugar in the target range about as well as fingerstick testing. Women using the sensor checked their glucose more often and reported higher treatment satisfaction.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-09T11:09:01+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43153221/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43153221",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43153221/",
+    "title": "Intermittently Scanned Continuous Glucose Monitoring in Gestational Diabetes: A Randomized Clinical Trial.",
+    "author_name": "Sun-Joon Moon, Kyung-Wook Kim, Kyung-Soo Kim et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "extra": {
+      "journal": "JAMA network open",
+      "doi": "10.1001/jamanetworkopen.2026.48022",
+      "pub_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Multicenter Study"
+      ],
+      "first_author": "Sun-Joon Moon"
+    }
+  },
+  "status": "ready"
+}

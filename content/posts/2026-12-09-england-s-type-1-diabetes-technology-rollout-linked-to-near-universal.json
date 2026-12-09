@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-09-england-s-type-1-diabetes-technology-rollout-linked-to-near-universal",
+  "headline": "England's type 1 diabetes technology rollout linked to near-universal CGM use and better HbA1c attainment",
+  "dek": "A narrative synthesis in Diabetes, Obesity & Metabolism describes how CGM uptake among children rose above 90% across deprivation quintiles in England, alongside improved glycaemic outcomes.",
+  "body": "A narrative synthesis published in Diabetes, Obesity & Metabolism describes the transformation of type 1 diabetes technology access in England, from restricted availability of insulin pumps and continuous glucose monitoring (CGM) to near-universal CGM uptake and phased implementation of hybrid closed-loop (HCL) systems. The authors include Partha Kar, Fiona Earnshaw and Emma G Wilmot.\n\nThe team reviewed national policies, clinical guidance, implementation programmes, published trials and observational studies, as well as routinely collected audit and hospital activity data. They explored trends in technology uptake, HbA1c attainment, acute admissions and inequalities by deprivation and ethnicity.\n\nAccording to the study, coordinated policy, central funding, transparent audit reporting, procurement reform and workforce education enabled rapid scale-up of diabetes monitoring technology. Among children and young people, CGM uptake rose from 14.0% to 91.3% in the most deprived quintile and from 25.2% to 94.5% in the least deprived quintile between financial years 2019/2020 and 2024/2025. Ethnic differences similarly narrowed.\n\nAcross all ages, the proportion achieving an HbA1c of 58 mmol/mol or below increased from 29.6% in 2015/2016 to 41.5% in 2024/2025. Among children and young people, it rose from 26.6% to 48.1%. Hospital admission rates for diabetic ketoacidosis and hypoglycaemia declined over the period. National HCL pilots showed improved HbA1c values, time in range, hypoglycaemia rates, diabetes-related distress and quality of life.\n\nThe authors conclude that evidence-based digital innovation was implemented at scale across England, and say continued evaluation of uptake and outcomes is needed as new technologies are developed and adopted.",
+  "key_quote": "Evidence-based digital innovation was implemented at scale across England.",
+  "tags": [
+    "type-1",
+    "technology",
+    "policy",
+    "equity",
+    "access"
+  ],
+  "people": [
+    "Partha Kar",
+    "Fiona Earnshaw",
+    "Emma G Wilmot"
+  ],
+  "for_patients": "A review of England's national approach found that use of continuous glucose monitors in type 1 diabetes rose sharply, including among children in the most deprived areas. Over the same period, more people reached the HbA1c target and hospital admissions for diabetic ketoacidosis and hypoglycaemia fell.",
+  "category": "policy",
+  "score": 7.0,
+  "created_at": "2026-12-09T11:08:51+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43155943/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43155943",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43155943/",
+    "title": "Transforming Type 1 Diabetes Care in England: Improving Outcomes Through Increased Access to Diabetes Technology.",
+    "author_name": "Partha Kar, Fiona Earnshaw, Emma G Wilmot et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-08T00:00:00+00:00",
+    "extra": {
+      "journal": "Diabetes, obesity & metabolism",
+      "doi": "10.1111/dom.71653",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "first_author": "Partha Kar"
+    }
+  },
+  "status": "ready"
+}
