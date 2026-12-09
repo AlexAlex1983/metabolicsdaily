@@ -132,7 +132,7 @@ source_pictures:
 amplify:
   x_post: true                    # ON since 6 Dec 2026 (Alex paid X credit). Post each article from the site's X account
   x_links: false                  # Alex 9 Dec 2026: no article link / sign-up line on X (a post with a URL costs ~13x more). LinkedIn keeps both
-  x_max_per_day: 2                # X charges ~$0.20 per post with a link: at most this many X posts over any 24 h (0 = no cap). Alex: 2 a day for now (6 Dec 2026)
+  x_max_per_day: 5                # at most this many X posts over any 24 h (0 = no cap). Alex: 5 a day, posts without links (9 Dec 2026)
   x_quote_source_tweet: true      # for X-sourced items, quote the original post (author gets notified)
   x_mention_authors: true         # tag the source author, accounts they tagged, and followed voices named in the article
   x_max_mentions: 3               # at most this many @tags per post
