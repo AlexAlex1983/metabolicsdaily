@@ -233,7 +233,7 @@ def custom_credit(slug: str) -> str:
     return p.read_text(encoding="utf-8").strip() if p.exists() else ""
 
 
-def render_custom(rec: dict, src: Path, out: Path, category_label: str, variant: str = "share") -> Path:
+def render_custom(rec: dict, src: Path, out: Path, category_label: str, variant: str = "share", credit: str = "") -> Path:
     """Editor picture, cover-cropped to 1200x630, with category pill and Metabolics Daily footer.
     variant "share" also puts the headline over a dark gradient; "thumb" keeps the picture clean."""
     base = ImageOps.exif_transpose(Image.open(src)).convert("RGB")
@@ -263,6 +263,11 @@ def render_custom(rec: dict, src: Path, out: Path, category_label: str, variant:
     tw = kf.getlength(label)
     d.rounded_rectangle([pad, 56, pad + tw + 36, 56 + 44], radius=22, fill=CORAL)
     d.text((pad + 18, 56 + 22), label, font=kf, fill=WHITE, anchor="lm")
+    if credit:   # whose picture it is (source pictures), top right on a dark pill
+        cf = font("Medium", 20)
+        cw = cf.getlength(credit)
+        d.rounded_rectangle([W - pad - cw - 28, 62, W - pad, 62 + 34], radius=17, fill=(8, 26, 30))
+        d.text((W - pad - 14, 62 + 17), credit, font=cf, fill=WHITE, anchor="rm")
 
     fy = H - 56
     if variant == "share":

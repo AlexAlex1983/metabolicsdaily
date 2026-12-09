@@ -122,7 +122,7 @@ pictures:
   library_share: 1.0              # share of articles that get an illustration; the rest keep the plain card
 
 # Source pictures, Techmeme-style: the original story's own preview picture (og:image), shown at card size with
-# the publisher named and linked. Only on our site: social posts keep our own branded card.
+# the publisher named and linked; also on the share card for LinkedIn/X (same picture as the article page; LinkedIn text says "Picture: <publisher>").
 source_pictures:
   enabled: true
   per_build: 8                    # articles tried per site build (each article is tried once)
