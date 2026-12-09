@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-09-inventiva-shares-fall-86-after-unreliable-biopsy-reads-delay-nativ3-li",
+  "headline": "Inventiva shares fall 86% after unreliable biopsy reads delay NATiV3 liver trial results",
+  "dek": "The French biotech said liver histology reads from its late-stage lanifibranor trial could not be reliably interpreted, so topline results will not be reported in the fourth quarter.",
+  "body": "Shares of French biotech Inventiva fell sharply after the company said unreliable biopsy readings would delay key results for its liver drug candidate, CNBC reported. The Paris-listed stock was last seen down 86% after being halted throughout morning trading, while Nasdaq-listed ADRs fell 84% in extended trading.\n\nThe company said late on Tuesday that liver histology reads from the late-stage NATiV3 trial of lanifibranor could not be reliably interpreted. It therefore will not be able to report topline results in the fourth quarter, as previously communicated. Inventiva said it intends to consult the U.S. Food and Drug Administration on how a re-read of the biopsy slides could be designed and carried out, and plans to give an update on timing for the readout in the first quarter of 2027.\n\nInventiva said the study remains ongoing and that the delay was not safety related. \"We remain confident in the potential of lanifibranor for patients with MASH, who continue to face significant unmet medical needs,\" chief executive Andrew Obenshain said in a statement. The clinical-stage company expects to have enough cash to fund operations through the end of the second quarter of 2027.\n\nJefferies analysts said an FDA agreement on a revised reading approach is now key, with the cash runway adding pressure. They said the setback may raise endpoint-design concerns for other MASH programmes, including those of Roche, Novo and GSK. \"We see Inventiva's challenges as highlighting a broader risk for the MASH development landscape, given the inherent subjectivity of liver histology and reliance on biopsy-based endpoints for accelerated approval,\" the analysts said.",
+  "key_quote": "We see Inventiva's challenges as highlighting a broader risk for the MASH development landscape, given the inherent subjectivity of liver histology",
+  "tags": [
+    "masld",
+    "liver",
+    "trial",
+    "therapeutics",
+    "policy"
+  ],
+  "people": [
+    "Andrew Obenshain"
+  ],
+  "for_patients": "Results from a late-stage trial of lanifibranor, an experimental drug for MASH (a fatty liver disease), are delayed because the biopsy slides could not be reliably read. The company said the study is ongoing and the delay is not related to safety.",
+  "category": "approvals",
+  "score": 7.0,
+  "created_at": "2026-12-09T17:09:04+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.cnbc.com/2026/12/09/inventiva-stock-mash-trial-biotech.html"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:ffb0e83839713cda",
+    "source": "rss",
+    "url": "https://www.cnbc.com/2026/12/09/inventiva-stock-mash-trial-biotech.html",
+    "title": "French biotech Inventiva stock falls 86% after liver disease trial setback",
+    "author_name": "CNBC",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-09T12:20:24+00:00",
+    "extra": {
+      "feed": "Google News — liver disease",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

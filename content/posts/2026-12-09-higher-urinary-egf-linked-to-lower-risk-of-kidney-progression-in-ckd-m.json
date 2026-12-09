@@ -1,0 +1,49 @@
+{
+  "slug": "2026-12-09-higher-urinary-egf-linked-to-lower-risk-of-kidney-progression-in-ckd-m",
+  "headline": "Higher urinary EGF linked to lower risk of kidney progression in CKD, meta-analysis finds",
+  "dek": "A pooled analysis of adult CKD cohorts found each doubling of urinary epidermal growth factor was associated with a lower hazard of progression, though certainty was low.",
+  "body": "A systematic review and meta-analysis published in Nephrology Dialysis Transplantation has examined whether urinary epidermal growth factor (uEGF), a marker reflecting distal tubular epithelium, is associated with kidney outcomes in chronic kidney disease (CKD). The authors, led by Yiwei Shang, Qikai Luo and Ran He, noted that its prognostic value and contribution to risk prediction remain uncertain across populations and exposure definitions.\n\nThe prospectively registered review (PROSPERO CRD420261454449) searched four databases through 19 July 2026. Of 38 eligible reports, 13 contributed 19 harmonised estimates. The primary analysis covered adults with established CKD and study-defined kidney progression, including kidney failure and eGFR-decline composites. It pooled 10 estimates from 8,564 participants.\n\nThe pooled adjusted hazard ratio per doubling of uEGF was 0.71 (95% confidence interval 0.59-0.86; I²=62%), with a prediction interval of 0.509-1.003. Excluding high-overall-risk estimates gave a hazard ratio of 0.77 (95% CI 0.70-0.85). Excluding the three independent Ju 2015 cohorts gave 0.78 (95% CI 0.72-0.86). Adding a mixed-CKD-status diabetes trial population gave 0.74 (95% CI 0.62-0.87). Restricting by endpoint and exposure did not eliminate heterogeneity, and incident and paediatric estimates were heterogeneous and imprecise.\n\nIn studies published after Ju et al. (2015), uEGF improved discrimination by 0.002-0.014. The authors rated certainty in the adult association as low. They concluded that the small gains support further evaluation within clinical prediction models, while clinical utility for treatment or referral decisions has not been established.",
+  "key_quote": "Higher uEGF was associated with lower risk of kidney progression, with smaller associations after exclusion of high-risk or early influential estimates.",
+  "tags": [
+    "ckd",
+    "kidney",
+    "diagnostics"
+  ],
+  "people": [
+    "Yiwei Shang",
+    "Qikai Luo",
+    "Ran He"
+  ],
+  "for_patients": "A review of studies in adults with chronic kidney disease found that higher levels of a protein called EGF in urine were linked to a lower risk of kidney disease getting worse. The authors say it has not yet been shown to guide treatment or referral decisions.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-09T17:08:55+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43158531/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43158531",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43158531/",
+    "title": "Urinary epidermal growth factor and kidney outcomes in CKD: a systematic review and meta-analysis.",
+    "author_name": "Yiwei Shang, Qikai Luo, Ran He et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-09T00:00:00+00:00",
+    "extra": {
+      "journal": "Nephrology, dialysis, transplantation : official publication of the European Dialysis and Transplant Association - European Renal Association",
+      "doi": "10.1093/ndt/gfag275",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Yiwei Shang"
+    }
+  },
+  "status": "ready"
+}
