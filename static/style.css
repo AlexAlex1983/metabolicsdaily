@@ -201,6 +201,7 @@ a.thumb:hover img{transform:scale(1.03)}
 .nl-button{display:inline-block;font:600 .95rem var(--sans);padding:11px 20px;border-radius:4px;background:var(--brand);color:#fff;text-decoration:none}
 .nl-button:hover{background:var(--brand-dark);color:#fff}
 .nl-form iframe{max-width:100%;border:0}
+.newsletter > .nl-form{flex:0 1 380px;min-width:260px}
 .nl-issues{list-style:none;padding:0}.nl-issues li{padding:8px 0;border-bottom:1px solid var(--line)}
 .nl-issue .kicker{display:inline-block;margin-top:18px}
 .nl-body > p:first-child::first-letter{float:none;font:inherit;padding:0;color:inherit}

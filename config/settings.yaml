@@ -188,12 +188,12 @@ featured_email:
 newsletter:
   enabled: true
   name: "The Week in Metabolic Health"
-  beehiiv_url: ""                 # the beehiiv publication address, e.g. "https://metabolicsdaily.beehiiv.com" -> "Subscribe" buttons
+  beehiiv_url: "https://metabolicsdaily.beehiiv.com"   # the beehiiv publication address, e.g. "https://metabolicsdaily.beehiiv.com" -> "Subscribe" buttons
   # The embed code from beehiiv (Audience -> Subscribe forms -> your form -> Embed / Get code), as a YAML
   # block (beehiiv_embed: | then the code indented). Shows the form with the role-and-specialty question on every page.
-  beehiiv_embed: ""
+  beehiiv_embed: '<script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="cc6a1757-821e-4924-806c-0cccc68f6c62"></script>'   # form "Site sign-up box" (9 Dec 2026)
   # beehiiv "Attribution tracking" script (same screen): passes utm_source (x, linkedin...) to beehiiv.
-  beehiiv_attribution: ""
+  beehiiv_attribution: '<script type="text/javascript" async src="https://subscribe-forms.beehiiv.com/attribution.js"></script>'
   beehiiv_create_posts: false     # true = also create drafts through the beehiiv API (Pro/Enterprise plans only)
   email_editor_copy: true         # email each issue to the editor inbox, ready to paste (needs SMTP_* secrets)
   intro: true                     # short "this week" note at the top, written only from the stories' summaries
