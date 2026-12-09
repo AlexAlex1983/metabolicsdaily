@@ -13,11 +13,12 @@
   python -m metabolicsdaily.run follow           follow relevant metabolic-health accounts on X
   python -m metabolicsdaily.run social           after deploy: LinkedIn + Bluesky + "you've been featured" emails
   python -m metabolicsdaily.run from-url <url> [category]  write an article from a press release / announcement link
-  python -m metabolicsdaily.run patients-monthly [force]  "Living with metabolic conditions" monthly draft (Buttondown, tag patients)
+  python -m metabolicsdaily.run patients-monthly [force]  "Living with metabolic conditions" monthly issue (beehiiv)
   python -m metabolicsdaily.run qa <content/qa/file.md>   publish an email Q&A (answers as given) at the next slot
-  python -m metabolicsdaily.run newsletter [force]  create this week's newsletter in Buttondown (+ language editions)
+  python -m metabolicsdaily.run newsletter [force]  this week's digest + area posts (beehiiv feeds / draft / editor copy)
+  python -m metabolicsdaily.run dashboard [YYYY-MM]  monthly dashboard: subscribers, open/click rates, sources, site visits
   python -m metabolicsdaily.run linkedin-digest [force]  email the twice-weekly LinkedIn round-up draft to the editor
-  python -m metabolicsdaily.run congress-daily   during a congress: today's congress email as a Buttondown draft
+  python -m metabolicsdaily.run congress-daily   during a congress: today's congress issue
   python -m metabolicsdaily.run skipped          list items skipped as too thin (14 days) and the latest held articles
   python -m metabolicsdaily.run reshares         check X for shares of Metabolics Daily now and print the sharing-loop report
   python -m metabolicsdaily.run tracker [N]      read up to N published Approvals/Policy articles into the open-data tracker
@@ -128,6 +129,9 @@ def main(argv: list[str]) -> int:
         from . import newsletter
         newsletter.run(force=len(argv) > 1 and argv[1] == "force")
         newsletter.patients_monthly()       # first Friday of the month only
+    elif cmd == "dashboard":
+        from . import dashboard
+        print(dashboard.run(argv[1] if len(argv) > 1 else None))
     elif cmd == "patients-monthly":
         from . import newsletter
         newsletter.patients_monthly(force=len(argv) > 1 and argv[1] == "force")

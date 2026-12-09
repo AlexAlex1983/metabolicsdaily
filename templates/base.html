@@ -57,6 +57,7 @@
           {% if site.linkedin_url %}<a href="{{ site.linkedin_url }}" rel="noopener">LinkedIn</a>{% endif %}
           {% if site.bluesky_handle %}<a href="https://bsky.app/profile/{{ site.bluesky_handle }}" rel="noopener">Bluesky</a>{% endif %}
           <a href="{{ root }}rss.xml">RSS</a>
+          {% if newsletter.beehiiv_embed or newsletter.beehiiv_url %}<a href="{{ root }}newsletter/">Newsletter</a>{% endif %}
         </div>
       </nav>
     </details>
@@ -71,6 +72,7 @@
 {% endfor %}
 <main class="wrap">
 {% block content %}{% endblock %}
+{% if not nl_page %}{% set nl_id = "nl-f" %}{% include "_newsletter.html" %}{% endif %}
 </main>
 <footer class="foot">
   <div class="wrap foot-grid">
@@ -111,7 +113,7 @@
         {% if site.x_handle %}<li><a href="https://x.com/{{ site.x_handle }}">X @{{ site.x_handle }}</a></li>{% endif %}
         {% if site.linkedin_url %}<li><a href="{{ site.linkedin_url }}">LinkedIn</a></li>{% endif %}
         {% if site.bluesky_handle %}<li><a href="https://bsky.app/profile/{{ site.bluesky_handle }}">Bluesky</a></li>{% endif %}
-        {% if newsletter.buttondown_username %}<li><a href="{{ root }}newsletter/">Weekly newsletter</a></li>{% endif %}
+        {% if newsletter.beehiiv_embed or newsletter.beehiiv_url %}<li><a href="{{ root }}newsletter/">Weekly newsletter</a></li>{% endif %}
         {% if site.telegram_channel %}<li><a href="https://t.me/{{ site.telegram_channel|replace('@','') }}">Telegram</a></li>{% endif %}
         <li><a href="{{ root }}rss.xml">RSS feed</a></li>
       </ul>
@@ -141,5 +143,6 @@
   });}
 })();
 </script>
+{% if newsletter.beehiiv_attribution %}{{ newsletter.beehiiv_attribution|safe }}{% endif %}
 </body>
 </html>

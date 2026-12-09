@@ -1,9 +1,17 @@
-"""Weekly newsletter "The Week in Metabolic Health", sent through Buttondown.
+"""Newsletter (beehiiv): "The Week in Metabolic Health" + short weekly area posts.
 
-Picks the week's best articles (highest triage score, at least one per section where possible),
-writes a Markdown email and creates it in Buttondown via its API.
-settings.yaml -> newsletter.mode: "draft" (you press Send in Buttondown) or "send" (goes out at once).
-Needs the secret BUTTONDOWN_API_KEY. Started by .github/workflows/newsletter.yml (Fridays).
+Every Friday (.github/workflows/newsletter.yml):
+  * the weekly digest: the week's best stories across the four areas, grouped by area, with a short
+    "this week" note written from the stories' own summaries;
+  * one short post per area (Diabetes, Obesity, Kidney, Liver): the area's top 3 stories, for
+    subscribers who ticked that area at sign-up.
+Each issue is saved in content/newsletter/<id>.json; the site build turns it into a web page
+(/newsletter/<id>/) and an RSS feed per series (/newsletter/weekly.xml, /newsletter/diabetes.xml ...)
+with the full email text. beehiiv sends them in one of three ways (settings.yaml -> newsletter):
+  1. beehiiv "RSS to Send" pointed at those feeds (automatic, no API plan needed);
+  2. beehiiv API draft (Pro/Enterprise plans only): beehiiv_create_posts: true + secrets
+     BEEHIIV_API_KEY and BEEHIIV_PUBLICATION_ID; you review and press Send in beehiiv;
+  3. a copy in the editor inbox (needs SMTP_USER / SMTP_PASSWORD) and in the run summary, to paste in.
 """
 from __future__ import annotations
 
@@ -11,71 +19,200 @@ import datetime as dt
 import json
 import os
 
+import markdown
 import requests
 
-from .build import CATEGORY_LABELS
-from .util import DATA, POSTS, log, now, parse_date, read_json, settings, write_json
+from .util import DATA, ROOT, log, now, read_json, settings, write_json
 
 STATE = DATA / "newsletter.json"
-API = "https://api.buttondown.com/v1/emails"
+ISSUES = ROOT / "content" / "newsletter"
+BEEHIIV = "https://api.beehiiv.com/v2"
 
 
-def pick(days: int = 7, n: int = 8, min_score: float = 0) -> list[dict]:
+# ---------------------------------------------------------------- picking
+
+def _recent(days: int) -> list[dict]:
+    from .build import load_posts   # published articles with their area (diabetes/obesity/kidney/liver/across)
     since = now() - dt.timedelta(days=days)
-    recs = []
-    for p in POSTS.glob("*.json"):
-        r = read_json(p, {})
-        d = parse_date(r.get("published_at"))
-        if r.get("status") == "published" and d and d >= since:
-            recs.append(r)
+    return [r for r in load_posts() if r["date"] >= since]
+
+
+def _author(r: dict) -> str:
+    return ((r.get("source") or {}).get("author_name") or "").lower()
+
+
+def pick(days: int = 7, n: int = 8, min_score: float = 0, area: str | None = None, recs: list[dict] | None = None) -> list[dict]:
+    recs = list(recs if recs is not None else _recent(days))
+    if area:
+        recs = [r for r in recs if r.get("area") == area]
     good = [r for r in recs if float(r.get("score") or 0) >= min_score]
-    if len(good) >= 5:   # quality bar: skip a section rather than fill it with a weak story
+    if len(good) >= min(5, n):   # quality bar, unless it would leave the issue too thin
         recs = good
     recs.sort(key=lambda r: (-float(r.get("score") or 0), r.get("published_at", "")))
-    chosen, seen_cat, seen_author = [], set(), set()
-    for r in recs:                       # first pass: the best story from each section
-        a = ((r.get("source") or {}).get("author_name") or "").lower()
-        if r["category"] not in seen_cat and a not in seen_author:
-            chosen.append(r)
-            seen_cat.add(r["category"])
-            seen_author.add(a)
-    for r in recs:                       # then fill with the next best, max 2 per source
+    chosen: list[dict] = []
+    if not area:                 # first pass: the best story from each area
+        seen = set()
+        for r in recs:
+            if r.get("area") not in seen and r.get("area") != "across" and _author(r) not in {_author(c) for c in chosen}:
+                chosen.append(r)
+                seen.add(r.get("area"))
+    for r in recs:               # then the next best, max 2 per source
         if len(chosen) >= n:
             break
-        a = ((r.get("source") or {}).get("author_name") or "").lower()
-        if r not in chosen and sum(1 for c in chosen if ((c.get("source") or {}).get("author_name") or "").lower() == a) < 2:
+        if r not in chosen and sum(1 for c in chosen if _author(c) == _author(r)) < 2:
             chosen.append(r)
     chosen = chosen[:n]
     chosen.sort(key=lambda r: -float(r.get("score") or 0))
     return chosen
 
 
-def compose(recs: list[dict], site: dict, base: str) -> tuple[str, str]:
+# ---------------------------------------------------------------- composing
+
+def _date_range() -> str:
     end = now().date()
     start = end - dt.timedelta(days=6)
-    rng = f"{start.day} {start.strftime('%B')} – {end.day} {end.strftime('%B %Y')}" if start.month != end.month \
-        else f"{start.day}–{end.day} {end.strftime('%B %Y')}"
-    subject = f"The Week in Metabolic Health: {recs[0]['headline']}" if recs else "The Week in Metabolic Health"
-    lines = [f"*{rng}*", "",
-             f"This week's most important stories from {site['name']} — {site['tagline']}.", ""]
-    for i, r in enumerate(recs):
-        url = f"{base}/news/{r['slug']}/"
-        label = CATEGORY_LABELS.get(r["category"], r["category"].title())
-        src = (r.get("source") or {}).get("author_name")
-        if i == 0:
-            lines += [f"[![]({base}/cards/{r['slug']}.png)]({url})", ""]
-        lines += [f"### [{r['headline']}]({url})",
-                  f"**{label}**{' · ' + src if src else ''}", "",
-                  r.get("dek", ""), ""]
-    lines += ["---", "",
-              f"**Know someone who should read this?** Forward this email — they can subscribe free at "
-              f"[{base.replace('https://', '')}/newsletter]({base}/newsletter/?utm_source=newsletter&utm_campaign=forward).", "",
-              f"Every {site['name']} article links to its original source. Articles are produced with "
-              f"AI-assisted tools under our [editorial standards]({base}/editorial-policy/) and checked against "
-              f"the source before publication. Not medical advice.", "",
-              f"Have news for us? [Send it here]({base}/submit-news/) · Follow "
-              f"[@{site.get('x_handle', 'MetabolicsDaily')} on X](https://x.com/{site.get('x_handle', 'MetabolicsDaily')})"]
+    if start.month != end.month:
+        return f"{start.day} {start.strftime('%B')} – {end.day} {end.strftime('%B %Y')}"
+    return f"{start.day}–{end.day} {end.strftime('%B %Y')}"
+
+
+def _link(base: str, r: dict, campaign: str) -> str:
+    return f"{base}/news/{r['slug']}/?utm_source=newsletter&utm_medium=email&utm_campaign={campaign}"
+
+
+def _item(r: dict, base: str, campaign: str, image: bool = False) -> list[str]:
+    url = _link(base, r, campaign)
+    src = (r.get("source") or {}).get("author_name")
+    out = [f"[![]({base}/cards/{r['slug']}.png)]({url})", ""] if image else []
+    out += [f"### [{r['headline']}]({url})",
+            f"**{r.get('category_label', '')}**{' · Source: ' + src if src else ''}", "",
+            r.get("dek", ""), ""]
+    return out
+
+
+INTRO_SYSTEM = """You write the two- or three-sentence opening note of a weekly email for health professionals
+about diabetes, obesity, kidney and liver health. You get this week's stories (headline + summary).
+Say what stood out this week, naming two or three of the stories. Use ONLY facts in the summaries;
+no new numbers, no advice, no hype, British spelling, plain and calm. Return ONLY JSON: {"intro": "..."}"""
+
+
+def intro_for(recs: list[dict]) -> str:
+    try:
+        from .llm import ask_json
+        res = ask_json("writer", INTRO_SYSTEM,
+                       json.dumps([{"headline": r["headline"], "summary": r.get("dek", "")} for r in recs], ensure_ascii=False),
+                       fake={"intro": ""})
+        return (res.get("intro") or "").strip()
+    except Exception as e:
+        log.warning("Newsletter intro failed (sent without it): %s", e)
+        return ""
+
+
+def _footer(site: dict, base: str, campaign: str) -> list[str]:
+    nl = f"{base}/newsletter/?utm_source=newsletter&utm_medium=email&utm_campaign={campaign}-forward"
+    return ["---", "",
+            f"**Know someone who should read this?** Forward this email; they can subscribe free at "
+            f"[{base.replace('https://', '')}/newsletter]({nl}).", "",
+            f"Every {site['name']} story links to its original source. Stories are drafted with AI-assisted tools "
+            f"under our [editorial standards]({base}/editorial-policy/) and checked against the source before "
+            f"publication. Spotted a mistake? [Tell us]({base}/opt-out/) and we will correct it. Not medical advice."]
+
+
+def compose_weekly(recs: list[dict], site: dict, base: str, campaign: str, intro: str = "") -> tuple[str, str]:
+    from . import portal
+    area_list, across = portal.areas()
+    subject = f"The Week in Metabolic Health: {recs[0]['headline']}"
+    lines = [f"*{_date_range()}*", ""]
+    if intro:
+        lines += [intro, ""]
+    lines += _item(recs[0], base, campaign, image=True)
+    rest = recs[1:]
+    for a in area_list + [across]:
+        sel = [r for r in rest if r.get("area") == a["slug"]]
+        if sel:
+            lines += [f"## {a.get('long') or a['name']}", ""]
+            for r in sel:
+                lines += _item(r, base, campaign)
+    lines += _footer(site, base, campaign)
     return subject[:150], "\n".join(lines)
+
+
+def compose_area(area: dict, recs: list[dict], site: dict, base: str, campaign: str) -> tuple[str, str]:
+    name = area.get("long") or area["name"]
+    subject = f"{area['name']} this week: {recs[0]['headline']}"
+    lines = [f"*{name} · {_date_range()}*", "",
+             f"The {len(recs)} {name.lower()} stories worth your time this week.", ""]
+    for i, r in enumerate(recs):
+        lines += _item(r, base, campaign, image=(i == 0))
+    lines += [f"More {name.lower()} news: [{base.replace('https://', '')}/{area['slug']}]({base}/{area['slug']}/"
+              f"?utm_source=newsletter&utm_medium=email&utm_campaign={campaign})", ""]
+    lines += _footer(site, base, campaign)
+    return subject[:150], "\n".join(lines)
+
+
+# ---------------------------------------------------------------- saving and delivering
+
+def save_issue(issue_id: str, series: str, series_name: str, title: str, subject: str, body: str) -> dict:
+    rec = {"id": issue_id, "series": series, "series_name": series_name, "title": title, "subject": subject,
+           "body": body, "created_at": now().isoformat(timespec="seconds")}
+    ISSUES.mkdir(parents=True, exist_ok=True)
+    write_json(ISSUES / f"{issue_id}.json", rec)
+    return rec
+
+
+def load_issues() -> list[dict]:
+    out = []
+    for p in sorted(ISSUES.glob("*.json")) if ISSUES.exists() else []:
+        r = read_json(p, {})
+        if r.get("id") and r.get("body"):
+            r["html"] = markdown.markdown(r["body"])
+            out.append(r)
+    out.sort(key=lambda r: r.get("created_at", ""), reverse=True)
+    return out
+
+
+def beehiiv_draft(subject: str, html: str, subtitle: str = "") -> str | None:
+    """Create a DRAFT post in beehiiv (Create Post API: Pro/Enterprise plans). Returns the post id."""
+    key, pub = os.environ.get("BEEHIIV_API_KEY"), os.environ.get("BEEHIIV_PUBLICATION_ID")
+    if not (key and pub):
+        return None
+    try:
+        r = requests.post(f"{BEEHIIV}/publications/{pub}/posts", timeout=60,
+                          headers={"Authorization": f"Bearer {key}"},
+                          json={"title": subject, "subtitle": subtitle, "body_content": html, "status": "draft"})
+    except requests.RequestException as e:
+        log.warning("beehiiv draft failed: %s", e)
+        return None
+    if r.status_code >= 400:
+        log.warning("beehiiv refused the draft (%s): %s — the Create Post API needs a Pro or Enterprise plan; "
+                    "use RSS to Send or paste from the editor copy instead", r.status_code, " ".join(r.text.split())[:300])
+        return None
+    return ((r.json() or {}).get("data") or {}).get("id") or "ok"
+
+
+def deliver(rec: dict, ncfg: dict) -> None:
+    html = markdown.markdown(rec["body"])
+    summary = os.environ.get("GITHUB_STEP_SUMMARY")
+    if summary:
+        with open(summary, "a", encoding="utf-8") as f:
+            f.write(f"## {rec['subject']}\n\n{rec['body']}\n\n")
+    if ncfg.get("beehiiv_create_posts"):
+        pid = beehiiv_draft(rec["subject"], html)
+        if pid:
+            log.info("beehiiv draft created: %s (%s)", rec["subject"], pid)
+            return
+    if ncfg.get("email_editor_copy", True):
+        from . import featured
+        fe = settings().get("featured_email") or {}
+        to = ncfg.get("editor_copy_to") or fe.get("from_address") or "editor@metabolicsdaily.com"
+        if featured.smtp_ready(fe):
+            note = ("<p style='background:#F1EAF1;padding:10px'><b>Ready to send.</b> In beehiiv: Start writing → "
+                    "paste everything below the line → set the audience → Send. (Also at the web address "
+                    f"/newsletter/{rec['id']}/)</p><hr>")
+            featured.send(to, f"[Newsletter draft] {rec['subject']}", rec["body"], note + html, dict(fe, bcc=""))
+            log.info("Newsletter copy emailed to %s: %s", to, rec["subject"])
+        else:
+            log.info("Newsletter: SMTP secrets missing — copy is in the run summary and on the site")
 
 
 def run(force: bool = False) -> bool:
@@ -90,239 +227,89 @@ def run(force: bool = False) -> bool:
     if state.get("last_week") == week and not force:
         log.info("Newsletter: already created for %s", week)
         return False
-    recs = pick(n=int(ncfg.get("top_n", 8)), min_score=float(ncfg.get("min_score", 8)))
+    week_recs = _recent(7)
+    recs = pick(n=int(ncfg.get("top_n", 8)), min_score=float(ncfg.get("min_score", 8)), recs=week_recs)
     if len(recs) < 3:
         log.info("Newsletter: only %d articles this week, skipping", len(recs))
         return False
-    subject, body = compose(recs, site, base)
-    key = os.environ.get("BUTTONDOWN_API_KEY")
-    summary = os.environ.get("GITHUB_STEP_SUMMARY")
-    if summary:
-        with open(summary, "a", encoding="utf-8") as f:
-            f.write(f"## Newsletter {week}\n\n**{subject}**\n\n{body}\n")
-    if not key:
-        log.info("Newsletter: BUTTONDOWN_API_KEY not set — composed only (see run summary)")
-        return False
-    status = "about_to_send" if ncfg.get("mode") == "send" else "draft"
-    langs = [l for l in ncfg.get("languages") or [] if l in LANGUAGES]
-    ptag = ncfg.get("patients_tag", "patients") if ncfg.get("patients_monthly") else ""
-    excl = [("not_contains", f"lang-{l}") for l in langs] + ([("not_contains", ptag)] if ptag else [])
-    tag_ids = ensure_tags(key, [f"lang-{l}" for l in langs]) if excl else {}
-    english_filter = _filters(excl, tag_ids) if excl else None   # patients-list subscribers get only the monthly email
-    email_id = create_email(key, subject, body, status, english_filter)
-    if not email_id:
-        return False
-    state.update({"last_week": week, "subject": subject, "status": status, "id": email_id,
-                  "at": now().isoformat(timespec="seconds")})
-    editions = {}
-    for lang in langs:   # language editions: always drafts, sent only to subscribers who chose that language
-        try:
-            t_subject, t_body = translate(subject, body, lang)
-        except Exception as e:
-            log.warning("Newsletter %s edition failed: %s", lang, e)
-            continue
-        eid = create_email(key, t_subject, t_body, "draft", _filters([("contains", f"lang-{lang}")], tag_ids))
-        if eid:
-            editions[lang] = eid
-            log.info("Newsletter %s edition created as draft: %s", lang, t_subject)
-    state["editions"] = editions
-    write_json(STATE, state)
-    log.info("Newsletter %s created in Buttondown as %s: %s", week, status, subject)
-    return True
-
-
-# ---------------------------------------------------------------- Buttondown helpers
-
-LANGUAGES = {"es": "Spanish", "fr": "French", "pt": "Portuguese", "ru": "Russian"}
-LANG_NOTE = {
-    "es": "Traducido del inglés con herramientas de IA. Los artículos enlazados están en inglés.",
-    "fr": "Traduit de l'anglais à l'aide d'outils d'IA. Les articles en lien sont en anglais.",
-    "pt": "Traduzido do inglês com ferramentas de IA. Os artigos com link estão em inglês.",
-    "ru": "Переведено с английского с помощью инструментов ИИ. Статьи по ссылкам — на английском языке.",
-}
-
-TRANSLATE_SYSTEM = """You translate the Metabolics Daily newsletter (diabetes, obesity, kidney and liver news) from English into {language}.
-Rules: translate faithfully and completely, in a clear professional register for health professionals,
-patient advocates and policymakers. Keep all Markdown, links (URLs unchanged), image lines, names of
-people, organisations, journals, drugs and trials. Use the usual {language} medical terms (e.g. the
-local abbreviation for CKD). Text inside quotation marks is a quotation: keep it in the original
-language. Add nothing, drop nothing.
-Return ONLY JSON: {{"subject": "...", "body": "..."}}"""
-
-
-def translate(subject: str, body: str, lang: str) -> tuple[str, str]:
-    from .llm import ask_json
-    language = LANGUAGES[lang]
-    res = ask_json("translator", TRANSLATE_SYSTEM.format(language=language),
-                   json.dumps({"subject": subject, "body": body}, ensure_ascii=False),
-                   fake={"subject": f"[{lang.upper()}] {subject}", "body": body})
-    t_subject, t_body = (res.get("subject") or subject).strip(), (res.get("body") or "").strip()
-    if not t_body or t_body.count("](") < body.count("](") - 1:   # lost links = broken translation
-        raise ValueError("translation dropped links")
-    return t_subject[:150], t_body + f"\n\n*{LANG_NOTE[lang]}*"
-
-
-def _filters(rules: list[tuple[str, str]], ids: dict[str, str] | None = None) -> dict | None:
-    """Buttondown audience filter. With `ids` (tag name -> tag ID) the values become tag IDs, as the
-    API requires; a "not_contains" rule for a tag that doesn't exist is dropped (nobody has it)."""
-    out = []
-    for op, v in rules:
-        if ids is not None:
-            if v in ids:
-                v = ids[v]
-            elif op == "not_contains":
+    wid = week.lower()
+    subject, body = compose_weekly(recs, site, base, wid, intro_for(recs) if ncfg.get("intro", True) else "")
+    title = f"The Week in Metabolic Health, {_date_range()}"
+    deliver(save_issue(wid, "weekly", ncfg.get("name") or "The Week in Metabolic Health", title, subject, body), ncfg)
+    made = [wid]
+    if ncfg.get("area_posts", True):
+        from . import portal
+        for a in portal.areas()[0]:
+            sel = pick(n=int(ncfg.get("area_top_n", 3)), min_score=float(ncfg.get("area_min_score", 7)),
+                       area=a["slug"], recs=week_recs)
+            if len(sel) < 2:
+                log.info("Area post %s: only %d stories this week, skipped", a["slug"], len(sel))
                 continue
-        out.append({"operator": op, "field": "subscriber.tags", "value": v})
-    return {"predicate": "and", "groups": [], "filters": out} if out else None
-
-
-def create_email(key: str, subject: str, body: str, status: str, filters: dict | None = None) -> str | None:
-    payload = {"subject": subject, "body": body, "status": status}
-    if filters:
-        payload["filters"] = filters
-    r = requests.post(API, timeout=30, headers={"Authorization": f"Token {key}"}, json=payload)
-    if r.status_code >= 400 and filters:   # older plans/API versions: create without the audience, log it
-        log.warning("Newsletter: Buttondown refused the audience filter (%s: %s) — created without it; "
-                    "pick the audience in Buttondown before sending", r.status_code, r.text[:300])
-        payload.pop("filters")
-        r = requests.post(API, timeout=30, headers={"Authorization": f"Token {key}"}, json=payload)
-    if r.status_code >= 400:
-        log.warning("Newsletter: Buttondown refused (%s): %s", r.status_code, r.text[:400])
-        return None
-    return r.json().get("id") or "ok"
-
-
-def ensure_tags(key: str, names: list[str]) -> dict[str, str]:
-    """Look up Buttondown tag IDs by name, creating missing tags (best effort). Returns {name: id}.
-    Buttondown's email filters match subscriber.tags by tag ID, not by name."""
-    h = {"Authorization": f"Token {key}"}
-    ids: dict[str, str] = {}
-    try:
-        url = "https://api.buttondown.com/v1/tags"
-        for _ in range(20):   # follow pagination
-            r = requests.get(url, headers=h, timeout=30)
-            if not r.ok:
-                log.warning("Newsletter: Buttondown tag list refused (%s): %s", r.status_code, r.text[:300])
-                break
-            data = r.json()
-            ids.update({t["name"]: t["id"] for t in (data.get("results") or []) if t.get("name") and t.get("id")})
-            url = data.get("next")
-            if not url:
-                break
-        for n in names:
-            if n not in ids:
-                r = requests.post("https://api.buttondown.com/v1/tags", headers=h, timeout=30,
-                                  json={"name": n, "color": "#5B2A5E", "description": "Newsletter edition / audience"})
-                if r.ok and r.json().get("id"):
-                    ids[n] = r.json()["id"]
-                else:
-                    log.warning("Newsletter: could not create tag %s (%s): %s", n, r.status_code, r.text[:300])
-    except (requests.RequestException, ValueError) as e:
-        log.warning("Newsletter: could not check tags: %s", e)
-    log.info("Newsletter: Buttondown tag IDs found for %s (missing: %s)", sorted(ids)[:12],
-             [n for n in names if n not in ids])
-    return ids
+            aid = f"{wid}-{a['slug']}"
+            s, b = compose_area(a, sel, site, base, aid)
+            deliver(save_issue(aid, a["slug"], f"{a['name']} this week", f"{a['name']} this week, {_date_range()}", s, b), ncfg)
+            made.append(aid)
+    state.update({"last_week": week, "issues": made, "at": now().isoformat(timespec="seconds")})
+    write_json(STATE, state)
+    log.info("Newsletter %s: %s", week, ", ".join(made))
+    return True
 
 
 # ---------------------------------------------------------------- patients & families monthly
 
-def patients_pick(days: int = 31, n: int = 8) -> list[dict]:
-    """Last month's articles with a plain-language box (best first, max 2 per source) + any stories."""
-    since = now() - dt.timedelta(days=days)
-    recs = []
-    for p in POSTS.glob("*.json"):
-        r = read_json(p, {})
-        d = parse_date(r.get("published_at"))
-        if r.get("status") == "published" and d and d >= since and (r.get("for_patients") or r.get("kind") == "story"):
-            recs.append(r)
-    recs.sort(key=lambda r: (r.get("kind") != "story", -float(r.get("score") or 0)))
-    out, per = [], {}
-    for r in recs:
-        a = ((r.get("source") or {}).get("author_name") or "").lower()
-        if per.get(a, 0) < 2:
-            out.append(r)
-            per[a] = per.get(a, 0) + 1
-        if len(out) >= n:
-            break
-    return out
-
-
-def patients_compose(recs: list[dict], site: dict, base: str) -> tuple[str, str]:
-    month = now().strftime("%B %Y")
-    stories = [r for r in recs if r.get("kind") == "story"]
-    news = [r for r in recs if r.get("kind") != "story"]
-    subject = f"Living with metabolic conditions — {month}: {(news or recs)[0]['headline']}"
-    lines = [f"*{month}*", "",
-             f"The month's metabolic-health news that matters to patients and families, in plain words, from {site['name']}.", ""]
-    for i, r in enumerate(news):
-        url = f"{base}/news/{r['slug']}/?utm_source=newsletter&utm_campaign=patients"
-        if i == 0:
-            lines += [f"[![]({base}/cards/{r['slug']}.png)]({url})", ""]
-        lines += [f"### [{r['headline']}]({url})", "", r.get("for_patients") or r.get("dek", ""), ""]
-    if stories:
-        lines += ["## Stories", ""]
-        for r in stories:
-            lines += [f"### [{r['headline']}]({base}/news/{r['slug']}/)", "", r.get("dek", ""), ""]
-    lines += ["---", "",
-              f"**Looking for people who understand?** Find moderated support communities run by diabetes, kidney and liver "
-              f"organisations: [{base.replace('https://', '')}/living-with]({base}/living-with/#communities)", "",
-              f"**Your story can help others.** [Share your story]({base}/share-your-story/) — in your own words, "
-              f"only with your permission.", "",
-              f"Summaries are drafted with AI-assisted tools from the original sources and checked against them "
-              f"([editorial standards]({base}/editorial-policy/)). This email is not medical advice: don't change any "
-              f"treatment without talking to your doctor, nurse or pharmacist. If your breathing suddenly gets much "
-              f"worse, call your local emergency number."]
-    return subject[:150], "\n".join(lines)
-
-
 def patients_monthly(force: bool = False) -> bool:
-    """First Friday of the month (called from the weekly newsletter job): a Buttondown DRAFT for
-    subscribers tagged `patients` (sign-up form on /living-with/). Owner reviews and presses Send."""
+    """First Friday of the month: "Living with metabolic conditions" — the month's plain-language summaries."""
     cfg = settings()
     ncfg, site = cfg.get("newsletter") or {}, cfg["site"]
     base = site["base_url"].rstrip("/")
     if not ncfg.get("patients_monthly"):
-        log.info("Patients monthly: off (settings.yaml -> newsletter.patients_monthly)")
         return False
     month = now().strftime("%Y-%m")
     state = read_json(STATE, {})
     if not force and (now().day > 7 or state.get("patients_month") == month):
         log.info("Patients monthly: not due (first Friday only; last %s)", state.get("patients_month"))
         return False
-    recs = patients_pick(n=int(ncfg.get("patients_top_n", 8)))
+    recs = [r for r in _recent(31) if r.get("for_patients") or r.get("kind") == "story"]
+    recs.sort(key=lambda r: (r.get("kind") != "story", -float(r.get("score") or 0)))
+    out, per = [], {}
+    for r in recs:
+        if per.get(_author(r), 0) < 2:
+            out.append(r)
+            per[_author(r)] = per.get(_author(r), 0) + 1
+    recs = out[: int(ncfg.get("patients_top_n", 8))]
     if len(recs) < 3:
         log.info("Patients monthly: only %d plain-language stories this month, skipping", len(recs))
         return False
-    subject, body = patients_compose(recs, site, base)
-    summary = os.environ.get("GITHUB_STEP_SUMMARY")
-    if summary:
-        with open(summary, "a", encoding="utf-8") as f:
-            f.write(f"## Patients monthly {month}\n\n**{subject}**\n\n{body}\n")
-    key = os.environ.get("BUTTONDOWN_API_KEY")
-    if not key:
-        log.info("Patients monthly: BUTTONDOWN_API_KEY not set — composed only (see run summary)")
-        return False
-    tag = ncfg.get("patients_tag", "patients")
-    tag_ids = ensure_tags(key, [tag])
-    eid = create_email(key, subject, body, "draft", _filters([("contains", tag)], tag_ids))
-    if not eid:
-        return False
-    state.update({"patients_month": month, "patients_id": eid})
+    label = now().strftime("%B %Y")
+    pid = f"patients-{month}"
+    subject = f"Living with metabolic conditions, {label}: {recs[0]['headline']}"[:150]
+    lines = [f"*{label}*", "",
+             f"The month's metabolic-health news that matters to patients and families, in plain words.", ""]
+    for i, r in enumerate(recs):
+        url = _link(base, r, pid)
+        if i == 0:
+            lines += [f"[![]({base}/cards/{r['slug']}.png)]({url})", ""]
+        lines += [f"### [{r['headline']}]({url})", "", r.get("for_patients") or r.get("dek", ""), ""]
+    lines += [f"**Looking for people who understand?** Support communities run by diabetes, kidney and liver "
+              f"organisations: [{base.replace('https://', '')}/living-with]({base}/living-with/)", "",
+              "This email is not medical advice: don't change any treatment without talking to your doctor, "
+              "nurse or pharmacist.", ""] + _footer(site, base, pid)
+    deliver(save_issue(pid, "patients", "Living with metabolic conditions", f"Living with metabolic conditions, {label}",
+                       subject, "\n".join(lines)), ncfg)
+    state.update({"patients_month": month})
     write_json(STATE, state)
-    log.info("Patients monthly %s created as draft: %s", month, subject)
     return True
 
 
 # ---------------------------------------------------------------- congress daily
 
 def congress_daily(force: bool = False) -> bool:
-    """On each congress day (config/awareness.yaml -> congresses): a short email with the day's
-    congress stories, created as a Buttondown draft (you press Send)."""
+    """On each congress day (config/awareness.yaml -> congresses): the day's congress stories."""
     from . import awareness
     cfg = settings()
     ncfg, site = cfg.get("newsletter") or {}, cfg["site"]
     base = site["base_url"].rstrip("/")
-    if not ncfg.get("congress_daily", True):
+    if not (ncfg.get("enabled") and ncfg.get("congress_daily", True)):
         return False
     live = [d for d in awareness.active() if d.get("until") and d.get("is_today")]
     if not live:
@@ -331,45 +318,26 @@ def congress_daily(force: bool = False) -> bool:
     state = read_json(STATE, {})
     today = now().date().isoformat()
     made = False
+    recent = _recent(2)
     for day in live:
         k = f"congress:{day['slug']}:{today}"
         if state.get(k) and not force:
             continue
         since = now() - dt.timedelta(hours=26)
-        recs = []
-        for p in POSTS.glob("*.json"):
-            r = read_json(p, {})
-            d = parse_date(r.get("published_at"))
-            if r.get("status") == "published" and d and d >= since and awareness.matches(day, awareness.item_text(r)):
-                recs.append(r)
+        recs = [r for r in recent if r["date"] >= since and awareness.matches(day, awareness.item_text(r))]
         recs.sort(key=lambda r: -float(r.get("score") or 0))
         if len(recs) < 2:
             log.info("Congress daily %s: only %d stories today, skipped", day["name"], len(recs))
             continue
         n = (now().date() - day["date"]).days + 1
+        cid = f"{day['slug']}-{today}"
         subject = f"{day['name']} Daily, day {n}: {recs[0]['headline']}"[:150]
-        lines = [f"*{day['name']}{', ' + day['city'] if day.get('city') else ''} · day {n} · {day.get('hashtag', '')}*", "",
-                 f"Today's {day['name']} stories from {site['name']}. All coverage: [{base.replace('https://', '')}/days/{day['slug']}]({base}/days/{day['slug']}/)", ""]
+        lines = [f"*{day['name']}{', ' + day['city'] if day.get('city') else ''} · day {n}*", ""]
         for i, r in enumerate(recs[:8]):
-            url = f"{base}/news/{r['slug']}/"
-            if i == 0:
-                lines += [f"[![]({base}/cards/{r['slug']}.png)]({url})", ""]
-            src = (r.get("source") or {}).get("author_name")
-            lines += [f"### [{r['headline']}]({url})", f"{r.get('dek', '')}{' — ' + src if src else ''}", ""]
-        lines += ["---", "", f"Based on public abstracts, press releases and posts; every article links its source. "
-                  f"Produced with AI-assisted tools under our [editorial standards]({base}/editorial-policy/). Not medical advice."]
-        body = "\n".join(lines)
-        summary = os.environ.get("GITHUB_STEP_SUMMARY")
-        if summary:
-            with open(summary, "a", encoding="utf-8") as f:
-                f.write(f"## {subject}\n\n{body}\n")
-        key = os.environ.get("BUTTONDOWN_API_KEY")
-        if not key:
-            log.info("Congress daily: BUTTONDOWN_API_KEY not set — composed only")
-            continue
-        if create_email(key, subject, body, "draft"):
-            state[k] = now().isoformat(timespec="seconds")
-            made = True
-            log.info("Congress daily draft created: %s", subject)
+            lines += _item(r, base, cid, image=(i == 0))
+        lines += _footer(site, base, cid)
+        deliver(save_issue(cid, "congress", f"{day['name']} Daily", f"{day['name']} Daily, day {n}", subject, "\n".join(lines)), ncfg)
+        state[k] = now().isoformat(timespec="seconds")
+        made = True
     write_json(STATE, state)
     return made

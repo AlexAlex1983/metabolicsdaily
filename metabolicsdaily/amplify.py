@@ -99,13 +99,20 @@ def x_text(rec: dict, url: str, cfg: dict, site: dict | None = None) -> str:
             hashtags.append(HASHTAGS[t])
     hashtags = hashtags[: int(cfg.get("x_hashtags", 2))]
 
+    from .util import signup_line
+    signup = signup_line("x")   # "Free weekly digest: <link>"; the article link stays last (it makes the card)
+
     def compose(head, hs):
         parts = [head]
         if tags:
             parts.append(tags)
         if hs:
             parts.append(" ".join(hs))
-        return "\n\n".join(parts) + "\n\n", "\n\n".join(parts) + "\n\n" + url
+        text = "\n\n".join(parts) + "\n\n"
+        if signup:   # X counts every link as 23 characters
+            label, link = signup.split("https://", 1)
+            return text + label + "x" * 23 + "\n\n", text + signup + "\n\n" + url
+        return text, text + url
 
     head = rec["headline"]
     while True:
@@ -114,6 +121,9 @@ def x_text(rec: dict, url: str, cfg: dict, site: dict | None = None) -> str:
             return full
         if hashtags:
             hashtags = hashtags[:-1]
+            continue
+        if signup:      # never cut the headline for the sign-up line: drop the line instead
+            signup = ""
             continue
         head = head[: max(20, len(head) - (len(prefix) + 23 - 280) - 1)].rstrip() + "…"
 

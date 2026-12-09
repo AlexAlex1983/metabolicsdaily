@@ -386,14 +386,14 @@ assert "<lastmod>" in _sm and "/about/" in _sm
 _art = arts[0].read_text()
 assert '"author"' in _art and '"dateModified"' in _art
 
-# "Send us your news" page + footer link (newsletter form off while no Buttondown username)
+# "Send us your news" page + footer link (newsletter form off while beehiiv isn't set up)
 import yaml as _y0
-_c0 = _y0.safe_load(open("config/settings.yaml")); _c0["newsletter"]["buttondown_username"] = ""
+_c0 = _y0.safe_load(open("config/settings.yaml")); _c0["newsletter"].update(beehiiv_url="", beehiiv_embed="")
 _y0.safe_dump(_c0, open("config/settings.yaml", "w"))
 build.build()
 assert (site / "submit-news" / "index.html").exists() and "/submit-news/" in (site / "sitemap.xml").read_text()
 assert "Send us news" in (site / "index.html").read_text()
-assert 'class="newsletter"' not in (site / "index.html").read_text()     # no Buttondown username yet
+assert 'class="newsletter"' not in (site / "index.html").read_text()     # no beehiiv form yet
 
 # featured emails: source matching, compose, preview mode + weekly cap
 from metabolicsdaily import featured as _fe
@@ -430,21 +430,20 @@ _b = _t.encode()
 assert [_b[f["index"]["byteStart"]:f["index"]["byteEnd"]].decode() for f in _f] == ["#COPD", "#WorldCOPDDay"]
 assert len(_bs.post_text({"headline": "x" * 400}, ["#COPD"])[0]) <= 300
 assert _bs.run_pending() == 0                # no credentials -> no-op
-# newsletter: pick + compose (no API key -> composed only)
+# newsletter: weekly digest + area posts saved as issues (no beehiiv key, no SMTP -> issue files + summary)
 from metabolicsdaily import newsletter as _nl
 _picked = _nl.pick(days=30)
 assert len(_picked) >= 3
-_s2, _body = _nl.compose(_picked, {"name": "Metabolics Daily", "tagline": "The Pulse of Respiratory Health", "x_handle": "MetabolicsDaily"}, "https://metabolicsdaily.com")
+_s2, _body = _nl.compose_weekly(_picked, {"name": "Metabolics Daily", "tagline": "t", "x_handle": "MetabolicsDaily"}, "https://metabolicsdaily.com", "2026-w45")
 assert _s2.startswith("The Week in Metabolic Health") and _body.count("### [") == len(_picked)
-assert "/newsletter/" in _body                 # forward-to-a-colleague line
-_ts, _tb = _nl.translate(_s2, _body, "es")     # fake LLM: returns the text; real run translates
-assert _ts.startswith("[ES]") and "Traducido del inglés" in _tb
-assert _nl._filters([("contains", "lang-es")])["filters"][0] == {"operator": "contains", "field": "subscriber.tags", "value": "lang-es"}
-# Buttondown filters match tag IDs, not names; unknown excluded tags are dropped
-_f = _nl._filters([("not_contains", "lang-es"), ("not_contains", "patients")], {"lang-es": "tag_123"})
-assert _f["filters"] == [{"operator": "not_contains", "field": "subscriber.tags", "value": "tag_123"}], _f
-assert _nl._filters([("not_contains", "patients")], {}) is None
-assert _nl._filters([("contains", "lang-fr")], {"lang-fr": "tag_9"})["filters"][0]["value"] == "tag_9"
+assert "/newsletter/" in _body and "utm_campaign=2026-w45" in _body   # forward line + tracked links
+_o.environ["METABOLICSDAILY_NOW"] = "2026-11-07T10:00:00+00:00"
+_c1 = _y0.safe_load(open("config/settings.yaml")); _c1["newsletter"].update(enabled=True, top_n=8, min_score=0, area_min_score=0)
+_y0.safe_dump(_c1, open("config/settings.yaml", "w"))
+assert _nl.run(force=True) is True
+_iss = {i["id"]: i for i in _nl.load_issues()}
+assert "2026-w45" in _iss and _iss["2026-w45"]["series"] == "weekly", sorted(_iss)
+assert _nl.run() is False                       # once a week
 # LinkedIn round-up: a scheduled run GitHub starts after midnight still makes yesterday's round-up
 import datetime as _dt
 from metabolicsdaily import linkedin_digest as _ld
@@ -512,18 +511,26 @@ assert _fi["extra"]["page_fetched"] and _fi["text"].startswith("COPD word")
 assert _sub.item_from_text("https://example.org/x", "too short") is None and _sub.item_from_text("", "COPD word " * 30) is None
 # newsletter form + congress banner
 import yaml as _y
-_cfg = _y.safe_load(open("config/settings.yaml")); _cfg["newsletter"]["buttondown_username"] = "metabolicsdaily"
+_cfg = _y.safe_load(open("config/settings.yaml")); _cfg["newsletter"].update(beehiiv_url="https://metabolicsdaily.beehiiv.com", beehiiv_embed="<iframe class='beehiiv-test'></iframe>", social_signup=True)
 _y.safe_dump(_cfg, open("config/settings.yaml", "w"))
 _o.environ["METABOLICSDAILY_NOW"] = "2027-05-16T09:00:00+00:00"
 build.build()
 _home = (site / "index.html").read_text()
-assert "embed-subscribe/metabolicsdaily" in _home
+assert "beehiiv-test" in _home and 'id="nl-f"' in _home                 # sign-up box on every page
+assert (site / "newsletter" / "2026-w45" / "index.html").exists()
+assert "<content:encoded>" in (site / "newsletter" / "weekly.xml").read_text() and "2026-w45" in (site / "newsletter" / "weekly.xml").read_text()
+assert 'id="nl-f"' not in (site / "newsletter" / "index.html").read_text() and "2026-w45" in (site / "newsletter" / "index.html").read_text()
+from metabolicsdaily import amplify as _am, linkedin_share as _ls
+_xt = _am.x_text({"headline": "Short headline", "tags": [], "slug": "s", "source": {}}, "https://metabolicsdaily.com/news/s/", _cfg["amplify"])
+assert "Free weekly digest: " + _cfg["site"]["base_url"].rstrip("/") + "/newsletter/?utm_source=x" in _xt and _xt.endswith("/news/s/"), _xt
+_xl = _am.x_text({"headline": "H" * 250, "tags": [], "slug": "s", "source": {}}, "https://metabolicsdaily.com/news/s/", _cfg["amplify"])
+assert "Free weekly digest" not in _xl and "H" * 250 in _xl          # never cut the headline for it
+assert "utm_source=linkedin" in _ls.plain_text({"headline": "H", "dek": "D", "source": {}}, "https://u", [])
 assert "ATS 2027 is on now, until 19 May" in _home and "New Orleans" in _home, "congress banner"
 assert (site / "days" / "ats-2027" / "index.html").exists()
 _ats = (site / "days" / "ats-2027" / "index.html").read_text()
 assert "Share kit" in _ats and "#ATS2027" in _ats and (site / "cards" / "days" / "ats-2027.png").exists()
-assert "nl-a-email" in next((site / "news").glob("*/index.html")).read_text()   # sign-up box inside every article
-assert 'value="lang-es"' in _home
+assert 'id="nl-a"' in next((site / "news").glob("*/index.html")).read_text()   # sign-up box inside every article
 _o.environ["METABOLICSDAILY_NOW"] = "2026-11-07T10:00:00+00:00"
 build.build()
 

@@ -18,7 +18,7 @@
   <a href="#stories">Stories</a>
   <a href="#involved">Have your say</a>
   <a href="{{ root }}caregivers/">For carers and families</a>
-  {% if newsletter.buttondown_username %}<a href="#monthly">Monthly email</a>{% endif %}
+  {% if newsletter.beehiiv_embed or newsletter.beehiiv_url %}<a href="#nl-f">Weekly email</a>{% endif %}
 </nav>
 
 <section class="sect" id="communities"><header class="sect-head"><h2>Find people who understand</h2></header>
@@ -57,21 +57,5 @@
     <p>{{ g.what }}</p>{% if g.org %}<span class="meta">{{ g.org }}</span>{% endif %}</li>{% endfor %}
 </ul></section>
 
-{% if newsletter.buttondown_username %}
-<section class="newsletter" id="monthly" aria-labelledby="lw-nl-h">
-  <div>
-    <h2 id="lw-nl-h">Living with metabolic conditions — a monthly email</h2>
-    <p>Once a month: the news that matters to patients and families, in plain words, plus stories and support. Free; unsubscribe any time.</p>
-  </div>
-  <form action="https://buttondown.com/api/emails/embed-subscribe/{{ newsletter.buttondown_username }}" method="post" target="_blank" class="nl-form">
-    <label class="visually-hidden" for="lw-nl-email">Email address</label>
-    <input type="email" name="email" id="lw-nl-email" placeholder="you@example.org" required>
-    <input type="hidden" name="tag" value="{{ newsletter.patients_tag or 'patients' }}">
-    <input type="hidden" value="1" name="embed">
-    <input type="hidden" name="referrer_url" value="{{ base }}/living-with/">
-    <button type="submit">Subscribe</button>
-  </form>
-</section>
-{% endif %}
 <p class="howmade">{{ site.name }} does not give medical advice and does not run these communities. Each link goes to the organisation that runs it. Plain-language summaries are drafted with AI-assisted tools from the original source and checked against it before publication (<a href="{{ root }}editorial-policy/">editorial standards</a>). {% if checked %}Links checked {{ checked }}.{% else %}Links not yet checked.{% endif %}</p>
 {% endblock %}

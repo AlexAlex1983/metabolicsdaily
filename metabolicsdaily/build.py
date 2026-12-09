@@ -134,10 +134,11 @@ def build() -> int:
                    "share-your-story": "Share your story",
                    "newsletter": "The Week in Metabolic Health — newsletter"}
     page_titles["how-we-make-this-digest"] = "How we make this digest"
-    for page in ("about", "editorial-policy", "opt-out", "submit-news", "featured", "newsletter", "share-your-story",
+    for page in ("about", "editorial-policy", "opt-out", "submit-news", "featured", "share-your-story",
                  "how-we-make-this-digest"):
         _write(OUT / page / "index.html", env.get_template(f"{page}.html").render(
             **ctx, root="../", title=f"{page_titles.get(page, page.replace('-', ' ').title())} — {site['name']}"))
+    build_newsletter(env, ctx, site, base, page_titles["newsletter"])
 
     images.render_badge(OUT / "badges" / "featured-in-metabolicsdaily.png")
     shutil.copy(ROOT / "static" / "featured-badge.svg", OUT / "badges" / "featured-in-metabolicsdaily.svg")
@@ -332,6 +333,37 @@ def build_portal(env, ctx, posts, site, base, days_by_slug) -> list[str]:
         _write(OUT / "embed" / slug / "index.html", env.get_template("embed.html").render(
             **ctx, posts=sel[:6], label=label, slug=slug))
     return paths
+
+
+def build_newsletter(env, ctx, site, base, title) -> None:
+    """/newsletter/ (sign-up + past issues), one page per issue, and one RSS feed per series with the full
+    email (content:encoded) for beehiiv "RSS to Send": /newsletter/weekly.xml, /newsletter/diabetes.xml ..."""
+    from .newsletter import load_issues
+    issues = load_issues()
+    for i in issues:
+        d = parse_date(i.get("created_at")) or now()
+        i["date"], i["date_label"] = d, f"{d.day} {d.strftime('%B %Y')}"
+    _write(OUT / "newsletter" / "index.html", env.get_template("newsletter.html").render(
+        **ctx, root="../", nl_page=True, title=f"{title} — {site['name']}",
+        issues=[i for i in issues if i.get("series") == "weekly"][:52]))
+    for i in issues:
+        _write(OUT / "newsletter" / i["id"] / "index.html", env.get_template("newsletter-issue.html").render(
+            **ctx, root="../../", issue=dict(i, series=i.get("series_name") or "Newsletter"),
+            title=f"{i['title']} — {site['name']}"))
+    for series in ["weekly", "patients", "congress"] + [a["slug"] for a in portal.areas()[0]]:
+        sel = [i for i in issues if i.get("series") == series][:20]
+        name = sel[0].get("series_name") if sel else series.title()
+        items = "".join(
+            f"<item><title>{escape(i['subject'])}</title><link>{base}/newsletter/{i['id']}/</link>"
+            f"<guid isPermaLink=\"true\">{base}/newsletter/{i['id']}/</guid>"
+            f"<pubDate>{i['date'].strftime('%a, %d %b %Y %H:%M:%S +0000')}</pubDate>"
+            f"<description>{escape(i['title'])}</description>"
+            f"<content:encoded><![CDATA[{i['html'].replace(']]>', ']]&gt;')}]]></content:encoded></item>"
+            for i in sel)
+        _write(OUT / "newsletter" / f"{series}.xml",
+               '<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">'
+               f"<channel><title>{escape(site['name'] + ': ' + name)}</title><link>{base}/newsletter/</link>"
+               f"<description>{escape(name)}</description><language>en</language>{items}</channel></rss>")
 
 
 def upcoming_events(months: int = 13) -> list[dict]:

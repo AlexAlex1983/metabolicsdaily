@@ -119,3 +119,14 @@ def is_focus(src: dict, keys: set[str] | None = None, flag: str = "focus") -> bo
     keys = focus_keys(flag) if keys is None else keys
     vals = [src.get("author_handle"), (src.get("author_url") or "").rstrip("/"), src.get("author_name")]
     return any(v and v.lower().lstrip("@") in keys for v in vals)
+
+
+def signup_line(source: str) -> str:
+    """"Free weekly digest: <link>" for social posts (settings newsletter.social_signup), tagged with
+    utm_source so the monthly dashboard can count sign-ups by source. "" while beehiiv isn't set up."""
+    cfg = settings()
+    n = cfg.get("newsletter") or {}
+    if not (n.get("enabled") and n.get("social_signup") and (n.get("beehiiv_url") or n.get("beehiiv_embed"))):
+        return ""
+    base = cfg["site"]["base_url"].rstrip("/")
+    return f"Free weekly digest: {base}/newsletter/?utm_source={source}&utm_medium=social"

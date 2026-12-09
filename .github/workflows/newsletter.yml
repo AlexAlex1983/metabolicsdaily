@@ -1,16 +1,16 @@
 name: Newsletter
 
-# "The Week in Metabolic Health" — composed from the week's best articles and created in
-# Buttondown (draft or sent, see settings.yaml -> newsletter). Fridays ~08:20 CET.
+# "The Week in Metabolic Health" + short area posts — composed from the week's best articles, saved in
+# content/newsletter/ (web page + RSS feed per series for beehiiv "RSS to Send"), and copied to the editor
+# inbox / a beehiiv draft (see settings.yaml -> newsletter). Fridays ~07:20 CET, before beehiiv sends.
 on:
-  # PAUSED (5 Dec 2026): automatic runs are off until Alex switches the news on. To switch on, remove the # below.
-  # schedule:
-  #  - cron: "19 7 * * 5"          # weekly issue (+ language editions as drafts)
-  #  - cron: "41 17 * * *"         # congress daily: only does something on congress days (awareness.yaml)
+  schedule:
+    - cron: "19 6 * * 5"          # weekly digest + area posts
+    - cron: "41 17 * * *"         # congress daily: only does something on congress days (awareness.yaml)
   workflow_dispatch:
     inputs:
       kind:
-        description: "weekly = The Week in Metabolic Health (+ language editions; first Friday also the patients monthly) · congress-daily = today's congress email · patients-monthly = Living with metabolic conditions (now)"
+        description: "weekly = The Week in Metabolic Health + area posts (first Friday also the patients monthly, if on) · congress-daily = today's congress email · patients-monthly = Living with metabolic conditions (now)"
         type: choice
         options: [weekly, congress-daily, patients-monthly]
         default: weekly
@@ -39,10 +39,13 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
-      - name: Compose and create in Buttondown
+      - name: Compose the issues
         env:
-          BUTTONDOWN_API_KEY: ${{ secrets.BUTTONDOWN_API_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          BEEHIIV_API_KEY: ${{ secrets.BEEHIIV_API_KEY }}
+          BEEHIIV_PUBLICATION_ID: ${{ secrets.BEEHIIV_PUBLICATION_ID }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
         run: |
           F=""
           if [ "${{ github.event.inputs.force }}" = "true" ]; then F="force"; fi
@@ -57,6 +60,6 @@ jobs:
         run: |
           git config user.name "metabolicsdaily-bot"
           git config user.email "metabolicsdaily-bot@users.noreply.github.com"
-          git add data
+          git add data content/newsletter
           git diff --cached --quiet || git commit -m "newsletter: $(date -u +%Y-%m-%d)"
           git pull --rebase -q origin main && git push

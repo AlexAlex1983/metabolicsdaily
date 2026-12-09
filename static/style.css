@@ -198,6 +198,14 @@ a.thumb:hover img{transform:scale(1.03)}
 .nl-form input[type=email]{font:inherit;padding:10px 12px;border:1px solid var(--line-2);border-radius:4px;min-width:240px}
 .nl-form button{font:600 .95rem var(--sans);padding:10px 18px;border:0;border-radius:4px;background:var(--brand);color:#fff;cursor:pointer}
 .nl-form button:hover{background:var(--brand-dark)}
+.nl-button{display:inline-block;font:600 .95rem var(--sans);padding:11px 20px;border-radius:4px;background:var(--brand);color:#fff;text-decoration:none}
+.nl-button:hover{background:var(--brand-dark);color:#fff}
+.nl-form iframe{max-width:100%;border:0}
+.newsletter > .nl-form{flex:0 1 380px;min-width:260px}
+.nl-issues{list-style:none;padding:0}.nl-issues li{padding:8px 0;border-bottom:1px solid var(--line)}
+.nl-issue .kicker{display:inline-block;margin-top:18px}
+.nl-body > p:first-child::first-letter{float:none;font:inherit;padding:0;color:inherit}
+.nl-body img{max-width:100%;height:auto}
 .page h2{font:700 1.3rem/1.25 var(--serif);margin:28px 0 8px}
 /* in-article sign-up, language choice */
 .nl-compact{margin:28px 0;padding:16px 18px}
