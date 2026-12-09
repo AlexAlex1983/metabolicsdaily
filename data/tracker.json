@@ -189,5 +189,17 @@
     "kind": "none",
     "v": 1,
     "at": "2026-12-09T13:00:18+00:00"
+  },
+  "2026-12-09-inventiva-reports-all-nativ3-patients-have-completed-72-week-lanifibra": {
+    "kind": "readout",
+    "body": "Inventiva",
+    "subject": "NATiV3",
+    "condition": "MASH",
+    "country": "",
+    "outcome": "other",
+    "date": "2026-12-09",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-09T14:31:30+00:00"
   }
 }
