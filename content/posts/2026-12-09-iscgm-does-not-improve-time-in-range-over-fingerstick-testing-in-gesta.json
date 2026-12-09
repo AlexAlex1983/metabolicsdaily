@@ -48,5 +48,7 @@
       "first_author": "Sun-Joon Moon"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-09T14:00:15+00:00",
+  "shared": {}
 }
