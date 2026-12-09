@@ -48,6 +48,7 @@
         </ul>
         <div class="rail-tools">
           <a href="{{ root }}today/">Today's top 5</a>
+          <a href="{{ root }}calendar/"{% if active in ("calendar", "days") %} class="on"{% endif %}>Events calendar</a>
           <a href="{{ root }}search/">Search</a>
           <a href="{{ root }}submit-news/">Send us news</a>
         </div>
@@ -92,6 +93,7 @@
       <h2>About</h2>
       <ul>
         <li><a href="{{ root }}about/">About {{ site.name }}</a></li>
+        <li><a href="{{ root }}how-we-make-this-digest/">How we make this digest</a></li>
         <li><a href="{{ root }}editorial-policy/">Editorial standards</a></li>
         <li><a href="{{ root }}corrections/">Corrections</a></li>
         <li><a href="{{ root }}opt-out/">Request a correction or opt-out</a></li>
@@ -99,6 +101,7 @@
         <li><a href="{{ root }}submit-news/">Send us your news</a></li>
         <li><a href="{{ root }}share-your-story/">Share your story</a></li>
         <li><a href="{{ root }}reports/">Monthly reports</a></li>
+        <li><a href="{{ root }}calendar/">Upcoming events</a></li>
         <li><a href="{{ root }}days/">Awareness days &amp; congresses</a></li>
         <li><a href="{{ root }}featured/">Featured? Get the badge</a></li>
         {% if site.contact_email %}<li><a href="mailto:{{ site.contact_email }}">Contact</a></li>{% endif %}
@@ -117,7 +120,7 @@
     </div>
   </div>
   <div class="wrap foot-base">
-    <p>Every article links to its original source. Articles are produced with AI-assisted tools under our <a href="{{ root }}editorial-policy/">editorial standards</a> and checked against the source before publication.</p>
+    <p>Every item links to its original source. Articles are written with AI-assisted tools and checked against the source before publication: see <a href="{{ root }}how-we-make-this-digest/">how we make this digest</a>. Corrections: <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a>.</p>
     <p>© {{ year }} {{ site.name }} · Not medical advice.</p>
   </div>
 </footer>

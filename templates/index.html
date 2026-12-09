@@ -1,13 +1,13 @@
 {% extends "base.html" %}
 {% macro thumb(p) -%}
-<a class="thumb" href="{{ root }}news/{{ p.slug }}/" tabindex="-1" aria-hidden="true"><img src="{{ root }}thumbs/{{ p.slug }}.png?v={{ build_id }}" alt="" loading="lazy" width="1200" height="630"></a>
+<a class="thumb" href="{{ root }}news/{{ p.slug }}/" tabindex="-1" aria-hidden="true"><img src="{{ root }}{{ p.thumb }}" alt="" loading="lazy" width="1200" height="630"></a>
 {%- endmacro %}
 {% macro kicker(p) -%}
 <span class="chips-k"><a class="achip" href="{{ root }}{{ p.area }}/" style="--a:{{ p.area_info.colour }};--ai:{{ p.area_info.ink }}"><span class="dot" aria-hidden="true"></span>{{ p.area_info.name }}</a><a class="kicker" href="{{ root }}{{ p.category }}/">{{ p.category_label }}</a></span>
 {%- endmacro %}
 {% macro av(a) -%}style="--a:{{ a.colour }};--ad:{{ a.deep or a.colour }};--ai:{{ a.ink }};--at:{{ a.tint }}"{%- endmacro %}
 {% macro when(p) -%}
-<time datetime="{{ p.date|isodate }}" data-rel>{{ p.date|shortdate }}</time>
+<time datetime="{{ p.date|isodate }}" data-rel>{{ p.date|shortdate }}</time>{% if p.source_name %} · <span class="via">via {{ p.source_name }}</span>{% endif %}
 {%- endmacro %}
 {% block head %}
 {% if not heading %}
@@ -74,6 +74,16 @@
       {% endfor %}
       </ol>
       <a class="more" href="{{ root }}today/">Why these five <span aria-hidden="true">→</span></a>
+      {% if upcoming_events %}
+      <h2 class="rail-title ev-title">Upcoming events</h2>
+      <ul class="ev-mini">
+      {% for e in upcoming_events %}
+        <li{% if e.area_info %} style="--a:{{ e.area_info.colour }}"{% endif %}><span class="ev-when">{% if e.is_on %}On now{% else %}{{ e.when }}{% endif %}</span>
+          <a href="{{ root }}days/{{ e.slug }}/">{{ e.name }}</a>{% if e.city %} <span class="ev-city">{{ e.city }}</span>{% endif %}</li>
+      {% endfor %}
+      </ul>
+      <a class="more" href="{{ root }}calendar/">Full calendar <span aria-hidden="true">→</span></a>
+      {% endif %}
     </aside>
   </section>
 
@@ -122,6 +132,7 @@
     <h1 class="section-title">{{ heading }}</h1>
     {% if intro %}<p class="section-intro">{{ intro }}</p>{% endif %}
   </header>
+  {% if active == "events" %}<p class="ev-crosslink"><a href="{{ root }}calendar/">Upcoming congresses and awareness days: see the events calendar <span aria-hidden="true">→</span></a></p>{% endif %}
   {% set lead = posts[0] %}
   <article class="lead lead-solo cat-{{ lead.category }}">
     {{ thumb(lead) }}

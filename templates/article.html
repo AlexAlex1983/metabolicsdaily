@@ -34,7 +34,8 @@
     <p class="dek">{{ post.dek }}</p>
     <div class="byline">
       <p class="meta"><span class="by">By {{ site.name }}</span> · <time datetime="{{ post.date|isodate }}">{{ post.date|datefmt }}</time> · {{ post.read_min }} min read<br>
-        Source: <a href="{{ post.source.url }}" rel="nofollow noopener" target="_blank">{{ post.source.author_name or "original" }}</a>{% if post.source_type %} · <span class="stype stype-{{ post.source_type.key }}" title="What this article is based on">{{ post.source_type.label }}</span>{% endif %}</p>
+        Source: <a href="{{ post.source.url }}" rel="nofollow noopener" target="_blank">{{ post.source_name or post.source.author_name or "original" }}</a>{% if post.source_type %} · <span class="stype stype-{{ post.source_type.key }}" title="What this article is based on">{{ post.source_type.label }}</span>{% endif %}
+        {% if post.kind not in ("qa", "story") %}<br><a class="ai-flag" href="{{ root }}how-we-make-this-digest/" title="How we make this digest">AI-assisted · fact-checked against the source</a>{% endif %}</p>
       <p class="share" aria-label="Share">
         <a href="https://x.com/intent/post?text={{ post.headline|urlencode }}&url={{ url|urlencode }}{% if site.x_handle %}&via={{ site.x_handle }}{% endif %}" target="_blank" rel="noopener">Share on X</a>
         <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ url|urlencode }}" target="_blank" rel="noopener">LinkedIn</a>
@@ -44,8 +45,10 @@
   </header>
 
   <figure class="hero-wrap">
-    <img class="hero" src="{{ root }}thumbs/{{ post.slug }}.png?v={{ build_id }}" alt="" width="1200" height="630">
-    {% if post.has_picture and post.picture_credit %}<figcaption class="credit">Image: {{ post.picture_credit }}</figcaption>{% endif %}
+    {% if post.source_pic %}<a href="{{ post.source_pic.url or post.source.url }}" rel="nofollow noopener" target="_blank" tabindex="-1"><img class="hero" src="{{ root }}{{ post.thumb }}" alt="" width="960" height="504"></a>
+    <figcaption class="credit">Picture: {{ post.source_pic.credit }}, from the <a href="{{ post.source_pic.url or post.source.url }}" rel="nofollow noopener" target="_blank">original story</a></figcaption>
+    {% else %}<img class="hero" src="{{ root }}{{ post.thumb }}" alt="" width="1200" height="630">
+    {% if post.has_picture and post.picture_credit %}<figcaption class="credit">Image: {{ post.picture_credit }}</figcaption>{% endif %}{% endif %}
   </figure>
 
   {% if post.for_patients %}
@@ -110,10 +113,10 @@
 {% macro cardrow(items) %}
   {% for r in items %}
     <article class="card tile compact cat-{{ r.category }}" style="--a:{{ r.area_info.colour }};--ai:{{ r.area_info.ink }}">
-      <a class="thumb" href="{{ root }}news/{{ r.slug }}/" tabindex="-1" aria-hidden="true"><img src="{{ root }}thumbs/{{ r.slug }}.png?v={{ build_id }}" alt="" loading="lazy" width="1200" height="630"></a>
+      <a class="thumb" href="{{ root }}news/{{ r.slug }}/" tabindex="-1" aria-hidden="true"><img src="{{ root }}{{ r.thumb }}" alt="" loading="lazy" width="1200" height="630"></a>
       <span class="chips-k"><a class="achip" href="{{ root }}{{ r.area }}/"><span class="dot" aria-hidden="true"></span>{{ r.area_info.name }}</a><a class="kicker" href="{{ root }}{{ r.category }}/">{{ r.category_label }}</a></span>
       <h3><a href="{{ root }}news/{{ r.slug }}/">{{ r.headline }}</a></h3>
-      <p class="meta"><time datetime="{{ r.date|isodate }}" data-rel>{{ r.date|shortdate }}</time></p>
+      <p class="meta"><time datetime="{{ r.date|isodate }}" data-rel>{{ r.date|shortdate }}</time>{% if r.source_name %} · <span class="via">via {{ r.source_name }}</span>{% endif %}</p>
     </article>
   {% endfor %}
 {% endmacro %}
@@ -134,6 +137,6 @@
 {% if post.kind == "qa" %}
 <p class="howmade">This Q&amp;A was conducted by email; the answers are published as given, with the interviewee's agreement. Introduction by {{ site.name }} under our <a href="{{ root }}editorial-policy/">editorial standards</a>. Spotted an error? <a href="{{ root }}opt-out/">Request a correction</a>.</p>
 {% else %}
-<p class="howmade">{{ site.name }} reports on public posts, papers and news from the diabetes, obesity, kidney and liver community. This article is based on the source linked above and was produced with AI-assisted tools under our <a href="{{ root }}editorial-policy/">editorial standards</a>; facts and quotes are checked against the original before publication. Featured here, or spotted an error? <a href="{{ root }}opt-out/">Request a correction or removal</a>.</p>
+<p class="howmade">{{ site.name }} reports on public posts, papers and news from the diabetes, obesity, kidney and liver community. This article is based on the source linked above and was produced with AI-assisted tools (<a href="{{ root }}how-we-make-this-digest/">how we make this digest</a>); facts and quotes are checked against the original before publication. Spotted an error? Email <a href="mailto:{{ site.contact_email }}?subject={{ ('Correction: ' ~ post.headline)|urlencode }}">{{ site.contact_email }}</a> and we will fix it and note it on our <a href="{{ root }}corrections/">corrections page</a>. Featured here and want it removed? <a href="{{ root }}opt-out/">Request removal</a>.</p>
 {% endif %}
 {% endblock %}
