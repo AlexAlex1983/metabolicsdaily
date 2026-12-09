@@ -17,7 +17,6 @@
   <p>Every article has share buttons and a branded image card. When we feature an organisation we also email its press office a ready-made LinkedIn post and a “Featured in {{ site.name }}” image. Tag <strong>@{{ site.name }}</strong> on LinkedIn{% if site.x_handle %} or <strong>@{{ site.x_handle }}</strong> on X{% endif %} and we will repost.</p>
   <p>Something to correct? <a href="{{ root }}opt-out/">Tell us</a> and we fix it promptly.</p>
 </section>
-{% include "_newsletter.html" %}
 <script>
 document.querySelectorAll('[data-copy-text]').forEach(function(b){b.addEventListener('click',function(){
   var t=document.querySelector(b.getAttribute('data-copy-text'));t.select();

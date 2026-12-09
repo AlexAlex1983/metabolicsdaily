@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block description %}{{ issue.subject }}{% endblock %}
+{% block content %}
+<article class="nl-issue">
+<a class="kicker" href="{{ root }}newsletter/">{{ issue.series }}</a>
+<h1 class="section-title">{{ issue.title }}</h1>
+<p class="meta">{{ issue.date_label }}</p>
+<div class="body nl-body">{{ issue.html|safe }}</div>
+</article>
+{% endblock %}

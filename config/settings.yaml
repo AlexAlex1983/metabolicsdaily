@@ -181,18 +181,38 @@ featured_email:
   smtp_host: "smtp-relay.brevo.com"   # Brevo (free plan, metabolicsdaily.com authenticated 14 Nov 2026)
   smtp_port: 587                  # login + key are the SMTP_USER / SMTP_PASSWORD secrets
 
-# Weekly newsletter "The Week in Metabolic Health" via Buttondown (.github/workflows/newsletter.yml, Fridays)
+# Newsletter on beehiiv (Dec 2026): "The Week in Metabolic Health" (Fridays) + a short weekly post per
+# area (top 3 stories each) for subscribers who ticked that area at sign-up. The engine writes each issue to
+# content/newsletter/ -> web page /newsletter/<id>/ + feeds /newsletter/weekly.xml, /newsletter/diabetes.xml,
+# /obesity.xml, /kidney.xml, /liver.xml for beehiiv "RSS to Send" (.github/workflows/newsletter.yml).
 newsletter:
   enabled: true
-  buttondown_username: ""       # Buttondown username -> shows the sign-up form on the site; "" = no form
-  mode: "draft"                   # draft = you review and press Send in Buttondown; send = goes out automatically
-  top_n: 8                        # stories per issue
+  name: "The Week in Metabolic Health"
+  beehiiv_url: ""                 # the beehiiv publication address, e.g. "https://metabolicsdaily.beehiiv.com" -> "Subscribe" buttons
+  # The embed code from beehiiv (Audience -> Subscribe forms -> your form -> Embed / Get code), as a YAML
+  # block (beehiiv_embed: | then the code indented). Shows the form with the role-and-specialty question on every page.
+  beehiiv_embed: ""
+  # beehiiv "Attribution tracking" script (same screen): passes utm_source (x, linkedin...) to beehiiv.
+  beehiiv_attribution: ""
+  beehiiv_create_posts: false     # true = also create drafts through the beehiiv API (Pro/Enterprise plans only)
+  email_editor_copy: true         # email each issue to the editor inbox, ready to paste (needs SMTP_* secrets)
+  intro: true                     # short "this week" note at the top, written only from the stories' summaries
+  top_n: 8                        # stories in the weekly digest
   min_score: 8                    # only stories scored 8+ (falls back if fewer than 5 qualify)
-  languages: [es, fr, pt, ru]     # translated editions, created as drafts for subscribers tagged lang-xx ([] = off)
-  congress_daily: true            # during ADA/EASD/EASL/ASN (awareness.yaml congresses): a daily congress email draft
-  patients_monthly: true          # first Friday of the month: "Living with metabolic conditions" DRAFT for subscribers tagged
-  patients_tag: "patients"        #   patients_tag (sign-up on /living-with/); they don't get the weekly issue
+  area_posts: true                # short weekly post per area
+  area_top_n: 3
+  area_min_score: 7
+  congress_daily: true            # during ADA/EASD/EASL/ASN (awareness.yaml congresses): a daily congress issue
+  patients_monthly: false         # first Friday: "Living with metabolic conditions" (off until there is an audience)
   patients_top_n: 8
+  social_signup: true             # add "Free weekly digest: <link>" to every X and LinkedIn post
+
+# Monthly dashboard (.github/workflows/dashboard.yml, 1st of the month): beehiiv + GoatCounter numbers,
+# in the run summary and emailed to the editor. Field names = the custom fields of the beehiiv sign-up form.
+dashboard:
+  area_field: "Areas"
+  role_field: "Role and specialty"
+  to: "editor@metabolicsdaily.com"
 
 # Twice-weekly LinkedIn round-up ("The Week So Far" Tue / "The Week in Review" Fri), EMAILED as a draft
 # to the editor inbox; you tag the pages and post it yourself (.github/workflows/linkedin-digest.yml)

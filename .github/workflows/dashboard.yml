@@ -1,0 +1,42 @@
+name: Monthly dashboard
+
+# Newsletter (beehiiv) + site (GoatCounter) numbers for the month that just ended: subscribers by area,
+# open and click rates, sign-ups by source, site visits. Shown on this run's summary page, emailed to the
+# editor (if SMTP secrets are set) and kept as a downloadable file for 90 days. Nothing is committed.
+on:
+  schedule:
+    - cron: "17 6 1 * *"          # 1st of each month, ~07:17 CET
+  workflow_dispatch:
+    inputs:
+      month:
+        description: "Month as YYYY-MM (empty = last month)"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  dashboard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Build the dashboard
+        env:
+          BEEHIIV_API_KEY: ${{ secrets.BEEHIIV_API_KEY }}
+          BEEHIIV_PUBLICATION_ID: ${{ secrets.BEEHIIV_PUBLICATION_ID }}
+          GOATCOUNTER_TOKEN: ${{ secrets.GOATCOUNTER_TOKEN }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+        run: python -m metabolicsdaily.run dashboard ${{ github.event.inputs.month }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dashboard
+          path: dashboard/
+          retention-days: 90

@@ -1,14 +1,21 @@
 {% extends "base.html" %}
-{% block description %}The Week in Metabolic Health: a free weekly email from {{ site.name }}.{% endblock %}
+{% block description %}{{ newsletter.name or "The Week in Metabolic Health" }}: a free weekly email from {{ site.name }} on diabetes, obesity, kidney and liver health.{% endblock %}
 {% block content %}
-<header class="section-head"><h1 class="section-title">The Week in Metabolic Health</h1>
-<p class="section-intro">One short email every Friday with the week's most important metabolic-health stories — guidelines, studies, policy, approvals and the people shaping the field. Free; unsubscribe any time.{% if newsletter.languages %} Choose English, Español, Français, Português or Русский.{% endif %}</p></header>
+<header class="section-head"><h1 class="section-title">{{ newsletter.name or "The Week in Metabolic Health" }}</h1>
+<p class="section-intro">One short email every Friday with the week's most important diabetes, obesity, kidney and liver stories: guidelines, studies, approvals, policy and the people shaping the field. Free; unsubscribe any time.</p></header>
 {% set nl_id = "nl-p" %}
 {% include "_newsletter.html" %}
+<h2>What you get</h2>
 <ul>
-  <li>Only stories that pass our quality bar, each linked to its original source.</li>
+  <li><b>The weekly digest</b> (Fridays): the best stories of the week across all four areas, each linked to its original source.</li>
+  <li><b>Short area posts</b> (optional): three stories a week for each area you pick when you sign up: Diabetes, Obesity, Kidney or Liver.</li>
   <li>During the big congresses (ADA, EASD, EASL, ASN Kidney Week): a short daily congress email.</li>
-  <li>Monthly: <a href="{{ root }}reports/">who said what</a> in metabolic health.</li>
 </ul>
-{% if newsletter.buttondown_username %}<p><a href="https://buttondown.com/{{ newsletter.buttondown_username }}/archive/">Read past issues</a></p>{% endif %}
+<p>When you sign up we ask one question, your role and specialty, so we can make the digest more useful for the people who read it. We never sell or share your email address.</p>
+{% if issues %}
+<h2>Past issues</h2>
+<ul class="nl-issues">
+{% for i in issues %}<li><a href="{{ root }}newsletter/{{ i.id }}/">{{ i.title }}</a> <span class="meta">{{ i.date_label }}</span></li>{% endfor %}
+</ul>
+{% endif %}
 {% endblock %}
