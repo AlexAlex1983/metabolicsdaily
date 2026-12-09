@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% block description %}How {{ site.name }} finds, writes, checks and corrects its daily digest of diabetes, obesity, kidney and liver news, and how we use AI.{% endblock %}
+{% block content %}
+<article class="article page howto">
+<p class="kicker">{{ site.name }}</p>
+<h1>How we make this digest</h1>
+<p class="dek">Every item on {{ site.name }} is a short summary of one public source, written with AI-assisted tools, checked against that source and linked back to it. Here is exactly how that works.</p>
+
+<h2>1. Where the news comes from</h2>
+<p>Several times a day we collect new items from:</p>
+<ul>
+<li><strong>Journals.</strong> New papers in about 45 named medical journals (via PubMed and the journals' own feeds), including the Lancet, NEJM, JAMA and BMJ families and the leading diabetes, obesity, kidney, liver and cardiometabolic journals.</li>
+<li><strong>Regulators and health bodies.</strong> FDA, EMA and WHO announcements.</li>
+<li><strong>News.</strong> News searches on diabetes, obesity, kidney disease, liver disease and cardiometabolic health.</li>
+<li><strong>Voices.</strong> Public posts on X and LinkedIn from a list of organisations, clinicians, researchers and patient advocates (see the <a href="{{ root }}directory/">directory</a>).</li>
+</ul>
+
+<h2>2. How stories are chosen</h2>
+<p>An AI model scores each item from 0 to 10 for news value to people working in or living with metabolic disease, and removes duplicates. Only the highest-scoring items are written up, with limits so that no single journal, company or account can fill the site. Pure cardiology without a metabolic angle is scored low.</p>
+
+<h2>3. How items are written</h2>
+<p>Each article is drafted by an AI model (Claude, made by Anthropic) from the source text only, under fixed rules: attribute every claim, quote word for word, add no facts the source does not contain, no medical advice, no hype in headlines. Many articles also carry an "In plain words" summary for patients and families, written under the same rules.</p>
+
+<h2>4. How items are checked</h2>
+<p>Before anything is published, a second, independent AI check compares the draft with the source and looks for unsupported facts, inaccurate quotes, overstated headlines and medical advice. Automatic checks also confirm that quotes appear word for word in the source. <strong>An article that fails any check is held back and not published.</strong></p>
+<p>Articles that pass are published automatically; they are not individually read by a person before they go live. A human editor sets the sources, rules and thresholds, and handles every correction and removal request.</p>
+
+<h2>5. Sources on every item</h2>
+<ul>
+<li>Every item names its source ("via …") wherever it is listed, and every article links to the original.</li>
+<li>Each article is labelled with what it is based on: <em>peer-reviewed paper</em>, <em>preprint (not peer reviewed)</em>, <em>press release</em>, <em>news report</em> or <em>social media post</em>, so you can weigh it.</li>
+<li>Social posts are embedded where possible, so you can read the original words.</li>
+</ul>
+
+<h2>6. Pictures</h2>
+<p>Where the original story has its own preview picture, we show a small version of it with the publisher named, linked back to the story. Where the source page states an open licence (such as CC BY), we may also reproduce one data figure, unchanged and credited. Otherwise we use our own plain {{ site.name }} card. Publishers who prefer that we don't show their pictures can tell us and we will stop.</p>
+
+<h2>7. AI disclosure</h2>
+<p>AI is used to choose, draft and check articles. AI-assisted articles carry an <em>"AI-assisted · fact-checked against the source"</em> label. Email Q&amp;As and personal stories are published in the person's own words and are not AI-written. Nothing on this site is medical advice.</p>
+
+<h2>8. Corrections</h2>
+<p>If we get something wrong, email <a href="mailto:{{ site.contact_email }}?subject=Correction">{{ site.contact_email }}</a> with the link and what is wrong. We fix errors, note the change on our <a href="{{ root }}corrections/">corrections page</a>, and remove articles on request from the people featured (<a href="{{ root }}opt-out/">opt-out</a>).</p>
+
+<h2>9. Independence</h2>
+<p>{{ site.name }} has no sponsored content. If that changes, sponsored content will always be clearly labelled. Our full rules are in our <a href="{{ root }}editorial-policy/">editorial standards</a>.</p>
+</article>
+{% endblock %}

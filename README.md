@@ -11,6 +11,8 @@ Still to decide or check before going live (search the config for `GUESS` / `FIR
 - `config/voices.yaml`: starter list of 19 organisations; X handles not yet checked on X.
 - `config/living_with.yaml`, `config/caregivers.yaml`, `config/hubs.yaml`: links go to organisations' main sites, not yet click-checked.
 - `config/awareness.yaml`: 5 awareness days, no congress dates yet (ADA, EASL, ERA, EASD, ASN Kidney Week 2027).
+- Events calendar (/calendar/, /events.ics, front-page box): congresses and awareness days from `config/awareness.yaml`; 2027 congress dates checked 9 Dec 2026 (AASLD Liver Meeting and IDF congress 2027 still to add).
+- Source pictures: the original story's own preview picture (og:image), small and credited, on our site only (`source_pictures` in settings; block a publisher with `never_domains`). Social posts keep the branded card.
 - Picture library is off (LungDaily's illustrations are lung-themed): every article gets the plain branded card.
 - Social posting, featured emails and the newsletter stay off until the accounts and secrets exist.
 - `tests/test_offline.py` runs the shared engine against LungDaily's configuration (`tests/fixtures/engine-config/`).

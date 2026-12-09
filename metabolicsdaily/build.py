@@ -9,7 +9,7 @@ from xml.sax.saxutils import escape
 import markdown
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
-from . import awareness, images, portal
+from . import awareness, images, portal, source_pics
 from .util import POSTS, ROOT, iso, load_yaml, log, now, parse_date, read_json, settings, write_json
 
 OUT = ROOT / "site"
@@ -35,6 +35,7 @@ def load_posts() -> list[dict]:
         rec["category_label"] = CATEGORY_LABELS.get(rec["category"], rec["category"].title())
         rec["has_picture"] = images.custom_image(rec["slug"]) is not None
         rec["picture_credit"] = images.custom_credit(rec["slug"]) if rec["has_picture"] else ""
+        rec["source_name"] = images.source_label(rec) if rec.get("kind") not in ("qa", "story") else ""
         emb = rec.get("embed") or {}
         rec["x_embed_url"] = emb.get("url") if emb.get("type") == "x" else None
         rec["read_min"] = max(1, round(len(rec["body"].split()) / 200))
@@ -56,11 +57,19 @@ def build() -> int:
     site = cfg["site"]
     base = site["base_url"].rstrip("/")
     posts = load_posts()
+    build_id = now().strftime("%Y%m%d%H%M")
+    source_pics.backfill(posts)
+    for p in posts:   # the publisher's own picture (Techmeme-style) when we have one, else our branded card
+        sp = None if p["has_picture"] else source_pics.picture(p["slug"])
+        p["source_pic"] = sp
+        p["thumb"] = f"source-pics/{sp['file']}" if sp else f"thumbs/{p['slug']}.png?v={build_id}"
 
     if OUT.exists():
         shutil.rmtree(OUT)
     OUT.mkdir()
     shutil.copytree(ROOT / "static", OUT / "static")
+    if source_pics.PICS.exists():
+        shutil.copytree(source_pics.PICS, OUT / "source-pics")
     if (ROOT / "content" / "figures").exists():
         shutil.copytree(ROOT / "content" / "figures", OUT / "figures")
     (OUT / ".nojekyll").write_text("")
@@ -73,7 +82,7 @@ def build() -> int:
     env.filters["shortdate"] = lambda d: f"{d.day} {d.strftime('%b %Y')}" if d else ""
     env.filters["isodate"] = iso
     ctx = {"site": site, "base": base, "categories": CATEGORY_LABELS, "year": now().year,
-           "build_id": now().strftime("%Y%m%d%H%M"),
+           "build_id": build_id, "upcoming_events": upcoming_events()[:4], "all_events": upcoming_events(),
            "today": f"{now().strftime('%A')}, {now().day} {now().strftime('%B %Y')}",
            "awareness_banner": awareness.active(), "newsletter": cfg.get("newsletter") or {},
            "areas": portal.areas()[0], "across": portal.areas()[1]}
@@ -124,7 +133,9 @@ def build() -> int:
     page_titles = {"submit-news": "Send us your news", "featured": "Featured in Metabolics Daily",
                    "share-your-story": "Share your story",
                    "newsletter": "The Week in Metabolic Health — newsletter"}
-    for page in ("about", "editorial-policy", "opt-out", "submit-news", "featured", "newsletter", "share-your-story"):
+    page_titles["how-we-make-this-digest"] = "How we make this digest"
+    for page in ("about", "editorial-policy", "opt-out", "submit-news", "featured", "newsletter", "share-your-story",
+                 "how-we-make-this-digest"):
         _write(OUT / page / "index.html", env.get_template(f"{page}.html").render(
             **ctx, root="../", title=f"{page_titles.get(page, page.replace('-', ' ').title())} — {site['name']}"))
 
@@ -171,6 +182,12 @@ def build() -> int:
     day_list.sort(key=lambda d: (d["date"] < now().date() - dt.timedelta(days=7), d["date"]))
     _write(OUT / "days" / "index.html", env.get_template("days.html").render(
         **ctx, root="../", days=day_list, title=f"Awareness days & congresses — {site['name']}", active="days"))
+
+    events = upcoming_events()
+    _write(OUT / "calendar" / "index.html", env.get_template("calendar.html").render(
+        **ctx, root="../", events=events, months=_by_month(events), title=f"Upcoming events — {site['name']}",
+        active="calendar"))
+    _write(OUT / "events.ics", ics(events, site, base))
 
     portal_slugs = build_portal(env, ctx, posts, site, base, {d["slug"]: d for d in day_list})
 
@@ -317,6 +334,71 @@ def build_portal(env, ctx, posts, site, base, days_by_slug) -> list[str]:
     return paths
 
 
+def upcoming_events(months: int = 13) -> list[dict]:
+    """Congresses and awareness days from today to about a year ahead (config/awareness.yaml),
+    soonest first; one entry per event (the next occurrence)."""
+    import datetime as dt
+    today = now().date()
+    horizon = today + dt.timedelta(days=31 * months)
+    area_by_slug = {a["slug"]: a for a in portal.areas()[0]}
+    seen, out = set(), []
+    for year in (today.year, today.year + 1):
+        for d in awareness.all_days(year):
+            end = d.get("until") or d["date"]
+            if end < today or d["date"] > horizon or d["slug"] in seen:
+                continue
+            seen.add(d["slug"])
+            ev = dict(d)
+            ev["kind"] = "congress" if d.get("until") else "day"
+            ev["area_info"] = area_by_slug.get(d.get("area") or "")
+            ev["is_on"] = d["date"] <= today <= end
+            ev["days_to_go"] = (d["date"] - today).days
+            if d.get("until"):
+                same_month = d["date"].month == d["until"].month
+                ev["when"] = (f"{d['date'].day}–{d['until'].day} {d['until'].strftime('%b %Y')}" if same_month else
+                              f"{d['date'].day} {d['date'].strftime('%b')} – {d['until'].day} {d['until'].strftime('%b %Y')}")
+            else:
+                ev["when"] = f"{d['date'].strftime('%a')} {d['date'].day} {d['date'].strftime('%b %Y')}"
+            out.append(ev)
+    out.sort(key=lambda e: e["date"])
+    return out
+
+
+def _by_month(events: list[dict]) -> list[dict]:
+    groups: list[dict] = []
+    for e in events:
+        label = e["date"].strftime("%B %Y")
+        if not groups or groups[-1]["label"] != label:
+            groups.append({"label": label, "events": []})
+        groups[-1]["events"].append(e)
+    return groups
+
+
+def ics(events: list[dict], site: dict, base: str) -> str:
+    """iCalendar feed of the events calendar (subscribe in Google/Apple/Outlook calendars)."""
+    import datetime as dt
+
+    def esc(t: str) -> str:
+        return str(t).replace("\\", "\\\\").replace(";", "\\;").replace(",", "\\,").replace("\n", "\\n")
+    stamp = now().strftime("%Y%m%dT%H%M%SZ")
+    lines = ["BEGIN:VCALENDAR", "VERSION:2.0", f"PRODID:-//{esc(site['name'])}//Events//EN", "CALSCALE:GREGORIAN",
+             f"X-WR-CALNAME:{esc(site['name'])} events"]
+    for e in events:
+        end = (e.get("until") or e["date"]) + dt.timedelta(days=1)
+        desc = " · ".join(x for x in [e.get("long_name"), e.get("organiser"), e.get("url")] if x)
+        lines += ["BEGIN:VEVENT", f"UID:{e['slug']}-{e['date'].isoformat()}@{site.get('custom_domain') or 'metabolicsdaily'}",
+                  f"DTSTAMP:{stamp}", f"DTSTART;VALUE=DATE:{e['date'].strftime('%Y%m%d')}",
+                  f"DTEND;VALUE=DATE:{end.strftime('%Y%m%d')}", f"SUMMARY:{esc(e['name'])}"]
+        if e.get("city"):
+            lines.append(f"LOCATION:{esc(e['city'])}")
+        if desc:
+            lines.append(f"DESCRIPTION:{esc(desc)}")
+        lines.append(f"URL:{e.get('url') or base + '/calendar/'}")
+        lines.append("END:VEVENT")
+    lines.append("END:VCALENDAR")
+    return "\r\n".join(lines) + "\r\n"
+
+
 def redirect_page(url: str) -> str:
     """GitHub Pages can't send 301s; an instant meta refresh + canonical is treated by Google as a permanent redirect."""
     u = html.escape(url)
@@ -409,7 +491,8 @@ def sitemap(posts, base, day_slugs=(), report_keys=(), extra=()) -> str:
     pages += [(f"{base}/{u}", None) for u in extra]
     pages += [(f"{base}/days/{s}/", None) for s in day_slugs]
     pages += [(f"{base}/days/", None), (f"{base}/reports/", None)] + [(f"{base}/reports/{k}/", None) for k in report_keys]
-    pages += [(f"{base}/{pg}/", None) for pg in ("about", "editorial-policy", "opt-out", "submit-news", "newsletter", "featured", "share-your-story")]
+    pages += [(f"{base}/{pg}/", None) for pg in ("about", "editorial-policy", "opt-out", "submit-news", "newsletter", "featured",
+                                                  "share-your-story", "how-we-make-this-digest", "calendar")]
     pages += [(f"{base}/news/{p['slug']}/", p["date"]) for p in posts]
     if posts:
         pages[0] = (pages[0][0], posts[0]["date"])

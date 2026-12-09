@@ -670,6 +670,29 @@ for _a in ("diabetes", "obesity", "kidney", "liver", "across"):
     assert (site / _a / "index.html").exists(), _a
 assert 'class="board"' in (site / "index.html").read_text() and 'class="rail-area' in (site / "index.html").read_text()
 print("OK area sections")
+# source pictures (Techmeme-style): og:image of the source page, cover-cropped, credited, skipped for logos/PubMed
+import io as _io
+from PIL import Image as _Img
+from metabolicsdaily import source_pics as _sp
+class _Page:
+    ok = True; headers = {"content-type": "text/html"}; url = "https://news.example.org/story"
+    text = '<html><head><meta property="og:image" content="/img/story-photo.jpg"></head></html>'
+def _png(w, h):
+    b = _io.BytesIO(); _Img.new("RGB", (w, h), (200, 100, 50)).save(b, "PNG"); return b.getvalue()
+_rec = {"slug": "pic-test", "source": {"source": "rss", "url": "https://news.example.org/story", "author_name": "Example News"}}
+_got = _sp.grab(_rec, fetch=lambda u: _Page(), download=lambda u: _png(1600, 900))
+assert _got and _got["credit"] == "Example News" and _got["url"] == "https://news.example.org/story", _got
+assert _Img.open(_sp.PICS / _got["file"]).size == _sp.SIZE
+assert _sp.grab(_rec, fetch=lambda u: _Page(), download=lambda u: _png(500, 500)) is None, "square logo kept"
+assert _sp.grab(dict(_rec, source={"source": "pubmed", "url": "https://pubmed.ncbi.nlm.nih.gov/1/"})) is None
+assert _sp.find_image('<meta property="og:image" content="https://x.org/static/logo.png">', "https://x.org/") == ""
+assert _sp.blocked("https://www.ncbi.nlm.nih.gov/pmc/x") and not _sp.blocked("https://statnews.com/a")
+# events calendar: page + .ics + front-page box
+_ev = Path("site/calendar/index.html").read_text()
+assert Path("site/events.ics").read_text().startswith("BEGIN:VCALENDAR")
+assert Path("site/how-we-make-this-digest/index.html").exists()
+assert "how-we-make-this-digest/" in next(Path("site/news").glob("*/index.html")).read_text()
+print("OK source pictures, events, how-we-make page")
 print("OK — articles built:", n, "| example:", slug)
 '''
 
