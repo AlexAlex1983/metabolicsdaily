@@ -213,5 +213,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-09T15:00:17+00:00"
+  },
+  "2026-12-09-inventiva-shares-fall-86-after-unreliable-biopsy-reads-delay-nativ3-li": {
+    "kind": "readout",
+    "body": "Inventiva",
+    "subject": "",
+    "condition": "MASH",
+    "country": "",
+    "outcome": "other",
+    "date": "2026-12-09",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-09T21:58:49+00:00"
   }
 }
