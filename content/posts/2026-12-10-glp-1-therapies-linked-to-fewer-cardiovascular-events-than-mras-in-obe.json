@@ -43,5 +43,7 @@
       "also_reported": "https://medicalxpress.com/news/2026-12-weight-loss-complementary-treatment-high.html"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-10T16:30:24+00:00",
+  "shared": {}
 }
