@@ -91,7 +91,7 @@ def _item(r: dict, base: str, campaign: str, image: bool = False) -> list[str]:
 
 
 INTRO_SYSTEM = """You write the two- or three-sentence opening note of a weekly email for health professionals
-about diabetes, obesity, kidney and liver health. You get this week's stories (headline + summary).
+about diabetes, obesity, kidney and liver health, and AI and digital health in these conditions. You get this week's stories (headline + summary).
 Say what stood out this week, naming two or three of the stories. Use ONLY facts in the summaries;
 no new numbers, no advice, no hype, British spelling, plain and calm. Return ONLY JSON: {"intro": "..."}"""
 
