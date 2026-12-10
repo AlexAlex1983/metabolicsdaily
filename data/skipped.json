@@ -361,5 +361,38 @@
     "title": "Lilly says 750,000 Medicare patients have accessed its GLP-1 drugs through the new $50-a-month pilot—but the figure excludes Wegovy users",
     "url": "https://www.medicaldaily.com/lilly-medicare-glp1-bridge-750000-patients-482215",
     "why": "writer: Only a headline is usable; the page text is unrelated teasers."
+  },
+  {
+    "at": "2026-12-10T14:29:25+00:00",
+    "id": "rss:84076eabbfe71d0b",
+    "kind": "thin",
+    "score": 7.0,
+    "source": "rss",
+    "author": "Nasdaq",
+    "title": "Beta Bionics Initiates Pivotal Study of Fully Closed-Loop iLet System",
+    "url": "https://www.nasdaq.com/articles/beta-bionics-initiates-pivotal-study-fully-closed-loop-ilet-system",
+    "why": "source too thin (12 words of text)"
+  },
+  {
+    "at": "2026-12-10T14:29:26+00:00",
+    "id": "rss:ed5595e901d6cf6e",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "Reuters",
+    "title": "Novo Nordisk and US NIH to study semaglutide for long COVID",
+    "url": "https://www.reuters.com/legal/litigation/novo-nordisk-us-nih-study-semaglutide-long-covid-2026-12-10/",
+    "why": "source too thin (12 words of text)"
+  },
+  {
+    "at": "2026-12-10T14:29:26+00:00",
+    "id": "rss:3ce8c019931b80aa",
+    "kind": "thin",
+    "score": 7.0,
+    "source": "rss",
+    "author": "Medscape",
+    "title": "Pregnant With T2D: CGM Use Tied to Neonatal Hypoglycemia",
+    "url": "https://www.medscape.com/viewarticle/continuous-glucose-monitoring-pregnant-individuals-type-2-2026a1001bup",
+    "why": "source too thin (10 words of text)"
   }
 ]

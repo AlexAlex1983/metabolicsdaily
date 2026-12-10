@@ -1,0 +1,51 @@
+{
+  "slug": "2026-12-10-us-review-of-cgm-and-insulin-pump-recalls-finds-sensor-accuracy-alarm",
+  "headline": "US review of CGM and insulin pump recalls finds sensor accuracy, alarm and software faults recurring",
+  "dek": "A review of FDA Class I and II recalls between January 2017 and March 2026 identifies the most common causes of failure in continuous glucose monitors and insulin pumps.",
+  "body": "A review in Diabetes Technology & Therapeutics has examined recalls of continuous glucose monitors (CGMs) and insulin pumps in the United States, with the aim of identifying where modern diabetes technology most often fails.\n\nThe authors, Alexandra Sawyer and Gregory Forlenza, describe the U.S. regulatory framework for medical device approval, postmarket surveillance and recalls. They then analyse Food and Drug Administration (FDA) Class I and Class II recalls involving CGMs and insulin pumps between January 2017 and March 2026.\n\nAccording to the review, CGM recalls most frequently stemmed from sensor accuracy issues, alert or alarm failures, and software malfunctions. Insulin pump recalls were commonly driven by hardware or mechanical failures, battery issues, software malfunctions, alarm failures and cybersecurity vulnerabilities.\n\nThe authors note that CGMs and insulin pumps have transformed the management of type 1 diabetes and are now considered standard of care, particularly with the widespread adoption of automated insulin delivery systems. They write that these advances have improved glycaemic outcomes, reduced treatment burden and enhanced quality of life. However, they argue that increasing device complexity, reliance on software and integration with personal digital platforms introduce new potential failure points with important safety implications.\n\nThe authors conclude that recalls are a critical component of postmarket safety for all medical devices, and that safety is of particular importance for diabetes technologies given the immediate health impact a disruption may have. They say that understanding the regulatory system and the programmes for detecting adverse events can help identify opportunities to strengthen the recall system and further enhance patient safety.",
+  "key_quote": "For diabetes technologies in particular, safety is of utmost importance given the immediate health impact a disruption in technology may have.",
+  "tags": [
+    "type-1",
+    "technology",
+    "digital-health",
+    "policy",
+    "diabetes"
+  ],
+  "people": [
+    "Alexandra Sawyer",
+    "Gregory Forlenza"
+  ],
+  "for_patients": "A review of US device recalls between 2017 and March 2026 found that glucose sensors were most often recalled for accuracy, alarm and software problems, while insulin pumps were recalled for hardware, battery, software, alarm and cybersecurity problems.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-10T14:29:51+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43150839/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43150839",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43150839/",
+    "title": "An Overview of Recalls in Modern Diabetes Technology in the United States.",
+    "author_name": "Alexandra Sawyer, Gregory Forlenza",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "extra": {
+      "journal": "Diabetes technology & therapeutics",
+      "doi": "10.1177/15209156261512495",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "first_author": "Alexandra Sawyer"
+    }
+  },
+  "status": "ready"
+}

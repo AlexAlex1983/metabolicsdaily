@@ -1,0 +1,43 @@
+{
+  "slug": "2026-12-10-mhra-issues-insulin-pump-safety-guidance-after-reports-of-serious-harm",
+  "headline": "MHRA issues insulin pump safety guidance after reports of serious harm",
+  "dek": "The UK regulator said it had received reports of serious harm linked to over- or under-infusion of insulin, including priming problems, tubing blockages and leaks.",
+  "body": "The Medicines and Healthcare products Regulatory Agency (MHRA) has published guidance on the safe use of insulin pumps after receiving reports of serious harm.\n\nThe MHRA said the reports followed over- or under-infusion of insulin associated with priming issues, tubing blockages and insulin leaks. Delayed recognition of these problems has led to serious health outcomes, including in pregnant women, because of sustained high blood glucose levels, diabetic ketoacidosis (DKA) and low blood glucose levels, it said. It added that pump alerts are not always triggered in situations such as leakages, blockages or where lines inadvertently remain attached to the body during priming.\n\nThe guidance notes that pump tubing must be disconnected from the body before any priming procedure, including after changing a cartridge, refilling a reservoir or replacing an infusion set.\n\nThe MHRA said: \"Reviews of reported incidents have identified serious adverse incidents associated with interruptions to insulin delivery.\" Users experienced serious hypoglycaemic episodes coinciding with priming events, which indicated that the line had inadvertently remained connected. Others had persistent hyperglycaemia even though the pump and the associated hybrid closed loop app indicated that insulin had been delivered. Investigation identified infusion-set disconnection, insulin leakage, occlusions and kinked cannulas as causes of the under-delivery.\n\nThe agency also said incidents often occurred shortly after starting or switching to a different pump system, particularly in the first few weeks of use. Differences in device operation and priming requirements may raise the risk of human error in this period, it added.\n\nHybrid closed loop systems link a continuous glucose monitor to an insulin pump and use an algorithm to adjust insulin delivery automatically.",
+  "key_quote": "Reviews of reported incidents have identified serious adverse incidents associated with interruptions to insulin delivery.",
+  "tags": [
+    "diabetes",
+    "technology",
+    "digital-health",
+    "policy",
+    "pregnancy"
+  ],
+  "people": [],
+  "for_patients": "The UK medicines regulator has issued guidance on safe insulin pump use after reports of serious harm from insulin delivery problems. It says pump tubing must be disconnected from the body before priming, and that problems can occur in the first weeks of using a new pump.",
+  "category": "policy",
+  "score": 7.0,
+  "created_at": "2026-12-10T14:29:59+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.thepharmacist.co.uk/clinical/diabetes-and-endocrinology/mhra-issues-insulin-pump-safety-guidance-following-reports-of-serious-harm/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:c81c99f230a0b20b",
+    "source": "rss",
+    "url": "https://www.thepharmacist.co.uk/clinical/diabetes-and-endocrinology/mhra-issues-insulin-pump-safety-guidance-following-reports-of-serious-harm/",
+    "title": "MHRA issues insulin pump safety guidance following reports of serious harm",
+    "author_name": "www.thepharmacist.co.uk",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-10T12:16:51+00:00",
+    "extra": {
+      "feed": "Google News — diabetes devices",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
