@@ -405,5 +405,16 @@
     "title": "Long non-coding RNAs as a novel source of beta cell autoantigens in type 1 diabetes",
     "url": "https://link.springer.com/article/10.1007/s00125-026-06941-w",
     "why": "source too thin (2 words of text)"
+  },
+  {
+    "at": "2026-12-10T17:20:03+00:00",
+    "id": "rss:ea39ebfa283226f1",
+    "kind": "writer",
+    "score": 6.0,
+    "source": "rss",
+    "author": "STAT",
+    "title": "Health AI regulatory confusion continues, and FDA warns telehealth GLP-1 marketers",
+    "url": "https://www.statnews.com/2026/12/10/ai-regulation-jared-seehafer-interview-glp1-marketing-health-tech/",
+    "why": "writer: Paywalled newsletter teaser; no substantive facts on AI regulation or FDA GLP-1 warnings."
   }
 ]

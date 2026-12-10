@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-10-glp-1-use-in-psoriatic-arthritis-linked-to-less-joint-pain-and-effusio",
+  "headline": "GLP-1 use in psoriatic arthritis linked to less joint pain and effusion, but higher psoriasis risk",
+  "dek": "A real-world analysis presented at ACR Convergence 2026 found lower 3-year risks of joint pain, effusion and steroid injections in GLP-1 users with PsA, alongside more psoriasis.",
+  "body": "Patients with psoriatic arthritis (PsA) who were prescribed a glucagon-like peptide-1 (GLP-1) receptor agonist had lower risks of joint effusion, joint pain and corticosteroid injections at 3 years, according to a real-world analysis presented at ACR Convergence 2026. The same patients had a higher risk of psoriasis at every time point studied.\n\nResearchers from the University of Arizona queried the TriNetX database for adults with PsA. They compared 7,462 patients prescribed semaglutide, liraglutide or tirzepatide within 1 month of diagnosis with 172,051 patients who were not. After 1:1 propensity score matching, each cohort included 7,083 patients.\n\nAt 3 years, GLP-1 users had lower risks of joint pain (10.5% vs 12.7%; RR, 0.83), joint effusion (5.4% vs 7.1%; RR, 0.77) and steroid injections (24.9% vs 27.3%; RR, 0.91). Differences in synovitis and joint stiffness were not statistically significant at any time point.\n\nPsoriasis risk was higher among GLP-1 users at 3 months (57.2% vs 47.1%), 1 year (79.6% vs 70.8%) and 3 years (82.7% vs 77.4%; RR, 1.07; 95% CI, 1.05-1.09).\n\nThe authors concluded that GLP-1 receptor agonists may be associated with reduced musculoskeletal disease burden in PsA, with differential effects on its musculoskeletal and cutaneous manifestations. Because the study was observational, the findings show association rather than causation. The authors called for further studies of the immunomodulatory effects of GLP-1–based therapies in PsA.\n\nAn earlier retrospective analysis in Arthritis & Rheumatology, by Haberman and colleagues, followed 48 patients with PsA who started GLP-1 receptor agonists. It reported significant weight loss and reductions in C-reactive protein, pain scores and triglycerides.",
+  "key_quote": "The authors concluded that GLP-1 receptor agonists may be associated with reduced musculoskeletal disease burden in PsA",
+  "tags": [
+    "glp-1",
+    "obesity",
+    "therapeutics",
+    "cardiometabolic"
+  ],
+  "people": [
+    "Haberman"
+  ],
+  "for_patients": "In a large database study of people with psoriatic arthritis, those prescribed GLP-1 medicines had less joint pain and swelling over 3 years, but more psoriasis skin disease. The study shows an association only, not that the drugs caused these differences.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-10T17:19:48+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.ajmc.com/view/glp-1-use-linked-to-less-joint-pain-effusion-in-psoriatic-arthritis"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:6905a79ed036ca45",
+    "source": "rss",
+    "url": "https://www.ajmc.com/view/glp-1-use-linked-to-less-joint-pain-effusion-in-psoriatic-arthritis",
+    "title": "GLP-1 Use Linked to Less Joint Pain, Effusion in Psoriatic Arthritis",
+    "author_name": "AJMC",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-09T20:42:28+00:00",
+    "extra": {
+      "feed": "Google News — GLP-1",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

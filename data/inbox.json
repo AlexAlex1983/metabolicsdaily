@@ -1,157 +1,36 @@
 [
   {
-    "id": "rss:6905a79ed036ca45",
-    "source": "rss",
-    "url": "https://www.ajmc.com/view/glp-1-use-linked-to-less-joint-pain-effusion-in-psoriatic-arthritis",
-    "title": "GLP-1 Use Linked to Less Joint Pain, Effusion in Psoriatic Arthritis",
-    "text": "GLP-1 Use Linked to Less Joint Pain, Effusion in Psoriatic Arthritis AJMC\n\nARTICLE PAGE TEXT:\nGLP-1 receptor agonist use was linked to lower risks of joint pain, effusion, and steroid injections in PsA at 3 years, but a higher psoriasis risk.\nAmong patients with psoriatic arthritis (PsA), a prescription for a glucagon-like peptide-1 (GLP-1) receptor agonist was associated with lower risks of joint effusion, joint pain, and corticosteroid injections at 3 years, according to a real-world analysis presented at ACR Convergence 2026. 1 The same patients, however, had a consistently higher risk of psoriasis at every time point studied.\nPsA is a chronic inflammatory disease closely linked to obesity, which contributes to disease activity through increased systemic inflammation. Weight loss has been associated with improved PsA outcomes and better response to biologic therapy, and GLP-1 receptor agonists have shown anti-inflammatory effects through both weight-dependent and weight-independent mechanisms. 1\nIn an earlier retrospective analysis of 2 cohorts published in Arthritis & Rheumatology , Haberman and colleagues studied 48 patients with PsA (median body mass index, 34.9) who initiated GLP-1 receptor agonists. Patients had significant weight loss after treatment (−6.43 kg; 95% CI, −9.5 to −2.0; P < .0001), and 60% lost at least 5% of their baseline body weight. C-reactive protein levels, pain scores, and triglyceride levels decreased significantly, and each 1% reduction in body weight was associated with significant improvement in the disease activity in psoriatic arthritis score. 2\nIn the new study, researchers from the University of Arizona queried the TriNetX database for adults with PsA. They compared 7,462 patients prescribed semaglutide, liraglutide, or tirzepatide within 1 month of PsA diagnosis with 172,051 patients who were not. After 1:1 propensity score matching for age, sex, ethnicity, body mass index, comorbidities (diabetes, atherosclerotic heart disease, nicotine dependence, and mood disorders), and disease-modifying treatment use, each cohort included 7,083 patients. Outcomes were synovitis, joint stiffness, joint effusion, joint pain, psoriasis, and steroid injections at 3 months, 1 year, and 3 years. 1\nAt 3 months, GLP-1 receptor agonist users had a lower risk than matched controls of joint effusion (1.2% vs 1.8%; risk ratio [RR], 0.68; 95% CI, 0.52-0.89) and steroid injections (7.8% vs 10.0%; RR, 0.78; 95% CI, 0.70-0.86). Joint pain did not differ significantly at this time point (4.1% vs 4.3%; RR, 0.95; 95% CI, 0.81-1.11). At 1 year, risks were lower for joint effusion (3.2% vs 4.0%; RR, 0.81; 95% CI, 0.68-0.96) and joint pain (7.9% vs 9.0%; RR, 0.89; 95% CI, 0.79-0.99). The difference in steroid injections was not statistically significant at this time point (17.8% vs 18.8%; RR, 0.95; 95% CI, 0.89-1.02). At 3 years, users had lower risks of joint pain (10.5% vs 12.7%; RR, 0.83; 95% CI, 0.75-0.91), joint effusion (5.4% vs 7.1%; RR, 0.77; 95% CI, 0.68-0.87), and steroid injections (24.9% vs 27.3%; RR, 0.91; 95% CI, 0.86-0.96). Differences in synovitis and joint stiffness were not statistically significant at any time point.\nPsoriasis followed the opposite pattern. Risk was higher among GLP-1 receptor agonist users at 3 months (57.2% vs 47.1%; RR, 1.22; 95% CI, 1.18-1.26), 1 year (79.6% vs 70.8%; RR, 1.12; 95% CI, 1.10-1.15), and 3 years (82.7% vs 77.4%; RR, 1.07; 95% CI, 1.05-1.09). The authors concluded that GLP-1 receptor agonists may be associated with reduced musculoskeletal disease burden in PsA while having differential effects on the musculoskeletal and cutaneous manifestations of the disease. The abstract does not propose an explanation for the psoriasis finding.\nAs the study was observational, the findings show association rather than causation. The abstract does not report changes in weight or disease activity scores, and the authors called for further studies to better characterize the immunomodulatory effects of GLP-1–based therapies in PsA.",
-    "author_name": "AJMC",
+    "id": "pubmed:43163890",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43163890/",
+    "title": "A Scoping Review of Rare Kidney Disease Epidemiology.",
+    "text": "INTRODUCTION: Rare kidney diseases (RKDs) are individually uncommon but collectively drive substantial chronic kidney disease (CKD) and kidney failure burden, yet population-level data remain limited. METHODS: We conducted a scoping review searching MEDLINE (December 2013-December 2023). Eligible studies reported original incidence or prevalence estimates for RKDs per Orphanet nomenclature. Studies were categorized by Orphanet disease group and World Bank income classification. RESULTS: Of 305 studies from 62 countries, most originated from high-income countries (HICs; n = 219, 71.8%). Glomerulopathies were the most studied disease group (n = 182, 60%), followed by metabolic disorders (n = 43, 14%) and genetic cystic diseases (n = 43, 14%). Rare renal tubular disorders, hematologic renal diseases, rare causes of hypertension, and inherited renal cancers were markedly underrepresented. Data sources, denominator populations, case ascertainment methods, and study funding followed a consistent income-related gradient. HIC studies drew on diverse data sources, including registries, administrative and linked datasets, and frequently used general population denominators. Upper-middle-income countries (UMICs) relied mainly on hospital databases, lower-middle-income countries (LMICs) on biopsy cohorts, and the single low-income country (LIC) study used hospital data alone. Kidney biopsy was the principal ascertainment method in UMIC/LMIC studies, whereas HIC studies also used genetic tests and administrative coding. The proportion of studies with no funding source declared increased with decreasing country income, notably in LMICs. CONCLUSION: RKD literature is concentrated in HICs and skewed toward a few disease categories. LMIC studies relied predominantly on biopsy cohorts rather than general population denominators, limiting population-level estimates. The paucity of LMIC and LIC data underscores the need for equitable research and international registries.",
+    "author_name": "Neeru Agarwal, Nikolay Bulanov, Soumya Reddy et al.",
     "author_handle": "",
     "author_url": "",
     "author_headline": "",
-    "published_at": "2026-12-09T20:42:28+00:00",
+    "published_at": "2027-01-28T00:00:00+00:00",
     "metrics": {
       "likes": 0,
       "reposts": 0,
       "comments": 0
     },
     "extra": {
-      "feed": "Google News — GLP-1",
-      "page_fetched": true
+      "journal": "Kidney international reports",
+      "doi": "10.1016/j.ekir.2026.107165",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Neeru Agarwal"
     },
-    "collected_at": "2026-12-10T05:08:59+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "research",
-      "author_type": "media",
-      "duplicate": false,
-      "reason": "Real-world GLP-1 data in psoriatic arthritis from ACR; obesity-linked but niche",
-      "at": "2026-12-10T15:02:35+00:00"
-    }
-  },
-  {
-    "id": "rss:bb71cf59996ef0ee",
-    "source": "rss",
-    "url": "https://www.infectiousdiseaseadvisor.com/news/semaglutide-treatment-linked-to-improvements-in-disordered-eating/",
-    "title": "Semaglutide Treatment Linked to Improvements in Disordered Eating",
-    "text": "Semaglutide Treatment Linked to Improvements in Disordered Eating Infectious Disease Advisor\n\nARTICLE PAGE TEXT:\nHealthDay News — For individuals seeking obesity treatment, semaglutide is associated with improvements in several measures of disordered eating, eating disorder symptoms, and body image concerns, according to a study published online Nov. 15 in the International Journal of Eating Disorders to coincide with presentation at Obesity Week, held from Nov. 14 to 17 in Washington, D.C.\nKeely C. Allison, Ph.D., from the University of Pennsylvania Perelman School of Medicine in Philadelphia, and colleagues examined disordered eating attitudes and behaviors in 120 individuals seeking obesity treatment, randomized in a 3:2 ratio to semaglutide 2.4 mg or placebo, both with lifestyle intervention. At baseline and weeks 20, 40, and 60, binge control and eating disorder psychopathology were evaluated.\nThe researchers found that at several time points, mean reductions from baseline in loss of control, global eating disorder pathology, weight and shape concern, drive for thinness, and body dissatisfaction were significantly greater with semaglutide versus placebo. Binge frequency reductions did not differ significantly between the groups. Among participants reporting baseline binge episodes and those who had full or subthreshold binge-eating disorder (31 and 18 individuals, respectively), the likelihood of achieving abstinence was increased with semaglutide versus placebo. With semaglutide, reliable deteriorations in eating psychopathology, new onset of binge eating, and compensatory behaviors were rare and symptom emergence was not higher.\n“These results are encouraging, particularly for patients who struggle with both obesity and binge eating,” Allison said in a statement. “At the same time, our findings highlight the importance of routinely assessing eating behaviors throughout treatment , particularly in patients with an eating disorder history, so that patients who develop concerning symptoms can receive appropriate care.”\nSeveral authors disclosed ties to the biopharmaceutical industry.",
-    "author_name": "Infectious Disease Advisor",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-10T05:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — GLP-1",
-      "page_fetched": true
-    },
-    "collected_at": "2026-12-10T14:28:28+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "research",
-      "author_type": "media",
-      "duplicate": false,
-      "reason": "Semaglutide and disordered eating association; secondary study coverage",
-      "at": "2026-12-10T15:02:35+00:00"
-    }
-  },
-  {
-    "id": "rss:4ffb64302464c48b",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcms5ck1Ca1Y1dUY3MThqYml4Q29hT2hBRzQ4aXZoNWpsUldfMTdyZG5iRUhJUnUxdkR3dWs5ZUhZZ0tyUmoxaUNlUVp4Vl9qODFuT1lfc1Z2TG1UcGUzYWNibzJnLTczVXdKTk5JRjhPTTFDNVV4b01NaFFwTHRBcl9nMm1abVBOTzk1cFdqaVU5ZzBNUzNhbk41UGtlRE5LcUE?oc=5",
-    "title": "Alarming Rise in Cancer Rates Among Patients on Dialysis",
-    "text": "Alarming Rise in Cancer Rates Among Patients on Dialysis Medscape",
-    "author_name": "Medscape",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-10T12:00:29+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — kidney disease"
-    },
-    "collected_at": "2026-12-10T14:28:28+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "research",
-      "author_type": "media",
-      "duplicate": false,
-      "reason": "Cancer rates among dialysis patients; kidney relevance, limited detail",
-      "at": "2026-12-10T15:02:35+00:00"
-    }
-  },
-  {
-    "id": "rss:9933b7a6dadd0e77",
-    "source": "rss",
-    "url": "https://www.journal-of-hepatology.eu/article/S0168-8278(26)03000-X/fulltext?rss=yes",
-    "title": "Benefits, risks and costs of new drugs for rare and slowly progressive diseases: Lessons to be learned from obeticholic acid",
-    "text": "The discussions surrounding the development, regulatory approval and eventual fate of obeticholic acid (OCA) as a second-line therapy for primary biliary cholangitis (PBC) have had major repercussions, not only within the scientific community but also among regulatory authorities and, last but not least, patients. Many of the challenges are not specific to PBC but have wider implications for the study of slowly progressive rare diseases and the use of surrogate markers in drug development. This opinion paper examines the needs, hurdles, failures, and hopes associated with the development of novel therapies for immune-mediated liver diseases.",
-    "author_name": "Journal of Hepatology (2026)",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-10T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Journal of Hepatology"
-    },
-    "collected_at": "2026-12-10T14:28:28+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "research",
-      "author_type": "organisation",
-      "duplicate": false,
-      "reason": "Journal of Hepatology opinion on obeticholic acid lessons for PBC drug development",
-      "at": "2026-12-10T15:02:35+00:00"
-    }
-  },
-  {
-    "id": "rss:ea39ebfa283226f1",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOczl1UHk2U0pHU2VYZVllTm9URi1sMGlHaG5QMmxHbWltbVFCZUcyQnpKOVNfSGJVeUxnLTRsS3ZoaDNpOHl0NHBzUXJheUUtQXd6SjdDSDdIRnI2Q1E1VDBCbHRxM3ZPQmhxNnZCOWk4RmFZaUp0RGktQlJyWTFTTk52VXlRVVE2dV9FaXZ6WjFJTU5HTE1uUllxRlp6dGRJd01GVA?oc=5",
-    "title": "Health AI regulatory confusion continues, and FDA warns telehealth GLP-1 marketers",
-    "text": "Health AI regulatory confusion continues, and FDA warns telehealth GLP-1 marketers STAT",
-    "author_name": "STAT",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-10T14:33:50+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — GLP-1"
-    },
-    "collected_at": "2026-12-10T15:02:24+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "policy",
-      "author_type": "media",
-      "duplicate": false,
-      "reason": "FDA warning to telehealth GLP-1 marketers; AI regulation mostly off-topic",
-      "at": "2026-12-10T15:02:35+00:00"
-    }
+    "collected_at": "2026-12-10T17:18:58+00:00"
   },
   {
     "id": "rss:1df661e8405a957b",
     "source": "rss",
     "url": "https://www.nature.com/articles/s41366-026-02270-5",
     "title": "Long-term trends in planetary health diet adherence and its association with obesity among Korean adults: a nationwide cross-sectional study (2016–2024)",
-    "text": "International Journal of Obesity, Published online: 10 December 2026; doi:10.1038/s41366-026-02270-5 Long-term trends in planetary health diet adherence and its association with obesity among Korean adults: a nationwide cross-sectional study (2016–2024)",
+    "text": "International Journal of Obesity, Published online: 10 December 2026; doi:10.1038/s41366-026-02270-5 Long-term trends in planetary health diet adherence and its association with obesity among Korean adults: a nationwide cross-sectional study (2016–2024)\n\nARTICLE PAGE TEXT:\nThank you for visiting nature.com. You are using a browser version with limited support for CSS. To obtain the best experience, we recommend you use a more up to date browser (or turn off compatibility mode in Internet Explorer). In the meantime, to ensure continued support, we are displaying the site without styles and JavaScript.\nProposed by the EAT-Lancet Commission in 2019, the planetary health diet (PHD) was designed to promote both human health and environmental sustainability, although evidence regarding its association with obesity remains scarce. Thus, we aimed to investigate temporal trends in PHD adherence and to assess its association with obesity among Korean adults.\nWe analyzed data from 41,861 Korean adults aged ≥19 years from the Korea National Health and Nutrition Examination Survey (2016–2024). The PHD index (PHDI), comprising 15 dietary components with a maximum score of 140 points, was calculated based on the EAT-Lancet reference diet. Joinpoint regression was performed to estimate the average annual percent change (AAPC) in long-term adherence trends. Restricted cubic spline (RCS) analysis was further applied to examine potential nonlinear patterns between the PHDI and obesity. Weighted logistic regression models were used to estimate adjusted odds ratios (aOR) with 95% confidence intervals (CI).\nAmong 41,861 Korean adults (50.01% male; mean age 42.45 years), the overall PHDI showed a significant declining trend over time (AAPC, −0.31% [95% CI, −0.49 to −0.13]). The decline was more pronounced among participants with obesity (AAPC, −0.36% [95% CI, −0.55 to −0.19]) than among those without (−0.28% [−0.46 to −0.09]). The highest PHDI was associated with lower odds of obesity (aOR, 0.85 [95% CI, 0.78–0.92]), with RCS analysis exhibiting a significant association.\nAdherence to the PHD among Korean adults declined significantly over the study period, with steeper reductions observed in those with obesity. A higher PHDI was associated with lower odds of obesity, highlighting the public health potential of planetary-aligned dietary interventions.\nThis is a preview of subscription content, access via your institution\nReceive 12 print issues and online access\nPrices may be subject to local taxes which are calculated during checkout\nFig. 2 : Association between the PHDI and obesity using restricted cubic spline regression. Explore related subjects Discover the latest articles and news in related subjects. Nutrition Obesity Data availability Data are available on reasonable request. Study protocol, statistical code: available from DKY (email: yonkkang@gmail.com).\nTilman D, Clark M. Global diets link environmental sustainability and human health. Nature. 2014;515:518–22.\nWillett W, Rockström J, Loken B, Springmann M, Lang T, Vermeulen S, et al. Food in the Anthropocene: the EAT-Lancet Commission on healthy diets from sustainable food systems. Lancet. 2019;393:447–92.\nZhan J, Bui L, Hodge RA, Zimmer M, Pham T, Rose D, et al. Planetary Health Diet Index Trends and Associations with Dietary Greenhouse Gas Emissions, Disease Biomarkers, Obesity, and Mortality in the United States (2005–18). Am J Clin Nutr. 2025;121:580–8.\nSawicki CM, Ramesh G, Bui L, Nair NK, Hu FB, Rimm EB, et al. Planetary health diet and cardiovascular disease: results from three large prospective cohort studies in the USA. Lancet Planet Health. 2024;8:e666–74.\nArticle PubMed PubMed Central Google Scholar\nLangmann F, Ibsen DB, Tjønneland A, Olsen A, Overvad K, Dahm CC. Adherence to the EAT-Lancet diet is associated with a lower risk of type 2 diabetes: the Danish Diet, Cancer and Health cohort. Eur J Nutr. 2023;62:1493–502.\nBui LP, Pham TT, Wang F, Chai B, Sun Q, Hu FB, et al. Planetary Health Diet Index and risk of total and cause-specific mortality in three prospective cohorts. Am J Clin Nutr. 2024;120:80–91.\nArticle CAS PubMed PubMed Central Google Scholar\nPowell-Wiley TM, Poirier P, Burke LE, Després JP, Gordon-Larsen P, Lavie CJ, et al. Obesity",
     "author_name": "International Journal of Obesity, Published online: 2026-12-10; | doi:10.1038/s41366-026-02270-5",
     "author_handle": "",
     "author_url": "",
@@ -163,7 +42,8 @@
       "comments": 0
     },
     "extra": {
-      "feed": "International Journal of Obesity"
+      "feed": "International Journal of Obesity",
+      "page_fetched": true
     },
     "collected_at": "2026-12-10T15:02:24+00:00",
     "triage": {
@@ -171,8 +51,97 @@
       "category": "research",
       "author_type": "organisation",
       "duplicate": false,
-      "reason": "Korean study linking planetary health diet adherence with obesity trends",
-      "at": "2026-12-10T15:02:35+00:00"
+      "reason": "Nationwide Korean study linking planetary diet adherence to obesity",
+      "at": "2026-12-10T17:19:09+00:00"
+    }
+  },
+  {
+    "id": "rss:443e40c56e9059d9",
+    "source": "rss",
+    "url": "https://medicalxpress.com/news/2026-12-falls-short-guidelines-diabetes.html",
+    "title": "Walking alone falls short: New exercise guidelines for type 2 diabetes",
+    "text": "Walking alone falls short: New exercise guidelines for type 2 diabetes Medical Xpress\n\nARTICLE PAGE TEXT:\nedited by Swati Mestri , reviewed by Andrew Zinin\nThis article has been reviewed according to Science X's editorial process and policies . Editors have highlighted the following attributes while ensuring the content's credibility:\nUpdated Australian guidelines recommend individualized exercise programs for people with type 2 diabetes rather than generic advice to walk more. Programs may combine aerobic and resistance training, intervals, or mind–body exercise. Exercise complements medication, including GLP-1 therapies, and improves glycemic control, cardiovascular health, and physical function.\nThis summary was automatically generated using AI. Full disclaimer\nPeople with type 2 diabetes should be prescribed individual exercise programs, according to the first major update to Australian exercise guidelines in 14 years.\nProfessor Jeff Coombes from The University of Queensland's School of Human Movement and Nutrition Sciences led research updating the Exercise and Sports Science Australia (ESSA) position statement, providing new evidence-based recommendations for people living with type 2 diabetes. The position statement was published in the Journal of Science and Medicine in Sport .\nESSA is the leading organization for exercise and sports science professionals in Australia.\n\"A lot has changed in the 14 years since the previous guidelines were released, particularly with the emergence of new diabetes medications and stronger evidence around exercise,\" Coombes said.\n\"While new GLP-1 medications , used to manage blood sugar, appetite and weight, have transformed the management of type 2 diabetes, they aren't a substitute for exercise,\" said Coombes.\n\"The strongest evidence shows patients achieve the best outcomes when exercise is part of their treatment plan, helping to improve blood glucose management, cardiovascular health, physical function and overall quality of life.\n\"The guidelines recommend moving away from a one-size-fits-all approach, instead tailoring exercise programs to each patient.\"\nType 2 diabetes is a major public health challenge in Australia, with about 1.2 million people living with the disease and about 45,000 new cases diagnosed each year.\nDepending on individual needs and goals, exercise programs may combine aerobic exercise, strength training, high-intensity interval training and mind-body practices such as yoga and tai chi to improve blood sugar control, support weight management, lower blood pressure and improve cardiovascular health.\nCoombes said general practitioners should consider referring type 2 diabetes patients to qualified exercise professionals.\n\"GPs are probably the most powerful voice in a health conversation,\" Coombes said.\n\"Prescribing exercise for people with type 2 diabetes is now a lot more nuanced than simply advising someone to walk more.\n\"If doctors recognize when patients need additional support and refer them to an exercise professional who can help develop an individualized program, that would be a big win.\n\"We're quite fortunate in Australia, and unique in the world, that many of these services are covered under Medicare for people with type 2 diabetes, making it much more affordable to access exercise, diet and psychology professionals.\n\"With the right support, most people living with type 2 diabetes respond positively and can make meaningful improvements to their health,\" Coombes said.\nEmily R. Cox et al., Exercise prescription for people with type 2 diabetes: A position statement from Exercise and Sports Science Australia, Journal of Science and Medicine in Sport (2026). DOI: 10.1016/j.jsams.2026.11.008\nJournal information: Journal of Science and Medicine in Sport\nSwati Mestri holds a bachelor's degree in Electronics Engineering and has worked as a content editor since 2019. She has experience editing research documents across technology, health care, and materials science, and has a particular interest in technology and space. Full profile →\nMaster's in physics with research",
+    "author_name": "Medical Xpress",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-10T15:30:02+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — diabetes",
+      "page_fetched": true
+    },
+    "collected_at": "2026-12-10T17:18:58+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "policy",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "Headline on new type 2 diabetes exercise guidelines; little detail",
+      "at": "2026-12-10T17:19:09+00:00"
+    }
+  },
+  {
+    "id": "rss:1c0811f86a520341",
+    "source": "rss",
+    "url": "https://guardian.ng/features/health/delta-health-sector-oborevwori-cuts-dialysis-cost-to-n45000/",
+    "title": "Delta Health Sector: Oborevwori cuts dialysis cost to N45,000",
+    "text": "Delta Health Sector: Oborevwori cuts dialysis cost to N45,000 The Guardian Nigeria News\n\nARTICLE PAGE TEXT:\nStart your day with the latest news, analysis and opinion delivered straight to your inbox.\n© 2026 GUARDIAN Newspapers. ALL RIGHTS RESERVED\nDelta State Governor, Sheriff Oborevwori , has reaffirmed his administration’s commitment to strengthening healthcare delivery, declaring that improving access to quality and affordable medical services remains central to his MORE Agenda.\nThe governor, however, acknowledged the need for an honest assessment of the state’s health sector, stressing that government performance should be measured not only by infrastructure provided but also by its impact on the lives and wellbeing of citizens.\nOborevwori spoke on Thursday at the Delta State Health Summit and State Council on Health, organised under the theme, “Accelerating Universal Health Coverage through the MORE PLUS Agenda “.\nHe said the summit, organised by Delta State Ministry of Health in Collaboration with DSPHCDA and IMPACT, provided an opportunity for stakeholders to examine achievements in the health sector, identify persistent challenges and develop practical strategies for improving healthcare delivery across the state.\nAccording to him, his administration has made significant investments in critical medical equipment to strengthen diagnostic capacity, emergency response and specialised treatment in public hospitals.\nHe listed the procurement of three Magnetic Resonance Imaging (MRI) machines, two Computerised Tomography (CT) scan machines, dialysis machines and ventilators among the interventions aimed at improving healthcare services.\nThe governor also disclosed that his administration had reduced the cost of dialysis treatment from over N70,000 to N45,000 per session to ease the financial burden on patients requiring regular treatment.\nHe said the government had prioritised primary healthcare through the ongoing renovation, rehabilitation, equipping and provision of solar power to primary healthcare centres across the state.\n“Our conviction is that quality healthcare must begin close to where our people live, and that no community should be left behind simply because of its geographical location,” he said.\nThe governor maintained that healthcare investment must translate into improved access, affordability and better health outcomes, rather than remain confined to the construction and renovation of facilities.\nEarlier, the Commissioner for Health, Dr. Joseph Onojaeme, represented by the Permanent Secretary, Dr. Gloria Patrick-Ferife, said the summit would provide an opportunity to evaluate the state’s progress, identify outstanding difficulties and determine the next steps for sustainable healthcare development.\nShe described the gathering as a call to translate shared ambitions into practical commitments capable of improving the lives of residents.\nAccording to her, discussions at the summit would focus on six major priorities, including presenting evidence of improvements in Primary Healthcare (PHC) delivery through the IMPACT Project.\nOther areas of focus include developing sustainable maintenance strategies for existing facilities, improving service delivery and planning the renovation of the remaining 142 PHC facilities under the Basic Health Care Provision Fund (BHCPF).\nThe summit would also examine ways of strengthening coordination and accountability between state and local government institutions, as well as developing and sustaining the health workforce through a structured recruitment process.\nTrusted reporting and sharp analysis on the stories shaping Nigeria and the world, in your inbox.",
+    "author_name": "The Guardian Nigeria News",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-10T16:00:52+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — kidney disease",
+      "page_fetched": true
+    },
+    "collected_at": "2026-12-10T17:18:58+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "policy",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "Nigerian state cuts dialysis cost; kidney access policy, local scope",
+      "at": "2026-12-10T17:19:17+00:00"
+    }
+  },
+  {
+    "id": "rss:f59425b10a8ea6dd",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcFZlTy0zb0tha1A2cm5WNzdDWjVqU3M5dUw5NVY1R0NSeUxvSkNEZFNOaHpqTDdSazNwRFVHb3Z1UWFESTdSNXhjMzJqQWt4ZGJjVGdkSzNOVFlKeWQyV3pqT09HVU8tNGFsSjBGa0NvMWlfNHdaRTc1NXBTMGNGdjlvd2tVb3ZvRkdEVmNCelpIZw?oc=5",
+    "title": "Higher Normal-Range Albuminuria Tied to Death, CV Events in CKD",
+    "text": "Higher Normal-Range Albuminuria Tied to Death, CV Events in CKD AJMC",
+    "author_name": "AJMC",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-10T16:14:24+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — kidney disease"
+    },
+    "collected_at": "2026-12-10T17:18:58+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "Normal-range albuminuria linked to death and CV events in CKD",
+      "at": "2026-12-10T17:19:09+00:00"
     }
   }
 ]

@@ -658,5 +658,49 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-10-opinion-paper-draws-lessons-from-obeticholic-acid-for-drug-development",
+    "headline": "Opinion paper draws lessons from obeticholic acid for drug development in rare, slowly progressive diseases",
+    "dek": "A Journal of Hepatology opinion paper reviews the development, approval and fate of obeticholic acid in primary biliary cholangitis and its wider implications.",
+    "body": "An opinion paper in the Journal of Hepatology examines what the development, regulatory approval and eventual fate of obeticholic acid (OCA) as a second-line therapy for primary biliary cholangitis (PBC) can teach drug developers.\n\nAccording to the paper, the discussions surrounding OCA have had major repercussions within the scientific community, among regulatory authorities and among patients.\n\nThe paper says many of the challenges are not specific to PBC. It states that they have wider implications for the study of slowly progressive rare diseases and for the use of surrogate markers in drug development.\n\nThe article sets out the needs, hurdles, failures and hopes associated with developing novel therapies for immune-mediated liver diseases. It is titled \"Benefits, risks and costs of new drugs for rare and slowly progressive diseases: Lessons to be learned from obeticholic acid.\"",
+    "key_quote": "Many of the challenges are not specific to PBC but have wider implications for the study of slowly progressive rare diseases",
+    "tags": [
+      "liver",
+      "therapeutics",
+      "policy",
+      "access"
+    ],
+    "people": [],
+    "for_patients": "",
+    "category": "research",
+    "score": 6.0,
+    "created_at": "2026-12-10T17:20:01+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The article is thin. It paraphrases the source abstract sentence by sentence and adds no findings, arguments, specific lessons or data. A reader learns almost nothing beyond the headline and dek: that an opinion paper discusses OCA in PBC and its wider implications.",
+        "The body ends by repeating the paper's title and the generic list of 'needs, hurdles, failures and hopes', which pads the piece without informing the reader. It never says what the lessons actually are."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://www.journal-of-hepatology.eu/article/S0168-8278(26)03000-X/fulltext?rss=yes"
+    },
+    "mentions": [],
+    "source": {
+      "id": "rss:9933b7a6dadd0e77",
+      "source": "rss",
+      "url": "https://www.journal-of-hepatology.eu/article/S0168-8278(26)03000-X/fulltext?rss=yes",
+      "title": "Benefits, risks and costs of new drugs for rare and slowly progressive diseases: Lessons to be learned from obeticholic acid",
+      "author_name": "Journal of Hepatology (2026)",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "extra": {
+        "feed": "Journal of Hepatology"
+      }
+    },
+    "status": "held"
   }
 ]
