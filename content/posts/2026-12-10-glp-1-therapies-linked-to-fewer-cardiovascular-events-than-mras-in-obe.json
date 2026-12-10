@@ -1,9 +1,9 @@
 {
   "slug": "2026-12-10-glp-1-therapies-linked-to-fewer-cardiovascular-events-than-mras-in-obe",
-  "headline": "GLP-1 therapies linked to fewer cardiovascular events than MRAs in obesity with resistant hypertension",
-  "dek": "An observational analysis of about 8,300 US adults found MRAs lowered blood pressure more, while GLP-1-based therapies were associated with fewer cardiovascular events.",
-  "body": "A team at Hannover Medical School (MHH) has compared two treatment approaches in people with overweight or obesity and resistant hypertension. The study was published in eClinicalMedicine.\n\nResistant hypertension describes blood pressure that stays above target despite treatment with three or more antihypertensive medicines. It raises the risk of stroke, heart attack and chronic kidney disease. Guidelines recommend mineralocorticoid receptor antagonists (MRAs), such as spironolactone or eplerenone, which block the hormone aldosterone. They are considered particularly effective in people who are overweight or obese, because adipose tissue produces substances that increase aldosterone production.\n\nThe team, led by Professor Dr Bernhard Schmidt, senior registrar in the Department of Nephrology and Hypertension, asked whether GLP-1 receptor agonists (GLP-1-RAs), such as semaglutide or tirzepatide, could be an alternative for these patients. The researchers analysed data from a medical research platform covering about 8,300 US adults who were overweight or obese and had resistant hypertension. One group had received GLP-1-RA treatment and the other had been treated with MRAs.\n\nMRAs lowered blood pressure more significantly, but GLP-1-RAs were more effective at preventing cardiovascular events. The study is observational, and the report noted that prospective trials are needed to determine whether GLP-1-based therapies can complement standard treatment.\n\nSchmidt explained that the target blood pressure range is individual and depends on underlying conditions and existing complications.",
-  "key_quote": "blood pressure cannot be reduced to within the target range despite the simultaneous use of three different classes of antihypertensive medication",
+  "headline": "GLP-1 drugs matched MRAs on blood pressure and were linked to fewer heart events in obesity with resistant hypertension",
+  "dek": "In about 8,300 matched US adults, semaglutide or tirzepatide lowered blood pressure about as much as spironolactone or eplerenone, with fewer major cardiovascular events, in an observational eClinicalMedicine study.",
+  "body": "Researchers at Hannover Medical School (MHH) in Germany compared two add-on treatments for people with overweight or obesity whose blood pressure stays high despite three antihypertensive drugs. Their retrospective study appears in eClinicalMedicine.\n\nGuidelines name mineralocorticoid receptor antagonists (MRAs), such as spironolactone or eplerenone, as the usual fourth-line medicine for resistant hypertension. The team, led by Bernhard Schmidt of the Department of Nephrology and Hypertension, asked whether GLP-1 receptor agonists (semaglutide or tirzepatide) could be an option for people who also carry excess weight (BMI above 27).\n\nUsing health records from 67 US healthcare organisations in the TriNetX network, the authors matched 4,153 adults who started a GLP-1 drug with 4,153 who started an MRA between 2017 and 2025. Median follow-up was 1.4 years.\n\n- **Blood pressure:** after 12 weeks systolic pressure fell by 5.7 mmHg with GLP-1 drugs and 6.3 mmHg with MRAs, a difference that was not statistically significant.\n- **Heart events:** major adverse cardiovascular events occurred in 3.5% of the GLP-1 group and 5.9% of the MRA group (hazard ratio 0.63).\n- **Kidneys and potassium:** major kidney events, acute kidney injury and high potassium were also less frequent with GLP-1 drugs.\n- **Weight:** BMI fell by 1.7 kg/m² (about 4.7% of body weight) in the GLP-1 group.\n\nBecause the study is observational, the authors caution that it cannot prove cause and effect, and that adherence and doses were unknown. They suggest GLP-1 drugs may be an alternative or complementary option, and call for randomised trials. A correction to the paper later updated the pre-matching cohort counts; the matched groups and results did not change.\n\nMHH announced the findings in a press release, also reported by [Medical Xpress](https://medicalxpress.com/news/2026-12-weight-loss-complementary-treatment-high.html).",
+  "key_quote": "",
   "tags": [
     "obesity",
     "glp-1",
@@ -15,30 +15,32 @@
   ],
   "for_patients": "",
   "category": "research",
-  "score": 6.0,
+  "score": 9.5,
   "created_at": "2026-12-10T11:09:35+00:00",
   "checker": {
     "pass": true,
     "issues": [],
-    "note": "patient box removed by fact-check"
+    "note": "rewritten by editor from the eClinicalMedicine paper (PMC13545350) and its corrigendum; original version used Medical Xpress"
   },
   "embed": {
     "type": "link",
-    "url": "https://medicalxpress.com/news/2026-12-weight-loss-complementary-treatment-high.html"
+    "url": "https://doi.org/10.1016/j.eclinm.2026.104176"
   },
   "mentions": [],
   "source": {
-    "id": "rss:d24f4637b7b8f42f",
+    "id": "doi:10.1016/j.eclinm.2026.104176",
     "source": "rss",
-    "url": "https://medicalxpress.com/news/2026-12-weight-loss-complementary-treatment-high.html",
-    "title": "Weight-loss injection could be complementary treatment for high blood pressure in people with obesity",
-    "author_name": "Medical Xpress",
+    "url": "https://doi.org/10.1016/j.eclinm.2026.104176",
+    "title": "Comparative effectiveness of GLP-1 receptor agonists versus mineralocorticoid receptor antagonists as fourth-line pharmacological therapy in patients with resistant hypertension and overweight or obesity: a retrospective multicenter cohort study in the USA",
+    "author_name": "eClinicalMedicine",
     "author_handle": "",
     "author_url": "",
-    "published_at": "2026-12-09T21:50:01+00:00",
+    "published_at": "2026-08-29T00:00:00+00:00",
     "extra": {
-      "feed": "Google News — obesity",
-      "page_fetched": true
+      "feed": "eClinicalMedicine",
+      "journal": "eClinicalMedicine",
+      "page_fetched": true,
+      "also_reported": "https://medicalxpress.com/news/2026-12-weight-loss-complementary-treatment-high.html"
     }
   },
   "status": "ready"
