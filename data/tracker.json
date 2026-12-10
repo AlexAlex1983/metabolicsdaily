@@ -249,5 +249,17 @@
     "date_basis": "event",
     "v": 1,
     "at": "2026-12-10T09:00:17+00:00"
+  },
+  "2026-12-10-mhra-issues-insulin-pump-safety-guidance-after-reports-of-serious-harm": {
+    "kind": "policy",
+    "body": "Medicines and Healthcare products Regulatory Agency (MHRA)",
+    "subject": "guidance on the safe use of insulin pumps",
+    "condition": "",
+    "country": "UK",
+    "outcome": "strategy / report published",
+    "date": "2026-12-10",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-10T15:06:18+00:00"
   }
 }
