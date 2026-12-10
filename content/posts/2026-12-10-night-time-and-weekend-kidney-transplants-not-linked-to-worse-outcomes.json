@@ -49,5 +49,7 @@
       "first_author": "Ayham Mohammad Hussein"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-10T10:00:21+00:00",
+  "shared": {}
 }
