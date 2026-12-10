@@ -47,5 +47,7 @@
       "first_author": "Alexandra Sawyer"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-10T14:33:14+00:00",
+  "shared": {}
 }
