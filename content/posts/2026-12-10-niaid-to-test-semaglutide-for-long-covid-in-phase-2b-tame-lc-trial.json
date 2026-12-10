@@ -1,0 +1,43 @@
+{
+  "slug": "2026-12-10-niaid-to-test-semaglutide-for-long-covid-in-phase-2b-tame-lc-trial",
+  "headline": "NIAID to test semaglutide for long COVID in phase 2b Tame-LC trial",
+  "dek": "The NIAID-led trial will randomise up to 774 people aged 12 to 70 to once-weekly semaglutide or placebo for six months at about 75 US sites.",
+  "body": "The US National Institute of Allergy and Infectious Diseases (NIAID) will evaluate semaglutide (Wegovy, Ozempic; Novo Nordisk) as a potential long COVID treatment in a phase 2b trial called Tame-LC. The study will enrol up to 774 adults and adolescents aged 12 to 70 years at about 75 US clinical sites. Novo Nordisk contributed to protocol development and is supplying semaglutide and matching placebo.\n\nTame-LC is randomised, double-blind and placebo-controlled, and is registered as NIAID Protocol 26-0003. Participants will receive once-weekly subcutaneous semaglutide, titrated to 1.0 mg or 2.4 mg, or placebo for six months. Total study duration is expected to be about two years, and the trial is running under an Investigational New Drug application.\n\nThe primary end point is change in overall health-related quality of life at six months, measured with the PROMIS-29+2 instrument. Secondary and subgroup analyses will assess fatigue, cognitive impairment, post-exertional malaise and dysautonomia, including postural orthostatic tachycardia syndrome. Investigators will also examine outcomes among adolescent participants.\n\nTame-LC is the only GLP-1 receptor agonist trial within RECOVER-TLC, an NIAID-led initiative in partnership with the Foundation for the National Institutes of Health. No therapy currently holds FDA approval for long COVID, which affects an estimated 65 million people worldwide and 6% to 7% of US adults. According to the announcement, published research on GLP-1 receptor agonists provides a biological rationale for testing the class against mechanisms such as chronic inflammation, neuroinflammation and vascular dysfunction.\n\n\"Long COVID is a debilitating, multisystem condition,\" said Michelle Skinner Moore, vice president of medical affairs at Novo, in the announcement. Moore said the collaboration reflects the company's view that GLP-1 science extends beyond metabolic disease.",
+  "key_quote": "Long COVID is a debilitating, multisystem condition,",
+  "tags": [
+    "glp-1",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [
+    "Michelle Skinner Moore"
+  ],
+  "for_patients": "A US government-led trial will test whether the weight-loss and diabetes drug semaglutide, given weekly for six months, can improve quality of life in people aged 12 to 70 with long COVID. No long COVID treatment is currently FDA-approved.",
+  "category": "approvals",
+  "score": 6.0,
+  "created_at": "2026-12-10T15:03:07+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.contagionlive.com/view/nih-trial-to-test-semaglutide-as-a-long-covid-treatment"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:ebd191d06eec4961",
+    "source": "rss",
+    "url": "https://www.contagionlive.com/view/nih-trial-to-test-semaglutide-as-a-long-covid-treatment",
+    "title": "NIH Trial to Test Semaglutide as a Long COVID Treatment",
+    "author_name": "Contagion Live",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-10T14:55:15+00:00",
+    "extra": {
+      "feed": "Google News — GLP-1",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

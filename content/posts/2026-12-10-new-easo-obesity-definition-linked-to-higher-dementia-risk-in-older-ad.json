@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-10-new-easo-obesity-definition-linked-to-higher-dementia-risk-in-older-ad",
+  "headline": "New EASO obesity definition linked to higher dementia risk in older adults, study finds",
+  "dek": "An observational analysis of two ageing cohorts found that obesity under the EASO framework was associated with higher dementia risk, while EASO-defined overweight was associated with lower risks.",
+  "body": "The newly proposed European Association for the Study of Obesity (EASO) framework reclassifies obesity status in older adults, and that status is associated with dementia and mortality, according to a study published online in Neurology.\n\nXin-Yue Li, from Guangdong Pharmaceutical University in Guangzhou, China, and colleagues used data from the English Longitudinal Study on Aging (ELSA) and the China Health and Retirement Longitudinal Study (CHARLS). They compared the prevalence of obesity under the EASO framework with that under traditional body mass index (BMI) criteria, and examined how each classification related to incident dementia and mortality.\n\nOf 18,944 participants, 17,617 were included in the dementia analysis and 18,197 in the mortality analysis. Under the EASO framework, 24.9% of CHARLS participants and 37.7% of ELSA participants were classified as having obesity.\n\nEASO-defined overweight was associated with lower dementia and mortality risks than normal weight, with pooled hazard ratios of 0.61 and 0.32 respectively. EASO-defined obesity was associated with increased dementia risk (pooled hazard ratio 1.93) when normal weight without comorbidity was the reference. Similar patterns were seen with BMI-defined obesity, but the associations seen for overweight were not captured by BMI.\n\n\"These findings underscore the inadequacy of using BMI alone to define obesity,\" co-author Rui Zhou, also from Guangdong Pharmaceutical University, said in a statement. \"The results support the integration of body fat distribution and other health conditions into classifying obesity.\"",
+  "key_quote": "These findings underscore the inadequacy of using BMI alone to define obesity",
+  "tags": [
+    "obesity",
+    "diagnostics",
+    "guidelines"
+  ],
+  "people": [
+    "Xin-Yue Li",
+    "Rui Zhou"
+  ],
+  "for_patients": "A study of older adults in England and China found that obesity defined by a new European framework, which looks beyond BMI alone, was linked to a higher risk of dementia. The study shows an association, not cause.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-10T15:02:52+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://medicalxpress.com/news/2026-12-obesity-criteria-reveal-link-higher.html"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:1e01bde2f8b80b2d",
+    "source": "rss",
+    "url": "https://medicalxpress.com/news/2026-12-obesity-criteria-reveal-link-higher.html",
+    "title": "New obesity criteria reveal a link between obesity and higher dementia risk in older adults",
+    "author_name": "Medical Xpress",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-10T14:00:02+00:00",
+    "extra": {
+      "feed": "Google News — obesity",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

@@ -1,34 +1,5 @@
 [
   {
-    "id": "rss:c7246dbe9a23a46c",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbG0xY3dwdFRUb0lneE1GODJyODZCSnVOOXpMYmQzaWMwcFJwNEIzWDRRNE8tT190UC01V21rYkFaM0hsTDdFSVdvUjduZ3VLNkxSSDJmdzl2NFB5OWdxNnhURkVuVllVd2t4aHN0Zm9OQWpTd0cwYWo5Um52dUZXVXh4dHc4UXhsQ3pSZWVNclNsWFBrTmk5RUdubXE2YTlmTGc1aUt1RHZJSWRWWDMyazRPbmNOcC1qTGRmYV9n?oc=5",
-    "title": "Eli Lilly’s New Obesity Drug Clears Late-Stage Clinical Trial",
-    "text": "Eli Lilly’s New Obesity Drug Clears Late-Stage Clinical Trial TradingView",
-    "author_name": "TradingView",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-07T14:50:34+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — metabolic approvals"
-    },
-    "collected_at": "2026-12-10T14:28:28+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "approvals",
-      "author_type": "media",
-      "duplicate": false,
-      "reason": "Lilly obesity drug late-stage trial readout; thin text, underlying trial unclear",
-      "at": "2026-12-10T14:29:04+00:00"
-    }
-  },
-  {
     "id": "rss:6905a79ed036ca45",
     "source": "rss",
     "url": "https://www.ajmc.com/view/glp-1-use-linked-to-less-joint-pain-effusion-in-psoriatic-arthritis",
@@ -54,74 +25,16 @@
       "category": "research",
       "author_type": "media",
       "duplicate": false,
-      "reason": "Real-world GLP-1 and psoriatic arthritis data from ACR conference",
-      "at": "2026-12-10T14:28:39+00:00"
-    }
-  },
-  {
-    "id": "rss:a75c0106fd9a0afe",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZFdUWkllcnF4SXkyekFudXhtXzdZYzhyazJUWUlNMklLbFduM210RVpseUxDbnMzR2FPRUZLeHl5UWIydVhmZHNUbUJVbWJKUkZNc3R0NDc4RTl3MVFMVkFDc3pzelZleUxta2JKcUFqWlcwa05OUzB4OGRWT0t6MVZPY0xCTUhtYXBuM21rei1lZEd1ZEZBUE41YVVtZHpOTENNZlp2X0dmY0VXbzNaM2VwSXZoM2VBcUVDRy1kY3h4b25ldG9YWjBidkZxeU44d284OGFHQzJkUXc?oc=5",
-    "title": "Childhood obesity threatens the long-term health of younger generations – and it’s on the rise around the world",
-    "text": "Childhood obesity threatens the long-term health of younger generations – and it’s on the rise around the world The Conversation",
-    "author_name": "The Conversation",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-10T13:15:52+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — obesity"
-    },
-    "collected_at": "2026-12-10T14:28:28+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "voices",
-      "author_type": "media",
-      "duplicate": false,
-      "reason": "Expert-written piece on rising childhood obesity globally",
-      "at": "2026-12-10T14:28:39+00:00"
-    }
-  },
-  {
-    "id": "rss:1e01bde2f8b80b2d",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNczZieW44c0lTbE9ySl9RVnp3XzRkZ2M4b3FtNGFfVVIwcXpCZkJLdnA1UFFGdmZKYXFrTW5DR3BBaUY2SlhiRk5ZLU1LckxHQnZpRGRqTUJBeVpnbWw3M29DU3N5V09WVXhGZW1GVHdCcVBqZkNnRUltZUdZNU9XQlJ0cEloUQ?oc=5",
-    "title": "New obesity criteria reveal a link between obesity and higher dementia risk in older adults",
-    "text": "New obesity criteria reveal a link between obesity and higher dementia risk in older adults Medical Xpress",
-    "author_name": "Medical Xpress",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-10T14:00:02+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — obesity"
-    },
-    "collected_at": "2026-12-10T14:28:28+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "research",
-      "author_type": "media",
-      "duplicate": false,
-      "reason": "New obesity criteria linked to dementia risk in older adults",
-      "at": "2026-12-10T14:28:39+00:00"
+      "reason": "Real-world GLP-1 data in psoriatic arthritis from ACR; obesity-linked but niche",
+      "at": "2026-12-10T15:02:35+00:00"
     }
   },
   {
     "id": "rss:bb71cf59996ef0ee",
     "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZHR4YkgxMHdycXZyZnJ0NnRSVENuaGxTaWZfaTNNSUpQellXbVRkM0VmRWQ3T1lBdlBJVVhjN1VSV2dvbFpRbkhCYmFydm5JUGM0VXJ1ODhuVG0tc042dndyTWpkQ1I2QVVMQndsTW92TVBxR3NyUGRxU0M0cjFZRjdpNWlWWTVBMmN4cUhKdUU3TXJmYmVvX1RXWWZIdjN0N28zNkRrRjV3UjNnQTNFUFV3?oc=5",
+    "url": "https://www.infectiousdiseaseadvisor.com/news/semaglutide-treatment-linked-to-improvements-in-disordered-eating/",
     "title": "Semaglutide Treatment Linked to Improvements in Disordered Eating",
-    "text": "Semaglutide Treatment Linked to Improvements in Disordered Eating Infectious Disease Advisor",
+    "text": "Semaglutide Treatment Linked to Improvements in Disordered Eating Infectious Disease Advisor\n\nARTICLE PAGE TEXT:\nHealthDay News — For individuals seeking obesity treatment, semaglutide is associated with improvements in several measures of disordered eating, eating disorder symptoms, and body image concerns, according to a study published online Nov. 15 in the International Journal of Eating Disorders to coincide with presentation at Obesity Week, held from Nov. 14 to 17 in Washington, D.C.\nKeely C. Allison, Ph.D., from the University of Pennsylvania Perelman School of Medicine in Philadelphia, and colleagues examined disordered eating attitudes and behaviors in 120 individuals seeking obesity treatment, randomized in a 3:2 ratio to semaglutide 2.4 mg or placebo, both with lifestyle intervention. At baseline and weeks 20, 40, and 60, binge control and eating disorder psychopathology were evaluated.\nThe researchers found that at several time points, mean reductions from baseline in loss of control, global eating disorder pathology, weight and shape concern, drive for thinness, and body dissatisfaction were significantly greater with semaglutide versus placebo. Binge frequency reductions did not differ significantly between the groups. Among participants reporting baseline binge episodes and those who had full or subthreshold binge-eating disorder (31 and 18 individuals, respectively), the likelihood of achieving abstinence was increased with semaglutide versus placebo. With semaglutide, reliable deteriorations in eating psychopathology, new onset of binge eating, and compensatory behaviors were rare and symptom emergence was not higher.\n“These results are encouraging, particularly for patients who struggle with both obesity and binge eating,” Allison said in a statement. “At the same time, our findings highlight the importance of routinely assessing eating behaviors throughout treatment , particularly in patients with an eating disorder history, so that patients who develop concerning symptoms can receive appropriate care.”\nSeveral authors disclosed ties to the biopharmaceutical industry.",
     "author_name": "Infectious Disease Advisor",
     "author_handle": "",
     "author_url": "",
@@ -133,7 +46,8 @@
       "comments": 0
     },
     "extra": {
-      "feed": "Google News — GLP-1"
+      "feed": "Google News — GLP-1",
+      "page_fetched": true
     },
     "collected_at": "2026-12-10T14:28:28+00:00",
     "triage": {
@@ -141,8 +55,8 @@
       "category": "research",
       "author_type": "media",
       "duplicate": false,
-      "reason": "Semaglutide and disordered eating; thin summary of a possible study",
-      "at": "2026-12-10T14:28:48+00:00"
+      "reason": "Semaglutide and disordered eating association; secondary study coverage",
+      "at": "2026-12-10T15:02:35+00:00"
     }
   },
   {
@@ -170,37 +84,8 @@
       "category": "research",
       "author_type": "media",
       "duplicate": false,
-      "reason": "Cancer rise in dialysis patients; study details unclear",
-      "at": "2026-12-10T14:28:48+00:00"
-    }
-  },
-  {
-    "id": "rss:dce34f0bbd44c1e9",
-    "source": "rss",
-    "url": "https://link.springer.com/article/10.1007/s00125-026-06941-w",
-    "title": "Long non-coding RNAs as a novel source of beta cell autoantigens in type 1 diabetes",
-    "text": "Aims/hypothesis",
-    "author_name": "Diabetologia",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-10T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Diabetologia"
-    },
-    "collected_at": "2026-12-10T14:28:28+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "research",
-      "author_type": "organisation",
-      "duplicate": false,
-      "reason": "Type 1 diabetes autoantigen study; summary is very thin",
-      "at": "2026-12-10T14:28:48+00:00"
+      "reason": "Cancer rates among dialysis patients; kidney relevance, limited detail",
+      "at": "2026-12-10T15:02:35+00:00"
     }
   },
   {
@@ -225,11 +110,69 @@
     "collected_at": "2026-12-10T14:28:28+00:00",
     "triage": {
       "score": 6.0,
-      "category": "policy",
+      "category": "research",
       "author_type": "organisation",
       "duplicate": false,
-      "reason": "Expert opinion on obeticholic acid lessons for rare liver diseases",
-      "at": "2026-12-10T14:28:48+00:00"
+      "reason": "Journal of Hepatology opinion on obeticholic acid lessons for PBC drug development",
+      "at": "2026-12-10T15:02:35+00:00"
+    }
+  },
+  {
+    "id": "rss:ea39ebfa283226f1",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOczl1UHk2U0pHU2VYZVllTm9URi1sMGlHaG5QMmxHbWltbVFCZUcyQnpKOVNfSGJVeUxnLTRsS3ZoaDNpOHl0NHBzUXJheUUtQXd6SjdDSDdIRnI2Q1E1VDBCbHRxM3ZPQmhxNnZCOWk4RmFZaUp0RGktQlJyWTFTTk52VXlRVVE2dV9FaXZ6WjFJTU5HTE1uUllxRlp6dGRJd01GVA?oc=5",
+    "title": "Health AI regulatory confusion continues, and FDA warns telehealth GLP-1 marketers",
+    "text": "Health AI regulatory confusion continues, and FDA warns telehealth GLP-1 marketers STAT",
+    "author_name": "STAT",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-10T14:33:50+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — GLP-1"
+    },
+    "collected_at": "2026-12-10T15:02:24+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "policy",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "FDA warning to telehealth GLP-1 marketers; AI regulation mostly off-topic",
+      "at": "2026-12-10T15:02:35+00:00"
+    }
+  },
+  {
+    "id": "rss:1df661e8405a957b",
+    "source": "rss",
+    "url": "https://www.nature.com/articles/s41366-026-02270-5",
+    "title": "Long-term trends in planetary health diet adherence and its association with obesity among Korean adults: a nationwide cross-sectional study (2016–2024)",
+    "text": "International Journal of Obesity, Published online: 10 December 2026; doi:10.1038/s41366-026-02270-5 Long-term trends in planetary health diet adherence and its association with obesity among Korean adults: a nationwide cross-sectional study (2016–2024)",
+    "author_name": "International Journal of Obesity, Published online: 2026-12-10; | doi:10.1038/s41366-026-02270-5",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-10T00:00:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "International Journal of Obesity"
+    },
+    "collected_at": "2026-12-10T15:02:24+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "Korean study linking planetary health diet adherence with obesity trends",
+      "at": "2026-12-10T15:02:35+00:00"
     }
   }
 ]
