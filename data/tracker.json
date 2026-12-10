@@ -237,5 +237,17 @@
     "date_basis": "event",
     "v": 1,
     "at": "2026-12-10T08:00:19+00:00"
+  },
+  "2026-12-10-mbx-4291-monthly-glp-1-gip-prodrug-shows-up-to-10-6-weight-loss-at-12": {
+    "kind": "readout",
+    "body": "MBX Biosciences",
+    "subject": "MBX 4291",
+    "condition": "obesity",
+    "country": "",
+    "outcome": "results reported",
+    "date": "2026-12-09",
+    "date_basis": "event",
+    "v": 1,
+    "at": "2026-12-10T09:00:17+00:00"
   }
 }
