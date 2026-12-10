@@ -237,5 +237,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-10T06:00:12+00:00"
+  },
+  "2026-12-10-medicare-contractors-propose-wider-cgm-coverage-for-people-with-type-2": {
+    "kind": "policy",
+    "body": "Medicare's durable medical equipment contractors",
+    "subject": "local coverage determination (LCD) L33822",
+    "condition": "type 2 diabetes",
+    "country": "",
+    "outcome": "proposed / consultation",
+    "date": "2026-12-03",
+    "date_basis": "event",
+    "v": 1,
+    "at": "2026-12-10T08:00:19+00:00"
   }
 }
