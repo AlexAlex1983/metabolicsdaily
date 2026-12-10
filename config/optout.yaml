@@ -2,11 +2,13 @@
 # Add X handles (no @), LinkedIn profile URLs, or names.
 x_handles: []
 linkedin_urls: []
-names: []
+names:
+  - "2 Minute Medicine"   # copyright request 10 Dec 2026: licensed content, not used as a source
 
 # Published articles to take down (slug of the article).
 # The next build removes the page, and it is never re-published.
-takedown: []
+takedown:
+  - 2026-12-09-inventiva-reports-all-nativ3-patients-have-completed-72-week-lanifibra   # 2 Minute Medicine copyright request, 10 Dec 2026
 # Old article URLs that should send readers (and Google) to a live article instead of a 404:
 # old slug: live slug.
 redirects: {}
