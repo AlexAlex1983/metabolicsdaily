@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-10-glp-1-therapies-linked-to-fewer-cardiovascular-events-than-mras-in-obe",
+  "headline": "GLP-1 therapies linked to fewer cardiovascular events than MRAs in obesity with resistant hypertension",
+  "dek": "An observational analysis of about 8,300 US adults found MRAs lowered blood pressure more, while GLP-1-based therapies were associated with fewer cardiovascular events.",
+  "body": "A team at Hannover Medical School (MHH) has compared two treatment approaches in people with overweight or obesity and resistant hypertension. The study was published in eClinicalMedicine.\n\nResistant hypertension describes blood pressure that stays above target despite treatment with three or more antihypertensive medicines. It raises the risk of stroke, heart attack and chronic kidney disease. Guidelines recommend mineralocorticoid receptor antagonists (MRAs), such as spironolactone or eplerenone, which block the hormone aldosterone. They are considered particularly effective in people who are overweight or obese, because adipose tissue produces substances that increase aldosterone production.\n\nThe team, led by Professor Dr Bernhard Schmidt, senior registrar in the Department of Nephrology and Hypertension, asked whether GLP-1 receptor agonists (GLP-1-RAs), such as semaglutide or tirzepatide, could be an alternative for these patients. The researchers analysed data from a medical research platform covering about 8,300 US adults who were overweight or obese and had resistant hypertension. One group had received GLP-1-RA treatment and the other had been treated with MRAs.\n\nMRAs lowered blood pressure more significantly, but GLP-1-RAs were more effective at preventing cardiovascular events. The study is observational, and the report noted that prospective trials are needed to determine whether GLP-1-based therapies can complement standard treatment.\n\nSchmidt explained that the target blood pressure range is individual and depends on underlying conditions and existing complications.",
+  "key_quote": "blood pressure cannot be reduced to within the target range despite the simultaneous use of three different classes of antihypertensive medication",
+  "tags": [
+    "obesity",
+    "glp-1",
+    "cardiometabolic",
+    "therapeutics"
+  ],
+  "people": [
+    "Bernhard Schmidt"
+  ],
+  "for_patients": "",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-10T11:09:35+00:00",
+  "checker": {
+    "pass": true,
+    "issues": [],
+    "note": "patient box removed by fact-check"
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://medicalxpress.com/news/2026-12-weight-loss-complementary-treatment-high.html"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:d24f4637b7b8f42f",
+    "source": "rss",
+    "url": "https://medicalxpress.com/news/2026-12-weight-loss-complementary-treatment-high.html",
+    "title": "Weight-loss injection could be complementary treatment for high blood pressure in people with obesity",
+    "author_name": "Medical Xpress",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-09T21:50:01+00:00",
+    "extra": {
+      "feed": "Google News — obesity",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-10-cardiac-abnormalities-seen-in-about-a-quarter-of-children-with-cirrhos",
+  "headline": "Cardiac abnormalities seen in about a quarter of children with cirrhosis listed for liver transplant",
+  "dek": "A Journal of Hepatology commentary highlights a single-centre study of 386 paediatric liver transplant recipients that reports raised left ventricular mass and signs of cardiac dysfunction.",
+  "body": "A commentary in the Journal of Hepatology highlights a paper by Bashir and colleagues on the management of children with cirrhosis who require liver transplantation (LT). The commentary describes the paper as \"potentially pivotal\".\n\nAccording to the commentary, the authors report on a single, high-volume centre cohort of 386 paediatric LT recipients over a 10-year period. Among children with cirrhosis listed for LT, 24% had elevated left ventricular mass indexed to height2.7 (LVMI), and 25% showed echocardiographic signs of cardiac dysfunction.\n\nThe commentary says the paper is noteworthy because there are currently no reliable prognostic markers to guide the management of children before LT. It describes LT as the gold-standard therapy for both paediatric end-stage liver disease and many inborn errors of metabolism.",
+  "key_quote": "a potentially pivotal paper on the management of children with cirrhosis requiring liver transplantation (LT)",
+  "tags": [
+    "liver",
+    "cirrhosis",
+    "transplant",
+    "paediatrics",
+    "cardiometabolic"
+  ],
+  "people": [
+    "Bashir"
+  ],
+  "for_patients": "In one hospital's study, about a quarter of children with cirrhosis waiting for a liver transplant had higher heart muscle mass, and a quarter showed signs of heart dysfunction on heart scans.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-10T11:09:01+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.journal-of-hepatology.eu/article/S0168-8278(26)03066-7/fulltext?rss=yes"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:e11743fa5d04deb9",
+    "source": "rss",
+    "url": "https://www.journal-of-hepatology.eu/article/S0168-8278(26)03066-7/fulltext?rss=yes",
+    "title": "Monitoring the heart to improve survival of pediatric liver transplantation candidates",
+    "author_name": "Journal of Hepatology (2026)",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-09T00:00:00+00:00",
+    "extra": {
+      "feed": "Journal of Hepatology"
+    }
+  },
+  "status": "ready"
+}

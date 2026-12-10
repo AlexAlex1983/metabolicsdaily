@@ -1,0 +1,51 @@
+{
+  "slug": "2026-12-10-three-cardiometabolic-phenotypes-of-gestational-diabetes-linked-to-fet",
+  "headline": "Three cardiometabolic phenotypes of gestational diabetes linked to fetal growth and birth outcomes",
+  "dek": "A two-cohort study from Chongqing and Shanghai found that routinely available markers identified three GDM phenotypes, with higher-risk groups showing greater fetal growth and higher odds of large-for-gestational-age birth.",
+  "body": "Researchers have identified three reproducible cardiometabolic phenotypes of gestational diabetes mellitus (GDM) using routinely available glycaemic and cardiometabolic markers, according to a study in Cardiovascular diabetology. The authors noted that GDM shows substantial heterogeneity that oral glucose tolerance test (OGTT) thresholds alone may not fully capture.\n\nThe discovery cohort was a retrospective group of 860 women with singleton pregnancies and GDM in Chongqing. A prospective external validation cohort in Shanghai included 897 women. K-medoids clustering used fasting, 1-hour and 2-hour OGTT glucose, maternal age, prepregnancy body mass index and second-trimester lipid measures. In the discovery cohort, fetal growth was assessed with serial ultrasonography and generalized linear mixed models.\n\nIn Chongqing, phenotype 1 (n = 249) had low cardiometabolic risk, phenotype 2 (n = 421) intermediate risk and phenotype 3 (n = 190) high risk. Compared with phenotype 1, phenotypes 2 and 3 showed greater estimated fetal weight and abdominal circumference across gestation, with differences becoming significant from about 27 weeks.\n\nPhenotype 2 was associated with higher odds of large-for-gestational-age (LGA) birth (adjusted odds ratio [aOR] 3.31, 95% CI 1.25-8.72) and caesarean delivery (aOR 1.72, 95% CI 1.15-2.56). Phenotype 3 was associated with higher odds of LGA birth (aOR 7.60, 95% CI 2.85-20.27), caesarean delivery (aOR 2.01, 95% CI 1.27-3.17) and preterm birth (aOR 2.83, 95% CI 1.25-6.44).\n\nWhen the Chongqing-derived algorithm was applied to the Shanghai cohort, the phenotypes showed similar cardiometabolic profiles. Phenotypes 2 and 3 were again associated with higher odds of LGA birth (aOR 1.83, 95% CI 1.05-3.18 and aOR 4.11, 95% CI 2.37-7.16, respectively).\n\nThe authors concluded that the findings support phenotype-based characterisation as a framework for understanding GDM heterogeneity, but said its incremental clinical utility and potential to inform individualised management require further validation.",
+  "key_quote": "Routinely available glycemic and cardiometabolic markers identified reproducible GDM phenotypes associated with distinct fetal growth patterns and pregnancy risks.",
+  "tags": [
+    "diabetes",
+    "pregnancy",
+    "cardiometabolic",
+    "diagnostics"
+  ],
+  "people": [
+    "Yankun Wang",
+    "Qian Yang",
+    "Ximeng Wang"
+  ],
+  "for_patients": "A study of women with gestational diabetes found three groups with different metabolic profiles. Groups with higher metabolic risk had higher odds of a larger baby and caesarean delivery. The authors say more validation is needed before this could guide care.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-10T11:08:46+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43161838/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43161838",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43161838/",
+    "title": "Cardiometabolic phenotypes of gestational diabetes and associations with fetal growth and pregnancy outcomes: a two-cohort study.",
+    "author_name": "Yankun Wang, Qian Yang, Ximeng Wang et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-08T00:00:00+00:00",
+    "extra": {
+      "journal": "Cardiovascular diabetology",
+      "doi": "10.1186/s12933-026-03433-4",
+      "pub_types": [
+        "Journal Article",
+        "Validation Study"
+      ],
+      "first_author": "Yankun Wang"
+    }
+  },
+  "status": "ready"
+}

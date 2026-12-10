@@ -339,5 +339,27 @@
     "title": "Presence of Autoantibodies Can Predict Adult-Onset Type 1 Diabetes Years Before Diagnosis",
     "url": "https://www.usmedicine.com/clinical-topics/diabetes/presence-of-autoantibodies-can-predict-adult-onset-type-1-diabetes-years-before-diagnosis/",
     "why": "source too thin (16 words of text)"
+  },
+  {
+    "at": "2026-12-10T11:08:37+00:00",
+    "id": "rss:7436e8728daaae97",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "AllSci",
+    "title": "Source Bio exits stealth with $38M to develop fat-cell AAV gene therapy for MASH and chronic disease",
+    "url": "https://allsci.com/news/biotech/mash-gene-therapy-source-bio-raises-38m-series-to/",
+    "why": "source too thin (19 words of text)"
+  },
+  {
+    "at": "2026-12-10T11:09:21+00:00",
+    "id": "rss:ef229fbdcb487fdd",
+    "kind": "writer",
+    "score": 6.0,
+    "source": "rss",
+    "author": "Medical Daily",
+    "title": "Lilly says 750,000 Medicare patients have accessed its GLP-1 drugs through the new $50-a-month pilot—but the figure excludes Wegovy users",
+    "url": "https://www.medicaldaily.com/lilly-medicare-glp1-bridge-750000-patients-482215",
+    "why": "writer: Only a headline is usable; the page text is unrelated teasers."
   }
 ]

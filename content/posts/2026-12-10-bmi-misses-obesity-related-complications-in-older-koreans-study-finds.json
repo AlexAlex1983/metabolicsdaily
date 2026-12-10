@@ -1,0 +1,49 @@
+{
+  "slug": "2026-12-10-bmi-misses-obesity-related-complications-in-older-koreans-study-finds",
+  "headline": "BMI misses obesity-related complications in older Koreans, study finds",
+  "dek": "Among Korean adults aged 65 or older with a normal BMI, 86.7 percent had at least one obesity-related complication, according to a study in Metabolism.",
+  "body": "Nearly 87 percent of Korean adults aged 65 or older with a normal body mass index (BMI) have at least one condition classified as an obesity-related complication, according to a study published in *Metabolism: Clinical and Experimental*. The authors say this highlights the limits of BMI as a screening tool in older people.\n\nThe researchers analysed data from 31,830 adults in the Korea National Health and Nutrition Examination Survey, 2019 to 2024. They applied the clinical obesity framework proposed by a Lancet Commission in 2025. Overall, 37.7 percent of adults met the clinical obesity criteria, rising from 19.1 percent among those aged 19 to 34 to 58.3 percent among those aged 65 or older.\n\nBMI's ability to identify adults with multiple obesity-related conditions declined with age. The area under the receiver operating characteristic curve fell from 0.786 in the youngest group to 0.636 in the oldest. At the 25 kg/m² threshold commonly used to define obesity in Korea, BMI identified 70.7 percent of adults aged 19 to 34 with two or more complications, but only 41.3 percent of those aged 65 or older. Among older adults with a normal BMI, 59.2 percent had two or more complications.\n\nWaist circumference and waist-to-height ratio generally performed better than BMI, although their performance also declined with age. The researchers said assessment in middle-aged and older adults should take account of abdominal obesity, body composition, physical function, metabolic health and coexisting conditions alongside weight and BMI.\n\nThe work was led by members of the Korean Society for Obesity Research and Medicine and researchers at Bionutrion. The team said it is exploring a cohort study using real-world data from patients receiving GLP-1-based obesity treatments, examining muscle mass, nutritional status, metabolic health and long-term weight maintenance.",
+  "key_quote": "Among adults aged 65 or older with a normal BMI, 86.7 percent had at least one condition the researchers classified as an obesity-related complication",
+  "tags": [
+    "obesity",
+    "screening",
+    "diagnostics",
+    "glp-1"
+  ],
+  "people": [
+    "Kim Ju-young",
+    "An Sang-joon",
+    "Lee Chul-jin",
+    "Kim Min-jeong",
+    "Kim Choong-ki",
+    "Kim Hwa-jung"
+  ],
+  "for_patients": "A Korean study found that BMI alone missed many obesity-related health problems in people aged 65 and over, including those with a normal BMI. Waist measurements generally picked up these problems better, though less well with age.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-10T11:09:46+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34155"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:5f43b76d7c9f14bc",
+    "source": "rss",
+    "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34155",
+    "title": "BMI misses obesity-related health risks in older Koreans, study finds",
+    "author_name": "Korea Biomedical Review",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-10T01:44:28+00:00",
+    "extra": {
+      "feed": "Google News — obesity",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

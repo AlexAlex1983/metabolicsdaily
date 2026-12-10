@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-10-joyce-habib-glp-1-drug-findings-in-breast-cancer-may-differ-by-tumour",
+  "headline": "Joyce Habib: GLP-1 drug findings in breast cancer may differ by tumour subtype",
+  "dek": "The Fox Chase Cancer Center assistant professor said two SABCS26 talks pointed in opposite directions on GLP-1 drugs, and that the resolution may lie in subtype.",
+  "body": "Joyce Habib, Assistant Professor at Fox Chase Cancer Center, wrote on LinkedIn that two talks at SABCS26 on GLP-1 drugs in breast cancer pointed in opposite directions. She said the resolution may be subtype.\n\nThe first talk, by Joshua Gruber of UT Southwestern, focused on triple-negative breast cancer (TNBC) during chemoimmunotherapy. According to Habib, GLP-1 receptor (GLP-1R) was detected in tumour cells in 35.7% and in the microenvironment in 60.7% of 84 TNBCs. Across 70 breast cancer cell lines, six TNBC lines and two HER2-positive lines expressed it, while no ER-positive line did (p=0.017 for ER-negative enrichment).\n\nIn a receptor-positive TNBC line, Habib wrote, semaglutide drove growth and paclitaxel resistance through cAMP/PKA survival signalling, and knocking out the receptor removed the effect.\n\nThe second talk, by Saba Shaikh of UT Health San Antonio, concerned mostly ER-positive patients on endocrine therapy.\n\nHabib summarised her own view: \"biologically plausible harm in GLP-1R+ TNBC during chemoimmunotherapy, no evidence of harm in ER+ disease, and substantial residual confounding everywhere.\" She added that Friday morning features an entire poster spotlight on GLP-1 and that she will post what it shows.",
+  "key_quote": "biologically plausible harm in GLP-1R+ TNBC during chemoimmunotherapy, no evidence of harm in ER+ disease, and substantial residual confounding everywhere.",
+  "tags": [
+    "glp-1",
+    "obesity",
+    "therapeutics"
+  ],
+  "people": [
+    "Joyce Habib",
+    "Joshua Gruber",
+    "Saba Shaikh"
+  ],
+  "for_patients": "Researchers presented lab and tumour-sample findings on GLP-1 medicines in breast cancer. In one lab model of triple-negative breast cancer, semaglutide promoted cell growth. A commentator saw no evidence of harm in ER-positive disease.",
+  "category": "voices",
+  "score": 6.0,
+  "created_at": "2026-12-10T11:09:19+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://oncodaily.com/voices/joyce-habib-breast-cancer-650713"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:090c650fe5217b16",
+    "source": "rss",
+    "url": "https://oncodaily.com/voices/joyce-habib-breast-cancer-650713",
+    "title": "Joyce Habib: GLP-1 Drugs in Breast Cancer Show Conflicting Findings Across Tumor Subtypes",
+    "author_name": "Oncodaily",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-10T06:39:15+00:00",
+    "extra": {
+      "feed": "Google News — GLP-1",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
