@@ -25,8 +25,8 @@
       "category": "policy",
       "author_type": "media",
       "duplicate": false,
-      "reason": "Delta State dialysis cost cut; state-level kidney care access policy",
-      "at": "2026-12-10T20:09:27+00:00"
+      "reason": "State dialysis cost cut is a kidney-care access policy, but local and thin",
+      "at": "2026-12-10T20:41:10+00:00"
     }
   },
   {
@@ -55,66 +55,8 @@
       "category": "research",
       "author_type": "media",
       "duplicate": false,
-      "reason": "GLP-1 linked to fewer secondary cancers in CLL; conference report",
-      "at": "2026-12-10T20:09:27+00:00"
-    }
-  },
-  {
-    "id": "rss:f818d7b43668f5b9",
-    "source": "rss",
-    "url": "https://www.nature.com/articles/s41366-026-02269-y",
-    "title": "Adverse childhood experiences and achieving healthy weight status in children living with overweight and obesity: a prospective cohort with structural equation modeling",
-    "text": "International Journal of Obesity, Published online: 10 December 2026; doi:10.1038/s41366-026-02269-y Adverse childhood experiences and achieving healthy weight status in children living with overweight and obesity: a prospective cohort with structural equation modeling",
-    "author_name": "International Journal of Obesity, Published online: 2026-12-10; | doi:10.1038/s41366-026-02269-y",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-10T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "International Journal of Obesity"
-    },
-    "collected_at": "2026-12-10T20:09:16+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "research",
-      "author_type": "organisation",
-      "duplicate": false,
-      "reason": "Prospective paediatric cohort on adverse experiences and healthy weight status",
-      "at": "2026-12-10T20:09:37+00:00"
-    }
-  },
-  {
-    "id": "rss:381c49b2976a714d",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdHpjdnNraHZKdnNha3VhOTNQY2ZTTk9vd0FlVkJrdzV4bDhFV0lEUnZBMVVsckhuTXJGSHYzWFA5N3I2Ym9wTE56Zmlmd1Y3dWlHam83Q1ZBRzYyWVJFQmNXcFVXX1VuUjBFandfZ0hTdGNBSUkwbGcybjlidUhSRmgxdWxjUzZOcTJTeXNEcU1CcHY2TDRuOUEwZXBGdFRuTnc?oc=5",
-    "title": "Who Gets to Access Retatrutide? The Ethics of an Emerging Market",
-    "text": "Who Gets to Access Retatrutide? The Ethics of an Emerging Market Medscape",
-    "author_name": "Medscape",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-08T18:21:51+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — metabolic approvals"
-    },
-    "collected_at": "2026-12-10T20:09:16+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "policy",
-      "author_type": "media",
-      "duplicate": false,
-      "reason": "Opinion on retatrutide access ethics in emerging markets",
-      "at": "2026-12-10T20:09:37+00:00"
+      "reason": "Israeli EHR study of GLP-1s and secondary cancers in CLL, conference abstract",
+      "at": "2026-12-10T20:41:10+00:00"
     }
   }
 ]
