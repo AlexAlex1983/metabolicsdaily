@@ -1,1 +1,407 @@
-[]
+[
+  {
+    "id": "rss:27c82f90f9c29587",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbnl4ZkdUSDZNN3Z2ZG55OEZ2T1o1Ukl3bXdCcjBHdVUwelZpaWZ5a0R0TEJBTHdfOVVWT0xmNVExOFF3MnNaTE5IYVlLWUdGb0dOUVFxMGtibFdHWVBUczJZejRMczBmS1VOYmRHMVhuTWx0OEFpeE1uOWxtbDFYOTlMWG9yb0dZSWhlOG0xNG4xSVdfbjZjX0xsMzBSOHFrRmM1WVNOZ2hhMWhiNkE?oc=5",
+    "title": "Sandeep Mallipattu, MD, Named New Chair of RSOM Department of Medicine",
+    "text": "Sandeep Mallipattu, MD, Named New Chair of RSOM Department of Medicine Stony Brook Medicine",
+    "author_name": "Stony Brook Medicine",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-09T21:48:13+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — metabolic appointments"
+    },
+    "collected_at": "2026-12-10T05:08:59+00:00"
+  },
+  {
+    "id": "pubmed:43160640",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43160640/",
+    "title": "Vitamin D-induced hypercalcemia and kidney polyamine degradation drive proximal tubule injury in kidney disease.",
+    "text": "INTRODUCTION: Hypercalcemia affects nearly 1% of acute medical admissions and underlies various disorders, including Autosomal Recessive Infantile Hypercalcemia (ARIH), a rare condition mainly caused by loss-of-function variants in CYP24A1. This gene encodes the enzyme inactivating the biologically active form of vitamin D (1,25-dihydroxyvitamin D3; 1,25D3), a key regulator of mineral homeostasis. ARIH is characterized by elevated 1,25D3 levels and parathyroid hormone suppression. Current therapies provide only partial and transient benefits. Here, we characterize the ARIH phenotype and elucidate whether intestinal vitamin D receptor (VDR) signaling is the primary pathogenic driver. Additionally, we challenged whether pharmacological VDR antagonism is a novel therapeutic strategy. METHODS: We generated and characterized Cyp24a1-null mice to recapitulate ARIH progression, along with Cyp24a1-null mice with intestine-specific VDR inactivation. Leveraging phenotypic and transcriptomic analyses, we examined the impact of chronic hypervitaminosis D and hypercalcemia in key organs, particularly the intestine, bone and kidney. In addition, a cohort of nine patients with ARIH was analyzed. Moreover, the effects of 1,25D3 were also investigated in mouse pre-osteoblasts and human kidney tubular cells. RESULTS: Hypercalcemia secondary to excessive intestinal VDR signaling emerged as the primary driver of ARIH pathophysiology, including fibroblast growth factor-23 accumulation. Pharmacological VDR antagonism restored mineral ion homeostasis, preserved intestinal integrity, and resorbed kidney calcifications in Cyp24a1-null mice. Notably, we revealed that high doses of 1,25D3 promote polyamine catabolism and upregulate the profibrotic marker kidney injury molecule-1 in proximal tubule cells. CONCLUSIONS: Our study reframes the pathophysiology of ARIH uncovering an unexpected nephrotoxic role of 1,25D3 and establishes VDR antagonism as a disease-specific therapeutic strategy. By shifting the treatment paradigm from symptomatic management toward etiology-directed intervention, these findings mark a meaningful advance in the clinical care of kidney diseases secondary to hypervitaminosis D.",
+    "author_name": "Daniela Rovito, Noe Pierrat, Abigail Samuelsen et al.",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-09T00:00:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "journal": "Kidney international",
+      "doi": "10.1016/j.kint.2026.11.044",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Daniela Rovito"
+    },
+    "collected_at": "2026-12-10T05:08:59+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "person",
+      "duplicate": false,
+      "reason": "Mouse study on vitamin D hypercalcemia and kidney proximal tubule injury",
+      "at": "2026-12-10T05:09:13+00:00"
+    }
+  },
+  {
+    "id": "rss:8bb141d24a1d6250",
+    "source": "rss",
+    "url": "https://www.nature.com/articles/s41390-026-05703-z",
+    "title": "Pediatric weight and obesity trends before, during, and following the COVID-19 pandemic",
+    "text": "Pediatric weight and obesity trends before, during, and following the COVID-19 pandemic Nature\n\nARTICLE PAGE TEXT:\nThank you for visiting nature.com. You are using a browser version with limited support for CSS. To obtain the best experience, we recommend you use a more up to date browser (or turn off compatibility mode in Internet Explorer). In the meantime, to ensure continued support, we are displaying the site without styles and JavaScript.\nThe COVID-19 pandemic of 2020–2021 was associated with rapid and acute increases in pediatric weight and obesity rates. The study aim was to examine whether post-pandemic weight and obesity remained elevated several years after the pandemic. Data from 131,563 children aged 2–18 years (mean age 9.0 ± 4.9 years, 57% males) visiting a tertiary care pediatric emergency department at Sheba Medical Center in 2017–2025 were analyzed. Weight was transformed to standard deviation scores (SDS) using CDC charts. Due to the absence of height measurements in the emergency department setting, weight-for-age was utilized as a validated surrogate marker. Based on previous research, obesity was operationally defined for this study as weight-for-age percentile ≥90, corresponding to SDS ≥ 1.28. Mean weight-SDS was stable in 2017–2019 (pre-COVID; 0.00 ± 1.17), rose significantly to 0.06 ± 1.19 during 2020–2021 (COVID period), peaked at 0.09 ± 1.19 in 2023, and subsided slightly to 0.06 ± 1.19 in 2025 (all p < 0.001 vs. pre-COVID). Obesity rates increased from 13.3% pre-COVID to 15.1% post-COVID ( p < 0.001), a 13.5% relative increase. This study, examining a nine-year period encompassing the COVID-19 pandemic, demonstrated that pediatric weight and obesity rates remained substantially above pre-COVID levels. The underlying mechanisms require further investigation.\nSpanning 2017–2025 and 131,563 children, this study examining a 9-year period offers the longest post-pandemic follow-up to date.\nPediatric obesity rates rose sharply during the COVID-19 pandemic and have failed to return to baseline and remained persistently elevated through 2025.\nThere is an urgent need for targeted public health and clinical interventions focused on younger children to reverse the elevated disease burden.\nThis is a preview of subscription content, access via your institution\nReceive 14 print issues and online access\nPrices may be subject to local taxes which are calculated during checkout\nData availability The datasets generated and analysed for the current study are available from the corresponding author on reasonable request.\nAnderson, L. N. et al. Obesity and weight change during the COVID-19 pandemic in children and adults: a systematic review and meta-analysis. Obes. Rev. 24 , e13550 https://doi.org/10.1111/obr.13550 (2023).\nLange, S. J. et al. Longitudinal trends in body mass index before and during the COVID-19 pandemic among persons aged 2-19 years - United States, 2018-2020. MMWR Morb. Mortal. Wkly Rep. 70 , 1278–1283 https://doi.org/10.15585/mmwr.mm7037a3 (2021).\nArticle CAS PubMed PubMed Central Google Scholar\nvon Hippel, P. T. & Workman, J. From kindergarten through second grade, U.S. children’s obesity prevalence grows only during summer vacations. Obesity 24 , 2296–2300 https://doi.org/10.1002/oby.21613 (2016).\nHelander, E. E., Wansink, B. & Chieh, A. Weight gain over the holidays in three countries. N. Engl. J. Med. 375 , 1200–1202 https://doi.org/10.1056/NEJMc1602012 (2016).\nTuricchi, J. et al. Weekly, seasonal and holiday body weight fluctuation patterns among individuals engaged in a European multi-centre behavioural weight loss maintenance intervention. PLoS ONE 15 , e0232152 https://doi.org/10.1371/journal.pone.0232152 (2020).\nJensen, F. K., Gribsholt, S. B., Schwartz, S., Andersen, A. L. & Bruun, J. M. Body mass index in children before, during, and after the COVID-19 pandemic. JAMA Netw. Open 8 , e2519528 https://doi.org/10.1001/jamanetworkopen.2025.19528 (2025).\nArticle PubMed PubMed Central Google Scholar\nHansler, S. M., Dwivedi, P. & Mirza, N. Impact of COVID-19 on BMI status and comorbidities in new patients",
+    "author_name": "Nature",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-10T04:16:22+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — obesity",
+      "page_fetched": true
+    },
+    "collected_at": "2026-12-10T05:08:59+00:00",
+    "triage": {
+      "score": 7.0,
+      "category": "research",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "Study of paediatric obesity trends across the COVID-19 pandemic",
+      "at": "2026-12-10T05:09:13+00:00"
+    }
+  },
+  {
+    "id": "rss:ef229fbdcb487fdd",
+    "source": "rss",
+    "url": "https://www.medicaldaily.com/lilly-medicare-glp1-bridge-750000-patients-482215",
+    "title": "Lilly says 750,000 Medicare patients have accessed its GLP-1 drugs through the new $50-a-month pilot—but the figure excludes Wegovy users",
+    "text": "Lilly says 750,000 Medicare patients have accessed its GLP-1 drugs through the new $50-a-month pilot—but the figure excludes Wegovy users Medical Daily\n\nARTICLE PAGE TEXT:\nCervical Cancer Screening Lags in Women 50 to 64, With Only 39% Up to Date in Health Records An Epic Research analysis found that 39% of women ages 50 to 64 were current on cervical cancer screening in 2025, highlighting gaps before the usual stopping age. Higher Life Satisfaction Linked to 13% Lower Death Risk per Point in 86,454 Adults Across 25 Countries A study of 86,454 adults across 25 countries linked each one-point increase in life satisfaction with a 13% lower risk of death, while researchers cautioned that the association does not prove causation. Smokers 50 and Older Faced About 3.7 Times the Flu Risk When Someone at Home Was Infected A Hong Kong study found smokers 50 and older had about 3.7 times the influenza risk after household exposure. Researchers urged prevention but said smoking was associated, not proven causal. Middle-Aged Americans Miss Memory Gains Seen Abroad, Linked Partly to Wealth, Health and Depression A 16-country analysis found generational memory gains among middle-aged adults abroad but not in the United States, where wealth, chronic disease and depression trends were partly associated with the gap. Mental Health Nebraska Medicaid Patients Face New Copays and an Adult Dental Cap Jan. 1 After Special Session Bid Fails Nebraska Medicaid changes beginning Jan. 1 include new copays, adult dental limits and lower mental health payments after lawmakers failed to force a special session. Preschoolers of Mothers Who Favor Submission to Authority Scored Lower on Understanding Others' Thoughts in New Zealand Study A University of Otago study found that preschoolers of mothers who favored submission to authority scored lower on theory-of-mind tasks, but the cross-sectional research cannot prove cause. A Routine Brain CT Found 3-Inch Bone Fragments in a Man's Nose, Placed There to Block Voices A brain CT revealed two bone fragments lodged in a man's nasal cavities. He said he inserted them to block voices during a psychotic relapse, prompting calls for routine physical assessments. 764 Network Member Convicted of Murder in Hamburg over Online Coercion Death of 13-Year-Old near Seattle A Hamburg court convicted a man linked to the 764 network over the suicide of a 13-year-old near Seattle, while authorities warn parents about online coercion and exploitation. Innovation Mastocytosis Drug Bezuclastinib Will Need a Liver Safety Program for FDA Approval, Likely Delaying Its Dec. 30 Decision The FDA wants a stricter liver-safety program before deciding on bezuclastinib for nonadvanced systemic mastocytosis. Cogent expects the agency's Dec. 30 decision date to be extended. Machine-Learning Tool Spots Metastatic Breast Cancer Patients Likely to Stay Stable a Median 29.8 Months on First-Line Therapy Memorial Sloan Kettering's CDKPredict model stratified patients with HR-positive, HER2-negative metastatic breast cancer by progression risk, but it has not yet been tested to guide treatment decisions. Triple-Negative Breast Cancer Patients Given Famitinib Before Surgery Had No Invasive Cancer Left in 65.9% of Cases A phase 3 trial in China found that adding famitinib to camrelizumab and chemotherapy before surgery increased pathological complete response rates in early triple-negative breast cancer, while survival data remain unavailable. Metastatic Breast Cancer Subtype Test Changed Doctors' Planned Later Treatment for 46.3% of Patients in HARMONY Study In der HARMONY-Studie veränderte die PAM50-Subtypisierung bei 46,3 Prozent der Patienten mit neu diagnostiziertem metastasiertem Brustkrebs die geplante spätere Behandlung. Ein Überlebensvorteil wurde nicht untersucht. Healthy Living ProPublica: CDC Shelved Finished Raw Milk Warning Videos and Disbanded Its Misinformation Team Under the Trump Administration A ProPublica investigation says the CDC disbanded its health misinformation team and shelved completed raw milk safety videos, prompting renewed questions about reliable health information and food safety. USDA",
+    "author_name": "Medical Daily",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-10T01:50:52+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — obesity",
+      "page_fetched": true
+    },
+    "collected_at": "2026-12-10T05:08:59+00:00",
+    "triage": {
+      "score": 7.0,
+      "category": "policy",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "Medicare GLP-1 pilot uptake figures from Lilly; access policy relevance",
+      "at": "2026-12-10T05:09:23+00:00"
+    }
+  },
+  {
+    "id": "rss:85dc24cd932d1598",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUHZmeWZVSFpGcHBNbDBMMDl1RjdDc25iSnRtajlRZUZPekM2aFJoMndyeEZnV19tTjJaOVQ4YVZRTkpMZ29SRGo1YmV2Tkp6dzdtWjZSclluQldSTEZjaVlfRVZFd0JyVmdrOEJhMFNNSzE1WXZ0TFZVUEkzdzdVRWJpYnRSTDhJNUhyRVBkU3VPcmRCeFBCQUstN0hkTFE2VmwxM3ZvTUdkeFRueWh4ek9HZ3R6Sm1sU0U5Y1ZrQzg0UWx1dkQ5VHRZbVludW4zM3I2UkhxNUVMdw?oc=5",
+    "title": "Presence of Autoantibodies Can Predict Adult-Onset Type 1 Diabetes Years Before Diagnosis",
+    "text": "Presence of Autoantibodies Can Predict Adult-Onset Type 1 Diabetes Years Before Diagnosis U.S. Medicine",
+    "author_name": "U.S. Medicine",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-10T04:53:58+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — diabetes"
+    },
+    "collected_at": "2026-12-10T05:08:59+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "Autoantibodies predicting adult-onset type 1 diabetes, but headline-only detail",
+      "at": "2026-12-10T05:09:13+00:00"
+    }
+  },
+  {
+    "id": "rss:d24f4637b7b8f42f",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdm1Wd0tmNllIN2o0TF81bGhSWGlOQjVvZkktblFyckdBREIwNEdLVUFpUDNIeW83MUo2cXVSZHhMLU13RXBxVlozU0lwNlpBUG5ZSVVqdmhoc2xpX3BSaFZnU0taenpDOG1vUnVJRUY1VlI1ZndtLTBBM1FpVzFHRm05SmlVWGxfN1VjeA?oc=5",
+    "title": "Weight-loss injection could be complementary treatment for high blood pressure in people with obesity",
+    "text": "Weight-loss injection could be complementary treatment for high blood pressure in people with obesity Medical Xpress",
+    "author_name": "Medical Xpress",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-09T21:50:01+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — obesity"
+    },
+    "collected_at": "2026-12-10T05:08:59+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "Weight-loss injections as adjunct for hypertension in obesity, headline only",
+      "at": "2026-12-10T05:09:13+00:00"
+    }
+  },
+  {
+    "id": "rss:5f43b76d7c9f14bc",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBQXzZCUVkzWXhrbF9CLTM4OWM1WjQ2Z3h6UzNUWWZyN0ZtbThGR3JhZC0yclk2R0FyT3ozQ3FReHQ1Y1dNbGRzYWtmNTRqclo2UVFXanN0Zi0yT0dmeFFTZTZIQ1VDWHJFYVNjLWZ30gFyQVVfeXFMTkN6dDI5RWJhS1E4bDlHS3BRVDVWOWhFcF91OXJlVGRnR09mdXVUOS1XUW8xZ1g0TmVSWjhhTlpxRU44Vl82dEQxMXcxNmtnanFWRjdQR1JWUE4xQ2xTa3BxTlZmR2pxN0NpOU5vNGp2MGVB?oc=5",
+    "title": "BMI misses obesity-related health risks in older Koreans, study finds",
+    "text": "BMI misses obesity-related health risks in older Koreans, study finds Korea Biomedical Review",
+    "author_name": "Korea Biomedical Review",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-10T01:44:28+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — obesity"
+    },
+    "collected_at": "2026-12-10T05:08:59+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "Study on BMI missing obesity risks in older Koreans; thin coverage",
+      "at": "2026-12-10T05:09:23+00:00"
+    }
+  },
+  {
+    "id": "rss:a030c79f0860be14",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZTJqRnRjdGJUcGxvVUczQlNRSVpkckdxZ01ySElOODVvYU5ndF9IOGt0TWhYX1hpMnpQeXg3SFlEeGpHYkI0RktpZjIyMFYzcjZ5V29JUzRvbkRQaE55d3hHU2VPNlhybThJSHBNeTRWWU5sQVZlNEhraTRuVHRmak9DdlBqb0d0SHl3MzNReEZWS01OY1kzcS00ZlNJRFJ0b09B?oc=5",
+    "title": "First COVID-19 Lockdown Disrupted UK Obesity Services, Clinician Survey Finds",
+    "text": "First COVID-19 Lockdown Disrupted UK Obesity Services, Clinician Survey Finds Bioengineer.org",
+    "author_name": "Bioengineer.org",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-09T23:33:09+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — obesity"
+    },
+    "collected_at": "2026-12-10T05:08:59+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "Clinician survey on COVID lockdown disruption to UK obesity services",
+      "at": "2026-12-10T05:09:23+00:00"
+    }
+  },
+  {
+    "id": "rss:6905a79ed036ca45",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVWJ0cXlueW5MN1hUWXNBRmNUN3FCY2daa0otQ0xrTlZFVXdqYkJDOWh0YmZMeEtGdmlhV2wzRlNoV0VnVk12aFNEdzVrX2VDMHBxb3QyeThVUHRXellPcGtkU2Y0dE42c3BwbWZ5LUhyODRNTlgtRG1IZDU0VHozRHZ0SkVhMTU5WkRDXzN0XzZHWkY1MWhhVA?oc=5",
+    "title": "GLP-1 Use Linked to Less Joint Pain, Effusion in Psoriatic Arthritis",
+    "text": "GLP-1 Use Linked to Less Joint Pain, Effusion in Psoriatic Arthritis AJMC",
+    "author_name": "AJMC",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-09T20:42:28+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — GLP-1"
+    },
+    "collected_at": "2026-12-10T05:08:59+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "GLP-1 use linked to less joint pain in psoriatic arthritis",
+      "at": "2026-12-10T05:09:23+00:00"
+    }
+  },
+  {
+    "id": "rss:bf6724a896a5cf9c",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcDlaRENNWktCcE1kNzRLalhMSmVJcy1PR3N5MzkyaVNUaWs3TjJCa3FRVGRFR3BiZXo4NUs1UTVad3FUbVZ6eHJlQVc2TE5FVmNnY2ZkN1hscHZaNERxQlRzd2tTSG9UMUtKOEdqdmFNSDVLd0N4WnV4dHcxdGlUUEhLNXNheml0VmtFaFVsT2dPbFpudlZRTVg0bw?oc=5",
+    "title": "GLP-1 Users Spend More on Health Care, Seek Healthier Food Options: Report",
+    "text": "GLP-1 Users Spend More on Health Care, Seek Healthier Food Options: Report Drug Store News",
+    "author_name": "Drug Store News",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-09T23:34:53+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — GLP-1"
+    },
+    "collected_at": "2026-12-10T05:08:59+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "Report on GLP-1 users' health spending and food choices",
+      "at": "2026-12-10T05:09:23+00:00"
+    }
+  },
+  {
+    "id": "rss:396e9e2f3c26ff84",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNR2xpdElEaDFCVmtPbVY5cGpWOXhWZzRtRzRXY3J3VHpJRFNqcS1xaEl2Mld3RTgxYm1pRU52TmFJYmppQjVFTUR2Y2JITlluUHBtRmtlbmdKZmF0NDNwYmNJUmNMWFBza2x1WnVWSkl6UVBUd1BfTXYtTzhIVUpJT1FNa1lzSjNxUFlkY2RsUlo3WGktUTlxMEk0bHFSX0RCZTZCSmphWnpvMFdnLTg3S211VC1OS0pLa2Fac0p0ZnVTVFA3MERHUkNVVnVYS3VYdDc2dEh2TGNwdmpRRWZWYU1xR09qRHdzamwxeU5n?oc=5",
+    "title": "Women are the biggest users of GLP-1 drugs, so why is research into their specific health needs lagging behind?",
+    "text": "Women are the biggest users of GLP-1 drugs, so why is research into their specific health needs lagging behind? News-Medical",
+    "author_name": "News-Medical",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-09T23:51:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — GLP-1"
+    },
+    "collected_at": "2026-12-10T05:08:59+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "Commentary on research gaps in women's GLP-1 health needs",
+      "at": "2026-12-10T05:09:23+00:00"
+    }
+  },
+  {
+    "id": "rss:db27fa0c0d1e176d",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5OMEN1b2xUeXJoZFJXOG1PZHkxWDRVeXU5WXlBdXQzQ0NTWVplanJCRDNfazNKZDZJcEFfZUVEU3RJT2h6OEl3N1lFekFEUkYtd2dEQ1FXX1I1ek85ZUNR?oc=5",
+    "title": "Mesothelial CSF1⁺ extracellular vesicles drive macrophage-myofibroblast transition by AKT signaling in peritoneal dialysis-related fibrosis",
+    "text": "Mesothelial CSF1⁺ extracellular vesicles drive macrophage-myofibroblast transition by AKT signaling in peritoneal dialysis-related fibrosis Nature",
+    "author_name": "Nature",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-09T14:53:53+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — kidney disease"
+    },
+    "collected_at": "2026-12-10T05:08:59+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "Basic research on peritoneal dialysis fibrosis mechanisms; kidney relevance",
+      "at": "2026-12-10T05:09:23+00:00"
+    }
+  },
+  {
+    "id": "rss:7436e8728daaae97",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNjhFNmhUdUxuZVotazBLdGdfaDdJUF92ZHRhUEo5S09rbndDeVVPWnpsaXNmdDVqbmJUU3UzeGlFZWpMTHNWNjMyNTJuMlJJWHlGY3VUUDRYam4yMXNZR3lVaHRjUGVzelFFeTgtekE4WFIxRHNfRTJrc21wa1NwMGFCRlJmQ29fd0E?oc=5",
+    "title": "Source Bio exits stealth with $38M to develop fat-cell AAV gene therapy for MASH and chronic disease",
+    "text": "Source Bio exits stealth with $38M to develop fat-cell AAV gene therapy for MASH and chronic disease AllSci",
+    "author_name": "AllSci",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-09T18:22:46+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — liver disease"
+    },
+    "collected_at": "2026-12-10T05:08:59+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "events",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "Startup funding for MASH gene therapy; modest sum, notable niche",
+      "at": "2026-12-10T05:09:35+00:00"
+    }
+  },
+  {
+    "id": "rss:e11743fa5d04deb9",
+    "source": "rss",
+    "url": "https://www.journal-of-hepatology.eu/article/S0168-8278(26)03066-7/fulltext?rss=yes",
+    "title": "Monitoring the heart to improve survival of pediatric liver transplantation candidates",
+    "text": "This issue of the Journal features a potentially pivotal paper on the management of children with cirrhosis requiring liver transplantation (LT).1 The reason this paper is noteworthy is that there are currently no reliable prognostic markers to guide the management of children before LT, the gold-standard therapy for both pediatric end-stage liver disease and many inborn errors of metabolism. Bashir and colleagues report that, in their single, high-volume center cohort of 386 pediatric LT recipients over a 10-year period, 24% of children with cirrhosis listed for LT had elevated left ventricular mass indexed to height2·7 (LVMI), and that 25% showed echocardiographic signs of cardiac dysfunction.",
+    "author_name": "Journal of Hepatology (2026)",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-09T00:00:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Journal of Hepatology"
+    },
+    "collected_at": "2026-12-10T05:08:59+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "Cardiac markers in paediatric cirrhosis before transplant; liver-focused study",
+      "at": "2026-12-10T05:09:35+00:00"
+    }
+  }
+]

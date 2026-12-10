@@ -1,0 +1,53 @@
+{
+  "slug": "2026-12-10-night-time-and-weekend-kidney-transplants-not-linked-to-worse-outcomes",
+  "headline": "Night-time and weekend kidney transplants not linked to worse outcomes in meta-analysis of 169,429 recipients",
+  "dek": "A systematic review of 15 observational cohorts found no significant association between operative timing and mortality, graft failure, rejection or delayed graft function, though evidence certainty was mostly low.",
+  "body": "Kidney transplants performed at night or at weekends were not significantly associated with worse recipient or allograft outcomes, according to a systematic review, meta-analysis and meta-regression published in Clinical Transplantation.\n\nThe authors searched PubMed, Scopus, the Cochrane Library and Web of Science through 6 March 2026 for comparative studies of adult kidney transplantation stratified by daytime versus nighttime or weekday versus weekend surgery. They included 15 observational cohorts, predominantly of deceased-donor transplants, covering 169,429 recipients; 14 contributed to the meta-analyses.\n\nDaytime versus nighttime surgery was not significantly associated with 1-year mortality (RR 1.03, 95% CI 0.48-2.24), 1-year graft failure (RR 1.09, 95% CI 0.77-1.52), 5-year graft failure (RR 0.67, 95% CI 0.29-1.55), acute rejection (RR 1.14, 95% CI 0.91-1.43) or delayed graft function (RR 0.94, 95% CI 0.87-1.03). Weekday versus weekend analyses, which included more than 150,000 recipients, similarly showed no association with 1-year graft failure, acute rejection or delayed graft function.\n\nSecondary endpoints did not differ across timing groups, except for fewer wound complications after daytime surgery (RR 0.68, 95% CI 0.49-0.95). The authors described this as a fragile finding that was sensitive to the exclusion of a single study.\n\nTwelve cohorts had a serious risk of bias on ROBINS-I. GRADE certainty was very low for mortality, low for graft failure and rejection, and moderate for delayed graft function. The authors concluded that operative timing alone may not warrant routine deferral when delay would prolong cold ischaemia.",
+  "key_quote": "operative timing alone may not warrant routine deferral when delay would prolong cold ischemia",
+  "tags": [
+    "kidney",
+    "transplant",
+    "trial",
+    "ckd"
+  ],
+  "people": [
+    "Ayham Mohammad Hussein",
+    "Bara M Hammadeh",
+    "Ayham Asassfeh"
+  ],
+  "for_patients": "A review of 15 studies covering 169,429 kidney transplant recipients found that having surgery at night or at weekends was not significantly linked to worse survival, graft failure or rejection. The evidence was mostly of low certainty.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-10T05:10:05+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43159135/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43159135",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43159135/",
+    "title": "Does It Matter When a Kidney Is Transplanted? In-Hours Versus out-of-Hours Outcomes in 169 429 Recipients: A Systematic Review, Meta-Analysis, and Meta-Regression.",
+    "author_name": "Ayham Mohammad Hussein, Bara M Hammadeh, Ayham Asassfeh et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "extra": {
+      "journal": "Clinical transplantation",
+      "doi": "10.1111/ctr.70775",
+      "pub_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis",
+        "Review"
+      ],
+      "first_author": "Ayham Mohammad Hussein"
+    }
+  },
+  "status": "ready"
+}

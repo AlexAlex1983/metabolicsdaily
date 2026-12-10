@@ -509,5 +509,48 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-10-dr-ahmed-elsharkawy-19762026-birmingham-transplant-hepatologist-and-ba",
+    "headline": "Dr Ahmed Elsharkawy (1976–2026), Birmingham transplant hepatologist and BASL Treasurer, has died",
+    "dek": "Journal of Hepatology marks the death of the consultant at Queen Elizabeth Hospital Birmingham, who served as BASL Treasurer and sat on the EASL Governing Board.",
+    "body": "Dr Ahmed Elsharkawy, a consultant transplant hepatologist at Queen Elizabeth Hospital Birmingham, died on 8 March 2026, according to an obituary published in the Journal of Hepatology. He was 49, the dates given in the title being 1976–2026.\n\nThe journal described him as an exceptional clinician, researcher and educator, and as a much-loved colleague and friend to the international hepatology community.\n\nDr Elsharkawy was Treasurer of the British Association for the Study of the Liver (BASL) and a member of the European Association for the Study of the Liver (EASL) Governing Board. The obituary said his death leaves an enormous void, both in the professional communities to which he contributed and in the lives of those who knew him.",
+    "key_quote": "the international hepatology community lost an exceptional clinician, researcher, educator and, above all, a much-loved colleague and friend",
+    "tags": [
+      "liver",
+      "transplant"
+    ],
+    "people": [
+      "Ahmed Elsharkawy"
+    ],
+    "for_patients": "",
+    "category": "people",
+    "score": 7.0,
+    "created_at": "2026-12-10T05:10:28+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The article says he was 49, but the source gives no age, only the title dates 1976–2026. Without a birth date, he could have been 49 or 50 on 8 March 2026. The age is an unsupported inference presented as fact."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://www.journal-of-hepatology.eu/article/S0168-8278(26)02982-X/fulltext?rss=yes"
+    },
+    "mentions": [],
+    "source": {
+      "id": "rss:b7001808e534979d",
+      "source": "rss",
+      "url": "https://www.journal-of-hepatology.eu/article/S0168-8278(26)02982-X/fulltext?rss=yes",
+      "title": "Dr Ahmed Elsharkawy (1976–2026)",
+      "author_name": "Journal of Hepatology (2026)",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "extra": {
+        "feed": "Journal of Hepatology"
+      }
+    },
+    "status": "held"
   }
 ]

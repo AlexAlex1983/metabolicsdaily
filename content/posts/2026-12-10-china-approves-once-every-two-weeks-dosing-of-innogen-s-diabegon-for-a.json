@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-10-china-approves-once-every-two-weeks-dosing-of-innogen-s-diabegon-for-a",
+  "headline": "China approves once-every-two-weeks dosing of Innogen's Diabegon for adults with type 2 diabetes",
+  "dek": "The NMPA has approved a 3 mg fortnightly regimen of efsubaglutide alfa, adding to the existing once-weekly option, Innogen Pharmaceuticals announced.",
+  "body": "Innogen Pharmaceuticals (HKEX: 02591) announced that China's National Medical Products Administration (NMPA) has approved a supplemental application for Efsubaglutide Alfa Injection (Diabegon), adding a 3 mg once-every-two-weeks (Q2W) regimen for adults with type 2 diabetes. The company said the specific indication, dosage and eligible population are subject to the latest NMPA-approved prescribing information.\n\nEfsubaglutide alfa is a long-acting GLP-1 receptor agonist developed by Innogen. It is a fusion protein of human GLP-1 and the Fc fragment of human immunoglobulin IgG2. The Q2W option sits alongside the existing once-weekly (QW) regimen. According to a company search of approval and prescribing information from the NMPA, FDA, EMA and PMDA as of 7 December 2026, no other GLP-1 receptor agonist approved for adults with type 2 diabetes with a fortnightly dosing regimen was identified.\n\nThe company said the approval is supported by a multicentre, randomised, open-label study in 59 adults with type 2 diabetes. After a 1 mg lead-in dose, participants received either 3 mg Q2W or 1 mg QW for 12 weeks. HbA1c fell from baseline by 1.45 and 1.53 percentage points in the Q2W and QW groups respectively, and fasting plasma glucose fell by 2.07 and 2.22 mmol/L. Continuous glucose monitoring showed time in range (3.9–10.0 mmol/L) of 77.2% and 75.1% respectively.\n\nDr Qinghua Wang, founder, chairman and chief executive of Innogen, said the approval \"translates the molecule's ultra-long-acting characteristics into a regulatory-approved clinical dosing option\".\n\nEfsubaglutide alfa was approved by the NMPA in 2025 for adults with type 2 diabetes, and in Macao, China, in the same year. It was included in China's National Reimbursement Drug List (2025), effective 1 January 2026.",
+  "key_quote": "The significance of the Q2W approval for efsubaglutide alfa is not simply a change in injection frequency",
+  "tags": [
+    "type-2",
+    "diabetes",
+    "glp-1",
+    "therapeutics",
+    "trial"
+  ],
+  "people": [
+    "Qinghua Wang"
+  ],
+  "for_patients": "In China, the GLP-1 medicine efsubaglutide alfa (Diabegon) has been approved for adults with type 2 diabetes to be given once every two weeks, as well as once weekly. In a small 12-week study, blood sugar results were similar with both schedules.",
+  "category": "approvals",
+  "score": 8.0,
+  "created_at": "2026-12-10T05:09:55+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://biopharmaapac.com/news/32/8787/china-approves-fortnightly-dosing-of-innogens-diabegon-for-adults-with-type-2-diabetes.html"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:01632606ba677d2f",
+    "source": "rss",
+    "url": "https://biopharmaapac.com/news/32/8787/china-approves-fortnightly-dosing-of-innogens-diabegon-for-adults-with-type-2-diabetes.html",
+    "title": "China Approves Fortnightly Dosing of Innogen’s Diabegon for Adults With Type 2 Diabetes",
+    "author_name": "BioPharma APAC",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-10T00:22:30+00:00",
+    "extra": {
+      "feed": "Google News — diabetes",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

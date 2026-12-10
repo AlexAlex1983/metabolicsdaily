@@ -1,0 +1,43 @@
+{
+  "slug": "2026-12-10-medicare-contractors-propose-wider-cgm-coverage-for-people-with-type-2",
+  "headline": "Medicare contractors propose wider CGM coverage for people with type 2 diabetes",
+  "dek": "A draft coverage proposal would extend continuous glucose monitors to Medicare beneficiaries with type 2 diabetes who miss glycaemic targets despite non-insulin medication.",
+  "body": "Medicare's durable medical equipment contractors have proposed extending continuous glucose monitor (CGM) coverage to beneficiaries with type 2 diabetes who are missing glycaemic targets despite taking non-insulin medication, according to Medtech Insight.\n\nThe draft is narrower than the near-universal coverage sought by petitioners, the publication reported, but it could still make millions of additional patients eligible for CGMs under Medicare. Medtech Insight's headline says Dexcom and Abbott welcomed the proposal.\n\nThe proposal concerns local coverage determination (LCD) L33822. The current version of that determination was last updated in 2024. The comment period began on 3 December and runs through 16 January 2027.\n\nMedtech Insight described the draft as a step that could widen Medicare CGM coverage to people with type 2 diabetes who are not reaching their glycaemic targets.",
+  "key_quote": "narrower than the near-universal coverage sought by petitioners",
+  "tags": [
+    "type-2",
+    "diabetes",
+    "policy",
+    "technology",
+    "access"
+  ],
+  "people": [],
+  "for_patients": "A draft proposal would widen Medicare coverage of continuous glucose monitors to some people with type 2 diabetes who miss glucose targets despite non-insulin medication. It is still open for public comment until 16 January 2027.",
+  "category": "policy",
+  "score": 8.0,
+  "created_at": "2026-12-10T05:10:21+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://insights.citeline.com/medtech-insight/device-area/diabetic-care/dexcom-abbott-welcome-proposal-to-widen-medicare-cgm-coverage-for-type-2-diabetes-GRNROWXLBJBYLHSLKNA3DLT2II/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:8da25ed15600202e",
+    "source": "rss",
+    "url": "https://insights.citeline.com/medtech-insight/device-area/diabetic-care/dexcom-abbott-welcome-proposal-to-widen-medicare-cgm-coverage-for-type-2-diabetes-GRNROWXLBJBYLHSLKNA3DLT2II/",
+    "title": "Dexcom, Abbott Welcome Proposal To Widen Medicare CGM Coverage For Type 2 Diabetes",
+    "author_name": "insights.citeline.com",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-09T21:35:40+00:00",
+    "extra": {
+      "feed": "Google News — diabetes",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
