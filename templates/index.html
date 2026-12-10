@@ -163,5 +163,6 @@
     </article>
   {% endfor %}
   </div>
+  <p class="archive-link">{% if older %}<a class="more" href="{{ root }}{{ older }}">Older {{ heading }} stories <span aria-hidden="true">→</span></a> · {% endif %}<a class="more" href="{{ root }}news/">All stories <span aria-hidden="true">→</span></a></p>
 {% endif %}
 {% endblock %}

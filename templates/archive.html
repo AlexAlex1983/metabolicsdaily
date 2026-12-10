@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block head %}{% if prev_url %}<link rel="prev" href="{{ base }}/{{ prev_url }}">{% endif %}{% if next_url %}<link rel="next" href="{{ base }}/{{ next_url }}">{% endif %}{% endblock %}
+{% block content %}
+<header class="section-head">
+  <h1 class="section-title">{{ heading }}{% if page_no > 1 %} <span class="archive-page">· page {{ page_no }} of {{ last }}</span>{% endif %}</h1>
+  {% if back %}<p class="section-intro"><a href="{{ root }}{{ back[0] }}">← {{ back[1] }}</a></p>{% endif %}
+</header>
+{% if posts %}
+<ol class="archive-list">
+{% for p in posts %}
+  <li style="--a:{{ p.area_info.colour }}">
+    <p class="meta"><time datetime="{{ p.date|isodate }}">{{ p.date|shortdate }}</time> · <a class="achip" href="{{ root }}{{ p.area }}/"><span class="dot" aria-hidden="true"></span>{{ p.area_info.name }}</a> · <a href="{{ root }}{{ p.category }}/">{{ p.category_label }}</a>{% if p.source_name %} · <span class="via">via {{ p.source_name }}</span>{% endif %}</p>
+    <h2><a href="{{ root }}news/{{ p.slug }}/">{{ p.headline }}</a></h2>
+    <p class="dek">{{ p.dek }}</p>
+  </li>
+{% endfor %}
+</ol>
+{% else %}<p class="empty">No stories yet.</p>{% endif %}
+{% if prev_url or next_url %}
+<nav class="pager" aria-label="Pages">
+  {% if prev_url %}<a href="{{ root }}{{ prev_url }}" rel="prev">← Newer</a>{% endif %}
+  <span>Page {{ page_no }} of {{ last }}</span>
+  {% if next_url %}<a href="{{ root }}{{ next_url }}" rel="next">Older →</a>{% endif %}
+</nav>
+{% endif %}
+{% endblock %}

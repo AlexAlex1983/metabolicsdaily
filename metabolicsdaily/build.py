@@ -13,6 +13,7 @@ from . import awareness, images, portal, source_pics
 from .util import POSTS, ROOT, iso, load_yaml, log, now, parse_date, read_json, settings, write_json
 
 OUT = ROOT / "site"
+_BASE = {"url": ""}   # set by build(); used by _write to add a canonical link to pages that lack one
 
 CATEGORY_LABELS = {
     "voices": "Voices", "research": "New Paper Alert", "policy": "Policy & Prevention",
@@ -49,13 +50,67 @@ def load_posts() -> list[dict]:
 
 def _write(path, text: str) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
+    if path.name == "index.html" and _BASE["url"]:
+        text = add_canonical(text, path)
     path.write_text(text, encoding="utf-8")
+
+
+def add_canonical(text: str, path) -> str:
+    """Every indexable page gets <link rel="canonical"> pointing at itself, unless its template set one
+    (SEO, 10 Dec 2026). noindex pages (search, embeds) are left alone."""
+    head_end = text.find("</head>")
+    if head_end < 0 or 'rel="canonical"' in text[:head_end] or 'content="noindex' in text[:head_end]:
+        return text
+    rel = path.parent.relative_to(OUT).as_posix()
+    url = _BASE["url"] + "/" + ("" if rel == "." else rel + "/")
+    return text[:head_end] + f'<link rel="canonical" href="{html.escape(url)}">\n' + text[head_end:]
+
+
+def seo_title(p: dict, name: str) -> str:
+    """The <title> of an article. Google shows about 60 characters, so long headlines go without the
+    site name (Google shows that separately), and new articles carry a shorter writer-made seo_title."""
+    t = p.get("seo_title") or p["headline"]
+    return f"{t} — {name}" if len(t) <= 44 else t
+
+
+# search titles and descriptions for section pages (SEO, 10 Dec 2026); the on-page heading stays as it is
+CATEGORY_TITLES = {
+    "voices": "Expert voices on diabetes, obesity, kidney and liver health",
+    "research": "New research in diabetes, obesity, kidney and liver disease",
+    "policy": "Metabolic health policy and prevention news",
+    "approvals": "Drug approvals and trial results in diabetes, obesity, kidney and liver disease",
+    "people": "People in diabetes, obesity, kidney and liver medicine",
+    "events": "Metabolic health events and congress news",
+}
+PAGE_DESCRIPTIONS = {
+    "voices/": "What clinicians, researchers, patient advocates and health organisations are saying about diabetes, obesity, kidney and liver health, summarised daily with links to the original.",
+    "research/": "New studies in diabetes, obesity, chronic kidney disease and liver disease, explained in short articles that link to the journal paper.",
+    "policy/": "Health policy, prevention, food policy and public health news on diabetes, obesity, kidney and liver disease.",
+    "approvals/": "FDA, EMA and other regulatory decisions, plus clinical trial results, in diabetes, obesity, kidney and liver disease.",
+    "people/": "Appointments, awards and people news from diabetes, obesity, nephrology and hepatology.",
+    "events/": "News from congresses, meetings and awareness days in diabetes, obesity, kidney and liver health.",
+    "news/": "Every Metabolics Daily article, newest first: diabetes, obesity, kidney, liver and AI & digital health news.",
+    "topics/": "Topic pages on diabetes, obesity, kidney and liver disease, GLP-1 drugs, nutrition, children and global health.",
+    "directory/": "Organisations and experts featured in Metabolics Daily coverage of diabetes, obesity, kidney and liver health.",
+    "trackers/": "Trackers of drug approvals, clinical guidelines, health policies and recruiting trials in metabolic health.",
+    "today/": "Today's five most important stories in diabetes, obesity, kidney and liver health.",
+    "trials/": "Recruiting clinical trials in diabetes, obesity, kidney and liver disease.",
+    "trackers/approvals/": "Tracker of regulatory approvals and pipeline milestones for diabetes, obesity, kidney and liver drugs.",
+    "trackers/guidelines/": "Tracker of new clinical guidelines and consensus statements in diabetes, obesity, kidney and liver disease.",
+    "about/": "About Metabolics Daily, a daily digest of cardiometabolic health news covering diabetes, obesity, kidney and liver disease.",
+    "editorial-policy/": "Metabolics Daily editorial standards: sources, attribution, fact-checking, corrections and AI use.",
+    "corrections/": "Corrections and clarifications to Metabolics Daily articles.",
+    "opt-out/": "Ask Metabolics Daily to correct or remove an article, quote or picture.",
+    "widget/": "Free headlines widget: show the latest diabetes, obesity, kidney or liver news from Metabolics Daily on your website.",
+}
+ARCHIVE_PER_PAGE = 50
 
 
 def build() -> int:
     cfg = settings()
     site = cfg["site"]
     base = site["base_url"].rstrip("/")
+    _BASE["url"] = base
     posts = load_posts()
     build_id = now().strftime("%Y%m%d%H%M")
     source_pics.backfill(posts)
@@ -63,6 +118,10 @@ def build() -> int:
         sp = None if p["has_picture"] else source_pics.picture(p["slug"])
         p["source_pic"] = sp
         p["thumb"] = f"source-pics/{sp['file']}" if sp else f"thumbs/{p['slug']}.png?v={build_id}"
+        # text description of the main picture (SEO + screen readers, 10 Dec 2026)
+        p["hero_alt"] = (f"Picture from {sp.get('credit') or p.get('source_name') or 'the original story'}: {p['headline']}"
+                         if sp else f"Illustration: {p['headline']}" if p["has_picture"]
+                         else f"{site['name']} {p['category_label']} card: {p['headline']}")
 
     if OUT.exists():
         shutil.rmtree(OUT)
@@ -90,10 +149,15 @@ def build() -> int:
     _write(OUT / "index.html", env.get_template("index.html").render(
         **ctx, root="./", posts=posts[:40], front=front_page(posts),
         title=f"{site['name']}: {site['tagline']}", heading=None))
+    # archive: /news/ lists every article (50 a page), so no story drops out of the site's links
+    archive_paths = archive_pages(env, ctx, "news", "All stories", posts, site)
     for cat, label in CATEGORY_LABELS.items():
         sel = [p for p in posts if p["category"] == cat]
         _write(OUT / cat / "index.html", env.get_template("index.html").render(
-            **ctx, root="../", posts=sel[:60], title=f"{label} — {site['name']}", heading=label, active=cat))
+            **ctx, root="../", posts=sel[:60], title=f"{CATEGORY_TITLES.get(cat, label)} — {site['name']}", heading=label,
+            active=cat, page_description=PAGE_DESCRIPTIONS.get(f"{cat}/"),
+            older=f"{cat}/page/2/" if len(sel) > 60 else None))
+        archive_paths += archive_pages(env, ctx, cat, f"{label}: older stories", sel, site, skip=60)
     pics_cfg = cfg.get("pictures") or {}
     lib_index = images.library_index() if pics_cfg.get("library", True) else {}
     lib_state = read_json(images.LIBRARY_STATE, {})
@@ -135,7 +199,7 @@ def build() -> int:
         same_cat = [r for r in posts if r is not p and r["area"] == p["area"] and r not in related][:3]   # "More in <area>"
         _write(OUT / "news" / p["slug"] / "index.html", env.get_template("article.html").render(
             **ctx, root="../../", post=p, related=related, more=same_cat,
-            latest=[r for r in posts[:9] if r is not p][:8], title=f"{p['headline']} — {site['name']}", active=p["area"]))
+            latest=[r for r in posts[:9] if r is not p][:8], title=seo_title(p, site["name"]), active=p["area"]))
     page_titles = {"submit-news": "Send us your news", "featured": "Featured in Metabolics Daily",
                    "share-your-story": "Share your story",
                    "newsletter": "The Week in Metabolic Health — newsletter"}
@@ -143,7 +207,8 @@ def build() -> int:
     for page in ("about", "editorial-policy", "opt-out", "submit-news", "featured", "share-your-story",
                  "how-we-make-this-digest"):
         _write(OUT / page / "index.html", env.get_template(f"{page}.html").render(
-            **ctx, root="../", title=f"{page_titles.get(page, page.replace('-', ' ').title())} — {site['name']}"))
+            **ctx, root="../", title=f"{page_titles.get(page, page.replace('-', ' ').title())} — {site['name']}",
+            page_description=PAGE_DESCRIPTIONS.get(f"{page}/")))
     build_newsletter(env, ctx, site, base, page_titles["newsletter"])
 
     images.render_badge(OUT / "badges" / "featured-in-metabolicsdaily.png")
@@ -196,7 +261,7 @@ def build() -> int:
         active="calendar"))
     _write(OUT / "events.ics", ics(events, site, base))
 
-    portal_slugs = build_portal(env, ctx, posts, site, base, {d["slug"]: d for d in day_list})
+    portal_slugs = build_portal(env, ctx, posts, site, base, {d["slug"]: d for d in day_list}) + archive_paths
 
     from .reports import build_reports
     reps = build_reports(posts)
@@ -241,7 +306,8 @@ def build_portal(env, ctx, posts, site, base, days_by_slug) -> list[str]:
 
     def page(path: str, tpl: str, title: str, depth: int, **kw):
         _write(OUT / path / "index.html", env.get_template(tpl).render(
-            **ctx, root="../" * depth, title=f"{title} — {name}", **kw))
+            **ctx, root="../" * depth, title=f"{title} — {name}",
+            **{"page_description": PAGE_DESCRIPTIONS.get(f"{path}/"), **kw}))
         paths.append(f"{path}/")
 
     trial_data = {}
@@ -268,6 +334,9 @@ def build_portal(env, ctx, posts, site, base, days_by_slug) -> list[str]:
         by_cat = [{"key": k, "label": v, "posts": [p for p in own if p["category"] == k][:4]} for k, v in CATEGORY_LABELS.items()]
         page(a["slug"], "area.html", a.get("long") or a["name"], 1, area=a, hub=h, own=own, also=also,
              by_cat=[c for c in by_cat if c["posts"]], active=a["slug"])
+        paths.extend(archive_pages(env, ctx, f"{a['slug']}/all", f"All {(a.get('long') or a['name']).lower()} stories"
+                                   if a["slug"] != "digital" else f"All {a.get('long') or a['name']} stories", own, site,
+                                   back=(f"{a['slug']}/", a.get("long") or a["name"])))
     # old URLs: "Across metabolism" (/across/) and the AI topic (/topics/ai/) became AI & digital health, 10 Dec 2026
     _write(OUT / "across" / "index.html", redirect_page(f"{base}/{digital['slug']}/"))
     _write(OUT / "topics" / "ai" / "index.html", redirect_page(f"{base}/topics/digital/"))
@@ -342,6 +411,33 @@ def build_portal(env, ctx, posts, site, base, days_by_slug) -> list[str]:
         _write(OUT / "embed" / slug / "index.html", env.get_template("embed.html").render(
             **ctx, posts=sel[:6], label=label, slug=slug))
     return paths
+
+
+def archive_pages(env, ctx, path: str, heading: str, posts: list[dict], site: dict, skip: int = 0,
+                  back: tuple | None = None) -> list[str]:
+    """Plain numbered list pages: <path>/ then <path>/page/2/ ... (or only page 2+ when skip > 0, because
+    page 1 is a designed section page). Returns site paths for the sitemap."""
+    rest, per, out = posts[skip:], ARCHIVE_PER_PAGE, []
+    chunks = [rest[i:i + per] for i in range(0, len(rest), per)]
+    if not chunks and skip == 0:
+        chunks = [[]]
+    first = 2 if skip else 1
+    last = first + len(chunks) - 1
+
+    def url(n: int) -> str:
+        return f"{path}/" if n == 1 else f"{path}/page/{n}/"
+    for i, chunk in enumerate(chunks):
+        n = first + i
+        rel = url(n)
+        depth = rel.count("/")
+        _write(OUT / rel / "index.html", env.get_template("archive.html").render(
+            **ctx, root="../" * depth, posts=chunk, heading=heading, page_no=n, active="archive", last=last,
+            prev_url=url(n - 1) if n > 1 else None, next_url=url(n + 1) if n < last else None, back=back,
+            title=f"{heading}{f' — page {n}' if n > 1 else ''} — {site['name']}",
+            page_description=(PAGE_DESCRIPTIONS.get(rel) if n == 1 else None)
+            or f"{heading} from {site['name']}, newest first{f' (page {n})' if n > 1 else ''}."))
+        out.append(rel)
+    return out
 
 
 def build_newsletter(env, ctx, site, base, title) -> None:

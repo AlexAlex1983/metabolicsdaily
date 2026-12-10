@@ -51,6 +51,7 @@
       </div>
     </section>
     {% endfor %}
+    <p class="archive-link"><a class="more" href="{{ root }}{{ area.slug }}/all/">All {{ own|length }} {{ area.long or area.name }} stories, newest first <span aria-hidden="true">→</span></a></p>
   {% else %}
     <p class="empty">No {{ (area.long or area.name)|lower }} stories yet — the first ones appear after the next pipeline run.</p>
   {% endif %}
