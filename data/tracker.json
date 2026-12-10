@@ -225,5 +225,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-09T21:58:49+00:00"
+  },
+  "2026-12-10-china-approves-once-every-two-weeks-dosing-of-innogen-s-diabegon-for-a": {
+    "kind": "approval",
+    "body": "National Medical Products Administration (NMPA)",
+    "subject": "Efsubaglutide Alfa Injection (Diabegon)",
+    "condition": "type 2 diabetes",
+    "country": "China",
+    "outcome": "label expanded",
+    "date": "2026-12-10",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-10T06:00:12+00:00"
   }
 }
