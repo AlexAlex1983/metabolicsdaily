@@ -64,8 +64,15 @@ hubs:
     intro: "Diabetes, obesity, kidney and liver disease in global health and NCD policy: WHO, the UN, access and equity."
     tags: [global-health, equity, ncds, who, access]
     keywords: ["low- and middle-income", "LMIC", "noncommunicable", "NCD", "access to insulin"]
-  - slug: ai
+  - slug: digital
     name: "AI & digital health"
-    intro: "Artificial intelligence, CGMs, insulin pumps and digital tools in metabolic care and research."
-    tags: [ai, technology]
-    keywords: ["artificial intelligence", " AI ", "machine learning", "continuous glucose", "CGM", "closed-loop", "insulin pump"]
+    intro: "Artificial intelligence, CGMs and closed-loop systems, apps, digital therapeutics, remote monitoring and health data in diabetes, obesity, kidney and liver care and research."
+    tags: [ai, digital-health, technology]
+    # Also decide the AI & digital pillar (areas.yaml): a keyword here in the HEADLINE puts the story there.
+    # Short UPPERCASE keywords match whole words only; lowercase ones match anywhere (keep the spaces in " app ").
+    keywords: ["artificial intelligence", "AI", "machine learning", "machine-learning", "deep learning", "deep-learning",
+               "large language model", "LLM", "chatbot", "ChatGPT", "neural network", "digital health", "digital therapeutic",
+               "digital tool", "digital programme", "digital program", "digital intervention", "digital platform", "smartphone",
+               " app ", " apps ", "app-based", "telemedicine", "telehealth", "virtual care", "remote monitoring", "remote patient monitoring",
+               "wearable", "smartwatch", "continuous glucose", "CGM", "isCGM", "closed-loop", "closed loop", "automated insulin delivery",
+               "artificial pancreas", "insulin pump", "smart pen", "connected pen", "retinal imaging", "electronic health record"]

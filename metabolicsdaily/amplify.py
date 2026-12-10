@@ -51,7 +51,7 @@ HASHTAGS = {
     "kidney": "#KidneyHealth", "ckd": "#CKD", "dialysis": "#Dialysis", "transplant": "#Transplant",
     "liver": "#LiverHealth", "masld": "#MASLD", "cirrhosis": "#Cirrhosis", "hepatitis": "#Hepatitis",
     "liver-cancer": "#LiverCancer", "cardiometabolic": "#Cardiometabolic", "nutrition": "#Nutrition",
-    "food-policy": "#FoodPolicy", "technology": "#DiabetesTech", "screening": "#Screening", "ai": "#AIinHealth",
+    "food-policy": "#FoodPolicy", "technology": "#DiabetesTech", "screening": "#Screening", "ai": "#AIinHealth", "digital-health": "#DigitalHealth",
     "who": "#WHO", "guidelines": "#Guidelines", "global-health": "#GlobalHealth", "ncds": "#NCDs",
     "paediatrics": "#Paediatrics", "primary-care": "#PrimaryCare",
 }

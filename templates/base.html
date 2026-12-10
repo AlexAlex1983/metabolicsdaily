@@ -37,7 +37,10 @@
         {% for a in areas %}
           <li><a class="rail-area{% if active == a.slug %} on{% endif %}" href="{{ root }}{{ a.slug }}/" style="--a:{{ a.colour }};--ad:{{ a.deep or a.colour }};--at:{{ a.tint }}"{% if active == a.slug %} aria-current="page"{% endif %}><span class="q q{{ loop.index }}" aria-hidden="true"></span>{{ a.long }}</a></li>
         {% endfor %}
-          <li><a class="rail-area rail-across{% if active == 'across' %} on{% endif %}" href="{{ root }}across/"><span class="rail-dot" aria-hidden="true"></span>Across metabolism</a></li>
+        </ul>
+        <p class="rail-h">The fifth pillar</p>
+        <ul class="rail-areas">
+          <li><a class="rail-area rail-digital{% if active == digital.slug %} on{% endif %}" href="{{ root }}{{ digital.slug }}/"{% if active == digital.slug %} aria-current="page"{% endif %}><span class="rail-dot" aria-hidden="true"></span>{{ digital.long }}</a></li>
         </ul>
         <p class="rail-h">Sections</p>
         <ul class="rail-cats">
@@ -83,7 +86,7 @@
     <div>
       <h2>Areas</h2>
       <ul>{% for a in areas %}<li><a href="{{ root }}{{ a.slug }}/"><span class="q q{{ loop.index }}" style="--a:{{ a.colour }}" aria-hidden="true"></span> {{ a.long }}</a></li>{% endfor %}
-        <li><a href="{{ root }}across/">Across metabolism</a></li></ul>
+        <li><a href="{{ root }}{{ digital.slug }}/"><span class="rail-dot" aria-hidden="true"></span> {{ digital.long }}</a></li></ul>
       <h2>Sections</h2>
       <ul>{% for key, label in categories.items() %}<li><a href="{{ root }}{{ key }}/">{{ label }}</a></li>{% endfor %}
         <li><a href="{{ root }}topics/">Topics</a></li><li><a href="{{ root }}trackers/">Trackers</a></li>
