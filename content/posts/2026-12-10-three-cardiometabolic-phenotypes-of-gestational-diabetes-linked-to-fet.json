@@ -47,5 +47,10 @@
       "first_author": "Yankun Wang"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-10T13:00:13+00:00",
+  "shared": {
+    "x": "2131011222694719969",
+    "x_at": "2026-12-10T13:00:42+00:00"
+  }
 }
