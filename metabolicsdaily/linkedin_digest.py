@@ -29,7 +29,7 @@ HASHTAG_WORDS = [   # (pattern in headline/dek/tags, hashtag) — first 5 that m
     (r"liver|hepat|cirrho", "#LiverHealth"), (r"sugar|food|nutrition|diet", "#Nutrition"),
 ]
 
-SYSTEM = """You write a LinkedIn round-up post for Metabolics Daily (diabetes, obesity, kidney and liver news).
+SYSTEM = """You write a LinkedIn round-up post for Metabolics Daily (diabetes, obesity, kidney and liver news, plus AI & digital health).
 For each story you get its headline, dek and the organisations named in it. Write ONE bullet per story:
 - "label": 1-4 words naming the topic (e.g. "$41bn deal", "KDIGO guideline", "New GLP-1 option", "MASH").
 - "text": one or two plain sentences, present tense, max 40 words, in British English.

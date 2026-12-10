@@ -3,7 +3,7 @@
 site:
   name: "Metabolics Daily"
   tagline: "The Digest of Cardiometabolic Health"   # chosen by Alex 5 Dec 2026
-  description: "Daily news, study breakdowns and expert voices on diabetes, obesity, kidney and liver health."
+  description: "Daily news, study breakdowns and expert voices on diabetes, obesity, kidney and liver health, and on AI and digital health in metabolic care."
   base_url: "https://metabolicsdaily.com"       # GUESS: .com as primary (the X/LinkedIn setup uses .com); .org can redirect
   custom_domain: "metabolicsdaily.com"
   language: "en"
@@ -49,7 +49,7 @@ web_search:
   max_searches: 8                 # web searches per run ($10 per 1,000 searches + tokens)
   max_items: 12
   extra_topics: []
-  topics: [diabetes, obesity, kidney, liver]   # digest + web-search picks outside these are ignored
+  topics: [diabetes, obesity, kidney, liver, digital]   # digest + web-search picks outside these are ignored
 
 figures:                          # one data figure (chart/graph/map) from openly licensed source pages
   enabled: true

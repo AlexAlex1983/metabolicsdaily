@@ -65,20 +65,42 @@ def hub_matches(hub: dict, p: dict) -> bool:
     return False
 
 
+DIGITAL_DEFAULT = {"slug": "digital", "name": "AI & Digital", "long": "AI & digital health", "tags": ["ai", "digital-health"]}
+
+
 def areas() -> tuple[list[dict], dict]:
-    """The four areas (config/areas.yaml) and the 'across' fallback."""
+    """The four areas (config/areas.yaml) and the fifth pillar, AI & digital health."""
     cfg = load_yaml("areas.yaml")
-    return list(cfg.get("areas") or []), dict(cfg.get("across") or {"slug": "across", "name": "Across metabolism"})
+    return list(cfg.get("areas") or []), dict(cfg.get("digital") or DIGITAL_DEFAULT)
 
 
-def area_of(p: dict, area_list: list[dict] | None = None, hub_by_slug: dict | None = None) -> str:
-    """Slug of the one area an article belongs to: the matching area hub with the most evidence
-    (writer tags count 2, headline/dek keywords 1; ties go to the order in areas.yaml), else 'across'."""
-    if area_list is None:
-        area_list = areas()[0]
+def is_digital(p: dict, digital: dict | None = None, hub_by_slug: dict | None = None) -> bool:
+    """True when the story is mainly about AI, data or digital tools/devices: a writer tag from the pillar's
+    `tags`, or a keyword of the hub with the pillar's slug in the headline."""
+    if digital is None:
+        digital = areas()[1]
+    if set(digital.get("tags") or []) & set(p.get("tags") or []):
+        return True
     if hub_by_slug is None:
         hub_by_slug = {h["slug"]: h for h in hubs()}
-    best, best_score = "across", 0
+    h = hub_by_slug.get(digital["slug"]) or {}
+    # headline only: a passing mention in the dek ("in people using a pump") should not move a drug story here
+    return hub_matches({"keywords": h.get("keywords") or []}, {"headline": p.get("headline", "")})
+
+
+def area_of(p: dict, area_list: list[dict] | None = None, hub_by_slug: dict | None = None,
+            digital: dict | None = None) -> str:
+    """Slug of the one area an article belongs to: AI & digital health when the story is about AI or digital
+    tools (is_digital), else the matching area hub with the most evidence (writer tags count 2, headline/dek
+    keywords 1; ties go to the order in areas.yaml), else the first area."""
+    if area_list is None or digital is None:
+        al, dg = areas()
+        area_list, digital = area_list or al, digital or dg
+    if hub_by_slug is None:
+        hub_by_slug = {h["slug"]: h for h in hubs()}
+    if is_digital(p, digital, hub_by_slug):
+        return digital["slug"]
+    best, best_score = (area_list[0]["slug"] if area_list else digital["slug"]), 0
     tags, t = set(p.get("tags") or []), _text(p).lower()
     for a in area_list:
         h = hub_by_slug.get(a["slug"]) or {}

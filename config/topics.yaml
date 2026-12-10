@@ -30,7 +30,8 @@ people_query: >-
   OR "lifetime achievement") (diabetes OR endocrinology OR obesity OR nephrology OR "kidney foundation"
   OR hepatology OR "liver foundation" OR EASD OR EASL OR ADASciSessions)
 
-# Top journals or trials/meta-analyses/reviews on the four areas. Journal list agreed with Alex 5 Dec 2026.
+# Top journals or trials/meta-analyses/reviews on the four areas. Journal list agreed with Alex 5 Dec 2026;
+# digital-health journals added 10 Dec 2026 for the AI & digital health pillar.
 pubmed_query: >-
   (("diabetes mellitus"[MeSH] OR obesity[MeSH] OR "renal insufficiency, chronic"[MeSH]
   OR "non-alcoholic fatty liver disease"[MeSH] OR MASLD[tiab] OR MASH[tiab] OR "liver cirrhosis"[MeSH]
@@ -48,7 +49,8 @@ pubmed_query: >-
   OR "Nat Rev Nephrol"[ta]
   OR "Lancet Gastroenterol Hepatol"[ta] OR "Gut"[ta] OR "Gastroenterology"[ta] OR "Clin Gastroenterol Hepatol"[ta]
   OR "JHEP Rep"[ta] OR "Nat Rev Gastroenterol Hepatol"[ta]
-  OR "Circulation"[ta] OR "Eur Heart J"[ta] OR "J Am Coll Cardiol"[ta] OR "Cardiovasc Diabetol"[ta]))
+  OR "Circulation"[ta] OR "Eur Heart J"[ta] OR "J Am Coll Cardiol"[ta] OR "Cardiovasc Diabetol"[ta]
+  OR "Lancet Digit Health"[ta] OR "NPJ Digit Med"[ta] OR "Diabetes Technol Ther"[ta] OR "J Diabetes Sci Technol"[ta]))
 
 rss_feeds:
   - name: "WHO news"
@@ -83,6 +85,13 @@ rss_feeds:
   - {name: "European Heart Journal", url: "https://academic.oup.com/rss/site_5375/advanceAccess_3236.xml"}
   - name: "Google News — cardiometabolic"
     url: "https://news.google.com/rss/search?q=%28cardiometabolic+OR+%22cardiovascular-kidney-metabolic%22+OR+%22cardiovascular+outcomes%22%29+%28GLP-1+OR+SGLT2+OR+semaglutide+OR+tirzepatide+OR+diabetes+OR+obesity+OR+CKD+OR+MASH%29+when:2d&hl=en&gl=US&ceid=US:en"
+  # --- AI & digital health, the fifth pillar (added 10 Dec 2026). Kept only when the story touches diabetes,
+  #     obesity, kidney or liver (the triage scores generic health-tech low). Unverified: drop any that return 0 ---
+  - name: "Google News — AI & digital in metabolic health"
+    url: "https://news.google.com/rss/search?q=%28%22artificial+intelligence%22+OR+AI+OR+%22machine+learning%22+OR+%22digital+health%22+OR+%22digital+therapeutic%22+OR+app+OR+telehealth+OR+%22remote+monitoring%22%29+%28diabetes+OR+obesity+OR+%22weight+loss%22+OR+%22kidney+disease%22+OR+CKD+OR+MASLD+OR+%22fatty+liver%22%29+when:2d&hl=en&gl=US&ceid=US:en"
+  - name: "Google News — diabetes devices"
+    url: "https://news.google.com/rss/search?q=%28CGM+OR+%22continuous+glucose%22+OR+%22insulin+pump%22+OR+%22automated+insulin+delivery%22+OR+%22closed-loop%22+OR+%22artificial+pancreas%22+OR+%22smart+insulin+pen%22%29+when:2d&hl=en&gl=US&ceid=US:en"
+  - {name: "The Lancet Digital Health", url: "https://www.thelancet.com/rssfeed/landig_online.xml"}
   # --- Regulators ---
   - {name: "FDA press releases", url: "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml"}
   - {name: "EMA news", url: "https://www.ema.europa.eu/en/news.xml"}

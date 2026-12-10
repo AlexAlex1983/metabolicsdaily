@@ -57,7 +57,7 @@
 
   <section class="pulse-row">
     <div class="stream" aria-labelledby="stream-h">
-      <h2 id="stream-h" class="rail-title"><span class="pulse" aria-hidden="true"></span>Latest from all four</h2>
+      <h2 id="stream-h" class="rail-title"><span class="pulse" aria-hidden="true"></span>Latest from all five</h2>
       <ol>
       {% for p in front.stream %}
         <li style="--a:{{ p.area_info.colour }}"><span class="tick" aria-hidden="true"></span>
@@ -87,6 +87,30 @@
     </aside>
   </section>
 
+  {# ---- the fifth pillar: AI & digital health, the coral sun that touches all four quarters ---- #}
+  {% set d = front.digital %}
+  <section class="area-band digital-band" {{ av(d.area) }} aria-labelledby="a-{{ d.area.slug }}">
+    <header class="band-head">
+      <span class="sun-dot" aria-hidden="true"></span>
+      <div><p class="band-eyebrow">The fifth pillar</p>
+      <h2 id="a-{{ d.area.slug }}"><a href="{{ root }}{{ d.area.slug }}/">{{ d.area.long }}</a></h2>
+      <p>{{ d.area.strap }}</p></div>
+      <a class="more" href="{{ root }}{{ d.area.slug }}/">All AI &amp; digital news{% if d.count %} ({{ d.count }}){% endif %} <span aria-hidden="true">→</span></a>
+    </header>
+    {% if d.posts %}
+    <div class="row four">
+    {% for p in d.posts %}
+      <article class="card tile compact">
+        {{ thumb(p) }}
+        <a class="kicker" href="{{ root }}{{ p.category }}/">{{ p.category_label }}</a>
+        <h3><a href="{{ root }}news/{{ p.slug }}/">{{ p.headline }}</a></h3>
+        <p class="meta">{{ when(p) }}</p>
+      </article>
+    {% endfor %}
+    </div>
+    {% else %}<p class="empty">AI and digital health stories appear here as they are published.</p>{% endif %}
+  </section>
+
   {% for s in front.sections %}
   <section class="area-band" {{ av(s.area) }} aria-labelledby="a-{{ s.area.slug }}">
     <header class="band-head">
@@ -110,21 +134,6 @@
   </section>
   {% endfor %}
 
-  {% if front.across.posts %}
-  <section class="area-band across" {{ av(front.across.area) }} aria-labelledby="a-across">
-    <header class="band-head">
-      <img class="mark-sm" src="{{ root }}static/metabolicsdaily-mark.svg" alt="" width="36" height="36">
-      <div><h2 id="a-across"><a href="{{ root }}across/">{{ front.across.area.name }}</a></h2><p>{{ front.across.area.strap }}</p></div>
-      <a class="more" href="{{ root }}across/">See all <span aria-hidden="true">→</span></a>
-    </header>
-    <div class="row four">
-    {% for p in front.across.posts %}
-      <article class="card tile compact"><a class="kicker" href="{{ root }}{{ p.category }}/">{{ p.category_label }}</a>
-        <h3><a href="{{ root }}news/{{ p.slug }}/">{{ p.headline }}</a></h3><p class="meta">{{ when(p) }}</p></article>
-    {% endfor %}
-    </div>
-  </section>
-  {% endif %}
 
 
 {% else %}

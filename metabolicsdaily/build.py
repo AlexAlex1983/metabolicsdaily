@@ -22,8 +22,8 @@ CATEGORY_LABELS = {
 
 def load_posts() -> list[dict]:
     takedown = set(load_yaml("optout.yaml").get("takedown") or [])
-    area_list, across = portal.areas()
-    area_by_slug = {a["slug"]: a for a in area_list}
+    area_list, digital = portal.areas()
+    area_by_slug = {a["slug"]: a for a in area_list + [digital]}
     hub_by_slug = {h["slug"]: h for h in portal.hubs()}
     posts = []
     for p in POSTS.glob("*.json"):
@@ -40,8 +40,8 @@ def load_posts() -> list[dict]:
         rec["x_embed_url"] = emb.get("url") if emb.get("type") == "x" else None
         rec["read_min"] = max(1, round(len(rec["body"].split()) / 200))
         rec["source_type"] = portal.source_type(rec)
-        rec["area"] = portal.area_of(rec, area_list, hub_by_slug)
-        rec["area_info"] = area_by_slug.get(rec["area"], across)
+        rec["area"] = portal.area_of(rec, area_list, hub_by_slug, digital)
+        rec["area_info"] = area_by_slug.get(rec["area"], digital)
         posts.append(rec)
     posts.sort(key=lambda r: r["date"], reverse=True)
     return posts
@@ -85,7 +85,7 @@ def build() -> int:
            "build_id": build_id, "upcoming_events": upcoming_events()[:4], "all_events": upcoming_events(),
            "today": f"{now().strftime('%A')}, {now().day} {now().strftime('%B %Y')}",
            "awareness_banner": awareness.active(), "newsletter": cfg.get("newsletter") or {},
-           "areas": portal.areas()[0], "across": portal.areas()[1]}
+           "areas": portal.areas()[0], "digital": portal.areas()[1]}
 
     _write(OUT / "index.html", env.get_template("index.html").render(
         **ctx, root="./", posts=posts[:40], front=front_page(posts),
@@ -258,16 +258,19 @@ def build_portal(env, ctx, posts, site, base, days_by_slug) -> list[str]:
         page(f"topics/{h['slug']}", "topic.html", h["name"], 2, hub=h, active="topics")
         _write(OUT / "topics" / h["slug"] / "rss.xml", rss(h["posts"][:30], dict(site, name=f"{name} — {h['name']}"), base))
     page("topics", "topics.html", "Topics", 1, hubs=hub_list, active="topics")
-    # the four area sections: /diabetes/, /obesity/, /kidney/, /liver/ (+ /across/)
+    # the four area sections: /diabetes/, /obesity/, /kidney/, /liver/ + the fifth pillar /digital/ (AI & digital health)
     hub_by_slug = {h["slug"]: h for h in hub_list}
-    area_list, across = portal.areas()
-    for a in area_list + [across]:
+    area_list, digital = portal.areas()
+    for a in area_list + [digital]:
         own = [p for p in posts if p["area"] == a["slug"]]
         h = hub_by_slug.get(a["slug"]) or {}
         also = [p for p in (h.get("posts") or []) if p["area"] != a["slug"]][:6]
         by_cat = [{"key": k, "label": v, "posts": [p for p in own if p["category"] == k][:4]} for k, v in CATEGORY_LABELS.items()]
         page(a["slug"], "area.html", a.get("long") or a["name"], 1, area=a, hub=h, own=own, also=also,
              by_cat=[c for c in by_cat if c["posts"]], active=a["slug"])
+    # old URLs: "Across metabolism" (/across/) and the AI topic (/topics/ai/) became AI & digital health, 10 Dec 2026
+    _write(OUT / "across" / "index.html", redirect_page(f"{base}/{digital['slug']}/"))
+    _write(OUT / "topics" / "ai" / "index.html", redirect_page(f"{base}/topics/digital/"))
 
     voices = portal.voice_pages(posts)
     for v in voices:
@@ -443,7 +446,7 @@ def redirect_page(url: str) -> str:
     return (f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Moved</title>'
             f'<link rel="canonical" href="{u}">'
             f'<meta http-equiv="refresh" content="0; url={u}"></head>'
-            f'<body><p>This article has moved: <a href="{u}">{u}</a></p></body></html>\n')
+            f'<body><p>This page has moved: <a href="{u}">{u}</a></p></body></html>\n')
 
 
 def front_page(posts: list[dict]) -> dict:
@@ -451,10 +454,11 @@ def front_page(posts: list[dict]) -> dict:
 
     quad = the newest article in each of the four areas (the 2x2 board around the coral sun);
     top = the five best-scored articles of the last 36 hours (the sun); stream = the newest
-    articles not on the board; areas = up to 3 more per area; across = stories spanning the areas.
+    articles not on the board; areas = up to 3 more per area; digital = the fifth pillar, AI & digital health
+    (its newest four articles, whether or not they are elsewhere on the page).
     """
     import datetime as dt
-    area_list, across = portal.areas()
+    area_list, digital = portal.areas()
     quad, shown = [], set()
     for a in area_list:
         p = next((p for p in posts if p["area"] == a["slug"]), None)
@@ -469,9 +473,9 @@ def front_page(posts: list[dict]) -> dict:
         sel = [p for p in posts if p["area"] == a["slug"] and p["slug"] not in shown][:3]
         sections.append({"area": a, "posts": sel, "count": sum(1 for p in posts if p["area"] == a["slug"])})
     shown.update(p["slug"] for s_ in sections for p in s_["posts"])
-    across_posts = [p for p in posts if p["area"] == "across" and p["slug"] not in shown][:4]
-    return {"lead": posts[0] if posts else None, "quad": quad, "top": top, "stream": stream,
-            "sections": sections, "across": {"area": across, "posts": across_posts}}
+    digital_posts = [p for p in posts if p["area"] == digital["slug"]]
+    return {"lead": posts[0] if posts else None, "quad": quad, "top": top, "stream": stream, "sections": sections,
+            "digital": {"area": digital, "posts": digital_posts[:4], "count": len(digital_posts)}}
 
 
 def rss(posts, site, base) -> str:

@@ -674,11 +674,19 @@ import yaml as _ya
 _hb = {h["slug"]: h for h in _ya.safe_load(open("tests/fixtures/metabolics-hubs.yaml"))["hubs"]}   # this site's own hubs
 _al = _pa.areas()[0]
 assert _pa.area_of({"headline": "New CKD drug cuts dialysis need", "dek": "", "tags": ["kidney", "trial"]}, _al, _hb) == "kidney"
-assert _pa.area_of({"headline": "Sugar tax adopted", "dek": "", "tags": ["food-policy"]}, _al, _hb) == "across"
+assert _pa.area_of({"headline": "Sugar tax adopted", "dek": "", "tags": ["food-policy"]}, _al, _hb) == "diabetes"   # no area: the first
+# the fifth pillar, AI & digital health: a writer tag or a headline keyword wins over the disease area
+assert _pa.area_of({"headline": "AI model spots diabetic eye disease", "dek": "", "tags": ["diabetes", "screening"]}, _al, _hb) == "digital"
+assert _pa.area_of({"headline": "Wider CGM coverage proposed", "dek": "", "tags": ["type-2", "access"]}, _al, _hb) == "digital"
+assert _pa.area_of({"headline": "Kidney risk tool", "dek": "", "tags": ["ckd", "digital-health"]}, _al, _hb) == "digital"
+assert _pa.area_of({"headline": "Semaglutide in type 1 diabetes", "dek": "In people on an insulin pump", "tags": ["type-1", "glp-1"]}, _al, _hb) == "diabetes"
+assert _pa.area_of({"headline": "Said to maintain HbA1c", "dek": "", "tags": ["diabetes"]}, _al, _hb) == "diabetes"   # "ai" inside words
 assert _pa.area_of({"headline": "Tirzepatide and fatty liver", "dek": "", "tags": ["masld", "liver", "glp-1"]}, _al, _hb) == "liver"
 build.build()
-for _a in ("diabetes", "obesity", "kidney", "liver", "across"):
+for _a in ("diabetes", "obesity", "kidney", "liver", "digital"):
     assert (site / _a / "index.html").exists(), _a
+assert "digital/" in (site / "across" / "index.html").read_text()   # old "Across metabolism" URL redirects
+assert 'class="area-band digital-band"' in (site / "index.html").read_text()
 assert 'class="board"' in (site / "index.html").read_text() and 'class="rail-area' in (site / "index.html").read_text()
 print("OK area sections")
 # source pictures (Techmeme-style): og:image of the source page, cover-cropped, credited, skipped for logos/PubMed

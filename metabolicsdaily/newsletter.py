@@ -32,7 +32,7 @@ BEEHIIV = "https://api.beehiiv.com/v2"
 # ---------------------------------------------------------------- picking
 
 def _recent(days: int) -> list[dict]:
-    from .build import load_posts   # published articles with their area (diabetes/obesity/kidney/liver/across)
+    from .build import load_posts   # published articles with their area (diabetes/obesity/kidney/liver/digital)
     since = now() - dt.timedelta(days=days)
     return [r for r in load_posts() if r["date"] >= since]
 
@@ -53,7 +53,7 @@ def pick(days: int = 7, n: int = 8, min_score: float = 0, area: str | None = Non
     if not area:                 # first pass: the best story from each area
         seen = set()
         for r in recs:
-            if r.get("area") not in seen and r.get("area") != "across" and _author(r) not in {_author(c) for c in chosen}:
+            if r.get("area") not in seen and _author(r) not in {_author(c) for c in chosen}:
                 chosen.append(r)
                 seen.add(r.get("area"))
     for r in recs:               # then the next best, max 2 per source
@@ -91,7 +91,7 @@ def _item(r: dict, base: str, campaign: str, image: bool = False) -> list[str]:
 
 
 INTRO_SYSTEM = """You write the two- or three-sentence opening note of a weekly email for health professionals
-about diabetes, obesity, kidney and liver health. You get this week's stories (headline + summary).
+about diabetes, obesity, kidney and liver health, and AI and digital health in these conditions. You get this week's stories (headline + summary).
 Say what stood out this week, naming two or three of the stories. Use ONLY facts in the summaries;
 no new numbers, no advice, no hype, British spelling, plain and calm. Return ONLY JSON: {"intro": "..."}"""
 
@@ -120,14 +120,14 @@ def _footer(site: dict, base: str, campaign: str) -> list[str]:
 
 def compose_weekly(recs: list[dict], site: dict, base: str, campaign: str, intro: str = "") -> tuple[str, str]:
     from . import portal
-    area_list, across = portal.areas()
+    area_list, digital = portal.areas()
     subject = f"The Week in Metabolic Health: {recs[0]['headline']}"
     lines = [f"*{_date_range()}*", ""]
     if intro:
         lines += [intro, ""]
     lines += _item(recs[0], base, campaign, image=True)
     rest = recs[1:]
-    for a in area_list + [across]:
+    for a in area_list + [digital]:
         sel = [r for r in rest if r.get("area") == a["slug"]]
         if sel:
             lines += [f"## {a.get('long') or a['name']}", ""]

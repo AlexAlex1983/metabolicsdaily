@@ -7,7 +7,7 @@
 {% macro when(p) -%}<time datetime="{{ p.date|isodate }}" data-rel>{{ p.date|shortdate }}</time>{% if p.source_name %} · <span class="via">via {{ p.source_name }}</span>{% endif %}{%- endmacro %}
 {% macro thumb(p) -%}<a class="thumb" href="{{ root }}news/{{ p.slug }}/" tabindex="-1" aria-hidden="true"><img src="{{ root }}{{ p.thumb }}" alt="" loading="lazy" width="1200" height="630"></a>{%- endmacro %}
 {% block content %}
-{% set idx = {"diabetes": 1, "obesity": 2, "kidney": 3, "liver": 4}.get(area.slug, 0) %}
+{% set idx = {"diabetes": 1, "obesity": 2, "kidney": 3, "liver": 4, "digital": 5}.get(area.slug, 0) %}
 <div class="area-page" style="--a:{{ area.colour }};--ad:{{ area.deep or area.colour }};--ai:{{ area.ink }};--at:{{ area.tint }}">
 <header class="area-hero">
   <svg class="area-mark" viewBox="0 0 120 120" aria-hidden="true">
@@ -20,7 +20,7 @@
     </g><circle cx="60" cy="60" r="14.8" fill="#E4572E"/>
   </svg>
   <div class="area-hero-text">
-    <p class="area-eyebrow">{% if idx %}One of our four areas{% else %}Where the four areas meet{% endif %}</p>
+    <p class="area-eyebrow">{% if idx in (1, 2, 3, 4) %}One of our four areas{% else %}The fifth pillar · across all four areas{% endif %}</p>
     <h1>{{ area.long or area.name }}</h1>
     <p class="area-strap">{{ area.strap }}</p>
     <p class="area-stats"><b>{{ own|length }}</b> {{ "story" if own|length == 1 else "stories" }}{% if hub.papers %} · <b>{{ hub.papers|length }}</b> new papers{% endif %}{% if hub.approvals %} · <b>{{ hub.approvals|length }}</b> approvals &amp; trials{% endif %}</p>

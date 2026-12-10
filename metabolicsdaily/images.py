@@ -30,9 +30,9 @@ CATEGORY_BG = {
 }
 
 # Article cards take the colour of the article's area (the quarters of the mark); kidney and liver
-# use deeper shades than the mark so white text stays readable. "across" = navy.
+# use deeper shades than the mark so white text stays readable. "digital" (AI & digital health, the fifth pillar) = navy.
 AREA_BG = {"diabetes": (11, 110, 115), "obesity": (91, 42, 94), "kidney": (35, 126, 129),
-           "liver": (132, 74, 136), "across": (16, 36, 43)}
+           "liver": (132, 74, 136), "digital": (16, 36, 43)}
 AREA_QUARTER = {"diabetes": 0, "obesity": 1, "kidney": 2, "liver": 3}
 
 _font_cache: dict = {}

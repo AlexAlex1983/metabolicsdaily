@@ -1,13 +1,15 @@
-# The four areas of Metabolics Daily — the four quarters of the logo. Every article gets ONE area
-# (the hub in hubs.yaml with the same slug that matches it best: tags count double, then keywords);
-# articles that match none are "Across metabolism". Order = position in the mark:
-# top-left, top-right, bottom-left, bottom-right.
+# The four areas of Metabolics Daily — the four quarters of the logo — plus the fifth pillar, AI & digital
+# health (the coral sun in the middle of the mark, which touches all four). Every article gets ONE area:
+# AI & digital health first when the story is mainly about AI, data or digital tools/devices (writer tag
+# ai or digital-health, or a keyword of the `digital` hub in hubs.yaml in the headline); otherwise the
+# area hub that matches best (tags count double, then keywords); stories matching none go to the first area.
+# Order = position in the mark: top-left, top-right, bottom-left, bottom-right.
 # colour: the quarter's colour in the mark. deep: background behind white text (contrast >= 4.5:1). ink: a darker shade for text on white (contrast >= 4.5:1).
 areas:
   - slug: diabetes
     name: "Diabetes"
     long: "Diabetes"
-    strap: "Type 1, type 2 and gestational diabetes, insulin, CGMs and new treatments"
+    strap: "Type 1, type 2 and gestational diabetes, insulin and new treatments"
     colour: "#0B6E73"
     deep: "#0B6E73"
     ink: "#0B6E73"
@@ -36,11 +38,15 @@ areas:
     deep: "#844A88"
     ink: "#7A3E7E"
     tint: "#F4ECF4"
-across:
-  slug: across
-  name: "Across metabolism"
-  strap: "Stories that span the four areas: cardiometabolic health, food policy, access and AI"
+# The fifth pillar (replaced "Across metabolism", which got no stories, 10 Dec 2026). Coral = the sun of the mark.
+digital:
+  slug: digital
+  name: "AI & Digital"
+  long: "AI & digital health"
+  strap: "AI, CGMs and connected devices, apps, digital therapeutics, remote monitoring and health data across diabetes, obesity, kidney and liver care"
   colour: "#E4572E"
   deep: "#10242B"
   ink: "#B23E1A"
   tint: "#FDEEE8"
+  # writer tags that put an article here whatever its disease area
+  tags: [ai, digital-health]
