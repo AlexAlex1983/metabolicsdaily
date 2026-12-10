@@ -22,6 +22,12 @@
                   "logo": {"@type": "ImageObject", "url": base ~ "/static/icons/logo-512.png", "width": 512, "height": 512}},
     "isBasedOn": post.source.url, "image": [base ~ "/cards/" ~ post.slug ~ ".png"], "keywords": post.tags|join(", ")}|tojson }}
 </script>
+<script type="application/ld+json">
+{{ {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": site.name, "item": base ~ "/"},
+    {"@type": "ListItem", "position": 2, "name": post.area_info.long or post.area_info.name, "item": base ~ "/" ~ post.area ~ "/"},
+    {"@type": "ListItem", "position": 3, "name": post.headline, "item": base ~ "/news/" ~ post.slug ~ "/"}]}|tojson }}
+</script>
 {% endblock %}
 {% block content %}
 {% set url = base ~ "/news/" ~ post.slug ~ "/" %}
@@ -34,7 +40,7 @@
     <p class="dek">{{ post.dek }}</p>
     <div class="byline">
       <p class="meta"><span class="by">By {{ site.name }}</span> · <time datetime="{{ post.date|isodate }}">{{ post.date|datefmt }}</time> · {{ post.read_min }} min read<br>
-        Source: <a href="{{ post.source.url }}" rel="nofollow noopener" target="_blank">{{ post.source_name or post.source.author_name or "original" }}</a>{% if post.source_type %} · <span class="stype stype-{{ post.source_type.key }}" title="What this article is based on">{{ post.source_type.label }}</span>{% endif %}
+        Source: <a href="{{ post.source.url }}" rel="noopener" target="_blank">{{ post.source_name or post.source.author_name or "original" }}</a>{% if post.source_type %} · <span class="stype stype-{{ post.source_type.key }}" title="What this article is based on">{{ post.source_type.label }}</span>{% endif %}
         {% if post.kind not in ("qa", "story") %}<br><a class="ai-flag" href="{{ root }}how-we-make-this-digest/" title="How we make this digest">AI-assisted · fact-checked against the source</a>{% endif %}</p>
       <p class="share" aria-label="Share">
         <a href="https://x.com/intent/post?text={{ post.headline|urlencode }}&url={{ url|urlencode }}{% if site.x_handle %}&via={{ site.x_handle }}{% endif %}" target="_blank" rel="noopener">Share on X</a>
@@ -45,9 +51,9 @@
   </header>
 
   <figure class="hero-wrap">
-    {% if post.source_pic %}<a href="{{ post.source_pic.url or post.source.url }}" rel="nofollow noopener" target="_blank" tabindex="-1"><img class="hero" src="{{ root }}{{ post.thumb }}" alt="" width="1200" height="630"></a>
-    <figcaption class="credit">Picture: {{ post.source_pic.credit }}, from the <a href="{{ post.source_pic.url or post.source.url }}" rel="nofollow noopener" target="_blank">original story</a></figcaption>
-    {% else %}<img class="hero" src="{{ root }}{{ post.thumb }}" alt="" width="1200" height="630">
+    {% if post.source_pic %}<a href="{{ post.source_pic.url or post.source.url }}" rel="noopener" target="_blank" tabindex="-1"><img class="hero" src="{{ root }}{{ post.thumb }}" alt="{{ post.hero_alt }}" width="1200" height="630"></a>
+    <figcaption class="credit">Picture: {{ post.source_pic.credit }}, from the <a href="{{ post.source_pic.url or post.source.url }}" rel="noopener" target="_blank">original story</a></figcaption>
+    {% else %}<img class="hero" src="{{ root }}{{ post.thumb }}" alt="{{ post.hero_alt }}" width="1200" height="630">
     {% if post.has_picture and post.picture_credit %}<figcaption class="credit">Image: {{ post.picture_credit }}</figcaption>{% endif %}{% endif %}
   </figure>
 
@@ -65,7 +71,7 @@
 
   {% if post.figure %}
   <figure class="source-figure">
-    <a href="{{ post.figure.source_url }}" rel="nofollow noopener" target="_blank"><img src="{{ root }}figures/{{ post.figure.file }}" alt="{{ post.figure.caption }}" loading="lazy"></a>
+    <a href="{{ post.figure.source_url }}" rel="noopener" target="_blank"><img src="{{ root }}figures/{{ post.figure.file }}" alt="{{ post.figure.caption }}" loading="lazy"></a>
     <figcaption>{{ post.figure.caption }}<span class="credit">Figure: {{ post.figure.credit }} · {{ post.figure.licence }}{% if post.figure.licence != "Public domain" %} · reproduced unchanged{% endif %}</span></figcaption>
   </figure>
   {% endif %}
@@ -87,7 +93,7 @@
     {% elif post.embed.type == "linkedin" and post.embed.embed_url %}
       <iframe src="{{ post.embed.embed_url }}" height="560" width="100%" frameborder="0" allowfullscreen title="LinkedIn post"></iframe>
     {% elif post.kind != "story" %}
-      <a class="sourcecard" href="{{ post.source.url }}" rel="nofollow noopener" target="_blank">
+      <a class="sourcecard" href="{{ post.source.url }}" rel="noopener" target="_blank">
         <strong>{{ post.source.title or post.source.author_name or post.source.url }}</strong>
         <span>{% if post.source.extra and post.source.extra.journal %}{{ post.source.extra.journal }} · {% endif %}{{ post.source.url }}</span>
       </a>

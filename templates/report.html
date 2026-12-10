@@ -16,7 +16,7 @@
 {% for p in sec.posts %}
   <li><a href="{{ root }}news/{{ p.slug }}/"><strong>{{ p.headline }}</strong></a>
   {% if p.key_quote %}<blockquote>“{{ p.key_quote }}” — {{ p.source.author_name or "source" }}</blockquote>{% endif %}
-  <span class="meta">{{ p.date|shortdate }} · <a href="{{ p.source.url }}" rel="nofollow noopener" target="_blank">original source</a></span></li>
+  <span class="meta">{{ p.date|shortdate }} · <a href="{{ p.source.url }}" rel="noopener" target="_blank">original source</a></span></li>
 {% endfor %}
 </ol>
 {% endfor %}

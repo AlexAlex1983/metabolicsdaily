@@ -102,6 +102,8 @@ Format by category:
 - voices / people: headline "<Full Name>: <what they said or did>"  (max 110 chars)
 - research: headline states the main finding plainly (max 110 chars); mention the journal in the body
 - other categories: plain factual headline (max 110 chars)
+- seo_title: a shorter title for Google search results, max 60 characters: keep the condition,
+  drug or intervention and the main finding; no site name, and no claim beyond the main title
 - dek: one sentence, max 30 words
 - body: Markdown, 2-4 short paragraphs, 110-280 words
   (people: a short brief of 1-3 paragraphs, 60-200 words, is fine — say who, what role/award,
@@ -122,13 +124,13 @@ Format by category:
   Avoid jargon; explain any term you must use. Leave "" for appointments, awards, events, company
   business news, or anything with nothing meaningful for patients.
 
-Return ONLY JSON: {"headline": "", "dek": "", "body": "", "key_quote": "", "tags": [], "people": [], "for_patients": ""}"""
+Return ONLY JSON: {"headline": "", "seo_title": "", "dek": "", "body": "", "key_quote": "", "tags": [], "people": [], "for_patients": ""}"""
 
 CHECKER_SYSTEM = """You are the fact-checker of Metabolics Daily. Compare the ARTICLE with the SOURCE.
 Fail the article if ANY of these is true:
 - a fact, number, name, date or affiliation is not supported by the source
 - a quote is not verbatim from the source, or words are attributed to the wrong person
-- an opinion is presented as established fact, or the headline overstates the source
+- an opinion is presented as established fact, or the headline or seo_title overstates the source
 - it gives medical advice, or could be defamatory, or reveals details about an identifiable patient
 - it is thin: it restates a headline, pads with generic background, or says the source gives no
   details — a reader would learn almost nothing beyond the headline
@@ -608,6 +610,7 @@ def produce(item: dict, held: list, stats: dict):
     rec = {
         "slug": _unique_slug(f"{date}-{slugify(art['headline'])}"),
         "headline": art["headline"].strip(),
+        "seo_title": " ".join(str(art.get("seo_title") or "").split())[:70],
         "dek": art.get("dek", "").strip(),
         "body": art.get("body", "").strip(),
         "key_quote": art.get("key_quote", "").strip(),
