@@ -1,0 +1,47 @@
+{
+  "slug": "2026-12-10-australian-guidelines-call-for-individualised-exercise-programmes-in-t",
+  "headline": "Australian guidelines call for individualised exercise programmes in type 2 diabetes, replacing generic advice to walk more",
+  "seo_title": "Australia updates type 2 diabetes exercise guidelines",
+  "dek": "Exercise and Sports Science Australia has issued its first major update in 14 years, recommending tailored exercise programmes for people with type 2 diabetes.",
+  "body": "People with type 2 diabetes should be prescribed individual exercise programmes, according to the first major update to Australian exercise guidelines in 14 years. The position statement from Exercise and Sports Science Australia (ESSA) was published in the Journal of Science and Medicine in Sport.\n\nProfessor Jeff Coombes of The University of Queensland's School of Human Movement and Nutrition Sciences led the update. \"A lot has changed in the 14 years since the previous guidelines were released, particularly with the emergence of new diabetes medications and stronger evidence around exercise,\" he said. He added that GLP-1 medications, used to manage blood sugar, appetite and weight, \"aren't a substitute for exercise\".\n\nThe guidelines recommend moving away from a one-size-fits-all approach. Depending on individual needs and goals, programmes may combine aerobic exercise, strength training, high-intensity interval training and mind-body practices such as yoga and tai chi. The aims include improving blood sugar control, supporting weight management, lowering blood pressure and improving cardiovascular health.\n\nCoombes said general practitioners should consider referring people with type 2 diabetes to qualified exercise professionals. He said prescribing exercise is now \"a lot more nuanced than simply advising someone to walk more\". He noted that in Australia many such services, including exercise, diet and psychology professionals, are covered under Medicare for people with type 2 diabetes.\n\nAccording to the source, about 1.2 million people in Australia live with type 2 diabetes, and about 45,000 new cases are diagnosed each year.",
+  "key_quote": "Prescribing exercise for people with type 2 diabetes is now a lot more nuanced than simply advising someone to walk more.",
+  "tags": [
+    "type-2",
+    "diabetes",
+    "guidelines",
+    "glp-1",
+    "primary-care"
+  ],
+  "people": [
+    "Jeff Coombes",
+    "Emily R. Cox"
+  ],
+  "for_patients": "Updated Australian guidelines recommend that people with type 2 diabetes follow exercise programmes tailored to them, rather than just being told to walk more. Exercise is described as a complement to medicines, including GLP-1 therapies.",
+  "category": "policy",
+  "score": 7.0,
+  "created_at": "2026-12-10T20:09:46+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://medicalxpress.com/news/2026-12-falls-short-guidelines-diabetes.html"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:443e40c56e9059d9",
+    "source": "rss",
+    "url": "https://medicalxpress.com/news/2026-12-falls-short-guidelines-diabetes.html",
+    "title": "Walking alone falls short: New exercise guidelines for type 2 diabetes",
+    "author_name": "Medical Xpress",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-10T15:30:02+00:00",
+    "extra": {
+      "feed": "Google News — diabetes",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

@@ -1,91 +1,5 @@
 [
   {
-    "id": "pubmed:43163890",
-    "source": "pubmed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43163890/",
-    "title": "A Scoping Review of Rare Kidney Disease Epidemiology.",
-    "text": "INTRODUCTION: Rare kidney diseases (RKDs) are individually uncommon but collectively drive substantial chronic kidney disease (CKD) and kidney failure burden, yet population-level data remain limited. METHODS: We conducted a scoping review searching MEDLINE (December 2013-December 2023). Eligible studies reported original incidence or prevalence estimates for RKDs per Orphanet nomenclature. Studies were categorized by Orphanet disease group and World Bank income classification. RESULTS: Of 305 studies from 62 countries, most originated from high-income countries (HICs; n = 219, 71.8%). Glomerulopathies were the most studied disease group (n = 182, 60%), followed by metabolic disorders (n = 43, 14%) and genetic cystic diseases (n = 43, 14%). Rare renal tubular disorders, hematologic renal diseases, rare causes of hypertension, and inherited renal cancers were markedly underrepresented. Data sources, denominator populations, case ascertainment methods, and study funding followed a consistent income-related gradient. HIC studies drew on diverse data sources, including registries, administrative and linked datasets, and frequently used general population denominators. Upper-middle-income countries (UMICs) relied mainly on hospital databases, lower-middle-income countries (LMICs) on biopsy cohorts, and the single low-income country (LIC) study used hospital data alone. Kidney biopsy was the principal ascertainment method in UMIC/LMIC studies, whereas HIC studies also used genetic tests and administrative coding. The proportion of studies with no funding source declared increased with decreasing country income, notably in LMICs. CONCLUSION: RKD literature is concentrated in HICs and skewed toward a few disease categories. LMIC studies relied predominantly on biopsy cohorts rather than general population denominators, limiting population-level estimates. The paucity of LMIC and LIC data underscores the need for equitable research and international registries.",
-    "author_name": "Neeru Agarwal, Nikolay Bulanov, Soumya Reddy et al.",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2027-01-28T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "journal": "Kidney international reports",
-      "doi": "10.1016/j.ekir.2026.107165",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "first_author": "Neeru Agarwal"
-    },
-    "collected_at": "2026-12-10T17:18:58+00:00"
-  },
-  {
-    "id": "rss:1df661e8405a957b",
-    "source": "rss",
-    "url": "https://www.nature.com/articles/s41366-026-02270-5",
-    "title": "Long-term trends in planetary health diet adherence and its association with obesity among Korean adults: a nationwide cross-sectional study (2016–2024)",
-    "text": "International Journal of Obesity, Published online: 10 December 2026; doi:10.1038/s41366-026-02270-5 Long-term trends in planetary health diet adherence and its association with obesity among Korean adults: a nationwide cross-sectional study (2016–2024)\n\nARTICLE PAGE TEXT:\nThank you for visiting nature.com. You are using a browser version with limited support for CSS. To obtain the best experience, we recommend you use a more up to date browser (or turn off compatibility mode in Internet Explorer). In the meantime, to ensure continued support, we are displaying the site without styles and JavaScript.\nProposed by the EAT-Lancet Commission in 2019, the planetary health diet (PHD) was designed to promote both human health and environmental sustainability, although evidence regarding its association with obesity remains scarce. Thus, we aimed to investigate temporal trends in PHD adherence and to assess its association with obesity among Korean adults.\nWe analyzed data from 41,861 Korean adults aged ≥19 years from the Korea National Health and Nutrition Examination Survey (2016–2024). The PHD index (PHDI), comprising 15 dietary components with a maximum score of 140 points, was calculated based on the EAT-Lancet reference diet. Joinpoint regression was performed to estimate the average annual percent change (AAPC) in long-term adherence trends. Restricted cubic spline (RCS) analysis was further applied to examine potential nonlinear patterns between the PHDI and obesity. Weighted logistic regression models were used to estimate adjusted odds ratios (aOR) with 95% confidence intervals (CI).\nAmong 41,861 Korean adults (50.01% male; mean age 42.45 years), the overall PHDI showed a significant declining trend over time (AAPC, −0.31% [95% CI, −0.49 to −0.13]). The decline was more pronounced among participants with obesity (AAPC, −0.36% [95% CI, −0.55 to −0.19]) than among those without (−0.28% [−0.46 to −0.09]). The highest PHDI was associated with lower odds of obesity (aOR, 0.85 [95% CI, 0.78–0.92]), with RCS analysis exhibiting a significant association.\nAdherence to the PHD among Korean adults declined significantly over the study period, with steeper reductions observed in those with obesity. A higher PHDI was associated with lower odds of obesity, highlighting the public health potential of planetary-aligned dietary interventions.\nThis is a preview of subscription content, access via your institution\nReceive 12 print issues and online access\nPrices may be subject to local taxes which are calculated during checkout\nFig. 2 : Association between the PHDI and obesity using restricted cubic spline regression. Explore related subjects Discover the latest articles and news in related subjects. Nutrition Obesity Data availability Data are available on reasonable request. Study protocol, statistical code: available from DKY (email: yonkkang@gmail.com).\nTilman D, Clark M. Global diets link environmental sustainability and human health. Nature. 2014;515:518–22.\nWillett W, Rockström J, Loken B, Springmann M, Lang T, Vermeulen S, et al. Food in the Anthropocene: the EAT-Lancet Commission on healthy diets from sustainable food systems. Lancet. 2019;393:447–92.\nZhan J, Bui L, Hodge RA, Zimmer M, Pham T, Rose D, et al. Planetary Health Diet Index Trends and Associations with Dietary Greenhouse Gas Emissions, Disease Biomarkers, Obesity, and Mortality in the United States (2005–18). Am J Clin Nutr. 2025;121:580–8.\nSawicki CM, Ramesh G, Bui L, Nair NK, Hu FB, Rimm EB, et al. Planetary health diet and cardiovascular disease: results from three large prospective cohort studies in the USA. Lancet Planet Health. 2024;8:e666–74.\nArticle PubMed PubMed Central Google Scholar\nLangmann F, Ibsen DB, Tjønneland A, Olsen A, Overvad K, Dahm CC. Adherence to the EAT-Lancet diet is associated with a lower risk of type 2 diabetes: the Danish Diet, Cancer and Health cohort. Eur J Nutr. 2023;62:1493–502.\nBui LP, Pham TT, Wang F, Chai B, Sun Q, Hu FB, et al. Planetary Health Diet Index and risk of total and cause-specific mortality in three prospective cohorts. Am J Clin Nutr. 2024;120:80–91.\nArticle CAS PubMed PubMed Central Google Scholar\nPowell-Wiley TM, Poirier P, Burke LE, Després JP, Gordon-Larsen P, Lavie CJ, et al. Obesity",
-    "author_name": "International Journal of Obesity, Published online: 2026-12-10; | doi:10.1038/s41366-026-02270-5",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-10T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "International Journal of Obesity",
-      "page_fetched": true
-    },
-    "collected_at": "2026-12-10T15:02:24+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "research",
-      "author_type": "organisation",
-      "duplicate": false,
-      "reason": "Nationwide Korean study linking planetary diet adherence to obesity",
-      "at": "2026-12-10T17:19:09+00:00"
-    }
-  },
-  {
-    "id": "rss:443e40c56e9059d9",
-    "source": "rss",
-    "url": "https://medicalxpress.com/news/2026-12-falls-short-guidelines-diabetes.html",
-    "title": "Walking alone falls short: New exercise guidelines for type 2 diabetes",
-    "text": "Walking alone falls short: New exercise guidelines for type 2 diabetes Medical Xpress\n\nARTICLE PAGE TEXT:\nedited by Swati Mestri , reviewed by Andrew Zinin\nThis article has been reviewed according to Science X's editorial process and policies . Editors have highlighted the following attributes while ensuring the content's credibility:\nUpdated Australian guidelines recommend individualized exercise programs for people with type 2 diabetes rather than generic advice to walk more. Programs may combine aerobic and resistance training, intervals, or mind–body exercise. Exercise complements medication, including GLP-1 therapies, and improves glycemic control, cardiovascular health, and physical function.\nThis summary was automatically generated using AI. Full disclaimer\nPeople with type 2 diabetes should be prescribed individual exercise programs, according to the first major update to Australian exercise guidelines in 14 years.\nProfessor Jeff Coombes from The University of Queensland's School of Human Movement and Nutrition Sciences led research updating the Exercise and Sports Science Australia (ESSA) position statement, providing new evidence-based recommendations for people living with type 2 diabetes. The position statement was published in the Journal of Science and Medicine in Sport .\nESSA is the leading organization for exercise and sports science professionals in Australia.\n\"A lot has changed in the 14 years since the previous guidelines were released, particularly with the emergence of new diabetes medications and stronger evidence around exercise,\" Coombes said.\n\"While new GLP-1 medications , used to manage blood sugar, appetite and weight, have transformed the management of type 2 diabetes, they aren't a substitute for exercise,\" said Coombes.\n\"The strongest evidence shows patients achieve the best outcomes when exercise is part of their treatment plan, helping to improve blood glucose management, cardiovascular health, physical function and overall quality of life.\n\"The guidelines recommend moving away from a one-size-fits-all approach, instead tailoring exercise programs to each patient.\"\nType 2 diabetes is a major public health challenge in Australia, with about 1.2 million people living with the disease and about 45,000 new cases diagnosed each year.\nDepending on individual needs and goals, exercise programs may combine aerobic exercise, strength training, high-intensity interval training and mind-body practices such as yoga and tai chi to improve blood sugar control, support weight management, lower blood pressure and improve cardiovascular health.\nCoombes said general practitioners should consider referring type 2 diabetes patients to qualified exercise professionals.\n\"GPs are probably the most powerful voice in a health conversation,\" Coombes said.\n\"Prescribing exercise for people with type 2 diabetes is now a lot more nuanced than simply advising someone to walk more.\n\"If doctors recognize when patients need additional support and refer them to an exercise professional who can help develop an individualized program, that would be a big win.\n\"We're quite fortunate in Australia, and unique in the world, that many of these services are covered under Medicare for people with type 2 diabetes, making it much more affordable to access exercise, diet and psychology professionals.\n\"With the right support, most people living with type 2 diabetes respond positively and can make meaningful improvements to their health,\" Coombes said.\nEmily R. Cox et al., Exercise prescription for people with type 2 diabetes: A position statement from Exercise and Sports Science Australia, Journal of Science and Medicine in Sport (2026). DOI: 10.1016/j.jsams.2026.11.008\nJournal information: Journal of Science and Medicine in Sport\nSwati Mestri holds a bachelor's degree in Electronics Engineering and has worked as a content editor since 2019. She has experience editing research documents across technology, health care, and materials science, and has a particular interest in technology and space. Full profile →\nMaster's in physics with research",
-    "author_name": "Medical Xpress",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-10T15:30:02+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — diabetes",
-      "page_fetched": true
-    },
-    "collected_at": "2026-12-10T17:18:58+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "policy",
-      "author_type": "media",
-      "duplicate": false,
-      "reason": "Headline on new type 2 diabetes exercise guidelines; little detail",
-      "at": "2026-12-10T17:19:09+00:00"
-    }
-  },
-  {
     "id": "rss:1c0811f86a520341",
     "source": "rss",
     "url": "https://guardian.ng/features/health/delta-health-sector-oborevwori-cuts-dialysis-cost-to-n45000/",
@@ -111,37 +25,96 @@
       "category": "policy",
       "author_type": "media",
       "duplicate": false,
-      "reason": "Nigerian state cuts dialysis cost; kidney access policy, local scope",
-      "at": "2026-12-10T17:19:17+00:00"
+      "reason": "Delta State dialysis cost cut; state-level kidney care access policy",
+      "at": "2026-12-10T20:09:27+00:00"
     }
   },
   {
-    "id": "rss:f59425b10a8ea6dd",
+    "id": "rss:03fbe300fea90fc5",
     "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcFZlTy0zb0tha1A2cm5WNzdDWjVqU3M5dUw5NVY1R0NSeUxvSkNEZFNOaHpqTDdSazNwRFVHb3Z1UWFESTdSNXhjMzJqQWt4ZGJjVGdkSzNOVFlKeWQyV3pqT09HVU8tNGFsSjBGa0NvMWlfNHdaRTc1NXBTMGNGdjlvd2tVb3ZvRkdEVmNCelpIZw?oc=5",
-    "title": "Higher Normal-Range Albuminuria Tied to Death, CV Events in CKD",
-    "text": "Higher Normal-Range Albuminuria Tied to Death, CV Events in CKD AJMC",
-    "author_name": "AJMC",
+    "url": "https://www.cancernursingtoday.com/post/ash-2026-glp-1-therapies-linked-to-lower-risk-of-secondary-cancers-in-cll",
+    "title": "ASH 2026: GLP-1 Therapies Linked to Lower Risk of Secondary Cancers in CLL",
+    "text": "ASH 2026: GLP-1 Therapies Linked to Lower Risk of Secondary Cancers in CLL Cancer Nursing Today\n\nARTICLE PAGE TEXT:\nGlucagon-like peptide-1 receptor agonists (GLP-1RAs) were associated with a 39% lower risk of developing a second primary cancer among patients with chronic lymphocytic leukemia (CLL) who had not yet started CLL-directed treatment, according to a retrospective cohort study. Results were presented at the 2026 American Society of Hematology Annual Meeting & Exposition poster session.\nResearchers analyzed electronic health records from Clalit Health Services in Israel, examining patients diagnosed with CLL between 2002 and 2024. The primary analysis included 3,461 patients, of whom 276 met the study’s criteria for GLP-1RA exposure.\nOver a median follow-up of 4.5 years, 619 patients developed a second primary malignancy. GLP-1RA exposure was associated with a significantly lower risk of secondary cancer after adjustment for relevant clinical factors (adjusted hazard ratio [aHR], 0.61; P =0.04).\nWhen researchers examined cohorts broken out by malignancy types, GLP-1RA exposure was associated with a 45% lower adjusted hazard of hematologic cancers (aHR, 0.55; P =0.05). This analysis included 4,196 patients and 405 hematologic malignancy events.\nResearchers did not identify statistically significant associations for other solid tumors in an analysis of 4,200 patients and 387 solid tumor events (aHR, 0.76; P =0.34). Likewise, researchers observed no statistically significant association between GLP-1RA exposure and melanoma in an analysis of 4,932 patients with 42 melanoma events (aHR, 1.12; P =0.87).\nFor oncology nurses caring for patients with CLL during active surveillance, the findings reinforce the importance of monitoring for secondary malignancies even before leukemia-directed treatment begins. Nurses can incorporate medication reviews and cancer prevention discussions into routine follow-up visits while continuing established surveillance practices. Nurses can also reinforce recommended cancer screenings and encourage patients to report new or persistent symptoms that warrant further evaluation.\nBecause the study was observational, researchers could not establish a causal relationship between GLP-1RA exposure and reduced cancer risk. Independent studies are needed to confirm the findings and clarify potential biological mechanisms before they can inform changes in CLL management.\n2026 American Society of Hematology Annual Meeting & Exposition. Abstract No. 5660",
+    "author_name": "Cancer Nursing Today",
     "author_handle": "",
     "author_url": "",
     "author_headline": "",
-    "published_at": "2026-12-10T16:14:24+00:00",
+    "published_at": "2026-12-10T19:58:44+00:00",
     "metrics": {
       "likes": 0,
       "reposts": 0,
       "comments": 0
     },
     "extra": {
-      "feed": "Google News — kidney disease"
+      "feed": "Google News — GLP-1",
+      "page_fetched": true
     },
-    "collected_at": "2026-12-10T17:18:58+00:00",
+    "collected_at": "2026-12-10T20:09:16+00:00",
     "triage": {
       "score": 6.0,
       "category": "research",
       "author_type": "media",
       "duplicate": false,
-      "reason": "Normal-range albuminuria linked to death and CV events in CKD",
-      "at": "2026-12-10T17:19:09+00:00"
+      "reason": "GLP-1 linked to fewer secondary cancers in CLL; conference report",
+      "at": "2026-12-10T20:09:27+00:00"
+    }
+  },
+  {
+    "id": "rss:f818d7b43668f5b9",
+    "source": "rss",
+    "url": "https://www.nature.com/articles/s41366-026-02269-y",
+    "title": "Adverse childhood experiences and achieving healthy weight status in children living with overweight and obesity: a prospective cohort with structural equation modeling",
+    "text": "International Journal of Obesity, Published online: 10 December 2026; doi:10.1038/s41366-026-02269-y Adverse childhood experiences and achieving healthy weight status in children living with overweight and obesity: a prospective cohort with structural equation modeling",
+    "author_name": "International Journal of Obesity, Published online: 2026-12-10; | doi:10.1038/s41366-026-02269-y",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-10T00:00:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "International Journal of Obesity"
+    },
+    "collected_at": "2026-12-10T20:09:16+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "Prospective paediatric cohort on adverse experiences and healthy weight status",
+      "at": "2026-12-10T20:09:37+00:00"
+    }
+  },
+  {
+    "id": "rss:381c49b2976a714d",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdHpjdnNraHZKdnNha3VhOTNQY2ZTTk9vd0FlVkJrdzV4bDhFV0lEUnZBMVVsckhuTXJGSHYzWFA5N3I2Ym9wTE56Zmlmd1Y3dWlHam83Q1ZBRzYyWVJFQmNXcFVXX1VuUjBFandfZ0hTdGNBSUkwbGcybjlidUhSRmgxdWxjUzZOcTJTeXNEcU1CcHY2TDRuOUEwZXBGdFRuTnc?oc=5",
+    "title": "Who Gets to Access Retatrutide? The Ethics of an Emerging Market",
+    "text": "Who Gets to Access Retatrutide? The Ethics of an Emerging Market Medscape",
+    "author_name": "Medscape",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-08T18:21:51+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — metabolic approvals"
+    },
+    "collected_at": "2026-12-10T20:09:16+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "policy",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "Opinion on retatrutide access ethics in emerging markets",
+      "at": "2026-12-10T20:09:37+00:00"
     }
   }
 ]
