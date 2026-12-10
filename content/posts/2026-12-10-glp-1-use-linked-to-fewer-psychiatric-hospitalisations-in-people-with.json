@@ -1,5 +1,5 @@
 {
-  "slug": "2026-12-09-glp-1-use-linked-to-fewer-psychiatric-hospitalisations-in-people-with",
+  "slug": "2026-12-10-glp-1-use-linked-to-fewer-psychiatric-hospitalisations-in-people-with",
   "headline": "GLP-1 use linked to fewer psychiatric hospitalisations in people with schizophrenia and type 2 diabetes",
   "dek": "An observational study in The Lancet Psychiatry found lower risks of psychiatric hospitalisation and emergency visits among adults who started GLP-1 medicines, though causation was not established.",
   "body": "People with schizophrenia and type 2 diabetes who started a GLP-1 medication were less likely to be hospitalised or need emergency room care for psychiatric reasons than those who did not, according to an observational study published in November in The Lancet Psychiatry.\n\nLead author Najmeh Davoodian and colleagues at Deakin University in Australia analysed electronic health records from 70,257 US adults with both conditions. Between 2018 and 2025, 9,093 of them started a GLP-1 medication, such as semaglutide or tirzepatide. The researchers compared them with people who started DPP-4 inhibitors, people who started SGLT2 inhibitors, and people who started none of the three drug classes. They used statistical methods to account for differences in age, other health conditions, medication use including antipsychotics, and prior psychiatric care.\n\nCompared with people who had not started any of the medications, GLP-1 users had a 24% lower risk of psychiatric hospitalisation and a 29% lower risk of a psychiatric emergency room visit. Against other diabetes drugs, GLP-1 users had an 18% lower risk of psychiatric hospitalisation than those taking DPP-4 inhibitors and a 17% lower risk than those taking SGLT2 inhibitors.\n\nThe association was greatest among people who lost weight, but a lower risk was also seen in those whose weight remained stable. Davoodian said the study could not establish which pathways, if any, explained the findings. Psychiatrist Yalda Safai, who was not involved in the research, suggested GLP-1s may help by addressing weight gain, a major reason patients stop antipsychotic medication.\n\nThe authors noted limitations: differences in health care use, medication adherence and prescribing patterns could have influenced the results. The association was not seen with dulaglutide and was less consistent in adults aged 55 and older. The study measured hospitalisations and emergency visits, not changes in psychiatric symptoms.",
@@ -41,5 +41,7 @@
       "page_fetched": true
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-10T09:30:17+00:00",
+  "shared": {}
 }
