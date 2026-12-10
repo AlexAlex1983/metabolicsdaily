@@ -20,6 +20,7 @@ site:
   goatcounter: "metabolicsdaily"
   same_as:                                      # official profiles, for the Google logo/knowledge panel markup
     - "https://x.com/MetabolicsDaily"
+    - "https://www.linkedin.com/company/147070875/"
 
 models:
   triage: "claude-haiku-5-5"      # cheap: scores every collected item

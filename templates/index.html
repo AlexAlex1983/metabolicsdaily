@@ -19,7 +19,7 @@
 <meta property="og:image" content="{{ base }}/static/icons/logo-512.png">
 <script type="application/ld+json">
 {{ [{"@context": "https://schema.org", "@type": "Organization", "name": site.name, "url": base ~ "/",
-     "logo": base ~ "/static/icons/logo-512.png", "description": site.description,
+     "logo": {"@type": "ImageObject", "url": base ~ "/static/icons/logo-512.png", "width": 512, "height": 512}, "description": site.description,
      "email": site.contact_email, "sameAs": site.same_as or []},
     {"@context": "https://schema.org", "@type": "WebSite", "name": site.name, "alternateName": "MetabolicsDaily.com", "url": base ~ "/"}]|tojson }}
 </script>
