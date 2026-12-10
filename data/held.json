@@ -552,5 +552,58 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-10-intestinal-vdr-signalling-drives-hypercalcaemia-in-infantile-hypercalc",
+    "headline": "Intestinal VDR signalling drives hypercalcaemia in infantile hypercalcaemia model; VDR antagonism restores mineral balance in mice",
+    "dek": "In Cyp24a1-null mice, pharmacological vitamin D receptor antagonism restored mineral ion homeostasis and resorbed kidney calcifications, according to a study in Kidney International.",
+    "body": "Excessive intestinal vitamin D receptor (VDR) signalling is the primary driver of Autosomal Recessive Infantile Hypercalcemia (ARIH), according to a study published in Kidney International by Daniela Rovito, Noe Pierrat, Abigail Samuelsen and colleagues.\n\nARIH is a rare condition mainly caused by loss-of-function variants in CYP24A1, which encodes the enzyme that inactivates the active form of vitamin D (1,25-dihydroxyvitamin D3; 1,25D3). The authors note that current therapies provide only partial and transient benefits.\n\nThe team generated Cyp24a1-null mice to recapitulate ARIH progression, including a line with intestine-specific VDR inactivation. They used phenotypic and transcriptomic analyses to examine the effects of chronic hypervitaminosis D and hypercalcaemia in the intestine, bone and kidney. A cohort of nine patients with ARIH was also analysed, and the effects of 1,25D3 were studied in mouse pre-osteoblasts and human kidney tubular cells.\n\nThe results showed that hypercalcaemia secondary to excessive intestinal VDR signalling was the main driver of ARIH pathophysiology, including accumulation of fibroblast growth factor-23. In Cyp24a1-null mice, pharmacological VDR antagonism restored mineral ion homeostasis, preserved intestinal integrity and resorbed kidney calcifications.\n\nThe researchers also found that high doses of 1,25D3 promoted polyamine catabolism and upregulated the profibrotic marker kidney injury molecule-1 in proximal tubule cells. They concluded that this points to a nephrotoxic role for 1,25D3 and that VDR antagonism could serve as a disease-specific therapeutic strategy, shifting treatment from symptomatic management towards etiology-directed intervention.",
+    "key_quote": "Hypercalcemia secondary to excessive intestinal VDR signaling emerged as the primary driver of ARIH pathophysiology",
+    "tags": [
+      "kidney",
+      "ckd",
+      "therapeutics",
+      "paediatrics"
+    ],
+    "people": [
+      "Daniela Rovito",
+      "Noe Pierrat",
+      "Abigail Samuelsen"
+    ],
+    "for_patients": "Researchers studying a rare inherited condition that raises calcium levels found, in mice, that blocking the vitamin D receptor restored mineral balance and cleared kidney calcium deposits. This was laboratory research, not a patient trial.",
+    "category": "research",
+    "score": 6.0,
+    "created_at": "2026-12-10T08:10:40+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The lead states as established fact that excessive intestinal VDR signalling \"is the primary driver of ARIH\". The source reports this finding from Cyp24a1-null mouse models (it \"emerged as\" the primary driver), and the abstract does not say the nine patients confirmed it. The lead drops the mouse-model qualifier, so it overstates the finding for human disease.",
+        "for_patients: it says VDR blocking \"cleared kidney calcium deposits\". The source says only that kidney calcifications were \"resorbed\" in mice, so \"cleared\" suggests complete removal and overstates the result."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43160640/"
+    },
+    "mentions": [],
+    "source": {
+      "id": "pubmed:43160640",
+      "source": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43160640/",
+      "title": "Vitamin D-induced hypercalcemia and kidney polyamine degradation drive proximal tubule injury in kidney disease.",
+      "author_name": "Daniela Rovito, Noe Pierrat, Abigail Samuelsen et al.",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "extra": {
+        "journal": "Kidney international",
+        "doi": "10.1016/j.kint.2026.11.044",
+        "pub_types": [
+          "Journal Article"
+        ],
+        "first_author": "Daniela Rovito"
+      }
+    },
+    "status": "held"
   }
 ]

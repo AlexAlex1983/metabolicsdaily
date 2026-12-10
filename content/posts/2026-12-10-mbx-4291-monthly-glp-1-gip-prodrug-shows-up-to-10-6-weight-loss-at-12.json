@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-10-mbx-4291-monthly-glp-1-gip-prodrug-shows-up-to-10-6-weight-loss-at-12",
+  "headline": "MBX 4291 monthly GLP-1/GIP prodrug shows up to 10.6% weight loss at 12 weeks in phase 1",
+  "dek": "MBX Biosciences reported preliminary phase 1 data in adults with obesity, with no serious adverse events and mean weight loss of up to 10.6% versus 0.3% for placebo.",
+  "body": "MBX Biosciences reported on 9 December 2026 that its investigational GLP-1/GIP receptor co-agonist prodrug MBX 4291 produced mean weight loss of up to 10.6% at 12 weeks in adults with obesity, compared with 0.3% for pooled placebo. The results come from two multiple ascending dose cohorts of an ongoing phase 1 trial (NCT07142707). The company said the data support once-monthly dosing.\n\nThe randomised, double-blind, placebo-controlled study has so far included 54 participants with a body mass index of 30 to less than 50 kg/m², of whom 41 received MBX 4291 and 13 received placebo. Least-squares mean weight changes at week 12 were −10.1% in cohort C1, −7.4% in subcohort C2a and −10.6% in subcohort C2b. All three regimens separated from placebo by day 15 (nominal p<.05). Subcohorts C2c and C2d are ongoing and remain blinded.\n\nTreatment-emergent adverse events were mild or moderate, generally dose-related and consistent with the incretin class, and no serious adverse events occurred. Two participants in C1 discontinued because of adverse events (moderate sensitive skin and mild abdominal discomfort). With the 15-mg starting regimen, one participant (5%; n=20) had treatment-related vomiting. Pharmacokinetic data showed a T½Cmax of 26 to 28 days, which the company said enabled once-monthly dosing by month 2.\n\n\"In particular, the findings from cohort C2 suggest that starting at 15 mg can improve the tolerability of MBX 4291 while allowing rapid and meaningful weight loss at the 180 mg monthly dose,\" said Sam Azoulay, chief medical officer of MBX Biosciences. The company plans to start a phase 2b trial in the second half of 2027.\n\nThe data are preliminary, from a small trial, and have not been peer reviewed. Comparisons with other incretin therapies are indirect, and longer and larger studies are needed to establish durability, optimal dosing and long-term safety.",
+  "key_quote": "These results from our 12-week MAD trial exceeded the ambitious target profile we set for MBX 4291",
+  "tags": [
+    "obesity",
+    "glp-1",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [
+    "Steve Hoerter",
+    "Sam Azoulay"
+  ],
+  "for_patients": "An experimental once-monthly obesity treatment led to average weight loss of up to 10.6% over 12 weeks in a small, early trial in adults with obesity. It is still being tested and is not approved.",
+  "category": "approvals",
+  "score": 8.0,
+  "created_at": "2026-12-10T08:10:28+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.biopharminternational.com/view/mbx-4291-monthly-glp-1-gip-prodrug-weight-loss-12-weeks"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:6e117aa967087688",
+    "source": "rss",
+    "url": "https://www.biopharminternational.com/view/mbx-4291-monthly-glp-1-gip-prodrug-weight-loss-12-weeks",
+    "title": "MBX 4291 Monthly GLP-1/GIP Prodrug Shows 10.6% Weight Loss at 12 Weeks",
+    "author_name": "BioPharm International",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-09T17:01:17+00:00",
+    "extra": {
+      "feed": "Google News — GLP-1",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

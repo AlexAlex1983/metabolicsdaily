@@ -1,0 +1,42 @@
+{
+  "slug": "2026-12-10-child-weight-and-obesity-rates-stayed-above-pre-pandemic-levels-throug",
+  "headline": "Child weight and obesity rates stayed above pre-pandemic levels through 2025, Israeli study finds",
+  "dek": "An analysis of 131,563 children seen at one Israeli emergency department reports obesity rising from 13.3% before COVID-19 to 15.1% afterwards.",
+  "body": "Weight and obesity rates among children remained elevated several years after the COVID-19 pandemic, according to a study published on Nature's website. The authors examined whether the rapid increases seen in 2020–2021 had persisted.\n\nThey analysed data from 131,563 children aged 2–18 years (mean age 9.0 years, 57% male) who visited the tertiary care paediatric emergency department at Sheba Medical Center between 2017 and 2025. Weight was converted to standard deviation scores (SDS) using CDC charts. Because height is not measured in the emergency department, the researchers used weight-for-age as a surrogate marker. Obesity was defined as weight-for-age at or above the 90th percentile, equivalent to an SDS of 1.28 or higher.\n\nMean weight SDS was stable at 0.00 in 2017–2019, rose to 0.06 in 2020–2021 and peaked at 0.09 in 2023. It eased slightly to 0.06 in 2025. All differences from the pre-COVID period were statistically significant (p < 0.001). Obesity rates rose from 13.3% before the pandemic to 15.1% afterwards, a 13.5% relative increase.\n\nThe authors wrote that the nine-year period offers the longest post-pandemic follow-up to date. They said the underlying mechanisms require further investigation and called for targeted public health and clinical interventions focused on younger children.",
+  "key_quote": "Pediatric obesity rates rose sharply during the COVID-19 pandemic and have failed to return to baseline and remained persistently elevated through 2025.",
+  "tags": [
+    "obesity",
+    "paediatrics",
+    "global-health",
+    "ncds"
+  ],
+  "people": [],
+  "for_patients": "A study of more than 131,000 children at one Israeli hospital found obesity rates were higher after the COVID-19 pandemic than before it, and had not returned to earlier levels by 2025.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-10T08:10:53+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.nature.com/articles/s41390-026-05703-z"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:8bb141d24a1d6250",
+    "source": "rss",
+    "url": "https://www.nature.com/articles/s41390-026-05703-z",
+    "title": "Pediatric weight and obesity trends before, during, and following the COVID-19 pandemic",
+    "author_name": "Nature",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-10T04:16:22+00:00",
+    "extra": {
+      "feed": "Google News — obesity",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
