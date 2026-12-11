@@ -266,5 +266,17 @@
     "kind": "none",
     "v": 1,
     "at": "2026-12-11T06:00:19+00:00"
+  },
+  "2026-12-11-beta-bionics-enrols-first-participant-in-pivotal-trial-of-fully-closed": {
+    "kind": "readout",
+    "body": "Beta Bionics",
+    "subject": "iLet FCL",
+    "condition": "",
+    "country": "United States",
+    "outcome": "trial started",
+    "date": "2026-12-11",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-11T08:00:13+00:00"
   }
 }
