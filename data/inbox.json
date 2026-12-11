@@ -58,5 +58,121 @@
       "reason": "Israeli EHR study of GLP-1s and secondary cancers in CLL, conference abstract",
       "at": "2026-12-10T20:41:10+00:00"
     }
+  },
+  {
+    "id": "rss:55486906bf65be27",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONUQ2bVVoZG1vREtORllvR0J1dkNDUVJYLTZsV3ZTT0p6VGdYTGdCT1VQQjROZGJ5d2hfQnk3eTZGOGg1U1BVWmtsTU54Y3FjNG15ZWJOdDcyMXkxUmFoQ0w0SVM3UUZJOTBsT0dOMXpQaEZiTUdVcGF1VUR2TVdQMTVkM19FVzFVSEE?oc=5",
+    "title": "Brain stimulation combined with nutrition education reduces food cravings in women with obesity",
+    "text": "Brain stimulation combined with nutrition education reduces food cravings in women with obesity Medical Xpress",
+    "author_name": "Medical Xpress",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-10T23:30:05+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — obesity"
+    },
+    "collected_at": "2026-12-11T05:09:09+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "Small study on brain stimulation and cravings in women with obesity",
+      "at": "2026-12-11T05:09:28+00:00"
+    }
+  },
+  {
+    "id": "rss:124490229d573a51",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRExoLThVUHpheHFsblBmd2UwTU94RDdJZnY5eWIzRkdxVnBISDdJR0I1N1JEd2Uxb1U5VXdMTlR2OHlrRXBSd2dxcnJVOFhUWE9uYzNkV3ZxUnVndU5FX2lkNWZTRHZfVVBBM1N1dUgzcF8yVmM4anpxaFdRYW5NcFhVeVlldw?oc=5",
+    "title": "GLP-1 medications linked to lower risk of breast cancer recurrence",
+    "text": "GLP-1 medications linked to lower risk of breast cancer recurrence TheGrio",
+    "author_name": "TheGrio",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-10T22:02:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — GLP-1"
+    },
+    "collected_at": "2026-12-11T05:09:10+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "GLP-1 link to lower breast cancer recurrence; observational finding",
+      "at": "2026-12-11T05:09:28+00:00"
+    }
+  },
+  {
+    "id": "rss:091c68f8b3e45ab9",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1UTUh1RlZzRFpoTHNROEtHMVkwdU9rcXMtR3prTHVaWVEzR1JGOUFtdWFpU0ZRU3daM0VDY0IzOFU2d2J5d1R2UjN3a1BMWjQzWEo4UUh6NEstSmpJVmhtUk02N3JXWFBNVmtZc09TS2poQQ?oc=5",
+    "title": "Even Normoalbuminuria Linked to Worse Outcomes in Chronic Kidney Disease",
+    "text": "Even Normoalbuminuria Linked to Worse Outcomes in Chronic Kidney Disease MedPage Today",
+    "author_name": "MedPage Today",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-10T21:02:14+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — kidney disease"
+    },
+    "collected_at": "2026-12-11T05:09:10+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "CKD study on normoalbuminuria outcomes; kidney research, modest novelty",
+      "at": "2026-12-11T05:09:28+00:00"
+    }
+  },
+  {
+    "id": "rss:0dfbb0964e8d0a94",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTVFuR0ozOFJPSGI4QV9UaHd5YUJ0cGNVMFFTZDhhTzM1bkFxbHJUcGl4TDdYY00tREQyV1VaQ09pMDJfZW5oeENuVTFQanFaSGwwbFowQWRyOHVUMjQtYXN5R3N3dms2TlBPRkJTNmFMZTNtb0NFbTFKbkt4RTdRdU9GSTZTZGMwbEJYQjFWaDd2Mm5XTWJfYg?oc=5",
+    "title": "Less Activity, More Fibrosis Seen in MASH Trial Candidates on GLP-1s",
+    "text": "Less Activity, More Fibrosis Seen in MASH Trial Candidates on GLP-1s The American Journal of Managed Care",
+    "author_name": "The American Journal of Managed Care",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-10T18:18:55+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — liver disease"
+    },
+    "collected_at": "2026-12-11T05:09:10+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "MASH trial candidates on GLP-1s; modest research news item",
+      "at": "2026-12-11T05:09:37+00:00"
+    }
   }
 ]

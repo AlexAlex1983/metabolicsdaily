@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-11-beta-bionics-enrols-first-participant-in-pivotal-trial-of-fully-closed",
+  "headline": "Beta Bionics enrols first participant in pivotal trial of fully closed-loop iLet system",
+  "seo_title": "Beta Bionics starts pivotal fully closed-loop iLet trial",
+  "dek": "The company has begun a multicentre, single-arm study of its iLet FCL automated insulin delivery system in adults with type 1 and type 2 diabetes.",
+  "body": "Beta Bionics has started a pivotal study of its fully closed-loop iLet Bionic Pancreas (iLet FCL) automated insulin delivery system and has enrolled the first participant, according to a Zacks Equity Research report published on Yahoo Finance.\n\nThe multicentre, single-arm trial is designed to evaluate the safety and efficacy of the system in adults with type 1 and type 2 diabetes. It plans to enrol up to 400 participants: up to 150 adults with type 1 diabetes and up to 250 with type 2 diabetes, at a maximum of 40 sites in the United States. The report says the system's performance will be assessed relative to standard therapy at baseline.\n\nThe iLet FCL uses a next-generation algorithm that combines adaptive learning with fully automated insulin dosing. Unlike conventional automated insulin delivery systems, which require users to announce meals, it is designed to determine and deliver every insulin dose autonomously. The only user input beyond that is entering body weight when the pump is initialised.\n\nAfter the study is complete, Beta Bionics intends to submit a 510(k) application to the US Food and Drug Administration. Subject to regulatory clearance, the company plans to introduce the algorithm across both its iLet and Mint devices.\n\nThe report notes that the system remains investigational and is not yet cleared for commercial use.",
+  "key_quote": "The system remains investigational and is not yet cleared for commercial use.",
+  "tags": [
+    "diabetes",
+    "type-1",
+    "type-2",
+    "trial",
+    "digital-health"
+  ],
+  "people": [],
+  "for_patients": "A company has begun a trial of an automated insulin pump system that does not need users to announce meals, in adults with type 1 or type 2 diabetes. It is still investigational and not yet cleared for use.",
+  "category": "approvals",
+  "score": 7.0,
+  "created_at": "2026-12-11T05:09:50+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://finance.yahoo.com/healthcare/articles/beta-bionics-initiates-pivotal-study-142800495.html"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:585ed10bb4304596",
+    "source": "rss",
+    "url": "https://finance.yahoo.com/healthcare/articles/beta-bionics-initiates-pivotal-study-142800495.html",
+    "title": "Beta Bionics Initiates Pivotal Study of Fully Closed-Loop iLet System",
+    "author_name": "Yahoo Finance",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-09T14:28:00+00:00",
+    "extra": {
+      "feed": "Google News — diabetes devices",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
