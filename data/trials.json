@@ -1,10 +1,24 @@
 {
-  "fetched_at": "2026-12-10T03:39:51+00:00",
+  "fetched_at": "2026-12-11T02:20:44+00:00",
   "groups": [
     {
       "slug": "diabetes",
       "label": "Diabetes",
       "rows": [
+        {
+          "nct": "NCT07985913",
+          "title": "Rise and Dine Study: Impact of a Low-carb, High-protein Breakfast on Type 2 Diabetes",
+          "phase": "N/A",
+          "sponsor": "University of British Columbia",
+          "countries": [
+            "Canada"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-10",
+          "status": "RECRUITING",
+          "enrollment": 280,
+          "url": "https://clinicaltrials.gov/study/NCT07985913"
+        },
         {
           "nct": "NCT07983313",
           "title": "Study on the Effects of Miglitol on Body Weight and Intrahepatic Fat in Patients With Type 2 Diabetes Mellitus Complicated by Overweight or Obesity",
@@ -118,20 +132,6 @@
           "url": "https://clinicaltrials.gov/study/NCT07951658"
         },
         {
-          "nct": "NCT07949292",
-          "title": "Home Visits and Telephone-Supported Education for Adults With Type 2 Diabetes",
-          "phase": "N/A",
-          "sponsor": "Saglik Bilimleri Universitesi",
-          "countries": [
-            "Turkey (Türkiye)"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-11-19",
-          "status": "RECRUITING",
-          "enrollment": 90,
-          "url": "https://clinicaltrials.gov/study/NCT07949292"
-        },
-        {
           "nct": "NCT07948928",
           "title": "EHR Alerts to Improve GLP-1 Medication and Continuous Glucose Monitor Prescribing in Primary Care",
           "phase": "N/A",
@@ -146,6 +146,20 @@
           "url": "https://clinicaltrials.gov/study/NCT07948928"
         },
         {
+          "nct": "NCT07949292",
+          "title": "Home Visits and Telephone-Supported Education for Adults With Type 2 Diabetes",
+          "phase": "N/A",
+          "sponsor": "Saglik Bilimleri Universitesi",
+          "countries": [
+            "Turkey (Türkiye)"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-11-19",
+          "status": "RECRUITING",
+          "enrollment": 90,
+          "url": "https://clinicaltrials.gov/study/NCT07949292"
+        },
+        {
           "nct": "NCT07946770",
           "title": "AI-Assisted Diabetes Education for Children With Type 1 Diabetes",
           "phase": "N/A",
@@ -158,20 +172,6 @@
           "status": "RECRUITING",
           "enrollment": 60,
           "url": "https://clinicaltrials.gov/study/NCT07946770"
-        },
-        {
-          "nct": "NCT07942129",
-          "title": "4-7-8 Breathing Exercises for Stress, Well-Being, and Quality of Life in Newly Diagnosed Type 2 Diabetes",
-          "phase": "N/A",
-          "sponsor": "Artvin Coruh University",
-          "countries": [
-            "Turkey (Türkiye)"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-11-17",
-          "status": "RECRUITING",
-          "enrollment": 60,
-          "url": "https://clinicaltrials.gov/study/NCT07942129"
         }
       ]
     },
@@ -179,6 +179,20 @@
       "slug": "obesity",
       "label": "Obesity",
       "rows": [
+        {
+          "nct": "NCT07987304",
+          "title": "Fresh Watermelon Consumption and Cardiovascular Health: A 12-week Dose-Response Randomized Controlled Parallel-Arm Trial",
+          "phase": "N/A",
+          "sponsor": "University of Nevada, Las Vegas",
+          "countries": [
+            "United States"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-10",
+          "status": "RECRUITING",
+          "enrollment": 90,
+          "url": "https://clinicaltrials.gov/study/NCT07987304"
+        },
         {
           "nct": "NCT07984600",
           "title": "Impact of GLP-1 Receptor Agonists on Ocular and Systemic Microvascular Blood Flow",
@@ -264,20 +278,6 @@
           "url": "https://clinicaltrials.gov/study/NCT07975890"
         },
         {
-          "nct": "NCT07968896",
-          "title": "A Pilot Trial of Individualized PEEP to Prevent Alveolar Damage During Robotic Assisted Laparoscopic Surgery",
-          "phase": "N/A",
-          "sponsor": "University of Vermont Medical Center",
-          "countries": [
-            "United States"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-12-02",
-          "status": "RECRUITING",
-          "enrollment": 24,
-          "url": "https://clinicaltrials.gov/study/NCT07968896"
-        },
-        {
           "nct": "NCT07969390",
           "title": "Prader-Willi Syndrome -Clinical Investigation Collaborative (PWS-CLIC) Studytrax Clinical Database",
           "phase": "—",
@@ -290,6 +290,20 @@
           "status": "RECRUITING",
           "enrollment": 500,
           "url": "https://clinicaltrials.gov/study/NCT07969390"
+        },
+        {
+          "nct": "NCT07968896",
+          "title": "A Pilot Trial of Individualized PEEP to Prevent Alveolar Damage During Robotic Assisted Laparoscopic Surgery",
+          "phase": "N/A",
+          "sponsor": "University of Vermont Medical Center",
+          "countries": [
+            "United States"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-02",
+          "status": "RECRUITING",
+          "enrollment": 24,
+          "url": "https://clinicaltrials.gov/study/NCT07968896"
         },
         {
           "nct": "NCT07967479",
@@ -332,20 +346,6 @@
           "status": "RECRUITING",
           "enrollment": 55,
           "url": "https://clinicaltrials.gov/study/NCT07961564"
-        },
-        {
-          "nct": "NCT07959562",
-          "title": "Comparing 12-Week and 18-Week Mat Pilates Programs in Women With Overweight or Obesity",
-          "phase": "N/A",
-          "sponsor": "UMMUHAN BAS ASLAN",
-          "countries": [
-            "Turkey (Türkiye)"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-11-25",
-          "status": "RECRUITING",
-          "enrollment": 90,
-          "url": "https://clinicaltrials.gov/study/NCT07959562"
         }
       ]
     },
@@ -452,20 +452,6 @@
           "url": "https://clinicaltrials.gov/study/NCT07947485"
         },
         {
-          "nct": "NCT07946068",
-          "title": "Aleniglipron Renal Impairment Study",
-          "phase": "Phase 1",
-          "sponsor": "Gasherbrum Bio, Inc., a wholly owned subsidiary of Structure Therapeutics",
-          "countries": [
-            "United States"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-11-18",
-          "status": "RECRUITING",
-          "enrollment": 16,
-          "url": "https://clinicaltrials.gov/study/NCT07946068"
-        },
-        {
           "nct": "NCT07945795",
           "title": "RDN for CKD and Uncontrolled Hypertension Trial",
           "phase": "N/A",
@@ -478,6 +464,20 @@
           "status": "RECRUITING",
           "enrollment": 248,
           "url": "https://clinicaltrials.gov/study/NCT07945795"
+        },
+        {
+          "nct": "NCT07946068",
+          "title": "Aleniglipron Renal Impairment Study",
+          "phase": "Phase 1",
+          "sponsor": "Gasherbrum Bio, Inc., a wholly owned subsidiary of Structure Therapeutics",
+          "countries": [
+            "United States"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-11-18",
+          "status": "RECRUITING",
+          "enrollment": 16,
+          "url": "https://clinicaltrials.gov/study/NCT07946068"
         },
         {
           "nct": "NCT07938034",
@@ -494,20 +494,6 @@
           "url": "https://clinicaltrials.gov/study/NCT07938034"
         },
         {
-          "nct": "NCT07935980",
-          "title": "Intradialytic Benson's Relaxation Technique in Patients With Chronic Kidney Disease",
-          "phase": "N/A",
-          "sponsor": "Cairo University",
-          "countries": [
-            "Egypt"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-11-13",
-          "status": "RECRUITING",
-          "enrollment": 60,
-          "url": "https://clinicaltrials.gov/study/NCT07935980"
-        },
-        {
           "nct": "NCT07935915",
           "title": "Bone Deterioration After Kidney Transplantation Assessed by DXA and HR-pQCT",
           "phase": "—",
@@ -520,6 +506,20 @@
           "status": "RECRUITING",
           "enrollment": 100,
           "url": "https://clinicaltrials.gov/study/NCT07935915"
+        },
+        {
+          "nct": "NCT07935980",
+          "title": "Intradialytic Benson's Relaxation Technique in Patients With Chronic Kidney Disease",
+          "phase": "N/A",
+          "sponsor": "Cairo University",
+          "countries": [
+            "Egypt"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-11-13",
+          "status": "RECRUITING",
+          "enrollment": 60,
+          "url": "https://clinicaltrials.gov/study/NCT07935980"
         }
       ]
     },
@@ -617,20 +617,6 @@
           "url": "https://clinicaltrials.gov/study/NCT07969559"
         },
         {
-          "nct": "NCT07967115",
-          "title": "Global Physician Survey on Hepatocellular Carcinoma: Real-World Care, Outcomes, and Practice.",
-          "phase": "—",
-          "sponsor": "AstraZeneca",
-          "countries": [
-            "United States"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-12-01",
-          "status": "RECRUITING",
-          "enrollment": 333,
-          "url": "https://clinicaltrials.gov/study/NCT07967115"
-        },
-        {
           "nct": "NCT07965880",
           "title": "A Phase Ia/Ib Study in Which Healthy Participants and Participants With Chronic HBV Infection Will be Assessed for Safety, Tolerability, and Pharmacokinetics (PK)",
           "phase": "Phase 1",
@@ -643,6 +629,20 @@
           "status": "RECRUITING",
           "enrollment": 66,
           "url": "https://clinicaltrials.gov/study/NCT07965880"
+        },
+        {
+          "nct": "NCT07967115",
+          "title": "Global Physician Survey on Hepatocellular Carcinoma: Real-World Care, Outcomes, and Practice.",
+          "phase": "—",
+          "sponsor": "AstraZeneca",
+          "countries": [
+            "United States"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-01",
+          "status": "RECRUITING",
+          "enrollment": 333,
+          "url": "https://clinicaltrials.gov/study/NCT07967115"
         },
         {
           "nct": "NCT07963332",
@@ -659,20 +659,6 @@
           "url": "https://clinicaltrials.gov/study/NCT07963332"
         },
         {
-          "nct": "NCT07944482",
-          "title": "A Study on the Pharmacokinetics and Safety of GST-HG141 Tablets in Participants With Hepatic Impairment and Normal Liver Function",
-          "phase": "Phase 1",
-          "sponsor": "Fujian Akeylink Biotechnology Co., Ltd.",
-          "countries": [
-            "China"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-11-18",
-          "status": "RECRUITING",
-          "enrollment": 24,
-          "url": "https://clinicaltrials.gov/study/NCT07944482"
-        },
-        {
           "nct": "NCT07946341",
           "title": "A Study in Healthy Participants With Elevated LDL-C to Evaluate the Safety, Tolerability, Pharmacokinetics and Pharmacodynamics of CS060380",
           "phase": "Phase 1",
@@ -685,6 +671,20 @@
           "status": "RECRUITING",
           "enrollment": 30,
           "url": "https://clinicaltrials.gov/study/NCT07946341"
+        },
+        {
+          "nct": "NCT07944482",
+          "title": "A Study on the Pharmacokinetics and Safety of GST-HG141 Tablets in Participants With Hepatic Impairment and Normal Liver Function",
+          "phase": "Phase 1",
+          "sponsor": "Fujian Akeylink Biotechnology Co., Ltd.",
+          "countries": [
+            "China"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-11-18",
+          "status": "RECRUITING",
+          "enrollment": 24,
+          "url": "https://clinicaltrials.gov/study/NCT07944482"
         },
         {
           "nct": "NCT07929805",
