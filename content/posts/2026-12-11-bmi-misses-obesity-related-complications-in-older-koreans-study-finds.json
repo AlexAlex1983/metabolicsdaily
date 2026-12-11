@@ -1,5 +1,5 @@
 {
-  "slug": "2026-12-10-bmi-misses-obesity-related-complications-in-older-koreans-study-finds",
+  "slug": "2026-12-11-bmi-misses-obesity-related-complications-in-older-koreans-study-finds",
   "headline": "BMI misses obesity-related complications in older Koreans, study finds",
   "dek": "Among Korean adults aged 65 or older with a normal BMI, 86.7 percent had at least one obesity-related complication, according to a study in Metabolism.",
   "body": "Nearly 87 percent of Korean adults aged 65 or older with a normal body mass index (BMI) have at least one condition classified as an obesity-related complication, according to a study published in *Metabolism: Clinical and Experimental*. The authors say this highlights the limits of BMI as a screening tool in older people.\n\nThe researchers analysed data from 31,830 adults in the Korea National Health and Nutrition Examination Survey, 2019 to 2024. They applied the clinical obesity framework proposed by a Lancet Commission in 2025. Overall, 37.7 percent of adults met the clinical obesity criteria, rising from 19.1 percent among those aged 19 to 34 to 58.3 percent among those aged 65 or older.\n\nBMI's ability to identify adults with multiple obesity-related conditions declined with age. The area under the receiver operating characteristic curve fell from 0.786 in the youngest group to 0.636 in the oldest. At the 25 kg/m² threshold commonly used to define obesity in Korea, BMI identified 70.7 percent of adults aged 19 to 34 with two or more complications, but only 41.3 percent of those aged 65 or older. Among older adults with a normal BMI, 59.2 percent had two or more complications.\n\nWaist circumference and waist-to-height ratio generally performed better than BMI, although their performance also declined with age. The researchers said assessment in middle-aged and older adults should take account of abdominal obesity, body composition, physical function, metabolic health and coexisting conditions alongside weight and BMI.\n\nThe work was led by members of the Korean Society for Obesity Research and Medicine and researchers at Bionutrion. The team said it is exploring a cohort study using real-world data from patients receiving GLP-1-based obesity treatments, examining muscle mass, nutritional status, metabolic health and long-term weight maintenance.",
@@ -45,5 +45,10 @@
       "page_fetched": true
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-11T09:00:27+00:00",
+  "shared": {
+    "x": "2131313323258048727",
+    "x_at": "2026-12-11T09:01:08+00:00"
+  }
 }
