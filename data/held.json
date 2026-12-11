@@ -702,5 +702,114 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-11-metabolomic-signatures-of-eight-dietary-patterns-linked-to-type-2-diab",
+    "headline": "Metabolomic signatures of eight dietary patterns linked to type 2 diabetes risk in 21,474 people",
+    "seo_title": "Metabolomic signatures of diet linked to type 2 diabetes risk",
+    "dek": "Blood metabolite signatures of dietary patterns were associated with type 2 diabetes risk and distinguished it better than self-reported dietary indices, according to a Nature Metabolism study.",
+    "body": "Researchers have derived metabolomic signatures of eight dietary patterns and linked them to the risk of type 2 diabetes (T2D), according to a study published in Nature Metabolism. The authors were led by Huan Yun, Jie Hu and Vishal Sarsani, among others.\n\nThe team integrated metabolomic, genomic, metagenomic, dietary and clinical data from 21,474 participants across five prospective cohorts. They wrote that the signatures capture shared and diet-specific features that consistently associate with the corresponding dietary patterns across diverse populations.\n\nSignatures of healthy diets were associated with lower T2D risk, whereas those of unhealthy, pro-inflammatory and hyperinsulinaemic diets were associated with higher risk. According to the study, the metabolomic signatures distinguished T2D risk more effectively than self-reported dietary indices.\n\nGenome-wide analyses identified 20 signature-associated loci, linking host genetics to dietary responses and to pathways involved in T2D pathophysiology. Gut metagenomic analyses identified 26 associated microbial species and specific microbe-metabolite relationships, which the authors said indicates that the signatures capture microbiome-dependent components of dietary response.\n\nThe authors concluded that the findings establish metabolomic signatures as reproducible biomarkers that integrate dietary intake, host genetics and gut microbiota, providing a framework for precision nutrition research.",
+    "key_quote": "these metabolomic signatures distinguish T2D risk more effectively than self-reported dietary indices",
+    "tags": [
+      "type-2",
+      "diabetes",
+      "nutrition",
+      "diagnostics"
+    ],
+    "people": [
+      "Huan Yun",
+      "Jie Hu",
+      "Vishal Sarsani"
+    ],
+    "for_patients": "A large study found that blood chemical patterns reflecting how people respond to different diets were linked to the risk of developing type 2 diabetes. Patterns tied to healthy diets were associated with lower risk; those tied to unhealthy diets with higher risk.",
+    "category": "research",
+    "score": 7.0,
+    "created_at": "2026-12-11T11:09:15+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The dek says \"Blood metabolite signatures\", but the source never says the metabolites were measured in blood. It only says \"metabolomic signatures\".",
+        "for_patients: it says \"blood chemical patterns\", which adds a blood-based detail the source lacks.",
+        "The body says the authors \"were led by Huan Yun, Jie Hu and Vishal Sarsani\". The source only lists them as authors (\"et al.\") and does not say who led the study."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43167416/"
+    },
+    "mentions": [],
+    "source": {
+      "id": "pubmed:43167416",
+      "source": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43167416/",
+      "title": "Metabolomic signatures link dietary patterns to type 2 diabetes risk.",
+      "author_name": "Huan Yun, Jie Hu, Vishal Sarsani et al.",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "extra": {
+        "journal": "Nature metabolism",
+        "doi": "10.1038/s42255-026-01671-0",
+        "pub_types": [
+          "Journal Article"
+        ],
+        "first_author": "Huan Yun"
+      }
+    },
+    "status": "held"
+  },
+  {
+    "slug": "2026-12-11-women-with-diabetes-or-coronary-heart-disease-less-likely-than-men-to",
+    "headline": "Women with diabetes or coronary heart disease less likely than men to adhere to medicines, meta-analysis finds",
+    "seo_title": "Women less adherent than men to cardiometabolic drugs",
+    "dek": "A systematic review of 113 studies and over seven million people found lower odds of medication adherence in females with diabetes or coronary heart disease, notably for SGLT2 inhibitors and statins.",
+    "body": "Women with diabetes or coronary heart disease have lower odds of taking their medicines as prescribed than men, according to a systematic review and meta-analysis published in Diabetes, Obesity & Metabolism.\n\nThe team, led by Crystal Man Ying Lee, Gurshan Singh and Sean Randall, searched Medline, EMBASE, CINAHL and Web of Science for studies published to 15 July 2026. Eligible studies used proportion of days covered or medication possession ratio to estimate adherence in people with diabetes, coronary heart disease and/or chronic kidney disease, and derived sex-specific adherence from medical or health administrative records. Pooled odds ratios were estimated using robust variance estimation and univariate meta-analysis.\n\nIn total, 113 studies with 7,080,181 individuals, 45% of them female, were included. Of these, 69 studies covered people with diabetes, 39 coronary heart disease, 4 chronic kidney disease and 1 both diabetes and coronary heart disease.\n\nAdherence was low overall. Just over half of people with diabetes were adherent to glucose-lowering medications (50% to 52%). For cardiovascular medications, prevalence ranged from 50% to 53% in people with chronic kidney disease and from 62% to 65% in those with coronary heart disease.\n\nFemales with diabetes had lower odds of adhering to glucose-lowering medications than males (odds ratio 0.92, 95% confidence interval 0.88 to 0.96), with a larger gap for sodium-glucose cotransporter-2 inhibitors (0.80, 0.76 to 0.84). Females with coronary heart disease had lower odds of adhering to cardiovascular medications (0.88, 0.83 to 0.93), particularly statins (0.82, 0.76 to 0.89).\n\nThe authors concluded that suboptimal adherence is common in people with cardiometabolic disease and that adherence should be considered for both female and male patients.",
+    "key_quote": "Suboptimal medication adherence is common in people with cardiometabolic disease and consideration of adherence is important for both female and male patients.",
+    "tags": [
+      "diabetes",
+      "cardiometabolic",
+      "ckd",
+      "therapeutics",
+      "equity"
+    ],
+    "people": [
+      "Crystal Man Ying Lee",
+      "Gurshan Singh",
+      "Sean Randall"
+    ],
+    "for_patients": "A review of 113 studies found that many people with diabetes or heart disease do not take their medicines as prescribed, and women were somewhat less likely than men to do so, including with SGLT2 inhibitors and statins.",
+    "category": "research",
+    "score": 6.0,
+    "created_at": "2026-12-11T11:09:44+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The article says the team was \"led by Crystal Man Ying Lee, Gurshan Singh and Sean Randall\". The source only lists these authors, followed by \"et al.\", and says nothing about who led the work. Naming all three as leaders is an unsupported role attribution."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43168164/"
+    },
+    "mentions": [],
+    "source": {
+      "id": "pubmed:43168164",
+      "source": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43168164/",
+      "title": "Real-World Adherence of Medications for Cardiometabolic Disease Management in Females Compared With Males-A Systematic Review With Meta-Analysis.",
+      "author_name": "Crystal Man Ying Lee, Gurshan Singh, Sean Randall et al.",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "extra": {
+        "journal": "Diabetes, obesity & metabolism",
+        "doi": "10.1111/dom.71668",
+        "pub_types": [
+          "Journal Article"
+        ],
+        "first_author": "Crystal Man Ying Lee"
+      }
+    },
+    "status": "held"
   }
 ]

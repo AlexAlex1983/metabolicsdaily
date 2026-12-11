@@ -1,0 +1,51 @@
+{
+  "slug": "2026-12-11-plasma-protein-screen-in-34-482-uk-biobank-participants-links-1-833-pr",
+  "headline": "Plasma protein screen in 34,482 UK Biobank participants links 1,833 proteins to incident type 2 diabetes",
+  "seo_title": "Plasma proteins and incident type 2 diabetes: UK Biobank",
+  "dek": "A proteomic and genetic analysis prioritised nine candidate proteins from 2,923 tested, with the authors stressing the findings are hypothesis-generating and need replication.",
+  "body": "Researchers have screened baseline plasma proteins for links with later type 2 diabetes (T2D) in the UK Biobank Pharma Proteomics Project, according to a study in Diabetes, Obesity & Metabolism.\n\nThe analysis included 34,482 participants, of whom 1,840 developed T2D. Cox proportional hazards models tested 2,923 proteins against incident T2D with sequential adjustment. In the fully adjusted model, 1,833 proteins were associated with incident T2D (FDR < 0.05).\n\nThe team then applied a staged genetic framework of forward cis-Mendelian randomisation, reverse Mendelian randomisation and Bayesian colocalisation. This nominated six proteins with strong support (MSRA, RTBDN, AP3B1, SLC27A4, EVI5 and NUMB) and three with moderate support (TYRO3, PACS2 and PF4). Observational and genetic estimates agreed for five proteins, including RTBDN, which was protective, and SLC27A4, which was risk-increasing. Associations were largely linear on spline testing, except for SLC27A4.\n\nUsing human pancreatic single-cell datasets, the authors mapped RTBDN and AP3B1 to endocrine cells; SLC27A4, PACS2, TYRO3 and MSRA to exocrine cells; and NUMB and EVI5 to stromal compartments. In silico knockout produced larger network perturbations in acinar and stellate cells than in beta cells, with distinct downstream profiles in diabetic versus non-diabetic tissue.\n\nThe authors state that the findings are hypothesis-generating, do not establish causal roles and require independent replication before the prioritised proteins can be considered validated markers of T2D risk.",
+  "key_quote": "These findings are hypothesis-generating, do not establish causal roles and require independent replication",
+  "tags": [
+    "type-2",
+    "diabetes",
+    "diagnostics",
+    "screening"
+  ],
+  "people": [
+    "Yue Huang",
+    "Siqi Zhai",
+    "Guosheng Wang"
+  ],
+  "for_patients": "Researchers found that many blood proteins were linked to who later developed type 2 diabetes, and highlighted nine for further study. The authors say this is early work that needs confirming.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-11T11:09:23+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43168187/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43168187",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43168187/",
+    "title": "Associations of Plasma Proteins With Incident Type 2 Diabetes in a Prospective Cohort Study and Genetic Analysis.",
+    "author_name": "Yue Huang, Siqi Zhai, Guosheng Wang et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-10T00:00:00+00:00",
+    "extra": {
+      "journal": "Diabetes, obesity & metabolism",
+      "doi": "10.1111/dom.71660",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Yue Huang"
+    }
+  },
+  "status": "ready"
+}

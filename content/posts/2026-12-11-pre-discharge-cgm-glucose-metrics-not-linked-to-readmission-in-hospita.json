@@ -1,0 +1,51 @@
+{
+  "slug": "2026-12-11-pre-discharge-cgm-glucose-metrics-not-linked-to-readmission-in-hospita",
+  "headline": "Pre-discharge CGM glucose metrics not linked to readmission in hospitalised adults with type 2 diabetes",
+  "seo_title": "Pre-discharge CGM metrics and readmission in type 2 diabetes",
+  "dek": "A study of 166 inpatients found no association between glucose metrics in the final hours before discharge and unplanned readmissions at 30 days, 90 days or one year.",
+  "body": "Glycaemic metrics from continuous glucose monitoring (CGM) in the hours before hospital discharge did not predict readmission in adults with type 2 diabetes, according to a study published in Diabetes, Obesity & Metabolism.\n\nThe researchers, led by Mikkel Thor Olsen, included 166 hospitalised adults with type 2 diabetes who were monitored with CGM and treated with a basal-bolus insulin regimen in non-intensive care units. CGM metrics were calculated for the final 6, 12, 24 and 48 hours before discharge. Short-term changes were assessed by comparing each of these periods with the preceding 24 hours. Associations with the number of all-cause unplanned readmissions within 30 days, 90 days and one year were analysed using adjusted negative binomial regression.\n\nThe primary outcome was the association between time in range (3.9-10.0 mmol/L, or 70-180 mg/dL) during the final 24 hours before discharge and readmissions. No pre-discharge CGM metric was significantly associated with readmission rates at any time point. For 24-hour pre-discharge time in range, adjusted incidence rate ratios per 5-percentage-point increase were 1.02 (95% CI 0.96-1.08) at 30 days, 1.02 (0.97-1.08) at 90 days and 1.02 (0.97-1.06) at one year. Short-term changes in CGM metrics were likewise not associated with readmission rates.\n\nThe authors noted that hypoglycaemia was too infrequent to allow a reliable assessment of its link with readmissions. They concluded that pre-discharge glycaemic status has limited value for identifying patients at risk of readmission, and that CGM-based strategies spanning the full hospital-to-home transition should be investigated.",
+  "key_quote": "Pre-discharge glycaemic status has limited value for identifying patients at risk of readmission",
+  "tags": [
+    "type-2",
+    "diabetes",
+    "technology",
+    "digital-health"
+  ],
+  "people": [
+    "Mikkel Thor Olsen",
+    "Maya Jul-Hansen",
+    "Julie Maria Bøggild Brøsen"
+  ],
+  "for_patients": "In a study of 166 hospitalised adults with type 2 diabetes, blood sugar readings from continuous glucose monitors just before discharge did not predict who would be readmitted to hospital in the following 30 days, 90 days or year.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-11T11:09:32+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43168170/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43168170",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43168170/",
+    "title": "Pre-Discharge Glycaemic Status and Risk of Readmission in Hospitalised Patients With Type 2 Diabetes Monitored by Continuous Glucose Monitoring.",
+    "author_name": "Mikkel Thor Olsen, Maya Jul-Hansen, Julie Maria Bøggild Brøsen et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-10T00:00:00+00:00",
+    "extra": {
+      "journal": "Diabetes, obesity & metabolism",
+      "doi": "10.1111/dom.71679",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Mikkel Thor Olsen"
+    }
+  },
+  "status": "ready"
+}

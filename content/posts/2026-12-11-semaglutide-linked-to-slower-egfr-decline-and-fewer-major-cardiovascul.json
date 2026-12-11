@@ -1,0 +1,51 @@
+{
+  "slug": "2026-12-11-semaglutide-linked-to-slower-egfr-decline-and-fewer-major-cardiovascul",
+  "headline": "Semaglutide linked to slower eGFR decline and fewer major cardiovascular events in meta-analysis",
+  "seo_title": "Semaglutide, eGFR decline and MACE: meta-analysis",
+  "dek": "A meta-analysis of five randomised trials found semaglutide was associated with slower annual eGFR decline, though certainty was very low, and with fewer major adverse cardiovascular events.",
+  "body": "A systematic review and meta-analysis of randomised controlled trials has examined semaglutide's effects on cardiovascular and kidney outcomes and on the annual total slope of estimated glomerular filtration rate (eGFR). Peichen Zhang and Tianzhi Zang report the findings in the journal Diabetes, Obesity & Metabolism.\n\nThe analysis covered adults with type 2 diabetes at high cardiovascular risk or with chronic kidney disease, and non-diabetic adults with overweight or obesity. The authors searched PubMed/MEDLINE, Embase and CENTRAL to September 2026 and pooled five trials with 37,267 participants, of whom 37,250 had slope data. Co-primary outcomes were three-point major adverse cardiovascular events (MACE-3) and a kidney composite endpoint, pooled with random-effects models.\n\nAnnual total eGFR decline was slower with semaglutide, with a mean difference of 0.60 mL/min/1.73 m2 per year (0.20–1.00). The certainty of this evidence was very low. MACE-3 was reduced (hazard ratio 0.82, 0.77–0.87; high certainty). The all-definition kidney composite did not exclude the null (HR 0.82, 0.64–1.07; low certainty), while a sensitivity analysis without cardiovascular death gave 0.80 (0.72–0.90).\n\nIn exploratory analyses, heart-failure hospitalisation or events (HR 0.83, 0.70–0.99) and all-cause death (HR 0.85, 0.73–0.99) were reduced, though prediction intervals included 1. Cardiovascular death was not clearly reduced (HR 0.85, 0.70–1.03; low certainty). Serious adverse events were not robustly reduced (risk ratio 0.92, 0.87–0.98; very low certainty), and discontinuation was more frequent.\n\nThe review is registered with PROSPERO (CRD420261496524).",
+  "key_quote": "The principal finding is a slower annual total eGFR decline (very low certainty); MACE-3 was reduced (high certainty)",
+  "tags": [
+    "glp-1",
+    "type-2",
+    "obesity",
+    "ckd",
+    "cardiometabolic"
+  ],
+  "people": [
+    "Peichen Zhang",
+    "Tianzhi Zang"
+  ],
+  "for_patients": "A pooled analysis of five trials found semaglutide was linked to fewer major cardiovascular events and a slightly slower decline in kidney function, though the kidney evidence was very uncertain. People stopped taking it more often.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-11T11:09:06+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43168141/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43168141",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43168141/",
+    "title": "Annual Total eGFR Slope and Cardiovascular and Kidney Outcomes of Semaglutide in Adults With and Without Type 2 Diabetes: A Systematic Review and Meta-Analysis of Randomised Controlled Trials.",
+    "author_name": "Peichen Zhang, Tianzhi Zang",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-10T00:00:00+00:00",
+    "extra": {
+      "journal": "Diabetes, obesity & metabolism",
+      "doi": "10.1111/dom.71604",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Peichen Zhang"
+    }
+  },
+  "status": "ready"
+}
