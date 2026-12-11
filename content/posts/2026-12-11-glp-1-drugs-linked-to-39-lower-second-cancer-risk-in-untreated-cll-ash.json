@@ -1,0 +1,43 @@
+{
+  "slug": "2026-12-11-glp-1-drugs-linked-to-39-lower-second-cancer-risk-in-untreated-cll-ash",
+  "headline": "GLP-1 drugs linked to 39% lower second-cancer risk in untreated CLL, ASH 2026 study finds",
+  "seo_title": "GLP-1 drugs linked to lower second cancer risk in CLL",
+  "dek": "A retrospective Israeli cohort study presented at ASH 2026 found GLP-1 receptor agonist exposure was associated with fewer second primary cancers in patients with chronic lymphocytic leukaemia not yet on treatment.",
+  "body": "Glucagon-like peptide-1 receptor agonists (GLP-1RAs) were associated with a 39% lower risk of a second primary cancer among patients with chronic lymphocytic leukaemia (CLL) who had not yet started CLL-directed treatment, according to a retrospective cohort study. The results were presented in a poster session at the 2026 American Society of Hematology Annual Meeting & Exposition (Abstract No. 5660).\n\nResearchers analysed electronic health records from Clalit Health Services in Israel, covering patients diagnosed with CLL between 2002 and 2024. The primary analysis included 3,461 patients, of whom 276 met the study's criteria for GLP-1RA exposure. Over a median follow-up of 4.5 years, 619 patients developed a second primary malignancy. After adjustment for relevant clinical factors, GLP-1RA exposure was associated with a significantly lower risk of secondary cancer (adjusted hazard ratio [aHR], 0.61; P=0.04).\n\nIn analyses by cancer type, GLP-1RA exposure was associated with a 45% lower adjusted hazard of haematological cancers (aHR, 0.55; P=0.05), based on 4,196 patients and 405 events. No statistically significant association was found for solid tumours (4,200 patients, 387 events; aHR, 0.76; P=0.34) or melanoma (4,932 patients, 42 events; aHR, 1.12; P=0.87).\n\nBecause the study was observational, the researchers could not establish a causal relationship between GLP-1RA exposure and reduced cancer risk. Independent studies are needed to confirm the findings and clarify potential biological mechanisms before they can inform changes in CLL management.",
+  "key_quote": "Independent studies are needed to confirm the findings and clarify potential biological mechanisms before they can inform changes in CLL management.",
+  "tags": [
+    "glp-1",
+    "therapeutics",
+    "trial"
+  ],
+  "people": [],
+  "for_patients": "",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-11T08:08:55+00:00",
+  "checker": {
+    "pass": true,
+    "issues": [],
+    "note": "patient box removed by fact-check"
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.cancernursingtoday.com/post/ash-2026-glp-1-therapies-linked-to-lower-risk-of-secondary-cancers-in-cll"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:03fbe300fea90fc5",
+    "source": "rss",
+    "url": "https://www.cancernursingtoday.com/post/ash-2026-glp-1-therapies-linked-to-lower-risk-of-secondary-cancers-in-cll",
+    "title": "ASH 2026: GLP-1 Therapies Linked to Lower Risk of Secondary Cancers in CLL",
+    "author_name": "Cancer Nursing Today",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-10T19:58:44+00:00",
+    "extra": {
+      "feed": "Google News — GLP-1",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
