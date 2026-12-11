@@ -1,5 +1,5 @@
 {
-  "slug": "2026-12-10-planetary-health-diet-adherence-fell-among-korean-adults-from-2016-to",
+  "slug": "2026-12-11-planetary-health-diet-adherence-fell-among-korean-adults-from-2016-to",
   "headline": "Planetary health diet adherence fell among Korean adults from 2016 to 2024; higher adherence linked to lower obesity odds",
   "seo_title": "Planetary health diet adherence falls in Korean adults",
   "dek": "A nationwide cross-sectional study of 41,861 Korean adults found declining planetary health diet adherence, with steeper falls in people with obesity, and lower odds of obesity at the highest scores.",
@@ -39,5 +39,7 @@
       "page_fetched": true
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-11T10:30:17+00:00",
+  "shared": {}
 }
