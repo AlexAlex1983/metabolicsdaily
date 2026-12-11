@@ -811,5 +811,50 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-11-arrestin-1-loss-in-cells-has-varying-effects-on-glp-1-receptor-drugs-s",
+    "headline": "β-arrestin 1 loss in β cells has varying effects on GLP-1 receptor drugs, study finds",
+    "seo_title": "β-arrestin 1 in β cells alters GLP-1R drug response",
+    "dek": "Removing β-arrestin 1 from β cells enhanced some GLP-1 receptor drugs, left others unchanged and reduced semaglutide's activity, according to Lee et al. in Cell Metabolism.",
+    "body": "A study by Lee et al. in Cell Metabolism reports that β-arrestin 1, a signalling partner of the GLP-1 receptor (GLP-1R), is not uniformly beneficial or detrimental to the action of drugs that target the receptor.\n\nAccording to the authors, removing β-arrestin 1 from pancreatic β cells produced different results depending on the ligand. Some GLP-1R drugs were enhanced, others were unchanged, and the activity of key GLP-1R agonists such as semaglutide was reduced.\n\nThe authors suggest that levels of β-arrestin 1 may contribute to variable responses among patients treated with GLP-1R-targeting drugs.",
+    "key_quote": "β-arrestin 1, a signaling partner of the GLP-1 receptor, is not uniformly good or bad for drug action.",
+    "tags": [
+      "glp-1",
+      "diabetes",
+      "therapeutics"
+    ],
+    "people": [],
+    "for_patients": "A laboratory study found that a protein called β-arrestin 1 in insulin-producing cells affects how well different GLP-1 drugs work, including semaglutide. The authors suggest it may help explain why patients respond differently.",
+    "category": "research",
+    "score": 7.0,
+    "created_at": "2026-12-11T17:09:12+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "for_patients: it calls this \"A laboratory study\", but the source never says what kind of study it was (cell, animal or other). That detail is not supported.",
+        "The article is thin. It restates the one-paragraph source summary and adds no detail on which ligands were enhanced or unchanged, the model used, or the size of the effects. This is a minor concern next to the for_patients issue."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://www.cell.com/cell-metabolism/fulltext/S1550-4131(26)00501-2?rss=yes"
+    },
+    "mentions": [],
+    "source": {
+      "id": "rss:aef60ac5599cfe5e",
+      "source": "rss",
+      "url": "https://www.cell.com/cell-metabolism/fulltext/S1550-4131(26)00501-2?rss=yes",
+      "title": "The impact of β-arrestin 1 on GLP-1R function in β cells varies across distinct ligands",
+      "author_name": "Cell Metabolism (2026)",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "extra": {
+        "feed": "Cell Metabolism",
+        "page_fetched": true
+      }
+    },
+    "status": "held"
   }
 ]

@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-11-tirzepatide-and-semaglutide-found-cost-effective-for-obesity-in-the-mi",
+  "headline": "Tirzepatide and semaglutide found cost-effective for obesity in the Military Health System",
+  "seo_title": "Obesity drugs cost-effective in Military Health System",
+  "dek": "An economic evaluation in JAMA Network Open estimated that tirzepatide and semaglutide met a $100,000-per-QALY threshold against lifestyle modification alone, at a $3000 annual drug price.",
+  "body": "Semaglutide (Wegovy) and tirzepatide (Zepbound) were both estimated to be cost-effective for adults with overweight or obesity in the Military Health System (MHS) compared with lifestyle modification alone, according to an economic evaluation published in JAMA Network Open.\n\nThe analysis covered 372,666 adults aged 18 to 75 years who received MHS care in fiscal year 2024. All had a BMI of 30 or higher, or 27 or higher with at least one obesity-related condition, and none had type 1 or type 2 diabetes. The researchers used an Institute for Clinical and Economic Review model with a threshold of $100,000 per quality-adjusted life-year (QALY) gained, and assumed a drug price of $250 per month, which is what the Department of Defense is currently estimated to pay.\n\nAmong adults aged 18 to 64, the cost per QALY gained was $698 for tirzepatide, $10,838 for injectable semaglutide and $14,118 for oral semaglutide. For those aged 65 to 75, the figures were $15,742, $25,770 and $35,873, respectively. Tirzepatide had an estimated 100% probability of being cost-effective in both age groups; semaglutide results were less certain in the older group.\n\nNone of the drugs was cost-saving at $3000 a year. For adults under 65, the annual price would need to fall to $2942.60 for tirzepatide, $2299.90 for injectable semaglutide and $2183.70 for oral semaglutide to lower total costs.\n\nThe authors noted that the model left out outcomes such as musculoskeletal injuries and cancer, and that claims data likely undercounted overweight and obesity. The Defense Health Agency funded the study, and the authors reported no conflicts of interest.",
+  "key_quote": "Tirzepatide and semaglutide also compare favorably to other commonly prescribed medications",
+  "tags": [
+    "obesity",
+    "glp-1",
+    "cardiometabolic",
+    "policy",
+    "access"
+  ],
+  "people": [],
+  "for_patients": "A modelling study of military health beneficiaries without diabetes estimated that tirzepatide and semaglutide for obesity offer good value for money compared with lifestyle changes alone, at the price the Department of Defense is estimated to pay.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-11T17:09:02+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.ajmc.com/view/semaglutide-tirzepatide-are-cost-effective-in-the-military-health-system"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:14d411ab27365b2a",
+    "source": "rss",
+    "url": "https://www.ajmc.com/view/semaglutide-tirzepatide-are-cost-effective-in-the-military-health-system",
+    "title": "Semaglutide, Tirzepatide Are Cost-Effective in the Military Health System",
+    "author_name": "The American Journal of Managed Care",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-11T16:08:21+00:00",
+    "extra": {
+      "feed": "Google News — GLP-1",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

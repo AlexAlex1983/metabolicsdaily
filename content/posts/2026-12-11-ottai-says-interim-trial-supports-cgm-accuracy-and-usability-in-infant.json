@@ -1,0 +1,47 @@
+{
+  "slug": "2026-12-11-ottai-says-interim-trial-supports-cgm-accuracy-and-usability-in-infant",
+  "headline": "Ottai says interim trial supports CGM accuracy and usability in infants under two",
+  "seo_title": "Ottai CGM interim trial data in infants under two",
+  "dek": "Ottai announced interim results from a prospective trial of its AI-enabled continuous glucose monitor, including a dedicated cohort of infants under two years of age.",
+  "body": "Ottai announced on 11 December 2026 the release of interim results from a prospective clinical trial of its continuous glucose monitoring (CGM) system in newborns and infants under two years of age. The study is led by King Saud University Medical City in Saudi Arabia, according to the company's press release. The full report is published through SAGE Journals.\n\nThe trial enrolled 60 participants aged 0 to 17 years, including a dedicated cohort of infants under two. The company said the interim results show that its fully integrated, assembly-free CGM system maintains high accuracy and reliability in this age group, and that its algorithms can interpret rapid glucose trends in infants.\n\n\"Clinical data on CGM use in children starting from birth remains extremely scarce worldwide,\" said Professor Reem Al Khalifah, principal investigator. She said the study \"fills a major evidence gap for infants under 1 year of age\" and that the results show consistency and reliability across different glucose levels, as well as benefits in convenience and adherence for children and adolescents.\n\nThe press release describes the challenges of CGM in this population, including thinner skin, lower subcutaneous fat and more volatile glucose fluctuations. It also cites congenital hyperinsulinism and neonatal diabetes mellitus as conditions that require precise, continuous glucose data. The company stated that no major CGM manufacturer had previously systematically validated devices specifically for children under two.\n\nOttai said the findings could support earlier detection and tighter control of rare metabolic disorders and reduce the burden on caregivers. These statements are the company's own characterisation of the results.",
+  "key_quote": "Clinical data on CGM use in children starting from birth remains extremely scarce worldwide,",
+  "tags": [
+    "diabetes",
+    "paediatrics",
+    "trial",
+    "digital-health",
+    "ai"
+  ],
+  "people": [
+    "Reem Al Khalifah"
+  ],
+  "for_patients": "",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-11T17:09:28+00:00",
+  "checker": {
+    "pass": true,
+    "issues": [],
+    "note": "patient box removed by fact-check"
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.manilatimes.net/2026/12/11/tmt-newswire/pr-newswire/ottai-releases-first-systematic-clinical-data-on-cgm-use-in-newborns-and-infants/2488466"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:4b2d1c478446b530",
+    "source": "rss",
+    "url": "https://www.manilatimes.net/2026/12/11/tmt-newswire/pr-newswire/ottai-releases-first-systematic-clinical-data-on-cgm-use-in-newborns-and-infants/2488466",
+    "title": "Ottai Releases First Systematic Clinical Data on CGM Use in Newborns and Infants",
+    "author_name": "The Manila Times",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-11T11:27:24+00:00",
+    "extra": {
+      "feed": "Google News — diabetes devices",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
