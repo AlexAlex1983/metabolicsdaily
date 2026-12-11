@@ -1,0 +1,43 @@
+{
+  "slug": "2026-12-11-no-clear-best-time-of-day-to-exercise-for-people-with-overweight-or-ob",
+  "headline": "No clear best time of day to exercise for people with overweight or obesity, meta-analysis finds",
+  "seo_title": "Exercise timing in obesity: no clear best time",
+  "dek": "A meta-analysis of 21 trials found little consistent difference in body composition or cardiometabolic outcomes by exercise timing, with a possible triglyceride signal for fasted exercise.",
+  "body": "A systematic review and meta-analysis published on nature.com has examined whether the timing of exercise affects body composition and cardiometabolic health in people with overweight and obesity. The authors noted that circadian rhythms and feeding status may modulate the metabolic benefits of exercise, but that long-term evidence in this population has been inconsistent and has lacked quantitative synthesis.\n\nThe researchers searched seven electronic databases and pooled data using random-effects models. They assessed risk of bias with RoB 2.0 and ROBINS-I V2, and graded the certainty of evidence using GRADE. Twenty-one trials with 737 participants were included.\n\nCompared with fed exercise, fasted exercise was more effective at reducing triglycerides (Hedges' g = 0.29, 95% CI 0.01–0.56, P = 0.04). However, sensitivity analyses indicated the finding was not robust, and the certainty of evidence was low. Morning (AM) and afternoon/evening (PM) exercise did not differ significantly in other outcomes, with certainty of evidence ranging from high to very low.\n\nExploratory subgroup analyses suggested that AM aerobic exercise had more favourable effects on total cholesterol (g = 0.67, 95% CI 0.25–1.08) and LDL cholesterol (g = 0.56, 95% CI 0.15–0.97). PM aerobic exercise appeared more beneficial for diastolic blood pressure (g = −0.33, 95% CI −0.64 to −0.01). Fasted aerobic exercise was also more effective at reducing triglycerides (g = 0.39, 95% CI 0.02–0.76).\n\nThe authors concluded that current evidence does not support recommending a specific time of day for exercise for a given metabolic outcome in this population. They said further research is needed to determine whether exercise type, age and health status moderate the differences.",
+  "key_quote": "Current evidence is insufficient to support recommending a specific time of day for exercise to improve a given metabolic outcome",
+  "tags": [
+    "obesity",
+    "cardiometabolic",
+    "trial",
+    "nutrition"
+  ],
+  "people": [],
+  "for_patients": "A review of 21 trials in people with overweight or obesity found no clear evidence that exercising at a particular time of day works better for body composition or heart and metabolic health. The authors said more research is needed.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-11T14:30:01+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.nature.com/articles/s41366-026-02281-2"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:299ceebd1898bf3c",
+    "source": "rss",
+    "url": "https://www.nature.com/articles/s41366-026-02281-2",
+    "title": "Does it matter when you exercise? Exercise timing for body composition and cardiometabolic health in people with overweight and obesity: a systematic review and meta-analysis",
+    "author_name": "Nature",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-11T08:30:05+00:00",
+    "extra": {
+      "feed": "Google News — obesity",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

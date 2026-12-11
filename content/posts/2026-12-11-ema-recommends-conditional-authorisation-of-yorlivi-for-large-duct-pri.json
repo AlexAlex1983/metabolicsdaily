@@ -1,0 +1,42 @@
+{
+  "slug": "2026-12-11-ema-recommends-conditional-authorisation-of-yorlivi-for-large-duct-pri",
+  "headline": "EMA recommends conditional authorisation of Yorlivi for large-duct primary sclerosing cholangitis",
+  "seo_title": "EMA backs conditional approval of Yorlivi for PSC",
+  "dek": "The European Medicines Agency has recommended Yorlivi (norucholic acid) for adults with large-duct primary sclerosing cholangitis when existing treatments are inadequate, unsuitable or poorly tolerated.",
+  "body": "The European Medicines Agency (EMA) has recommended granting a conditional marketing authorisation in the European Union for Yorlivi (norucholic acid). The medicine is intended for adults with large-duct primary sclerosing cholangitis (PSC) when existing treatments do not work well enough, are not appropriate or are not well tolerated.\n\nPSC is a rare, chronic inflammatory disease of the bile ducts. According to EMA, inflammation and scarring can narrow the larger bile ducts and cause bile acids to build up in the liver. Over time the disease can cause liver scarring, and patients may eventually need a liver transplant, which EMA describes as the only treatment known to extend their lives.\n\nNorucholic acid is a modified bile acid thought to help flush the bile ducts. EMA said it is thought to react with carbonic acid in the bile to form bicarbonate, which draws water into the bile and increases flow. The bicarbonate may also protect the lining of the ducts from damage by bile acids. Yorlivi will be available as 500 mg film-coated tablets, with a proposed dose of three tablets once daily.\n\nThe recommendation is mainly based on a pivotal placebo-controlled study of 301 patients. The primary measure combined a reduction in serum alkaline phosphatase to below 1.5 times the upper limit of normal with no worsening of liver scarring on tissue examination. This was achieved in 15.1% of patients on Yorlivi (31 of 205) versus 4.2% on placebo (4 of 96). The most common side effects were itching and headache, and the medicine should not be used by people with severe kidney problems.\n\nA conditional authorisation allows a recommendation on less complete data than normally expected where immediate availability is judged to outweigh the risk. The company will conduct longer-term efficacy and safety studies as a condition. The CHMP opinion now goes to the European Commission for a decision on an EU-wide marketing authorisation; pricing and reimbursement decisions will then be made by each Member State.",
+  "key_quote": "",
+  "tags": [
+    "liver",
+    "therapeutics",
+    "policy"
+  ],
+  "people": [],
+  "for_patients": "EU regulators have recommended Yorlivi for adults with large-duct primary sclerosing cholangitis when other treatments have not worked well enough, are unsuitable or are not well tolerated. The European Commission must still make a final decision.",
+  "category": "approvals",
+  "score": 8.0,
+  "created_at": "2026-12-11T14:29:45+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.ema.europa.eu/en/news/new-medicine-rare-progressive-bile-duct-disease-recommended-authorisation"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:6e7c88f56fe04b84",
+    "source": "rss",
+    "url": "https://www.ema.europa.eu/en/news/new-medicine-rare-progressive-bile-duct-disease-recommended-authorisation",
+    "title": "New medicine for rare progressive bile duct disease recommended for authorisation",
+    "author_name": "News and press releases",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-11T11:45:00+00:00",
+    "extra": {
+      "feed": "EMA news",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-11-healthy-weight-prevalence-among-adults-in-chongqing-fell-from-47-8-to",
+  "headline": "Healthy weight prevalence among adults in Chongqing fell from 47.8% to 40.1% between 2013 and 2023",
+  "seo_title": "Healthy weight prevalence falls in Chongqing adults, 2013–2023",
+  "dek": "Four representative surveys of adults in Chongqing, China, found healthy weight declined over a decade while BMI-defined overweight and obesity rose, according to a study in the International Journal of Obesity.",
+  "body": "The prevalence of healthy weight among adults in Chongqing, China, fell from 47.8% in 2013 to 40.1% in 2023, according to a study published in the International Journal of Obesity. The researchers defined healthy weight as meeting both a normal BMI and a waist-circumference threshold.\n\nThe analysis drew on four representative cross-sectional surveys conducted in 2013, 2015, 2018 and 2023, covering 5,368, 5,465, 5,345 and 5,420 adults respectively. Complex survey weights were used to estimate prevalence and linear trends, and multivariable survey-logistic models assessed associations between weight-status indicators and noncommunicable diseases (NCDs).\n\nThe decline in healthy weight was statistically significant among men, rural residents and adults aged under 65 years. Over the same period, BMI-defined overweight or obesity rose from 39.9% to 49.4% (P for trend <0.05). Central obesity changed from 29.4% to 31.6%, a trend that was not statistically significant overall (P = 0.16), although significant increases were seen among urban residents and adults aged 65 years and over.\n\nHealthy weight was associated with lower odds of having at least one NCD (odds ratio 0.33, 95% CI 0.29–0.39). BMI-defined overweight or obesity (OR 3.82, 95% CI 3.22–4.52) and central obesity (OR 1.90, 95% CI 1.56–2.31) were associated with higher odds. Healthy-weight trends within most hypertension and diabetes management subgroups were not statistically significant.\n\nThe authors concluded that weight management should be integrated into chronic-disease programmes, with men, rural residents and older adults prioritised for targeted interventions.",
+  "key_quote": "healthy weight eroded while BMI-defined overweight and obesity worsened, and central obesity concentrated in urban and older groups",
+  "tags": [
+    "obesity",
+    "cardiometabolic",
+    "ncds",
+    "global-health"
+  ],
+  "people": [],
+  "for_patients": "",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-11T14:30:12+00:00",
+  "checker": {
+    "pass": true,
+    "issues": [],
+    "note": "patient box removed by fact-check"
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.nature.com/articles/s41366-026-02254-5"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:41021cc38dac9ea9",
+    "source": "rss",
+    "url": "https://www.nature.com/articles/s41366-026-02254-5",
+    "title": "Trends in healthy weight prevalence among adults in Chongqing, China, 2013–2023: findings from four consecutive representative cross-sectional surveys",
+    "author_name": "International Journal of Obesity, Published online: 2026-12-11; | doi:10.1038/s41366-026-02254-5",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-11T00:00:00+00:00",
+    "extra": {
+      "feed": "International Journal of Obesity",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

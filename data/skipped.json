@@ -460,5 +460,49 @@
     "title": "Novo investing £200m to bring more obesity and diabetes clinical trials to UK",
     "url": "https://www.thepharmaletter.com/pharma-news/novo-investing-200m-to-bring-more-obesity-and-diabetes-clinical-trials-to-uk",
     "why": "source too thin (16 words of text)"
+  },
+  {
+    "at": "2026-12-11T14:29:36+00:00",
+    "id": "rss:3e3ab482a97dc4c0",
+    "kind": "thin",
+    "score": 8.0,
+    "source": "rss",
+    "author": "marketscreener.com",
+    "title": "CHMP recommends approval of Roche's Gazyvaro for kidney disease",
+    "url": "https://www.marketscreener.com/news/chmp-recommends-approval-of-roche-s-gazyvaro-for-kidney-disease-ce7850d8d181f126",
+    "why": "source too thin (12 words of text)"
+  },
+  {
+    "at": "2026-12-11T14:29:36+00:00",
+    "id": "rss:7b67cca9b1f5d8f0",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "FirstWord Pharma",
+    "title": "Novo's £200M investment aims to increase number of UK patients in its obesity, diabetes studies",
+    "url": "https://firstwordpharma.com/story/8551825",
+    "why": "source too thin (18 words of text)"
+  },
+  {
+    "at": "2026-12-11T14:29:37+00:00",
+    "id": "rss:9938ee737162baa8",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "Anthropocene Magazine",
+    "title": "GLP-1 Drugs Could Shrink Farmland and Spare Nature",
+    "url": "https://www.anthropocenemagazine.org/2026/12/glp-1-obesity-drugs-could-slim-down-agriculture-and-improve-our-planets-health/",
+    "why": "source too thin (11 words of text)"
+  },
+  {
+    "at": "2026-12-11T14:30:15+00:00",
+    "id": "rss:97f7173b867ee3c0",
+    "kind": "writer",
+    "score": 6.0,
+    "source": "rss",
+    "author": "Kidney International (2026)",
+    "title": "The Relationship of Urine Epidermal Growth Factor and Kidney Response to Treatment in Lupus Nephritis: Post Hoc Analysis of the REGENCY Trial of Obinutuzumab",
+    "url": "https://www.kidney-international.org/article/S0085-2538(26)01054-9/fulltext?rss=yes",
+    "why": "writer: Only background and methods are given; no findings are reported"
   }
 ]
