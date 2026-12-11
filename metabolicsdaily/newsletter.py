@@ -45,14 +45,15 @@ def pick(days: int = 7, n: int = 8, min_score: float = 0, area: str | None = Non
     recs = list(recs if recs is not None else _recent(days))
     if area:
         recs = [r for r in recs if r.get("area") == area]
+    recs.sort(key=lambda r: (-float(r.get("score") or 0), r.get("published_at", "")))
+    every = list(recs)
     good = [r for r in recs if float(r.get("score") or 0) >= min_score]
     if len(good) >= min(5, n):   # quality bar, unless it would leave the issue too thin
         recs = good
-    recs.sort(key=lambda r: (-float(r.get("score") or 0), r.get("published_at", "")))
     chosen: list[dict] = []
-    if not area:                 # first pass: the best story from each area
-        seen = set()
-        for r in recs:
+    if not area:                 # first pass: the best story from each area, even below the bar,
+        seen = set()             # so no area (e.g. kidney) drops out of the digest
+        for r in every:
             if r.get("area") not in seen and _author(r) not in {_author(c) for c in chosen}:
                 chosen.append(r)
                 seen.add(r.get("area"))
