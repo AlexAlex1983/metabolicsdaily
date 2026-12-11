@@ -47,5 +47,10 @@
       "first_author": "Peichen Zhang"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-11T13:00:14+00:00",
+  "shared": {
+    "x": "2131373726595760321",
+    "x_at": "2026-12-11T13:01:10+00:00"
+  }
 }
