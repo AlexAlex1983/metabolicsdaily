@@ -278,5 +278,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-11T08:00:13+00:00"
+  },
+  "2026-12-11-niaid-to-test-semaglutide-for-long-covid-in-phase-2b-tame-lc-trial": {
+    "kind": "readout",
+    "body": "NIAID",
+    "subject": "Tame-LC",
+    "condition": "long COVID",
+    "country": "US",
+    "outcome": "trial started",
+    "date": "2026-12-11",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-11T09:30:24+00:00"
   }
 }
