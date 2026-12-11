@@ -437,5 +437,12 @@
   "2026-12-11-pre-discharge-cgm-glucose-metrics-not-linked-to-readmission-in-hospita": {
     "tried": "2026-12-11T15:45:14+00:00",
     "v": 2
+  },
+  "2026-12-11-healthy-weight-prevalence-among-adults-in-chongqing-fell-from-47-8-to": {
+    "file": "2026-12-11-healthy-weight-prevalence-among-adults-in-chongqing-fell-from-47-8-to.jpg",
+    "credit": "International Journal of Obesity",
+    "url": "https://www.nature.com/articles/s41366-026-02254-5",
+    "tried": "2026-12-11T16:30:21+00:00",
+    "v": 2
   }
 }
