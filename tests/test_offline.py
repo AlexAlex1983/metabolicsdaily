@@ -434,6 +434,9 @@ assert _bs.run_pending() == 0                # no credentials -> no-op
 from metabolicsdaily import newsletter as _nl
 _picked = _nl.pick(days=30)
 assert len(_picked) >= 3
+_fake = [{"area": "obesity", "score": 9, "headline": f"o{i}", "source": {"author_name": f"a{i}"}} for i in range(6)] + \
+        [{"area": "kidney", "score": 7, "headline": "k", "source": {"author_name": "k"}}]
+assert any(r["area"] == "kidney" for r in _nl.pick(n=8, min_score=8, recs=_fake))   # every area keeps its best story
 _s2, _body = _nl.compose_weekly(_picked, {"name": "Metabolics Daily", "tagline": "t", "x_handle": "MetabolicsDaily"}, "https://metabolicsdaily.com", "2026-w45")
 assert _s2.startswith("The Week in Metabolic Health") and _body.count("### [") == len(_picked)
 assert "/newsletter/" in _body and "utm_campaign=2026-w45" in _body   # forward line + tracked links
