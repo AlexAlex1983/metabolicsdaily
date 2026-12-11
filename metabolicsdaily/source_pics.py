@@ -7,7 +7,8 @@ story (og:image / twitter:image) shown as a small, credited thumbnail that links
   copyright/credit fields inside the image file. Agencies license their photos and do pursue claims.
 - Saved at full card size (cover-cropped to 1200x630, JPEG) in content/source-pics/<slug>.jpg with a credit line
   naming the publisher. The share card (og:image of our page, LinkedIn/X posts) uses the same picture
-  as it is, exactly as on the article page; LinkedIn posts add "Picture: <publisher>" (Alex, 9 Dec 2026).
+  as it is, exactly as on the article page; the credit line stays on the article page only;
+  LinkedIn posts carry no "Picture:" line (Alex, 11 Dec 2026).
 - Skipped for PubMed, X and LinkedIn sources, generic logos, tiny pictures and any domain in
   settings source_pictures.never_domains (publishers who ask us not to use their pictures).
 - No picture -> the plain branded card, as before.
