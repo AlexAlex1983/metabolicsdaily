@@ -515,5 +515,27 @@
     "title": "FDA Approves Foundayo Tablets For Type 2 Diabetes Mellitus",
     "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47M19M:0-fda-approves-foundayo-tablets-for-type-2-diabetes-mellitus/",
     "why": "source too thin (10 words of text)"
+  },
+  {
+    "at": "2026-12-12T05:09:07+00:00",
+    "id": "rss:b13492c45a379750",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "Kidney International (2026)",
+    "title": "Clearance-adjusted two-pool vs. three-pool phosphate kinetic models and prediction of postdialysis serum phosphate during ultralong hemodialysis sessions",
+    "url": "https://www.kidney-international.org/article/S0085-2538(26)01057-4/fulltext?rss=yes",
+    "why": "source too thin (36 words of text)"
+  },
+  {
+    "at": "2026-12-12T05:09:21+00:00",
+    "id": "rss:7268992daf27c2f6",
+    "kind": "writer",
+    "score": 9.0,
+    "source": "rss",
+    "author": "Medical Daily",
+    "title": "Lilly's Foundayo Pill Wins Type 2 Diabetes Approval After Topping Rybelsus and Farxiga in Blood Sugar Trials",
+    "url": "https://www.medicaldaily.com/foundayo-pill-type-2-diabetes-fda-approval-482345",
+    "why": "writer: Only a headline and one-sentence teaser; no usable detail on the approval."
   }
 ]

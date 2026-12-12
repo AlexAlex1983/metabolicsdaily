@@ -856,5 +856,110 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-12-fda-approves-eli-lilly-s-glp-1-pill-foundayo-for-type-2-diabetes",
+    "headline": "FDA approves Eli Lilly's GLP-1 pill Foundayo for type 2 diabetes",
+    "seo_title": "FDA approves Lilly's Foundayo pill for type 2 diabetes",
+    "dek": "The US regulator has extended approval of Foundayo (orforglipron), first cleared for weight management in April, to adults with type 2 diabetes, CNBC reported.",
+    "body": "The US Food and Drug Administration on Friday approved Eli Lilly's GLP-1 pill Foundayo for type 2 diabetes, according to CNBC. The agency first cleared the drug for weight management in April, making it the second GLP-1 pill for obesity on the US market after a rival drug from Novo Nordisk.\n\nKen Custer, president of Lilly Cardiometabolic Health, said Lilly envisions patients using the pill \"relatively early\" in their treatment. He said the company has data showing Foundayo \"works very well\" both as an initial treatment and in patients whose diabetes was not adequately controlled on metformin. Custer said around 40 million US adults live with type 2 diabetes, and that \"probably like half the market or half the volume could be out there in Type 2\".\n\nLilly chief executive Dave Ricks wrote on X that the company \"should be able to introduce and achieve broad payer access early in 2027\". CNBC reported that the new indication will likely secure standard Medicare and commercial insurance coverage, which remains uneven for weight loss drugs.\n\nNovo's oral semaglutide first entered the US market for type 2 diabetes in 2019. In Lilly's phase 3 programme, a head-to-head study found Foundayo produced a greater A1C reduction and higher weight loss than oral semaglutide, though it tested only the 7mg and 14mg doses of Novo's pill, not the 25mg dose. At the highest 36mg dose, orforglipron, the active ingredient, lowered A1C by 2.2% compared with 1.4% for Novo Nordisk's pill. The programme also included studies against two other commonly prescribed type 2 diabetes medicines, one of them an insulin glargine injection.",
+    "key_quote": "it's really exciting to add another option for treatment for those individuals",
+    "tags": [
+      "type-2",
+      "glp-1",
+      "diabetes",
+      "therapeutics",
+      "access"
+    ],
+    "people": [
+      "Ken Custer",
+      "Dave Ricks"
+    ],
+    "for_patients": "The US regulator has approved Foundayo, a once-daily GLP-1 pill from Eli Lilly, for adults with type 2 diabetes. It was already approved for weight management. Lilly expects broad insurance access early in 2027.",
+    "category": "approvals",
+    "score": 9.0,
+    "created_at": "2026-12-12T05:09:20+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The dek says approval was extended \"to adults with type 2 diabetes\". The source says only that the FDA approved Foundayo for Type 2 diabetes. It never states the approved population is adults; the word \"adults\" appears only in Custer's statistic about 40 million U.S. adults living with the condition.",
+        "for_patients: it says the pill is approved \"for adults with type 2 diabetes\". The source does not state the labelled age group, so this adds an unsupported fact."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html"
+    },
+    "mentions": [],
+    "source": {
+      "id": "rss:dceb704ba4508f87",
+      "source": "rss",
+      "url": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
+      "title": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
+      "author_name": "CNBC",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-11T21:43:06+00:00",
+      "extra": {
+        "feed": "Google News — diabetes",
+        "page_fetched": true
+      }
+    },
+    "status": "held"
+  },
+  {
+    "slug": "2026-12-12-potential-living-kidney-donors-with-obesity-willing-to-consider-glp-1s",
+    "headline": "Potential living kidney donors with obesity willing to consider GLP-1s if costs are covered, survey finds",
+    "seo_title": "Living donors with obesity and GLP-1s: survey findings",
+    "dek": "A survey of 282 potential living donors with obesity found willingness to consider GLP-1 drugs rose sharply when a transplant centre covered lifelong medication costs.",
+    "body": "A cross-sectional survey has found that potential living donors with obesity are largely willing to consider glucagon-like peptide-1 receptor agonists (GLP-1s) to support donation, but that willingness depends heavily on who pays. The findings were published in the Clinical Journal of the American Society of Nephrology (CJASN).\n\nThe researchers, led by Macey L Levan, surveyed potential living donors with obesity enrolled in Project Donor, a national structured lifestyle intervention programme. The survey covered demographics, weight loss history, GLP-1 awareness and use, and willingness to consider the drugs under scenarios that varied by relationship to the intended recipient and by cost coverage. Ordinal logistic regression was used to identify predictors of willingness.\n\nAmong 282 respondents, median age was 42 years and median body mass index was 36.1 kg/m2. Most were female (70%) and White (53%). Nearly all (97%) were aware of GLP-1s, and 34% reported prior use. Of the prior users, 53% had discontinued treatment, mainly because of cost (75%). Only 31% identified ongoing treatment as the option most consistent with reducing the risk of weight regain.\n\nWhen the transplant centre covered medication costs for life, 83% were \"very willing\" to consider GLP-1 use in support of donation. When donors would pay themselves, 7% were very willing and 43% were \"not at all willing\". Prior GLP-1 use was the most consistent predictor of willingness across all scenarios.\n\nThe authors concluded that knowledge of long-term use and weight regain risk is limited, and that the findings raise ethical and clinical questions. They called for policies addressing financial responsibility, informed consent about the risks of stopping treatment, and equitable access to pharmacotherapy for potential donors.",
+    "key_quote": "Willingness to use GLP-1s varied markedly by hypothetical cost-coverage scenario.",
+    "tags": [
+      "glp-1",
+      "obesity",
+      "transplant",
+      "kidney",
+      "access"
+    ],
+    "people": [
+      "Macey L Levan",
+      "Katya Kaplow",
+      "Kelly Terlizzi"
+    ],
+    "for_patients": "In a survey of people considering living organ donation who have obesity, most said they would be very willing to consider GLP-1 medicines if the transplant centre paid for them, but far fewer if they had to pay themselves.",
+    "category": "research",
+    "score": 6.0,
+    "created_at": "2026-12-12T05:10:02+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The headline says \"living kidney donors\" and the tags include \"kidney\", but the source only says \"potential living donors\" and never names the organ. Publication in a nephrology journal does not establish that the donors were kidney donors, so this detail is unsupported.",
+        "The body says the researchers were \"led by\" Macey L Levan. The source lists her only as first author and does not say who led the study. This is minor."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43171134/"
+    },
+    "mentions": [],
+    "source": {
+      "id": "pubmed:43171134",
+      "source": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43171134/",
+      "title": "Awareness, Use, and Willingness to Consider Glucagon-Like Peptide-1 Receptor Agonists for Donation Among Potential Living Donors with Obesity.",
+      "author_name": "Macey L Levan, Katya Kaplow, Kelly Terlizzi et al.",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "extra": {
+        "journal": "Clinical journal of the American Society of Nephrology : CJASN",
+        "doi": "10.2215/CJN.0000001276",
+        "pub_types": [
+          "Journal Article"
+        ],
+        "first_author": "Macey L Levan"
+      }
+    },
+    "status": "held"
   }
 ]

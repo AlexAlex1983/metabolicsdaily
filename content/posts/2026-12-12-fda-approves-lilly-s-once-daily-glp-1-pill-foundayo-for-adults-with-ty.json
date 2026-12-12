@@ -1,0 +1,47 @@
+{
+  "slug": "2026-12-12-fda-approves-lilly-s-once-daily-glp-1-pill-foundayo-for-adults-with-ty",
+  "headline": "FDA approves Lilly's once-daily GLP-1 pill Foundayo for adults with type 2 diabetes",
+  "seo_title": "FDA approves Foundayo (orforglipron) for type 2 diabetes",
+  "dek": "Eli Lilly said the US regulator approved orforglipron as a once-daily pill to improve blood sugar, supported by the ACHIEVE programme, which included head-to-head trials.",
+  "body": "Eli Lilly and Company announced on 11 December 2026 that the US Food and Drug Administration (FDA) has approved Foundayo (orforglipron), a once-daily GLP-1 pill, to improve blood sugar in adults with type 2 diabetes, alongside diet and exercise. Lilly said the pill is taken with no planning around food or drink.\n\nThe approval is supported by the ACHIEVE clinical trial programme, which compared Foundayo with oral semaglutide, dapagliflozin and insulin glargine. According to Lilly, the programme studied more than 6,000 adults with type 2 diabetes. In ACHIEVE-3, Foundayo 9 mg and 17.2 mg gave superior A1C reduction and greater weight loss than oral semaglutide 7 mg and 14 mg; the 25 mg dose was not studied. ACHIEVE-2 showed similar results against dapagliflozin 10 mg for A1C and weight. Across the programme, Lilly said Foundayo also improved non-HDL cholesterol, systolic blood pressure and triglycerides from baseline.\n\nJulio Rosenstock, clinical professor of medicine at the University of Texas Southwestern Medical Center and lead investigator of ACHIEVE-1 and ACHIEVE-3, said the programme included the first head-to-head trial of two GLP-1 pills in adults with type 2 diabetes.\n\nFoundayo is available via LillyDirect, US retail pharmacies and telehealth providers. Eligible, commercially insured people may pay as little as $25 per month with a savings card. Lilly said two of the three largest pharmacy benefit managers will cover it for type 2 diabetes, and all three cover it for chronic weight management. It was first approved in April for adults with obesity, or overweight with weight-related conditions.\n\nLilly said Foundayo should not be used with other GLP-1 receptor agonist medicines, and that it may cause thyroid tumours, including thyroid cancer. Its safety and efficacy in children are not known.",
+  "key_quote": "Across trials, Foundayo delivered clinically meaningful reductions in A1C and body weight in a wide range of patients",
+  "tags": [
+    "type-2",
+    "glp-1",
+    "therapeutics",
+    "trial",
+    "access"
+  ],
+  "people": [
+    "Julio Rosenstock",
+    "Kenneth Custer"
+  ],
+  "for_patients": "A once-daily GLP-1 pill, Foundayo (orforglipron), has been approved in the US for adults with type 2 diabetes, alongside diet and exercise. In trials, it lowered blood sugar and body weight more than oral semaglutide or dapagliflozin.",
+  "category": "approvals",
+  "score": 9.0,
+  "created_at": "2026-12-12T05:09:38+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.prnewswire.com/news-releases/fda-approves-lillys-foundayo-orforglipron-a-once-daily-glp-1-pill-for-adults-with-type-2-diabetes-302964861.html"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:c1eeb6ea58e22fb6",
+    "source": "rss",
+    "url": "https://www.prnewswire.com/news-releases/fda-approves-lillys-foundayo-orforglipron-a-once-daily-glp-1-pill-for-adults-with-type-2-diabetes-302964861.html",
+    "title": "FDA approves Lilly's Foundayo (orforglipron), a once-daily GLP-1 pill, for adults with type 2 diabetes",
+    "author_name": "PR Newswire",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-11T20:44:00+00:00",
+    "extra": {
+      "feed": "Google News — metabolic approvals",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

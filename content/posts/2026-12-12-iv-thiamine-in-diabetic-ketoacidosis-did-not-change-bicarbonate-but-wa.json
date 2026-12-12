@@ -1,0 +1,51 @@
+{
+  "slug": "2026-12-12-iv-thiamine-in-diabetic-ketoacidosis-did-not-change-bicarbonate-but-wa",
+  "headline": "IV thiamine in diabetic ketoacidosis did not change bicarbonate but was linked to shorter ICU stay in trial",
+  "seo_title": "Thiamine in DKA: no bicarbonate effect, shorter ICU stay",
+  "dek": "A randomised trial of 100 adults with diabetic ketoacidosis found no difference in bicarbonate over 24 hours with intravenous thiamine, but a shorter ICU length of stay.",
+  "body": "Intravenous thiamine given alongside standard care did not improve bicarbonate levels in adults with diabetic ketoacidosis (DKA), but was associated with a shorter stay in intensive care, according to a randomised trial published in Critical Care.\n\nThe study, led by John H Lee, Jacob Vine, Katherine M Berg and colleagues, was a single-centre, double-blind, placebo-controlled trial at a tertiary care hospital in the United States. The authors noted that thiamine (vitamin B1) is a cofactor for pyruvate dehydrogenase, and that earlier studies have shown patients in DKA frequently have thiamine deficiency and reduced activity of this enzyme.\n\nA total of 100 adults admitted with DKA were enrolled: 52 were randomised to thiamine and 48 to placebo. Participants received either 200 mg of intravenous thiamine or placebo every 12 hours for two days. The primary outcome was the change in bicarbonate level over 24 hours, analysed with a linear mixed-effects model.\n\nThere was no significant difference in serial bicarbonate levels between the groups (p = 0.343). ICU length of stay was significantly lower in the thiamine group, with a median of 1.2 days (interquartile range 0.9-1.7) versus 1.5 days (IQR 1.0-2.1) with placebo. The adjusted geometric mean difference was 0.7 (95% CI 0.5-0.9; p = 0.008). Duration of insulin therapy did not differ significantly.\n\nThe authors concluded that thiamine did not raise bicarbonate levels compared with placebo over 24 hours but resulted in a shorter ICU stay. The trial was registered at clinicaltrials.gov (NCT03717896) and approved by the Beth Israel Deaconess Medical Center Institutional Review Board.",
+  "key_quote": "Thiamine administration did not increase the bicarbonate levels compared to placebo over 24 h in patients with DKA, but resulted in shorter ICU length of stay.",
+  "tags": [
+    "diabetes",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [
+    "John H Lee",
+    "Jacob Vine",
+    "Katherine M Berg"
+  ],
+  "for_patients": "In a trial of 100 adults hospitalised with diabetic ketoacidosis, those given intravenous thiamine (vitamin B1) had a shorter intensive care stay than those given placebo, though blood bicarbonate levels did not differ.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-12T05:10:11+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43167898/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43167898",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43167898/",
+    "title": "Thiamine as adjunct therapy in diabetic ketoacidosis (DKAT): a double-blind, randomized, placebo-controlled trial.",
+    "author_name": "John H Lee, Jacob Vine, Katherine M Berg et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-10T00:00:00+00:00",
+    "extra": {
+      "journal": "Critical care (London, England)",
+      "doi": "10.1186/s13054-026-05952-8",
+      "pub_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "first_author": "John H Lee"
+    }
+  },
+  "status": "ready"
+}

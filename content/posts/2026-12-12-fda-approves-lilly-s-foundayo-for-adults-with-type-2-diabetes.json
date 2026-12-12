@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-12-fda-approves-lilly-s-foundayo-for-adults-with-type-2-diabetes",
+  "headline": "FDA approves Lilly's Foundayo for adults with type 2 diabetes",
+  "seo_title": "FDA approves Lilly's oral Foundayo for type 2 diabetes",
+  "dek": "The once-daily oral GLP-1 receptor agonist orforglipron, already approved for weight management, gains a type 2 diabetes indication in the United States, Lilly said.",
+  "body": "The US Food and Drug Administration has approved Eli Lilly's Foundayo (orforglipron) to improve blood sugar in adults with type 2 diabetes, alongside diet and exercise. Lilly said on 11 December 2026 that the once-daily pill was immediately available for adults with type 2 diabetes and adults with obesity through LillyDirect, US retail pharmacies and telehealth providers.\n\nFoundayo is a small-molecule, non-peptide oral GLP-1 receptor agonist. It was first approved on 1 April 2026 for chronic weight management in adults with obesity, or overweight with at least one weight-related condition.\n\nThe approval draws on the ACHIEVE phase 3 programme, which enrolled more than 6,000 adults across five registrational trials. In ACHIEVE-3, published in The Lancet, 1,698 adults on metformin received Foundayo or oral semaglutide for 52 weeks. From a baseline A1C of 8.3%, average reductions were 1.7% with Foundayo 9 mg and 1.9% with 17.2 mg, against 1.2% and 1.5% with semaglutide 7 mg and 14 mg. Oral semaglutide 25 mg was not studied. In the 40-week ACHIEVE-2 trial, all three Foundayo doses produced greater A1C reductions than dapagliflozin 10 mg. ACHIEVE-4, in 2,749 adults at increased cardiovascular risk, showed no increase in cardiovascular events, Lilly said.\n\nIn ACHIEVE-3, gastrointestinal adverse events affected 59% and 58% of participants in the orforglipron arms, versus 37% and 45% with semaglutide, and were mostly mild to moderate. Discontinuation due to adverse events was 9% and 10% with orforglipron, versus 4% and 5%. The prescribing summary warns of thyroid tumours, pancreatitis, severe gastrointestinal problems, dehydration-related kidney problems and hypoglycaemia.\n\nLilly said two of the three largest US pharmacy benefit managers will cover Foundayo for type 2 diabetes. It said Foundayo is approved in 14 countries for weight management and/or type 2 diabetes, with further regulatory decisions expected through 2027.",
+  "key_quote": "can be taken at any time of day without planning around food or drink",
+  "tags": [
+    "diabetes",
+    "type-2",
+    "glp-1",
+    "therapeutics",
+    "trial"
+  ],
+  "people": [],
+  "for_patients": "The US FDA has approved Foundayo, a once-daily pill, to improve blood sugar in adults with type 2 diabetes, alongside diet and exercise. Lilly said it is available in the US now.",
+  "category": "approvals",
+  "score": 8.0,
+  "created_at": "2026-12-12T05:09:53+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.securities.io/lillys-foundayo-wins-fda-approval-for-type-2-diabetes-in-adults/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:51a6f9d3c9ee90ad",
+    "source": "rss",
+    "url": "https://www.securities.io/lillys-foundayo-wins-fda-approval-for-type-2-diabetes-in-adults/",
+    "title": "Lilly’s Foundayo Wins FDA Approval for Type 2 Diabetes in Adults",
+    "author_name": "Securities.io",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-11T21:12:03+00:00",
+    "extra": {
+      "feed": "Google News — metabolic approvals",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
