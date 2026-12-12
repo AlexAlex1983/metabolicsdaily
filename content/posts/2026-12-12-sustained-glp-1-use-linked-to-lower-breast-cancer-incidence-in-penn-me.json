@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-12-sustained-glp-1-use-linked-to-lower-breast-cancer-incidence-in-penn-me",
+  "headline": "Sustained GLP-1 use linked to lower breast cancer incidence in Penn Medicine analysis",
+  "seo_title": "GLP-1 use linked to lower breast cancer incidence in women",
+  "dek": "A time-to-event analysis presented at SABCS 2026 associated GLP-1 receptor agonist use with lower breast cancer incidence, with the lowest rates in women who lost more than 10% of their weight.",
+  "body": "A time-to-event analysis presented at the 2026 San Antonio Breast Cancer Symposium (SABCS) associated use of GLP-1 receptor agonists with lower breast cancer incidence. The findings were discussed with CancerNetwork by Elizabeth McDonald, MD, PhD, a professor of radiology at the University of Pennsylvania Perelman School of Medicine and a practising breast radiologist at Penn Medicine's Abramson Cancer Center.\n\nUsing Penn Medicine electronic health records, investigators matched 5,264 women aged 45 to 80 years without diabetes who had at least one year of GLP-1 use with 15,792 nonusers, at a ratio of 3:1 for nonusers. Matching was on age, race, ethnicity and highest recorded body mass index.\n\nBreast cancer incidence was 3.41 per 1,000 person-years (95% CI, 2.61-4.26) among GLP-1 users, against 10.22 per 1,000 person-years (95% CI, 9.37-11.07) among matched nonusers (HR, 0.35; 95% CI, 0.27-0.45; P < .0001). Among users with weight data, weight loss of more than 10% was associated with a lower breast cancer rate than weight loss of 10% or less (1.03% vs 2.55%; OR, 0.40; 95% CI, 0.24-0.66; P = .0003).\n\nMcDonald said the weight data allowed the team to compare women who lost weight on GLP-1 drugs with those who did not. She described a dose gradient, with risk reduced in each group when women were split into less than 10%, 10% to 20% and more than 20% weight loss. The analysis builds on earlier work presented at the 2026 ASCO Annual Meeting, which associated GLP-1 use with 30% lower odds of breast cancer (OR, 0.695; 95% CI, 0.590-0.819; P < .0001).\n\nMcDonald said that, looking back on a decade of observational data, she does not think there is a signal for increased cancer, and that breast cancer survivors need not worry about an increase in breast cancer specifically.",
+  "key_quote": "The only thing we know about the lower-risk subgroup is that this is a group that lost weight on GLP-1 agonists.",
+  "tags": [
+    "glp-1",
+    "obesity",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [
+    "Elizabeth McDonald"
+  ],
+  "for_patients": "In a health-record study of women without diabetes, those who used GLP-1 medicines for at least a year were diagnosed with breast cancer less often than similar non-users, especially if they lost more than 10% of their weight. The study shows an association, not proof of cause.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-12T17:09:03+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.cancernetwork.com/view/sustained-glp-1-use-weight-loss-tied-to-lower-breast-cancer-incidence"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:ba656bbda53d8c4b",
+    "source": "rss",
+    "url": "https://www.cancernetwork.com/view/sustained-glp-1-use-weight-loss-tied-to-lower-breast-cancer-incidence",
+    "title": "Sustained GLP-1 Use, Weight Loss Tied to Lower Breast Cancer Incidence",
+    "author_name": "CancerNetwork",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-12T15:02:44+00:00",
+    "extra": {
+      "feed": "Google News — GLP-1",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
