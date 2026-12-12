@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-12-matthews-of-mississippi-state-childhood-obesity-is-rising-worldwide-an",
+  "headline": "Matthews of Mississippi State: childhood obesity is rising worldwide and threatens long-term health",
+  "seo_title": "Childhood obesity rising worldwide, MSU's Matthews writes",
+  "dek": "A Mississippi State University dietitian and nutritional epidemiologist wrote in The Conversation that rising childhood obesity raises the risk of chronic disease, and pointed to the food environment as the main driver.",
+  "body": "Matthews, a dietitian and nutritional epidemiologist at Mississippi State University, wrote in The Conversation that childhood obesity is rising around the world and threatens the long-term health of younger generations. The university highlighted the piece in its newsroom.\n\nAccording to the article, more than 21% of US children and adolescents aged 2 to 19 have obesity. Matthews cited rates of 3% in Denmark, 7.6% in the UK, 17% in Saudi Arabia and 15.6% in the United Arab Emirates. In low-income countries, the article said, childhood obesity has surpassed the percentage of underweight children.\n\nMatthews wrote that children with overweight or obesity tend to keep this body composition into adulthood, and that the longer it persists, the higher the risk of high blood pressure and type 2 diabetes. From 2002 to 2018, new type 2 diabetes cases among young Americans nearly doubled, from 9 to 18 per 100,000 per year. Matthews also listed breathing problems such as asthma, and sleep disorders such as sleep apnoea.\n\nOn assessment, the article said BMI is the most commonly accepted measure, expressed as a percentile for ages 2 to 19, with waist circumference offering additional information. Matthews named screen time, less time outdoors, biological factors and certain medications as contributors. The biggest global driver, Matthews wrote, is a food environment in which high-calorie, nutrient-poor foods and sugary drinks are convenient, including ultraprocessed foods.",
+  "key_quote": "Type 2 diabetes, which used to be solely an adult-onset disease, is now on the rise among young people.",
+  "tags": [
+    "obesity",
+    "paediatrics",
+    "type-2",
+    "nutrition",
+    "global-health"
+  ],
+  "people": [
+    "Matthews"
+  ],
+  "for_patients": "The article says children who have obesity often continue to have it as adults, and that type 2 diabetes is becoming more common among young people. It describes BMI as one of several ways to assess a child's weight.",
+  "category": "voices",
+  "score": 7.0,
+  "created_at": "2026-12-12T14:28:59+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.msstate.edu/newsroom/article/2026/12/msus-matthews-conversation-childhood-obesity-threatens-long-term-health"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:89268f1321e2b887",
+    "source": "rss",
+    "url": "https://www.msstate.edu/newsroom/article/2026/12/msus-matthews-conversation-childhood-obesity-threatens-long-term-health",
+    "title": "MSU's Matthews in The Conversation: Childhood obesity threatens the long‑term health of younger generations – and it’s on the rise around the world",
+    "author_name": "Mississippi State University",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-10T14:32:54+00:00",
+    "extra": {
+      "feed": "Google News — obesity",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
