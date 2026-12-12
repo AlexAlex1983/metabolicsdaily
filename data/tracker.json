@@ -307,5 +307,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-11T14:33:30+00:00"
+  },
+  "2026-12-12-fda-approves-lilly-s-once-daily-glp-1-pill-foundayo-for-adults-with-ty": {
+    "kind": "approval",
+    "body": "US Food and Drug Administration (FDA)",
+    "subject": "Foundayo (orforglipron)",
+    "condition": "type 2 diabetes",
+    "country": "",
+    "outcome": "approved",
+    "date": "2026-12-11",
+    "date_basis": "event",
+    "v": 1,
+    "at": "2026-12-12T06:00:16+00:00"
   }
 }
