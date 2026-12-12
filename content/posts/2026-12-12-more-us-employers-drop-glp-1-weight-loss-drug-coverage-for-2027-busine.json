@@ -1,0 +1,48 @@
+{
+  "slug": "2026-12-12-more-us-employers-drop-glp-1-weight-loss-drug-coverage-for-2027-busine",
+  "headline": "More US employers drop GLP-1 weight-loss drug coverage for 2027, Business Insider reports",
+  "seo_title": "More US employers cut GLP-1 weight-loss drug coverage",
+  "dek": "Comcast, Raytheon and Deloitte are among firms ending cover for Wegovy and Zepbound from January, while keeping GLP-1s prescribed for type 2 diabetes, Business Insider reported.",
+  "body": "More US companies are ending insurance coverage of GLP-1 drugs for weight loss in 2027, extending a pullback that began this year, according to Business Insider reporting. Comcast, NBCUniversal, Raytheon, Deloitte, Assurant, Mass General Brigham, Dentsu's Americas unit and Berkshire Hathaway's Acme Brick are among those dropping cover for drugs such as Wegovy and Zepbound from January. The companies said GLP-1s prescribed for type 2 diabetes will remain covered, subject to plan requirements.\n\nLockheed Martin, Aramark, American Airlines, PepsiCo, Cigna and Starbucks have already cut the benefit, and others have introduced or increased copays. Business Insider said it confirmed the changes with all the companies named. Some said they would offer other support, including weight-management coaching, financial assistance through a health reimbursement arrangement, and information on manufacturer discount programmes.\n\nA recent Marsh survey of employer-sponsored health plans found that the share of employers with at least 500 workers covering GLP-1 drugs for weight loss fell from 49% in 2025 to 41% in 2026. The share had risen from 41% in 2023 to 49% in 2025. Beth Umland, Marsh's director of research for health and benefits, said GLP-1 use has grown faster than many employers anticipated. Marsh also reported that health-benefit costs rose 5.2% in 2023 and 7.3% this year, after averaging about 3% a year for a decade.\n\nWorkers without cover can pay out of pocket. Novo Nordisk's standard self-pay price for most Wegovy doses is $349 a month, while Eli Lilly's Zepbound self-pay prices range from $299 to $449 a month. Gallup data cited by the report indicate that 11% of US adults use the drugs. Cindy Day, a 59-year-old airline worker in North Carolina, said she now pays a little over $400 a month for Zepbound through LillyDirect after her employer ended coverage.",
+  "key_quote": "We've never before had a blockbuster class of obesity medications",
+  "tags": [
+    "glp-1",
+    "obesity",
+    "policy",
+    "access",
+    "type-2"
+  ],
+  "people": [
+    "Melanie Jay",
+    "Beth Umland",
+    "Cindy Day"
+  ],
+  "for_patients": "Some US employers are ending insurance cover for GLP-1 drugs prescribed for weight loss from January 2027. The companies named say the drugs will still be covered when prescribed for type 2 diabetes, subject to plan requirements.",
+  "category": "policy",
+  "score": 6.0,
+  "created_at": "2026-12-12T11:08:48+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.businessinsider.com/more-employers-cut-glp-1-weight-loss-coverage-2026-12"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:b6f87a2f14675fc0",
+    "source": "rss",
+    "url": "https://www.businessinsider.com/more-employers-cut-glp-1-weight-loss-coverage-2026-12",
+    "title": "More employers are cutting GLP-1 coverage and leaving workers to pay hundreds per month",
+    "author_name": "Business Insider",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-12T10:56:00+00:00",
+    "extra": {
+      "feed": "Google News — GLP-1",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-12-digital-add-on-to-obesity-counselling-cost-effective-for-children-over",
+  "headline": "Digital add-on to obesity counselling cost-effective for children over two years, modelling study finds",
+  "seo_title": "Digital add-on to childhood obesity counselling cost-effective",
+  "dek": "A Markov model based on the Greenlight Plus trial put the cost per QALY gained at $57,492 over two years, below the $100,000 threshold used.",
+  "body": "Adding a digital intervention to health behaviour counselling was cost-effective for preventing childhood obesity over two years, according to a cost-utility analysis published in the International Journal of Obesity.\n\nThe authors noted that earlier studies had shown health behaviour counselling can reduce infant weight gain. Recent research had also shown that adding digital interventions can significantly reduce childhood obesity at 24 months, but the economic benefits had not been fully evaluated. The analysis compared counselling alone (clinic only) with counselling plus a digital health intervention (clinic+digital intervention).\n\nThe researchers built a Markov model with three health states: healthy, overweight and obesity. Clinical inputs and patient characteristics came from the multicentre, individually randomised Greenlight Plus trial and related published literature. The analysis took the perspective of the United States healthcare sector and included direct medical costs. Costs and utilities were discounted at 3%, and a willingness-to-pay threshold of $100,000 per quality-adjusted life year (QALY) was used. The base case covered two years, with an additional 10-year scenario analysis that assumed the effect would wane by 0%, 25%, 50% or 75% a year.\n\nOver two years, the incremental cost-effectiveness ratio (ICER) for clinic+digital intervention versus clinic only was $57,492.29 per QALY. The ICER was most sensitive to the utility value for overweight, the cost of the text messaging programme and the cost of the web-based dashboard programme. Probabilistic sensitivity analysis gave a 67.85% probability that the combined approach was cost-effective.\n\nIn the 10-year scenario, if the intervention effect was maintained, clinic+digital intervention achieved 0.085 more QALYs at lower cost (−$3.874). With annual waning of 25%, 50% and 75%, the ICERs were $5,334.50, $13,126.48 and $20,034.27 per QALY respectively. The authors concluded that the combined approach remained cost-effective even with a 75% annual decline in effect, and called for further research on long-term efficacy and cost-effectiveness.",
+  "key_quote": "Even if the intervention effect declined by 75% annually, clinic+digital intervention was still cost-effective.",
+  "tags": [
+    "obesity",
+    "paediatrics",
+    "digital-health",
+    "trial",
+    "primary-care"
+  ],
+  "people": [],
+  "for_patients": "A modelling study found that adding a text-message and web-based programme to health behaviour counselling was cost-effective for preventing childhood obesity in a US healthcare setting. The authors say longer-term research is still needed.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-12T11:09:14+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.nature.com/articles/s41366-026-02277-y"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:40d0e494d72ad8c9",
+    "source": "rss",
+    "url": "https://www.nature.com/articles/s41366-026-02277-y",
+    "title": "Cost-utility analysis of adding a digital intervention to health behavior counseling to prevent childhood obesity",
+    "author_name": "International Journal of Obesity, Published online: 2026-12-12; | doi:10.1038/s41366-026-02277-y",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-12T00:00:00+00:00",
+    "extra": {
+      "feed": "International Journal of Obesity",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

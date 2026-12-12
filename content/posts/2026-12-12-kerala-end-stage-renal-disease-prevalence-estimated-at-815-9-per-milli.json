@@ -1,0 +1,47 @@
+{
+  "slug": "2026-12-12-kerala-end-stage-renal-disease-prevalence-estimated-at-815-9-per-milli",
+  "headline": "Kerala end-stage renal disease prevalence estimated at 815.9 per million in first population-based study",
+  "seo_title": "Kerala end-stage renal disease: first population estimates",
+  "dek": "Researchers mapping haemodialysis in Thiruvananthapuram district estimate age-standardised ESRD incidence at 226.7 per million, and say the true burden may be higher.",
+  "body": "Researchers in Kerala have produced what The Hindu describes as the first population-based estimates of end-stage renal disease (ESRD) burden in the State. They mapped all patients receiving maintenance haemodialysis for irreversible kidney failure in Thiruvananthapuram district.\n\nThe team estimated the age-standardised prevalence of ESRD in the State at 815.9 per million population, with higher prevalence in males (1,183.0 per million) than in females (468.2 per million). The age-standardised incidence rate was 226.7 per million, again higher in males (329.9) than in females (131.7). The crude incidence rate was 241.2 per million and the crude prevalence rate 874 per million.\n\nThe researchers said this means at least 8,200 to 8,500 new ESRD patients needing renal replacement therapy, either dialysis or transplant, enter Kerala's healthcare system each year, which they said could overwhelm the health system.\n\nThe researchers mapped 39 functioning dialysis centres, 28 private and 11 public. They identified 2,334 adults aged 18 and above who were diagnosed with ESRD and receiving regular outpatient haemodialysis. They also followed 644 new patients who started maintenance haemodialysis between 1 January and 31 December 2023.\n\nNoble Gracious, executive director of K-Sotto and a lead investigator, said the estimates cover only people who accessed renal replacement therapy. They do not include those who died undiagnosed, declined treatment or died before getting a dialysis slot. He said the fact that only 644 new patients could start maintenance haemodialysis in a year points to high mortality in this group, since a new patient cannot get a slot unless someone on dialysis dies or has a transplant.\n\nJeemon P, additional professor at SCTIMST and a co-investigator, said the growing number of patients places a large burden on the health system and on households, in healthcare costs and in the treatment infrastructure required.",
+  "key_quote": "These estimates represent only those cases of ESRD which accessed treatment (renal replacement therapy).",
+  "tags": [
+    "kidney",
+    "ckd",
+    "dialysis",
+    "ncds",
+    "global-health"
+  ],
+  "people": [
+    "Jeemon P",
+    "Noble Gracious"
+  ],
+  "for_patients": "A study in Kerala estimated how many people live with end-stage kidney failure, meaning the kidneys can no longer work well enough without dialysis or a transplant. The researchers say the true number could be higher, because some people never reach treatment.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-12T11:09:03+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.thehindu.com/news/national/kerala/magnitude-of-renal-failure-burden-in-keralam-could-overwhelm-the-states-health-system-reports-study/article71806927.ece/amp/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:87cbc02c1d880712",
+    "source": "rss",
+    "url": "https://www.thehindu.com/news/national/kerala/magnitude-of-renal-failure-burden-in-keralam-could-overwhelm-the-states-health-system-reports-study/article71806927.ece/amp/",
+    "title": "Magnitude of renal failure burden in Keralam could overwhelm the State’s health system, reports study",
+    "author_name": "The Hindu",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-12T05:54:40+00:00",
+    "extra": {
+      "feed": "Google News — kidney disease",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
