@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-12-ai-drafts-revised-by-a-nurse-rated-higher-than-nurse-only-peritoneal-d",
+  "headline": "AI drafts revised by a nurse rated higher than nurse-only peritoneal dialysis education materials",
+  "seo_title": "AI-nurse drafts beat nurse-only peritoneal dialysis materials",
+  "dek": "A feasibility study found that peritoneal dialysis education materials drafted by an AI model and revised by a specialist nurse were rated higher, and took less time, than those drafted by a nurse alone.",
+  "body": "A feasibility study using anonymised records from 30 people receiving peritoneal dialysis found that educational materials drafted by an artificial intelligence model and revised by a specialist nurse received higher ratings than materials drafted by a nurse alone, according to a report on Bioengineer.org. The collaboration also took less time in the study's comparison. Eight nephrology experts rated the materials, and patients rated their readability and comprehensiveness.\n\nIn the first phase, researchers compared three publicly accessible large language models, ChatGPT-4o, DeepSeek-R1 and Qwen3. Each drafted education materials from the records of 20 patients, covering peritonitis, catheter displacement, heart failure and drainage obstruction, with five cases in each group. The records came from one hospital and included admission records and progress notes.\n\nMaterials were assessed on accuracy, comprehensiveness, readability, safety and holistic perception, using an 18-item instrument rated on a five-point Likert scale. DeepSeek-R1 and Qwen3 both scored higher than ChatGPT-4o on the aggregate score and on all five dimensions. The estimated aggregate difference was 11.92 to 18.71 points for DeepSeek-R1 over ChatGPT-4o and 8.069 to 14.39 points for Qwen3 over ChatGPT-4o, with p-values below 0.0001. The maximum aggregate score was 90.\n\nIn the second phase, using records from 10 patients, DeepSeek-R1 produced drafts that a specialist peritoneal dialysis nurse revised. These were compared with nurse-only drafts. Experts and patients were blinded to the source of each text.\n\nThe report stresses the study's limits. \"These were assessments of written materials, not a trial of patient care\", and the study did not test understanding, adherence or health outcomes. Researchers also found a clinical error in an unreviewed model draft, so the results apply to a workflow with nurse review, not to unsupervised use of generated text.",
+  "key_quote": "These were assessments of written materials, not a trial of patient care",
+  "tags": [
+    "dialysis",
+    "ckd",
+    "ai",
+    "digital-health",
+    "kidney"
+  ],
+  "people": [],
+  "for_patients": "",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-12T08:09:35+00:00",
+  "checker": {
+    "pass": true,
+    "issues": [],
+    "note": "patient box removed by fact-check"
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://bioengineer.org/peritoneal-dialysis-ai-nurse-drafts-received-higher-ratings-than-nurse-only-drafts/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:33b0261ac123f8cc",
+    "source": "rss",
+    "url": "https://bioengineer.org/peritoneal-dialysis-ai-nurse-drafts-received-higher-ratings-than-nurse-only-drafts/",
+    "title": "Peritoneal Dialysis AI-Nurse Drafts Received Higher Ratings Than Nurse-Only Drafts",
+    "author_name": "Bioengineer.org",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-12T02:53:42+00:00",
+    "extra": {
+      "feed": "Google News — kidney disease",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
