@@ -47,5 +47,10 @@
       "first_author": "John H Lee"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-12T09:00:14+00:00",
+  "shared": {
+    "x": "2131675721630417169",
+    "x_at": "2026-12-12T09:01:11+00:00"
+  }
 }
