@@ -319,5 +319,17 @@
     "date_basis": "event",
     "v": 1,
     "at": "2026-12-12T06:00:16+00:00"
+  },
+  "2026-12-12-fda-approves-lilly-s-foundayo-for-adults-with-type-2-diabetes": {
+    "kind": "approval",
+    "body": "US Food and Drug Administration",
+    "subject": "Foundayo (orforglipron)",
+    "condition": "type 2 diabetes",
+    "country": "United States",
+    "outcome": "label expanded",
+    "date": "2026-12-11",
+    "date_basis": "event",
+    "v": 1,
+    "at": "2026-12-12T08:00:24+00:00"
   }
 }
