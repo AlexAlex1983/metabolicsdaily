@@ -961,5 +961,52 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-13-mazdutide-cost-effective-for-obesity-in-china-at-current-retail-prices",
+    "headline": "Mazdutide cost-effective for obesity in China at current retail prices, modelling study finds",
+    "seo_title": "Mazdutide cost-effective for obesity in China, model finds",
+    "dek": "A lifetime Markov model based on the GLORY-1 trial found mazdutide 4 mg and 6 mg had ICERs below China's willingness-to-pay threshold versus lifestyle management.",
+    "body": "A cost-effectiveness analysis has concluded that mazdutide is cost-effective for weight management in adults with overweight or obesity and without diabetes in China, at the latest manufacturer-recommended retail prices. The study aimed to inform pricing and reimbursement policy.\n\nResearchers developed a lifetime Markov model from a Chinese healthcare system perspective, using clinical data from the GLORY-1 phase III trial. The model compared mazdutide at 4 mg and 6 mg with lifestyle management. Costs and quality-adjusted life-years (QALYs) were discounted at 4.5% annually, and the willingness-to-pay threshold was set at $24,557 per QALY. Sensitivity and scenario analyses tested robustness and explored the effect of potential price changes.\n\nIn the base case, mazdutide 4 mg and 6 mg yielded incremental cost-effectiveness ratios (ICERs) of $22,289 and $23,755 per QALY gained respectively, compared with lifestyle management. Both were below the threshold. Scenario analyses indicated that assumed price reductions following national negotiations for the type 2 diabetes indication further improved the cost-effectiveness of both regimens.\n\nThe authors noted that the findings are conditional on assumptions about long-term persistence of the treatment effect, treatment discontinuation and drug acquisition prices. The analysis was published in a Nature Portfolio journal.",
+    "key_quote": "At the latest manufacturer-recommended retail prices, mazdutide 4 mg and 6 mg were cost-effective compared with lifestyle management in China.",
+    "tags": [
+      "obesity",
+      "therapeutics",
+      "policy",
+      "access",
+      "global-health"
+    ],
+    "people": [],
+    "for_patients": "A modelling study found that mazdutide, a weight-loss medicine, was cost-effective for adults in China with overweight or obesity and without diabetes, at current retail prices. The results depend on assumptions about long-term effects and prices.",
+    "category": "research",
+    "score": 7.0,
+    "created_at": "2026-12-13T14:29:06+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The closing sentence, 'The analysis was published in a Nature Portfolio journal', is not supported by the source. The source gives the author as 'Nature' and the journal as null, and never names a journal or Nature Portfolio. The claim is inferred from the URL.",
+        "The headline and for_patients say 'current retail prices'. The source says 'the latest manufacturer-recommended retail prices'. This is a slight loosening: actual market prices are not the same thing as the recommended prices assumed in the model."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://www.nature.com/articles/s41366-026-02265-2"
+    },
+    "mentions": [],
+    "source": {
+      "id": "rss:e28893533b3f844c",
+      "source": "rss",
+      "url": "https://www.nature.com/articles/s41366-026-02265-2",
+      "title": "Cost-effectiveness analysis of mazdutide for the treatment of adult patients with overweight and obesity in China",
+      "author_name": "Nature",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-13T09:51:09+00:00",
+      "extra": {
+        "feed": "Google News — obesity",
+        "page_fetched": true
+      }
+    },
+    "status": "held"
   }
 ]
