@@ -1,0 +1,51 @@
+{
+  "slug": "2026-12-13-higher-albumin-levels-within-the-normal-range-linked-to-worse-outcomes",
+  "headline": "Higher albumin levels within the normal range linked to worse outcomes in chronic kidney disease",
+  "seo_title": "Normoalbuminuria linked to worse outcomes in CKD",
+  "dek": "A Swedish registry study of 11,222 adults with CKD found that higher urine albumin-to-creatinine ratios, even below 3 mg/mmol, were associated with higher risks of death, cardiovascular events and kidney replacement therapy.",
+  "body": "Higher levels of urine albumin within the normoalbuminuric range are associated with increased risks of death, cardiovascular events and CKD progression in patients with moderate or advanced chronic kidney disease, according to a study in JAMA Network Open.\n\nThe nationwide retrospective cohort study used data from the Swedish Renal Registry between January 2008 and December 2024. It included 11,222 adults with CKD and a urine albumin-to-creatinine ratio (ACR) below 3 mg/mmol, the Kidney Disease: Improving Global Outcomes category A1. The median age was 74 years, 56% were men, the median eGFR was 30 mL/min/1.73 m2, and 36% had diabetes. Over a median follow-up of 5.0 years, there were 3,815 deaths, 2,816 major adverse cardiovascular events (MACE) and 777 kidney replacement therapy (KRT) events.\n\nCompared with an ACR below 0.5 mg/mmol, higher categories were incrementally associated with worse outcomes. For ACR of 2.5 to below 3.0 mg/mmol, the adjusted hazard ratio was 1.49 for all-cause mortality, 1.47 for MACE and 1.40 for KRT. The five-year absolute risk of death in that category was 36.2%, against 28.9% in the 0.5 to below 1.0 mg/mmol category. This highest category was also linked to a faster eGFR decline, of up to 0.71 mL/min/1.73 m2 per year.\n\nAssociations were consistent across subgroups and across different longitudinal ACR patterns. Steeper ACR increases over time showed the strongest association with KRT (adjusted hazard ratio 16.77), followed by mortality (4.07) and MACE (2.75). Relative risks were stronger at higher eGFR levels.\n\nThe authors, including Charikleia Chrysostomou, Peter Barany and Juan-Jesus Carrero, concluded that the optimal threshold for therapeutic management remains to be determined.",
+  "key_quote": "Optimal threshold for therapeutic management remains to be determined.",
+  "tags": [
+    "kidney",
+    "ckd",
+    "cardiometabolic",
+    "diagnostics"
+  ],
+  "people": [
+    "Charikleia Chrysostomou",
+    "Peter Barany",
+    "Juan-Jesus Carrero"
+  ],
+  "for_patients": "A large Swedish study of people with chronic kidney disease found that higher levels of albumin in the urine, even within the range counted as normal, were linked to higher risks of death, heart problems and kidney decline. The study shows an association only.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-13T05:08:52+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43165173/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43165173",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43165173/",
+    "title": "Normoalbuminuria and Adverse Outcomes in Patients With Chronic Kidney Disease.",
+    "author_name": "Charikleia Chrysostomou, Peter Barany, Juan-Jesus Carrero et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "extra": {
+      "journal": "JAMA network open",
+      "doi": "10.1001/jamanetworkopen.2026.48479",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Charikleia Chrysostomou"
+    }
+  },
+  "status": "ready"
+}

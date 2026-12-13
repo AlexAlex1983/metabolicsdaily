@@ -1,0 +1,51 @@
+{
+  "slug": "2026-12-13-mental-disorders-linked-to-higher-mortality-and-hospitalisation-risk-i",
+  "headline": "Mental disorders linked to higher mortality and hospitalisation risk in people with diabetes, meta-analysis finds",
+  "seo_title": "Mental disorders and worse diabetes outcomes: meta-analysis",
+  "dek": "A meta-analysis of 135 studies found people with diabetes and a mental disorder had higher risks of death, hospitalisation, hyper- and hypoglycaemia, though certainty of evidence was low.",
+  "body": "People with diabetes who also have a mental disorder face higher risks of death, hospitalisation and glycaemic problems than those without, according to a systematic review and meta-analysis published in EClinicalMedicine.\n\nThe authors searched Embase, MEDLINE and PsycINFO through 9 December 2025 and included 135 cohort and case-control studies, 126 of which were meta-analysed. The largest analysis, on all-cause mortality, covered 6,010,048 people with diabetes from 36 studies; 10.8% had a diagnosed mental disorder. Among studies reporting diabetes type, 80% of participants had type 2 diabetes.\n\nAny mental disorder was associated with higher all-cause mortality (RR 1.47; 95% CI 1.28-1.69), all-cause hospitalisation (RR 1.30; 95% CI 1.18-1.43), hyperglycaemia (RR 1.94; 95% CI 1.24-3.02) and hypoglycaemia (RR 1.55; 95% CI 1.22-1.97). Mean HbA1c was also higher (SMD 0.13; 95% CI 0.03-0.23). There was no evidence of an association with achieving HbA1c targets of 7% or below, or below 8%.\n\nHeterogeneity between studies was very high (I2 92-99%), and the authors said the pooled estimates should be read as indicating the direction and presence of an association rather than its precise size. Certainty of evidence was rated low to very low.\n\nExploratory analyses suggested mental disorders were also associated with higher risks of cardiovascular mortality, diabetic nephropathy and neuropathy, stroke, limb amputation and ketoacidosis. Evidence on children, some individual disorders, medications and socioeconomic status was sparse. The authors called for research into disorder-specific effects and modifiable determinants of poorer outcomes. The study reported no funding.",
+  "key_quote": "Given substantial heterogeneity and low certainty of evidence, findings should be interpreted cautiously.",
+  "tags": [
+    "diabetes",
+    "type-2",
+    "cardiometabolic",
+    "equity"
+  ],
+  "people": [
+    "Elias Wagner",
+    "Mikkel Højlund",
+    "Lea Francia"
+  ],
+  "for_patients": "A large review of studies found that people with diabetes who also have a mental health condition were more likely to be hospitalised, have blood sugar problems or die. The evidence was of low certainty, so the findings need cautious reading.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-13T05:09:01+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43163261/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43163261",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43163261/",
+    "title": "Disparities in diabetes outcomes among individuals with and without mental disorders: a systematic review and meta-analysis.",
+    "author_name": "Elias Wagner, Mikkel Højlund, Lea Francia et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "extra": {
+      "journal": "EClinicalMedicine",
+      "doi": "10.1016/j.eclinm.2026.104366",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Elias Wagner"
+    }
+  },
+  "status": "ready"
+}
