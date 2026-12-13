@@ -47,5 +47,10 @@
       "first_author": "Elias Wagner"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-13T08:00:13+00:00",
+  "shared": {
+    "x": "2132022946566721900",
+    "x_at": "2026-12-13T08:00:56+00:00"
+  }
 }
