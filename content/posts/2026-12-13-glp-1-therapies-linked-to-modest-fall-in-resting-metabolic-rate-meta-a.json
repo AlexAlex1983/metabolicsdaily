@@ -1,0 +1,43 @@
+{
+  "slug": "2026-12-13-glp-1-therapies-linked-to-modest-fall-in-resting-metabolic-rate-meta-a",
+  "headline": "GLP-1 therapies linked to modest fall in resting metabolic rate, meta-analysis finds",
+  "seo_title": "GLP-1 therapies and resting metabolic rate: meta-analysis",
+  "dek": "A meta-analysis in the International Journal of Obesity found GLP-1-based therapies were associated with a reduction of about 83 kcal/day in resting metabolic rate, largely tied to weight and body-composition loss.",
+  "body": "A systematic review and meta-analysis published in the International Journal of Obesity has examined how GLP-1 receptor agonists affect resting metabolic rate (RMR) and whether any change is explained by alterations in body composition. The study covered adults with overweight, obesity or related metabolic disorders.\n\nThe authors followed PRISMA 2020 guidelines and searched PubMed, Web of Science and Scopus from inception to June 2026. Eligible studies measured RMR by indirect calorimetry and had at least one week of follow-up. Fifteen studies were included in the systematic review and nine in the meta-analysis.\n\nThe primary difference-in-differences analysis, which used studies with control-arm data, showed a significant comparator-adjusted reduction in RMR of 82.8 kcal/day (95% CI −138.5 to −27.0; p = 0.004; I² = 0.0%). A secondary pre-post pooled analysis of eight studies showed a comparable reduction of 79.3 kcal/day (95% CI −126.4 to −32.2; p = 0.001).\n\nIn meta-regression of seven studies, changes in body weight, fat mass and fat-free mass each moderated the change in RMR (R² = 43–64%). None remained significant after the most influential trial was excluded. The certainty of evidence was rated very low using GRADE.\n\nThe authors concluded that GLP-1-based therapies are associated with a modest reduction in RMR, largely related to concurrent weight and body-composition loss rather than a drug-specific effect. They wrote that whether preserving lean mass attenuates this decline or improves long-term weight outcomes requires dedicated trials.",
+  "key_quote": "GLP-1-based therapies are associated with a modest reduction in RMR, largely related to concurrent weight and body-composition loss rather than a drug-specific effect.",
+  "tags": [
+    "glp-1",
+    "obesity",
+    "therapeutics",
+    "trial"
+  ],
+  "people": [],
+  "for_patients": "A review of studies found that people taking GLP-1 medicines burned somewhat fewer calories at rest, by about 80 per day. This appears mostly linked to losing weight, though the evidence was rated very low certainty.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-13T20:09:25+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.nature.com/articles/s41366-026-02306-w"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:0f14008a10f49288",
+    "source": "rss",
+    "url": "https://www.nature.com/articles/s41366-026-02306-w",
+    "title": "Effect of GLP-1-based therapies on resting metabolic rate and its relationship with body composition changes: a systematic review and meta-analysis",
+    "author_name": "International Journal of Obesity, Published online: 2026-12-13; | doi:10.1038/s41366-026-02306-w",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-13T00:00:00+00:00",
+    "extra": {
+      "feed": "International Journal of Obesity",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
