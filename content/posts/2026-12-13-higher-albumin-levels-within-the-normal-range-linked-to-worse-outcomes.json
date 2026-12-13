@@ -47,5 +47,10 @@
       "first_author": "Charikleia Chrysostomou"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-13T06:00:13+00:00",
+  "shared": {
+    "x": "2131992842218201107",
+    "x_at": "2026-12-13T06:01:18+00:00"
+  }
 }
