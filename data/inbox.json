@@ -1,1 +1,23 @@
-[]
+[
+  {
+    "id": "rss:5ebe4442c6c6bb66",
+    "source": "rss",
+    "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02410-4/fulltext?rss=yes",
+    "title": "[Articles] Weekly dihydroartemisinin–piperaquine versus sulphonamide-based drugs for malaria chemoprevention in children with sickle cell anaemia in eastern Uganda (H-PRIME): a multicentre, open-label, factorial, randomised, phase 3 trial",
+    "text": "Compared with sulphonamide-based chemoprevention, weekly dihydroartemisinin–piperaquine significantly reduced malaria-associated and all-cause hospital admissions, without an identified cardiac safety signal. These findings support a review of malaria chemoprevention policy for children with sickle cell anaemia in malaria-endemic settings.",
+    "author_name": "The Lancet (2026)",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-13T14:30:01+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "The Lancet"
+    },
+    "collected_at": "2026-12-13T17:10:08+00:00"
+  }
+]
