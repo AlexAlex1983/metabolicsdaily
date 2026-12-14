@@ -1,0 +1,51 @@
+{
+  "slug": "2026-12-14-glp-1-therapy-linked-to-lower-risk-of-decompensation-and-death-in-olde",
+  "headline": "GLP-1 therapy linked to lower risk of decompensation and death in older adults with MASLD",
+  "seo_title": "GLP-1 therapy tied to lower death risk in older adults with MASLD",
+  "dek": "A retrospective cohort study of adults aged 65 and over with MASLD found GLP-1-based treatment was associated with 28% lower hepatic decompensation risk and 45% lower all-cause mortality.",
+  "body": "Older adults with metabolic dysfunction-associated steatotic liver disease (MASLD) who received GLP-1-based treatment had lower risks of liver-related complications, hospitalisation and death than similar patients who did not, according to a Houston Methodist Research Institute study published in Age and Ageing.\n\nThe researchers analysed TriNetX, a database of de-identified electronic health records from 69 US healthcare organisations. They compared 43,930 adults aged 65 and older who started GLP-1 therapy with 43,930 matched patients who did not receive the medications. The mean age was 71.8 years and 62% of participants were women. Statistical methods were applied so that the groups were comparable in age, health conditions, medications and laboratory values.\n\nPatients receiving GLP-1 therapy had a 28% lower risk of hepatic decompensation, a serious complication of advanced liver disease, and a 45% lower risk of death from any cause. They also had fewer hospitalisations during follow-up. However, the researchers found more diagnoses of osteoporosis and retinopathy in the GLP-1 group, and no reduction in heart attack or stroke.\n\nThe study was led by Eleftherios Mylonakis, professor of medicine at Houston Methodist Research Institute and chair of the Department of Medicine at Houston Methodist. He said the associations remained consistent across multiple sensitivity analyses but cannot establish cause and effect. First author Tilemachos Koutouratsas said randomised trials in older adults may be needed to confirm the findings and to clarify who benefits and who needs closer monitoring.\n\nThe study is a retrospective cohort analysis. According to the report, MASLD is the leading cause of chronic liver disease among older adults, and evidence on the long-term impact of GLP-1 therapies in this age group remains limited.",
+  "key_quote": "Our findings suggest that the potential benefits of GLP-1-based treatments may extend well beyond weight loss and glycemic control",
+  "tags": [
+    "glp-1",
+    "masld",
+    "liver",
+    "cirrhosis",
+    "therapeutics"
+  ],
+  "people": [
+    "Eleftherios Mylonakis",
+    "Tilemachos Koutouratsas",
+    "Markos Kalligeros",
+    "Mark Michael",
+    "Siddharth Das",
+    "Sophia C Mylonakis"
+  ],
+  "for_patients": "In a large records-based study of adults aged 65 and over with fatty liver disease (MASLD), those given GLP-1 treatment had fewer serious liver complications and deaths. The study cannot prove the treatment caused this, and more osteoporosis and retinopathy were seen.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-14T17:09:25+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://medicaldialogues.in/gastroenterology/news/glp-1-treatment-linked-to-lower-risk-of-hospitalization-and-death-in-older-adults-with-fatty-liver-disease-study-184687"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:a83c0e879f605189",
+    "source": "rss",
+    "url": "https://medicaldialogues.in/gastroenterology/news/glp-1-treatment-linked-to-lower-risk-of-hospitalization-and-death-in-older-adults-with-fatty-liver-disease-study-184687",
+    "title": "GLP-1 treatment linked to lower risk of hospitalization and death in older adults with fatty liver...",
+    "author_name": "Medical Dialogues",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-14T14:30:52+00:00",
+    "extra": {
+      "feed": "Google News — liver disease",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

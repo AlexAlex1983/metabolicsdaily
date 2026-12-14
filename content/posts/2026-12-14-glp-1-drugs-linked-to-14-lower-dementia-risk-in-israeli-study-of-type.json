@@ -1,0 +1,47 @@
+{
+  "slug": "2026-12-14-glp-1-drugs-linked-to-14-lower-dementia-risk-in-israeli-study-of-type",
+  "headline": "GLP-1 drugs linked to 14% lower dementia risk in Israeli study of type 2 diabetes and obesity",
+  "seo_title": "GLP-1 drugs linked to 14% lower dementia risk in study",
+  "dek": "An observational study of about 47,000 Clalit Health Services patients found lower dementia risk with GLP-1 receptor agonists than with other diabetes medications, with larger associations in women and older adults.",
+  "body": "Patients with type 2 diabetes and obesity treated with GLP-1 receptor agonists had a 14% lower risk of developing dementia than those taking other diabetes medications, according to a study published in the European Journal of Internal Medicine.\n\nThe researchers analysed records for about 47,000 patients of Clalit Health Services, Israel's largest health organisation, covering more than a decade. They compared patients who started GLP-1 injections, a class that includes Ozempic and Saxenda, with a control group receiving older diabetes medications. The work was led by researchers from Clalit-Hasharon Hospital, Clalit Health Services headquarters, the Hebrew University of Jerusalem, Tel Aviv University, Ariel University and the Technion.\n\nThe 14% reduction was statistically significant. The association was stronger in women, who had a 22% lower risk, and in adults aged 65 and older, who had an 18% lower risk. The authors describe the finding as an association rather than proof that the drugs prevent dementia, and note that the observational design cannot rule out other influencing factors.\n\nDror Dicker, director of the obesity treatment clinic and head of internal medicine at Clalit-Hasharon Hospital, is one of the lead researchers. He said diabetes and obesity accelerate chronic inflammation, insulin resistance and vascular damage, which over time impair brain function and raise dementia risk. He said the results suggest GLP-1 medications may offer an additional benefit in protecting brain health.\n\nWissam Abu Ahmad, a researcher in Clalit's Planning and Strategy Division and senior lecturer in biostatistics at the Hebrew University of Jerusalem, said research suggests the drugs act on brain receptors, reduce neuroinflammation and improve brain cells' response to insulin. He said further clinical trials are needed to establish a definitive causal relationship.",
+  "key_quote": "Although further clinical trials are needed to establish a definitive causal relationship, these findings open the door to a broader therapeutic approach for patients with diabetes and obesity",
+  "tags": [
+    "glp-1",
+    "type-2",
+    "obesity",
+    "diabetes",
+    "therapeutics"
+  ],
+  "people": [
+    "Dror Dicker",
+    "Wissam Abu Ahmad"
+  ],
+  "for_patients": "In a large Israeli records study, people with type 2 diabetes and obesity who used GLP-1 drugs had a lower chance of developing dementia than those on other diabetes medicines. The study shows a link only, not that the drugs prevent dementia.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-14T17:09:34+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.medicaleconomics.com/view/glp-1-drugs-tied-to-14-lower-dementia-risk-in-patients-with-diabetes-and-obesity"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:f3227b085a90525f",
+    "source": "rss",
+    "url": "https://www.medicaleconomics.com/view/glp-1-drugs-tied-to-14-lower-dementia-risk-in-patients-with-diabetes-and-obesity",
+    "title": "GLP-1 drugs tied to 14% lower dementia risk in patients with diabetes and obesity",
+    "author_name": "Medical Economics",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-14T15:03:31+00:00",
+    "extra": {
+      "feed": "Google News — obesity",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

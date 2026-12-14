@@ -1,0 +1,48 @@
+{
+  "slug": "2026-12-14-anvisa-investigation-intensifies-debate-over-compounded-weight-loss-in",
+  "headline": "Anvisa investigation intensifies debate over compounded weight-loss injection rules in Brazil",
+  "seo_title": "Anvisa probe fuels debate on weight-loss drug compounding",
+  "dek": "A Federal Police investigation into an Anvisa director has sharpened disagreement over a draft rule that would tighten compounding of weight-loss injections, with a vote due on Wednesday.",
+  "body": "An investigation into an Anvisa director over alleged preferential treatment of companies that import and compound ingredients used in weight-loss injections has intensified debate inside the Brazilian health regulator, Valor International reported. The case centres particularly on tirzepatide, the active ingredient in Eli Lilly's Mounjaro.\n\nThe director, Daniel Meirelles Fernandes Pereira, was rapporteur for a draft proposal on new rules for importing and compounding these ingredients. The vote, originally scheduled for last month, was postponed to Wednesday (16) and that date remains unchanged. Since 7 December, Anvisa president Leandro Safatle has overseen the inspections division that Pereira headed. Anvisa said Pereira has not been removed, is expected to return after his holiday and will remain under the president's supervision, and that a task force will review previous actions and decisions.\n\nAccording to g1, the investigation stems from a complaint filed in April by an Anvisa employee and an anonymous report sent to the Federal Police in July. Pereira's defence team said he would make no statement and had already submitted his vote.\n\nManuela Coutinho, president of the National Association of Sterile Compounding Pharmacies (ANME), said the agency should wait for the internal audit before resuming the discussion, citing a \"crisis of confidence\". Interfarma, which mainly represents multinational research-based drugmakers, argued the vote should go ahead because the decision rests with a board. Luciana Takara, its director of regulatory policy and intelligence, said the association has always favoured a ban and is now pushing harder for one.\n\nThe draft would bar compounding pharmacies from supplying these drugs to clinics, medical offices, healthcare facilities or other third parties, preventing them from keeping stocks, administering the products or reselling them to patients. It would also prohibit advance production, stockpiling without prior prescriptions, and promotional activity aimed at stimulating demand.",
+  "key_quote": "The investigation means the agency needs to vote now.",
+  "tags": [
+    "glp-1",
+    "obesity",
+    "policy",
+    "therapeutics"
+  ],
+  "people": [
+    "Daniel Meirelles Fernandes Pereira",
+    "Leandro Safatle",
+    "Manuela Coutinho",
+    "Luciana Takara"
+  ],
+  "for_patients": "Brazil's health regulator, Anvisa, is due to vote on Wednesday on a draft rule that would tighten how pharmacies that compound weight-loss injections can supply them, including barring supply to clinics.",
+  "category": "policy",
+  "score": 6.0,
+  "created_at": "2026-12-14T17:09:51+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://valorinternational.globo.com/business/news/2026/12/14/anvisa-probe-fuels-debate-over-weight-loss-drug-compounding-rules.ghtml"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:dc0f0bd2518eecad",
+    "source": "rss",
+    "url": "https://valorinternational.globo.com/business/news/2026/12/14/anvisa-probe-fuels-debate-over-weight-loss-drug-compounding-rules.ghtml",
+    "title": "Anvisa probe fuels debate over weight-loss drug compounding rules",
+    "author_name": "Valor International",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-14T11:43:08+00:00",
+    "extra": {
+      "feed": "Google News — obesity",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

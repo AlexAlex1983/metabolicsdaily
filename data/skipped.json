@@ -702,5 +702,49 @@
     "title": "'Nearly 4 in 10 participants in 27-city study found to have fatty liver;' Pacific OneHealth marks Gut Health Week",
     "url": "https://www.business-standard.com/amp/content/press-releases-ani/nearly-4-in-10-participants-in-27-city-study-found-to-have-fatty-liver-pacific-onehealth-marks-gut-health-week-126121400610_1.html",
     "why": "source too thin (22 words of text)"
+  },
+  {
+    "at": "2026-12-14T17:08:53+00:00",
+    "id": "rss:9635177295d65789",
+    "kind": "thin",
+    "score": 7.0,
+    "source": "rss",
+    "author": "Becker's Hospital Review",
+    "title": "FDA warns of black-market GLP-1s as safety reports top 2,000",
+    "url": "https://www.beckershospitalreview.com/glp-1s/fda-warns-of-black-market-glp-1s-as-safety-reports-top-2000/",
+    "why": "source too thin (17 words of text)"
+  },
+  {
+    "at": "2026-12-14T17:08:56+00:00",
+    "id": "rss:80b5b3e4f20f35e5",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "Medscape",
+    "title": "GLP-1 Drugs Linked to Fewer ED Visits in Opioid Use Disorder",
+    "url": "https://www.medscape.com/viewarticle/glp-1-receptor-agonists-linked-fewer-emergency-department-2026a1001cgc?src=rss",
+    "why": "source too thin (13 words of text)"
+  },
+  {
+    "at": "2026-12-14T17:08:59+00:00",
+    "id": "pubmed:43182996",
+    "kind": "writer",
+    "score": 9.0,
+    "source": "pubmed",
+    "author": "",
+    "title": "11. Chronic Kidney Disease and Risk Management: Standards of Care in Diabetes-2027.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43182996/",
+    "why": "writer: Abstract is generic boilerplate; contains no actual CKD recommendations or findings."
+  },
+  {
+    "at": "2026-12-14T17:09:53+00:00",
+    "id": "rss:7e439fe2b16806a2",
+    "kind": "writer",
+    "score": 6.0,
+    "source": "rss",
+    "author": "Kidney International (2026)",
+    "title": "Multidimensional sequence analysis to study pre-transplant care trajectories and their association with kidney transplantation outcomes",
+    "url": "https://www.kidney-international.org/article/S0085-2538(26)01061-6/fulltext?rss=yes",
+    "why": "writer: Abstract states only aims; no findings, data or results reported."
   }
 ]
