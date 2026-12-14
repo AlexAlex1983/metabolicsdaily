@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-14-experts-urge-caution-on-using-continuous-glucose-monitors-to-guide-foo",
+  "headline": "Experts urge caution on using continuous glucose monitors to guide food choices outside diabetes care",
+  "seo_title": "Experts urge caution on CGMs for food choices",
+  "dek": "A paper in Advances in Nutrition, based on an IAFNS workshop, says CGM use outside diabetes care should be approached cautiously and calls for more rigorous research.",
+  "body": "Continuous glucose monitors (CGMs) should be used cautiously as a guide to food choices outside diabetes care, according to a new paper by experts convened at a workshop of the Institute for the Advancement of Food and Nutrition Sciences (IAFNS). The paper appears in the peer-reviewed journal Advances in Nutrition and was supported by the IAFNS Carbohydrates Committee.\n\nThe authors say a food's effect on blood glucose varies greatly, both between individuals and from day to day within the same person. Combined with limits in CGM precision, this makes it difficult to guide dietary decisions reliably from individual readings or from the response to a single meal. They also state that everyday fluctuations in blood glucose are normal and should not be interpreted in isolation or used as the sole indicator of dietary quality or overall health.\n\nAs research tools, the paper says, CGMs can capture the effects of diet, lifestyle and physical characteristics on glucose under real-world conditions, over many days and outside the laboratory. This may help advance research into personalised nutrition and health. However, the authors conclude that \"due to low precision, CGMs are not recommended in research applications for assessing glycemic response in acute studies or for glycemic index.\"\n\nThe authors call for high-quality randomised controlled trials, consensus guidance and integrated frameworks. They also say further research is needed to establish standardised methods for CGM use and interpretation, and to determine how CGM-derived measures relate to long-term health outcomes in healthy populations.\n\nAuthor Nick Bellisimo, of Toronto Metropolitan University, said that using CGM data without appropriate context may lead to unintended consequences, including unnecessary dietary restriction or reduced dietary quality.",
+  "key_quote": "CGM use outside of diabetes care should be approached cautiously and ideally within structured research or in clinical contexts that provide appropriate education and professional oversight",
+  "tags": [
+    "technology",
+    "digital-health",
+    "nutrition",
+    "guidelines",
+    "diabetes"
+  ],
+  "people": [
+    "Nick Bellisimo"
+  ],
+  "for_patients": "A paper by experts says people without diabetes who use glucose sensors to choose foods should be cautious, because blood sugar responses to the same food vary between people and from day to day.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-14T14:29:52+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.newswise.com/articles/experts-provide-guidance-on-the-application-of-continuous-glucose-monitors"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:b659d9f85c9eeec8",
+    "source": "rss",
+    "url": "https://www.newswise.com/articles/experts-provide-guidance-on-the-application-of-continuous-glucose-monitors",
+    "title": "Experts Provide Guidance on the Application of Continuous Glucose Monitors | Newswise",
+    "author_name": "Newswise",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-14T12:25:00+00:00",
+    "extra": {
+      "feed": "Google News — diabetes devices",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

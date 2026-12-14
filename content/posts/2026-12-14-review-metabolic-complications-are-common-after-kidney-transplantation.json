@@ -1,0 +1,42 @@
+{
+  "slug": "2026-12-14-review-metabolic-complications-are-common-after-kidney-transplantation",
+  "headline": "Review: metabolic complications are common after kidney transplantation and vary in impact",
+  "seo_title": "Metabolic complications after kidney transplantation: review",
+  "dek": "A review in Kidney International examines the pathobiology of post-transplant metabolic complications and calls for vigilance, prevention and targeted management.",
+  "body": "A review in Kidney International examines metabolic complications after kidney transplantation, covering emerging pathobiology and novel therapeutic targets.\n\nAccording to the authors, these complications are common after transplantation. They write that post-transplant physiological stress, such as transplant surgery and/or immunosuppression, exacerbates metabolic dysfunction that was already present before transplant.\n\nThe review defines metabolic complications as disturbances in physiological pathways that manifest as a measurable clinical or biochemical dysfunction. It states that their impact on morbidity and mortality varies.\n\nThe authors say that addressing these complications requires clinical vigilance to avoid diagnostic delay, preventative strategies to attenuate risk, and targeted intervention for effective management.",
+  "key_quote": "Metabolic complications after kidney transplantation are common",
+  "tags": [
+    "kidney",
+    "transplant",
+    "cardiometabolic",
+    "therapeutics"
+  ],
+  "people": [],
+  "for_patients": "A review reports that metabolic problems are common after a kidney transplant, and that surgery and anti-rejection medicines can worsen metabolic problems that were already there before the transplant.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-14T14:29:43+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.kidney-international.org/article/S0085-2538(26)01058-6/fulltext?rss=yes"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:023a9dfda77d92bc",
+    "source": "rss",
+    "url": "https://www.kidney-international.org/article/S0085-2538(26)01058-6/fulltext?rss=yes",
+    "title": "Metabolic complications after kidney transplantation: from emerging pathobiology to novel therapeutic targets",
+    "author_name": "Kidney International (2026)",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-14T00:00:00+00:00",
+    "extra": {
+      "feed": "Kidney International"
+    }
+  },
+  "status": "ready"
+}

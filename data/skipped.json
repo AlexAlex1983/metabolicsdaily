@@ -658,5 +658,49 @@
     "title": "Data inconsistencies and competing-risk bias undermine the conclusions on cardiometabolic risk in heavy drinkers",
     "url": "https://www.journal-of-hepatology.eu/article/S0168-8278(26)02929-6/fulltext?rss=yes",
     "why": "source too thin (47 words of text)"
+  },
+  {
+    "at": "2026-12-14T14:29:14+00:00",
+    "id": "rss:485e51ae8b1e0408",
+    "kind": "thin",
+    "score": 9.0,
+    "source": "rss",
+    "author": "Medscape",
+    "title": "ADA 2027 Standards of Care Expand CGM, SGLT2i, and GLP-1 Guidance",
+    "url": "https://www.medscape.com/viewarticle/ada-2027-standards-care-expand-cgm-sglt2i-and-glp-1-guidance-2026a1001cdi",
+    "why": "source too thin (13 words of text)"
+  },
+  {
+    "at": "2026-12-14T14:29:15+00:00",
+    "id": "rss:3900113f3a312832",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "Bradford Teaching Hospitals NHS Foundation Trust",
+    "title": "National recognition for Bradford liver specialist’s distinguished career",
+    "url": "https://www.bradfordhospitals.nhs.uk/national-recognition-for-bradford-liver-specialists-distinguished-career/",
+    "why": "source too thin (15 words of text)"
+  },
+  {
+    "at": "2026-12-14T14:29:16+00:00",
+    "id": "rss:37cad781b5ee7fa8",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "Pharmaceutical Technology",
+    "title": "Trial designs adapted for early-intervention settings revitalise MASLD therapeutic development",
+    "url": "https://www.pharmaceutical-technology.com/sponsored/trial-designs-adapted-for-early-intervention-settings-revitalise-masld-therapeutic-development/",
+    "why": "source too thin (13 words of text)"
+  },
+  {
+    "at": "2026-12-14T14:29:16+00:00",
+    "id": "rss:4123e6b8399c757f",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "Business Standard",
+    "title": "'Nearly 4 in 10 participants in 27-city study found to have fatty liver;' Pacific OneHealth marks Gut Health Week",
+    "url": "https://www.business-standard.com/amp/content/press-releases-ani/nearly-4-in-10-participants-in-27-city-study-found-to-have-fatty-liver-pacific-onehealth-marks-gut-health-week-126121400610_1.html",
+    "why": "source too thin (22 words of text)"
   }
 ]

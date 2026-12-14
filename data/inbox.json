@@ -1,1 +1,31 @@
-[]
+[
+  {
+    "id": "rss:80b5b3e4f20f35e5",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdFp2blpRa2Q3c3p0ZFMtdl91N0s2cG44N1E1UXphRXdnM3RIN3o4Y2tLSW12OTQwakNCX0lkSlJVT2NwWWNqZ05VNkVFMnZKWFFaUEVRcmhaazlWNFVGNzUxVzEzQVl1RHFIUWdoMWNCTnZIWW5zNy1SWnpfUkNPZ0cxZlJqellFaklzNUlMWUpzOTZXWnM1Q3JneENVTGM4enREZUEwdkNMWk94cDY1aFYzNms5dw?oc=5",
+    "title": "GLP-1 Drugs Linked to Fewer ED Visits in Opioid Use Disorder",
+    "text": "GLP-1 Drugs Linked to Fewer ED Visits in Opioid Use Disorder Medscape",
+    "author_name": "Medscape",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-14T11:47:48+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — GLP-1"
+    },
+    "collected_at": "2026-12-14T14:28:38+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "GLP-1s linked to fewer ED visits in opioid use disorder",
+      "at": "2026-12-14T14:28:58+00:00"
+    }
+  }
+]
