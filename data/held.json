@@ -1062,5 +1062,52 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-14-early-and-late-time-restricted-eating-lower-bmi-measure-similarly-in-y",
+    "headline": "Early and late time-restricted eating lower BMI measure similarly in youths with obesity, trial finds",
+    "seo_title": "Early vs late time-restricted eating in youth with obesity",
+    "dek": "A 24-week randomised trial in 94 young people found both 8-hour eating windows reduced percentage of the 95th BMI percentile, with no significant difference between early and late windows.",
+    "body": "Limiting eating to an 8-hour window lowered a key weight measure in youths with obesity whether the window fell early or late in the day, according to a randomised clinical trial published in JAMA Network Open. Early time-restricted eating (eTRE) produced a numerically larger reduction than late time-restricted eating (lTRE), but the difference was not statistically significant. The investigators said the lack of a standard-care control group makes the findings exploratory.\n\nThe 24-week trial was conducted at a single safety-net children's hospital by investigators at Children's Hospital Los Angeles. It randomly assigned 94 participants aged 12 to 20 years, with a body mass index (BMI) at or above the 95th percentile, to eTRE (7:00 AM to 3:00 PM) or lTRE (12:00 PM to 8:00 PM). Participants ate their usual foods with no prescribed calorie restriction. Most were Hispanic (87.2%) and had public insurance (87.2%). Young people with type 1 or type 2 diabetes, and those using obesity or diabetes medication, were excluded. In all, 74 participants (78.7%) completed the 24-week assessments.\n\nAt 24 weeks, the percentage of the 95th BMI percentile fell by 4.7% with eTRE and 2.8% with lTRE, a between-group difference of 1.8% (95% CI, −0.2% to 3.9%; P = .08). Percentage weight change did differ: the eTRE group lost a mean of 0.9% of baseline weight, while the lTRE group gained a mean of 0.9% (P = .03). Median adherence was 5.0 days per week with eTRE and 6.0 with lTRE; only lTRE formally met the prespecified feasibility criterion of at least 5 days per week.\n\nThe groups did not differ significantly in sleep, caloric intake, continuous glucose monitoring metrics, or metabolic markers including HbA1c, fasting insulin, lipids and alanine aminotransferase. There was no increase in positive binge-eating screens and no serious adverse events, though the authors wrote that screening and monitoring remain essential for youths at increased risk of eating disorders.\n\nCorresponding author Alaina P. Vidmar, MD, of the Keck School of Medicine of USC and Children's Hospital Los Angeles, told Pharmacy Times that clinicians can help families choose a realistic window based on school, sleep, activities, family meals, preferences and nutritional needs.",
+    "key_quote": "Our findings do not suggest that one eating window is best for every young person",
+    "tags": [
+      "obesity",
+      "nutrition",
+      "trial",
+      "paediatrics"
+    ],
+    "people": [
+      "Alaina P. Vidmar"
+    ],
+    "for_patients": "In a 24-week trial of 94 young people with obesity, eating within either an early or a late 8-hour window lowered a BMI-based measure, with no significant difference between the two. It was an exploratory study without a standard-care comparison group.",
+    "category": "research",
+    "score": 6.0,
+    "created_at": "2026-12-14T20:09:08+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "body length 383 words outside limits"
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://www.pharmacytimes.com/view/early-late-time-restricted-eating-similar-in-youth-with-obesity"
+    },
+    "mentions": [],
+    "source": {
+      "id": "rss:c0f1365323c679da",
+      "source": "rss",
+      "url": "https://www.pharmacytimes.com/view/early-late-time-restricted-eating-similar-in-youth-with-obesity",
+      "title": "Early, Late Time-Restricted Eating Similar in Youth With Obesity",
+      "author_name": "Pharmacy Times",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-14T17:06:28+00:00",
+      "extra": {
+        "feed": "Google News — obesity",
+        "page_fetched": true
+      }
+    },
+    "status": "held"
   }
 ]

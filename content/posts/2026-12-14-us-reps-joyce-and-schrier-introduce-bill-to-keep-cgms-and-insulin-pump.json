@@ -1,0 +1,51 @@
+{
+  "slug": "2026-12-14-us-reps-joyce-and-schrier-introduce-bill-to-keep-cgms-and-insulin-pump",
+  "headline": "US Reps Joyce and Schrier introduce bill to keep CGMs and insulin pumps out of Medicare competitive bidding",
+  "seo_title": "Bill would exempt CGMs and insulin pumps from bidding",
+  "dek": "The bipartisan Access to Continuous Glucose Monitors and Insulin Pumps Act would exclude the devices from Medicare's competitive bidding programme for five years, according to AAHomecare.",
+  "body": "Reps. John Joyce (R-Pa.) and Kim Schrier (D-Wash.) have introduced bipartisan legislation that would keep continuous glucose monitors (CGMs) and insulin pumps out of Medicare's competitive bidding programme (CBP) for five years, according to AAHomecare.\n\nThe Access to Continuous Glucose Monitors and Insulin Pumps Act would give the Centers for Medicare & Medicaid Services (CMS), with input from stakeholders, time to fully analyse how competitive bidding would affect patients before moving forward.\n\nTom Ryan, president and chief executive of AAHomecare, welcomed the bill. \"We are grateful to Reps. Joyce and Schrier for acting before the end of the year to protect patient access to this life-sustaining equipment,\" he said. Ryan said the association regularly hears from Medicare beneficiaries whose adverse diabetes episodes dropped significantly after they started using a CGM.\n\nJoyce is co-chair of the GOP Doctors Caucus, and Schrier chairs the Democratic Doctors Caucus. Earlier in 2026, Sens. Jeanne Shaheen (D-N.H.) and Susan Collins (R-Maine) introduced a similar bill, the DIABETES Act (S. 4037).\n\nSeparately, Reps. Greg Murphy (R-N.C.) and Brad Schneider (D-Ill.) have introduced the Access to Medical Supplies Act (H.R. 10787), which would exempt ostomy and urological supplies from the CBP for five years.\n\nHME News reported that stakeholders are making a last-minute push to increase the number of co-sponsors for several industry-led bills, including these CBP-related measures, before the end of the year. They said it is unlikely the legislation will be included in any year-end packages, but that the push would help build support going into the next session of Congress.",
+  "key_quote": "We are grateful to Reps. Joyce and Schrier for acting before the end of the year to protect patient access to this life-sustaining equipment",
+  "tags": [
+    "diabetes",
+    "policy",
+    "technology",
+    "access"
+  ],
+  "people": [
+    "John Joyce",
+    "Kim Schrier",
+    "Tom Ryan",
+    "Jeanne Shaheen",
+    "Susan Collins",
+    "Greg Murphy",
+    "Brad Schneider"
+  ],
+  "for_patients": "A new bipartisan bill in the US Congress would keep continuous glucose monitors and insulin pumps out of Medicare's competitive bidding programme for five years. It is a proposal and has not become law.",
+  "category": "policy",
+  "score": 7.0,
+  "created_at": "2026-12-14T20:08:55+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.hmenews.com/article/reps-joyce-schrier-intro-bill-to-pause-competitive-bidding-for-cgms-insulin-pumps"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:506af3e8e5dd8a00",
+    "source": "rss",
+    "url": "https://www.hmenews.com/article/reps-joyce-schrier-intro-bill-to-pause-competitive-bidding-for-cgms-insulin-pumps",
+    "title": "Reps. Joyce, Schrier intro bill to pause competitive bidding for CGMs, insulin pumps",
+    "author_name": "HME News",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-14T18:03:42+00:00",
+    "extra": {
+      "feed": "Google News — diabetes devices",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
