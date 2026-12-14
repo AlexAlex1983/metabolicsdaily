@@ -636,5 +636,27 @@
     "title": "Novo Nordisk loses bid to halt Torrent’s semaglutide sales in India",
     "url": "https://www.mlex.com/mlex/articles/2566418/novo-nordisk-loses-bid-to-halt-torrent-s-semaglutide-sales-in-india",
     "why": "writer: Only a headline and paywall boilerplate; no article facts available."
+  },
+  {
+    "at": "2026-12-14T11:08:47+00:00",
+    "id": "rss:5ed43229934db596",
+    "kind": "thin",
+    "score": 7.0,
+    "source": "rss",
+    "author": "Modern Healthcare",
+    "title": "Why the government’s CGM proposal fell short of the industry’s hopes",
+    "url": "https://www.modernhealthcare.com/medical-devices/mh-government-cgm-proposal-explained-cms/",
+    "why": "source too thin (15 words of text)"
+  },
+  {
+    "at": "2026-12-14T11:08:49+00:00",
+    "id": "rss:120c94bd5ae1de09",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "Journal of Hepatology (2026)",
+    "title": "Data inconsistencies and competing-risk bias undermine the conclusions on cardiometabolic risk in heavy drinkers",
+    "url": "https://www.journal-of-hepatology.eu/article/S0168-8278(26)02929-6/fulltext?rss=yes",
+    "why": "source too thin (47 words of text)"
   }
 ]

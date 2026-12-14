@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-14-semaglutide-and-tirzepatide-in-type-1-diabetes-linked-to-lower-hba1c-w",
+  "headline": "Semaglutide and tirzepatide in type 1 diabetes linked to lower HbA1c, weight and insulin dose in meta-analysis",
+  "seo_title": "Semaglutide, tirzepatide in type 1 diabetes: meta-analysis",
+  "dek": "A pooled analysis of 14 studies found add-on semaglutide or tirzepatide in adults with type 1 diabetes was associated with improved HbA1c, time in range, weight and insulin needs; certainty was very low.",
+  "body": "A systematic review and single-arm meta-analysis published in Diabetes Technology & Therapeutics has assessed adjunctive semaglutide or tirzepatide in adults with type 1 diabetes (T1D). The authors, led by Gaspar R Chiappa, Shubham Agarwal and Gabriel Cavalcante Lima Chagas, examined glycaemic, weight, insulin and safety outcomes.\n\nThe team searched PubMed/MEDLINE, Embase and Cochrane CENTRAL through 29 September 2026. Fourteen studies contributed 15 cohorts: eight on semaglutide and seven on tirzepatide, of which four were randomised and ten observational. The main analysis pooled within-group changes using random-effects models; exploratory treatment-control comparisons used randomised trials only. The review was registered with PROSPERO (CRD420251246836).\n\nHbA1c fell by 0.61 percentage points (95% CI -0.75 to -0.47). Time in range rose by 9.93 percentage points (95% CI 5.03 to 14.82), which the authors equated to about 2.4 additional hours per day, while time above range fell by 10.46 percentage points. There was no significant increase in time below range. Body weight decreased by 10.68% across 13 cohorts, and by 10.74 kg across nine cohorts reporting absolute change. Total daily insulin dose fell by 16.70 units per day (95% CI -20.99 to -12.41).\n\nThe authors cautioned that safety outcomes were inconsistently reported, limiting conclusions on severe hypoglycaemia and diabetic ketoacidosis. They rated the certainty of the evidence as very low, and said single-arm time-in-range estimates were imprecise for semaglutide and for randomised-trial subgroups. Exploratory randomised comparisons supported improvements in time in range and body weight, but comparative safety evidence remained insufficient.",
+  "key_quote": "adjunctive semaglutide or tirzepatide was associated with meaningful improvements in HbA1c, continuous glucose monitoring outcomes, body weight, and insulin requirements without a significant increase in time below range",
+  "tags": [
+    "type-1",
+    "glp-1",
+    "diabetes",
+    "therapeutics",
+    "technology"
+  ],
+  "people": [
+    "Gaspar R Chiappa",
+    "Shubham Agarwal",
+    "Gabriel Cavalcante Lima Chagas"
+  ],
+  "for_patients": "A pooled analysis of studies in adults with type 1 diabetes found that adding semaglutide or tirzepatide was linked to better blood glucose measures, weight loss and lower insulin doses. The evidence was very low certainty, and safety data were limited.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-14T11:08:58+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43181990/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43181990",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43181990/",
+    "title": "Semaglutide and Tirzepatide in Adults with Type 1 Diabetes: A Systematic Review and Single-Arm Meta-Analysis of Continuous Glucose Monitoring and Metabolic Outcomes.",
+    "author_name": "Gaspar R Chiappa, Shubham Agarwal, Gabriel Cavalcante Lima Chagas et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-13T00:00:00+00:00",
+    "extra": {
+      "journal": "Diabetes technology & therapeutics",
+      "doi": "10.1177/15209156261510520",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Gaspar R Chiappa"
+    }
+  },
+  "status": "ready"
+}
