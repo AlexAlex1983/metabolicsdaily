@@ -48,5 +48,10 @@
       "first_author": "Gaspar R Chiappa"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-14T13:00:17+00:00",
+  "shared": {
+    "x": "2132460918449848666",
+    "x_at": "2026-12-14T13:01:16+00:00"
+  }
 }
