@@ -614,5 +614,27 @@
     "title": "New testosterone metric challenges assumptions about low testosterone in men with obesity",
     "url": "https://www.news-medical.net/news/20261213/New-testosterone-metric-challenges-assumptions-about-low-testosterone-in-men-with-obesity.aspx",
     "why": "source too thin (14 words of text)"
+  },
+  {
+    "at": "2026-12-14T08:08:54+00:00",
+    "id": "rss:3d9cda7b8d552067",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "THEJ.CA",
+    "title": "Israeli Study Links Ozempic And Other GLP-1 Medications To Lower Dementia Risk",
+    "url": "https://thej.ca/2026/12/14/israeli-study-links-ozempic-and-other-glp-1-medications-to-lower-dementia-risk/",
+    "why": "source too thin (15 words of text)"
+  },
+  {
+    "at": "2026-12-14T08:08:56+00:00",
+    "id": "rss:ecbfe8971df63a86",
+    "kind": "writer",
+    "score": 7.0,
+    "source": "rss",
+    "author": "MLex",
+    "title": "Novo Nordisk loses bid to halt Torrent’s semaglutide sales in India",
+    "url": "https://www.mlex.com/mlex/articles/2566418/novo-nordisk-loses-bid-to-halt-torrent-s-semaglutide-sales-in-india",
+    "why": "writer: Only a headline and paywall boilerplate; no article facts available."
   }
 ]
