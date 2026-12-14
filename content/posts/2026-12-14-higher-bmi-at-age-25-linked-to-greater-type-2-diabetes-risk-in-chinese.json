@@ -47,5 +47,10 @@
       "first_author": "Yajie Li"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-14T08:00:13+00:00",
+  "shared": {
+    "x": "2132385348533543099",
+    "x_at": "2026-12-14T08:00:59+00:00"
+  }
 }
