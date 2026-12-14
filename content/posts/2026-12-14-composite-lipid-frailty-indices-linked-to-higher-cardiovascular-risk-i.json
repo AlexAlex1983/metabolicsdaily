@@ -1,0 +1,51 @@
+{
+  "slug": "2026-12-14-composite-lipid-frailty-indices-linked-to-higher-cardiovascular-risk-i",
+  "headline": "Composite lipid-frailty indices linked to higher cardiovascular risk in early-stage CKM syndrome",
+  "seo_title": "Lipid-frailty indices and CVD risk in CKM syndrome",
+  "dek": "Combining non-traditional lipid indices with a frailty index was associated with incident cardiovascular disease in two large cohorts and improved risk discrimination over lipid indices alone.",
+  "body": "Higher values of composite indices combining blood lipid measures with frailty were associated with increased cardiovascular disease (CVD) risk in people with early-stage cardiovascular-kidney-metabolic (CKM) syndrome, according to a study in Cardiovascular Diabetology.\n\nThe researchers, led by Bingqing Bianca Yang, Yihan Zhu and Yadan Xu, built six lipid-frailty composite indices (LFCIs) by integrating six non-traditional lipid indices with the frailty index. They analysed 6,143 participants from the China Health and Retirement Longitudinal Study (CHARLS) and 235,263 from the UK Biobank, all classed as CKM syndrome stages 0-3 at baseline and free of clinical CVD.\n\nOver median follow-up of 9.0 years in CHARLS and 17.7 years in the UK Biobank, 1,142 participants (18.6%) and 28,450 (12.1%) respectively developed CVD. In fully adjusted models, each 1-standard-deviation increase in CRI-I-FI, which is based on the Castelli Risk Index I, was associated with a higher hazard of CVD: HR 1.18 (95% CI 1.12-1.23) in CHARLS and HR 1.30 (95% CI 1.29-1.32) in the UK Biobank. In CHARLS, participants in the middle and highest CRI-I-FI tertiles had HRs of 1.60 (95% CI 1.35-1.88) and 1.89 (95% CI 1.59-2.24) compared with the lowest tertile. The authors reported similar graded associations in the UK Biobank, and evidence of nonlinear associations for several LFCIs.\n\nFive machine-learning models were used to assess predictive performance. Models incorporating CRI-I-FI performed best, with AUCs of 0.634 in CHARLS and 0.717 in the UK Biobank, higher than models using the corresponding lipid indices alone. The authors concluded that models integrating lipid indices and frailty showed greater discrimination and may help identify individuals at elevated CVD risk. The study also included mediation analyses examining whether high-sensitivity C-reactive protein mediated the associations.",
+  "key_quote": "models integrating both lipid indices and FI showed greater discrimination and may help identify individuals at elevated CVD risk",
+  "tags": [
+    "cardiometabolic",
+    "ai",
+    "trial",
+    "diagnostics"
+  ],
+  "people": [
+    "Bingqing Bianca Yang",
+    "Yihan Zhu",
+    "Yadan Xu"
+  ],
+  "for_patients": "A large study of people with early-stage cardiovascular-kidney-metabolic syndrome found that higher scores combining cholesterol-related measures and frailty were linked to a greater chance of later cardiovascular disease. It shows an association, not that the scores cause disease.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-14T05:10:51+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43173468/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43173468",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43173468/",
+    "title": "Association of lipid-frailty composite indices with cardiovascular disease risk in individuals with cardiovascular-kidney-metabolic syndrome stages 0-3: evidence from the UK Biobank and CHARLS.",
+    "author_name": "Bingqing Bianca Yang, Yihan Zhu, Yadan Xu et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-09-23T00:00:00+00:00",
+    "extra": {
+      "journal": "Cardiovascular diabetology",
+      "doi": "10.1186/s12933-026-03362-2",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Bingqing Bianca Yang"
+    }
+  },
+  "status": "ready"
+}

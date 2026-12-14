@@ -1,1 +1,60 @@
-[]
+[
+  {
+    "id": "rss:b8f2bbf5a41ac220",
+    "source": "rss",
+    "url": "https://academic.oup.com/eurheartj/advance-article/doi/10.1093/eurheartj/ehag957/9204523?rss=1",
+    "title": "Plant-based diets with different food processing levels and cardiovascular disease, type 2 diabetes, and death",
+    "text": "Abstract Background and Aims Whether the health effects of ultra-processed foods (UPF) are attributable to processing itself or overall diet quality remains uncertain. Novel dietary indices were constructed to characterize diet in two dimensions simultaneously: the overall diet quality measured by healthy or unhealthy plant-based diet index (hPDI or uPDI) and food processing levels reflected by the ultra-processed food (UPF) content. Methods The study included 203 275 participants from three large US cohorts (Nursesâ Health Study I/II, Health Professionals Follow-Up Study) who were free of cancer, cardiovascular disease (CVD), and type 2 diabetes (T2D) at baseline. Hazard ratios (HRs) were estimated using Cox proportional hazards models. Results During follow-up, 26 209 CVD cases, 21 006 T2D cases, and 55 493 deaths were documented. Participants reporting high adherence to hPDI had a lower risk of CVD, regardless of the UPF contents of these diets, with HRs (per 10-unit increment) of .91 (.89â.93) and .91 (.88â.93) for hPDI with high UPF contents and hPDI with low UPF contents, respectively. Conversely, participants reporting high adherence to uPDI had a higher CVD risk, regardless of whether these diets were enriched with ultra-processed or less processed food items, with HRs of 1.11 (1.08â1.13) and 1.10 (1.07â1.13), respectively. Similar patterns of associations were observed for T2D and mortality. Multiple sensitivity analyses demonstrated the robustness of these observations. Conclusions There was no clear evidence that the associations of healthy or unhealthy plant-based diets with the risk of CVD, T2D, and mortality differ by their UPF contents. These data suggest that diet quality shall remain to be the primary focus of dietary advice for preventing major cardiometabolic diseases. Future studies are warranted to examine these associations using instruments that measure UPF intake with improved precision.",
+    "author_name": "European Heart Journal",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-13T00:00:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "European Heart Journal"
+    },
+    "collected_at": "2026-12-14T05:09:12+00:00",
+    "triage": {
+      "score": 7.0,
+      "category": "research",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "Large cohort study on plant-based diet processing, T2D and CVD",
+      "at": "2026-12-14T05:09:46+00:00"
+    }
+  },
+  {
+    "id": "rss:c9daef2326b22187",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSVJlUU1jR1d3U1k0bUhEZnZTNlNVY1pDSmk3RllyMWo3N09ualZ6czI4TE9xTDlXaWdsUFRWX3p0UERHdU5kOHRybE41T1RkdmVDbjlMaXFpUVZ4anBpZVFnZmdwSFllcl9zeldRb3RLU2J5dFpYRXlKd2J2VUpDbzNTWkxTQ2ZDX3czbFpFSTNLMUhRLU9JeDA4eUxiTHJSb3FHN1o4TU54Sy00TmU2d1Z5T2F1XzB4eTBkdnFlWTJPeXRM?oc=5",
+    "title": "Gestational diabetes may leave clues months before routine pregnancy screening",
+    "text": "Gestational diabetes may leave clues months before routine pregnancy screening News-Medical",
+    "author_name": "News-Medical",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-13T23:40:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — diabetes devices"
+    },
+    "collected_at": "2026-12-14T05:09:12+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "Study coverage on early gestational diabetes markers; secondary report",
+      "at": "2026-12-14T05:09:46+00:00"
+    }
+  }
+]

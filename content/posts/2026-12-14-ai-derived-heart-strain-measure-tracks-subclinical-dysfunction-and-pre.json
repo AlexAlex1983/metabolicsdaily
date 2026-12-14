@@ -1,0 +1,51 @@
+{
+  "slug": "2026-12-14-ai-derived-heart-strain-measure-tracks-subclinical-dysfunction-and-pre",
+  "headline": "AI-derived heart strain measure tracks subclinical dysfunction and predicts events in type 2 diabetes",
+  "seo_title": "AI-derived LV strain predicts cardiac events in type 2 diabetes",
+  "dek": "An automated three-view AI tool measured left ventricular global longitudinal strain in under 10 seconds per case, agreeing closely with expert software and adding prognostic information in type 2 diabetes.",
+  "body": "Researchers have developed and validated an automated, AI-based method for measuring left ventricular global longitudinal strain (LV GLS) in people with type 2 diabetes, according to a study in Cardiovascular Diabetology. LV GLS can detect early abnormalities in myocardial deformation, but conventional analysis is limited by post-processing burden and operator dependence.\n\nThe multi-stage observational study included a model-development cohort of 2,547 participants, a retrospective cohort of 877 patients with type 2 diabetes and a prospective external validation cohort of 200 such patients. Patients in both diabetes cohorts had preserved left ventricular ejection fraction and no overt heart failure. The AI framework derived LV GLS from standard apical four-chamber, two-chamber and long-axis cine loops and was compared with expert TomTec measurements.\n\nAgreement with the reference measurements was close, with intraclass correlation coefficients of 0.986, 0.984 and 0.981 in the development, retrospective and prospective cohorts. Mean analysis time was below 10 seconds per case. For identifying the TomTec-defined subclinical dysfunction phenotype (LV GLS worse than -18%), AI-derived LV GLS alone achieved an AUC of 0.986 in both the retrospective and prospective cohorts.\n\nThe primary outcome was 5-year major adverse cardiovascular events (MACE) in the retrospective cohort. Among 856 quality-control-valid patients, 94 (11.0%) experienced MACE. Abnormal AI-derived LV GLS was independently associated with MACE after multivariable adjustment (HR 2.00, 95% CI 1.27-3.16; P = 0.003). Adding it to a parsimonious clinical model raised the apparent 5-year AUC from 0.628 to 0.729; after bootstrap optimism correction, the AUCs were 0.586 and 0.699. AI-derived and TomTec-derived LV GLS showed similar discrimination (0.729 vs 0.732).\n\nThe authors concluded that the principal advantage of the approach lies in automated and scalable strain quantification rather than superior prognostic discrimination. They noted that the prognostic findings require confirmation in an independent prospective outcome cohort.",
+  "key_quote": "Its principal advantage lies in automated and scalable strain quantification rather than superior prognostic discrimination.",
+  "tags": [
+    "type-2",
+    "ai",
+    "cardiometabolic",
+    "diagnostics"
+  ],
+  "people": [
+    "Ou Yang",
+    "Yuhuan Teng",
+    "Qi Zhao"
+  ],
+  "for_patients": "Researchers tested an AI tool that quickly measures how well the heart muscle moves on routine ultrasound scans in people with type 2 diabetes. It matched expert software and was linked to later heart events, though the findings need confirming.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-14T05:10:32+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43173489/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43173489",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43173489/",
+    "title": "AI-derived left ventricular global longitudinal strain enables automated assessment of subclinical myocardial dysfunction and provides incremental prognostic information in type 2 diabetes.",
+    "author_name": "Ou Yang, Yuhuan Teng, Qi Zhao et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-09-30T00:00:00+00:00",
+    "extra": {
+      "journal": "Cardiovascular diabetology",
+      "doi": "10.1186/s12933-026-03395-7",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Ou Yang"
+    }
+  },
+  "status": "ready"
+}

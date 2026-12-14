@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-14-pemafibrate-lowers-alt-more-than-fenofibrate-in-masld-with-hypertrigly",
+  "headline": "Pemafibrate lowers ALT more than fenofibrate in MASLD with hypertriglyceridaemia, phase 4 trial finds",
+  "seo_title": "Pemafibrate vs fenofibrate in MASLD: greater ALT reduction",
+  "dek": "In a 360-patient Japanese randomised trial, both pemafibrate doses reduced ALT more than fenofibrate at 24 weeks, with a greater effect at the higher dose.",
+  "body": "Pemafibrate produced larger reductions in alanine aminotransferase (ALT) than fenofibrate in patients with metabolic dysfunction-associated steatotic liver disease (MASLD) and hypertriglyceridaemia, according to results of the PRESENT trial published in EClinicalMedicine.\n\nThe multicentre, open-label, randomised phase 4 trial enrolled 360 patients at 29 sites in Japan. Participants were assigned 1:1:1 to high-dose pemafibrate (0.4 mg/day), low-dose pemafibrate (0.2 mg/day) or fenofibrate (53.3-106.6 mg/day) for 48 weeks. The primary endpoint was change in ALT at Week 24.\n\nAt Week 24, both pemafibrate groups achieved significantly greater ALT reductions than fenofibrate (p < 0.001 for the high dose and p = 0.015 for the low dose). An exploratory comparison showed a greater reduction with the high dose than the low dose (p = 0.018, Holm adjustment), which the authors said suggests a dose-dependent effect. Higher baseline ALT and lean phenotypes were independently associated with ALT response.\n\nAt Week 48, Mac-2 binding protein glycosylation isomer, a liver fibrosis marker, fell significantly in both pemafibrate groups compared with a modest reduction with fenofibrate (p < 0.001 for both). Magnetic resonance elastography showed significant decreases in liver stiffness in the high-dose (p < 0.05) and low-dose (p = 0.02) pemafibrate groups versus fenofibrate. The percentage change in serum creatinine was lower with both pemafibrate doses than with fenofibrate.\n\nNo treatment-related serious adverse events occurred in any group. The authors concluded that pemafibrate showed greater ALT reductions than fenofibrate, with a dose-response relationship and a favourable safety profile. The study was funded by Kowa Company, Ltd. (Tokyo, Japan) and registered in the Japan Registry of Clinical Trials (jRCTs031200280).",
+  "key_quote": "Pemafibrate demonstrated greater reductions in ALT levels than fenofibrate, with a notable dose-response relationship and favorable safety profile",
+  "tags": [
+    "masld",
+    "liver",
+    "trial",
+    "therapeutics",
+    "cardiometabolic"
+  ],
+  "people": [
+    "Michihiro Iwaki",
+    "Hiroshi Tobita",
+    "Yuya Seko"
+  ],
+  "for_patients": "In a trial of 360 people in Japan with fatty liver disease (MASLD) and high triglycerides, pemafibrate lowered a liver enzyme more than fenofibrate over 24 weeks, and no treatment-related serious side effects were seen.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-14T05:10:11+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43180847/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43180847",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43180847/",
+    "title": "Dose-dependent efficacy and renal safety of pemafibrate versus fenofibrate in patients with metabolic dysfunction-associated steatotic liver disease (MASLD) and hypertriglyceridemia: a multicenter randomized controlled, open label trial.",
+    "author_name": "Michihiro Iwaki, Hiroshi Tobita, Yuya Seko et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-10-07T00:00:00+00:00",
+    "extra": {
+      "journal": "EClinicalMedicine",
+      "doi": "10.1016/j.eclinm.2026.104226",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Michihiro Iwaki"
+    }
+  },
+  "status": "ready"
+}

@@ -1008,5 +1008,59 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-14-plant-based-diet-quality-not-ultra-processed-food-content-tied-to-cvd",
+    "headline": "Plant-based diet quality, not ultra-processed food content, tied to CVD, type 2 diabetes and death risk",
+    "seo_title": "Plant-based diet quality, not UPF content, linked to CVD risk",
+    "dek": "A study of 203,275 US participants found no clear evidence that associations of healthy or unhealthy plant-based diets with disease risk differ by ultra-processed food content.",
+    "body": "Whether the health effects of ultra-processed foods (UPF) stem from processing itself or from overall diet quality remains uncertain, according to a study published in the European Heart Journal. Researchers built new dietary indices that describe diet in two dimensions at once: overall quality, measured by the healthy or unhealthy plant-based diet index (hPDI or uPDI), and the UPF content of the diet.\n\nThe analysis included 203,275 participants from three large US cohorts: the Nurses' Health Study I and II and the Health Professionals Follow-Up Study. All were free of cancer, cardiovascular disease (CVD) and type 2 diabetes (T2D) at baseline. During follow-up, 26,209 CVD cases, 21,006 T2D cases and 55,493 deaths were documented. Hazard ratios were estimated with Cox proportional hazards models.\n\nHigh adherence to the hPDI was associated with lower CVD risk regardless of UPF content. Per 10-unit increment, the hazard ratio was 0.91 (95% CI 0.89–0.93) for hPDI diets high in UPF and 0.91 (0.88–0.93) for those low in UPF. High adherence to the uPDI was associated with higher CVD risk whether or not the diets were rich in ultra-processed items, with hazard ratios of 1.11 (1.08–1.13) and 1.10 (1.07–1.13) respectively. Similar patterns were seen for T2D and mortality, and multiple sensitivity analyses supported the findings' robustness.\n\nThe authors concluded there was no clear evidence that the associations of healthy or unhealthy plant-based diets with CVD, T2D and mortality differ by UPF content. They said the data suggest diet quality should remain the primary focus of dietary advice for preventing major cardiometabolic diseases, and called for future studies using instruments that measure UPF intake more precisely.",
+    "key_quote": "There was no clear evidence that the associations of healthy or unhealthy plant-based diets with the risk of CVD, T2D, and mortality differ by their UPF contents.",
+    "tags": [
+      "cardiometabolic",
+      "nutrition",
+      "type-2",
+      "diabetes"
+    ],
+    "people": [
+      "Xiaowen Wang",
+      "Binkai Liu",
+      "Yang Hu"
+    ],
+    "for_patients": "In a large US study, diets rich in healthy plant foods were linked to lower risks of heart disease, type 2 diabetes and death, whether or not they contained ultra-processed foods. Unhealthy plant-based diets were linked to higher risks.",
+    "category": "research",
+    "score": 7.0,
+    "created_at": "2026-12-14T05:10:00+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The headline and seo_title overstate the source. \"Diet quality, not ultra-processed food content\" presents UPF content as irrelevant. The source only reports \"no clear evidence\" that the associations differ by UPF content. It also says UPF intake was measured imprecisely and calls for better instruments. A hedged headline would fit the source, such as \"no clear evidence UPF content changes the link\".",
+        "The article adds \"95% CI\", which the source does not state. This is minor."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43181251/"
+    },
+    "mentions": [],
+    "source": {
+      "id": "pubmed:43181251",
+      "source": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43181251/",
+      "title": "Plant-based diets with different food processing levels and cardiovascular disease, type 2 diabetes, and death.",
+      "author_name": "Xiaowen Wang, Binkai Liu, Yang Hu et al.",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-13T00:00:00+00:00",
+      "extra": {
+        "journal": "European heart journal",
+        "doi": "10.1093/eurheartj/ehag957",
+        "pub_types": [
+          "Journal Article"
+        ],
+        "first_author": "Xiaowen Wang"
+      }
+    },
+    "status": "held"
   }
 ]
