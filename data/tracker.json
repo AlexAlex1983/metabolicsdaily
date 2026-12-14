@@ -336,5 +336,17 @@
     "kind": "none",
     "v": 1,
     "at": "2026-12-12T12:21:14+00:00"
+  },
+  "2026-12-14-nearly-55-000-pennsylvania-medicaid-recipients-lose-glp-1-obesity-cove": {
+    "kind": "policy",
+    "body": "Department of Human Services",
+    "subject": "Medicaid coverage of GLP-1 drugs for obesity",
+    "condition": "obesity",
+    "country": "Pennsylvania",
+    "outcome": "adopted / enacted",
+    "date": "2026-01-01",
+    "date_basis": "event",
+    "v": 1,
+    "at": "2026-12-14T14:00:17+00:00"
   }
 }
