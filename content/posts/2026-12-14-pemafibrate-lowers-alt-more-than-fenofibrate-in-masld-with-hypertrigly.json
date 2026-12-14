@@ -48,5 +48,7 @@
       "first_author": "Michihiro Iwaki"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-14T06:00:13+00:00",
+  "shared": {}
 }
