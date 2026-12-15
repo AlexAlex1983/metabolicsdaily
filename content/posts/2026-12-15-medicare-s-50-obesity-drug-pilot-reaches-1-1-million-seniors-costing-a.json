@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-15-medicare-s-50-obesity-drug-pilot-reaches-1-1-million-seniors-costing-a",
+  "headline": "Medicare's $50 obesity drug pilot reaches 1.1 million seniors, costing almost $900 million in five months",
+  "seo_title": "Medicare GLP-1 Bridge: 1.1m seniors filled prescriptions",
+  "dek": "Government data show 1.1 million seniors filled GLP-1 prescriptions under Medicare's $50-a-month pilot between July and November, though low-income beneficiaries appear to struggle with the price.",
+  "body": "The US government released data on Monday showing that Medicare's pilot offering obesity drugs for $50 per month is gaining popularity among seniors, STAT reported. People on low incomes, however, appear to be struggling to afford that price, according to the report.\n\nThe Trump administration is running the \"GLP-1 Bridge\" pilot until the end of next year, STAT said. The programme sidesteps the federal law that prohibits Medicare from covering weight-loss medications, making the drugs available to seniors who would not otherwise be able to obtain them. It is not open to seniors who already qualify for the drugs, such as people with type 2 diabetes.\n\nFrom July to the end of November, 1.1 million seniors filled 3.6 million prescriptions for GLP-1 weight loss drugs such as Wegovy and Zepbound, according to the newly released data. STAT put the pilot's cost at almost $900 million over the five months.\n\nSTAT described the uptake in such a short period as significant. Estimates of how many people are eligible vary widely: KFF estimated that 3.8 million Medicare beneficiaries qualify, while other researchers put the figure closer to 11 million.",
+  "key_quote": "1.1 million seniors filled 3.6 million prescriptions for GLP-1 weight loss drugs like Wegovy and Zepbound",
+  "tags": [
+    "obesity",
+    "glp-1",
+    "policy",
+    "access",
+    "equity"
+  ],
+  "people": [],
+  "for_patients": "A US Medicare pilot offering weight-loss drugs for $50 a month has been used by 1.1 million seniors so far. It does not cover people who already qualify for these drugs, such as those with type 2 diabetes, and people on low incomes appear to find the price hard to afford.",
+  "category": "policy",
+  "score": 8.0,
+  "created_at": "2026-12-15T17:09:39+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.statnews.com/2026/12/15/medicare-50-dollar-weight-loss-drug-program-tops-1-million-enrollees/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:f5a18eadaee34088",
+    "source": "rss",
+    "url": "https://www.statnews.com/2026/12/15/medicare-50-dollar-weight-loss-drug-program-tops-1-million-enrollees/",
+    "title": "Medicare’s obesity drug pilot cost almost $900 million in five months, attracts 1.1 million seniors",
+    "author_name": "STAT",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-15T16:32:07+00:00",
+    "extra": {
+      "feed": "Google News — obesity",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

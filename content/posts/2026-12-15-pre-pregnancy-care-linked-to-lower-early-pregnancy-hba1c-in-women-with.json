@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-15-pre-pregnancy-care-linked-to-lower-early-pregnancy-hba1c-in-women-with",
+  "headline": "Pre-pregnancy care linked to lower early-pregnancy HbA1c in women with type 1 or type 2 diabetes, review finds",
+  "seo_title": "Pre-pregnancy care in diabetes linked to lower early HbA1c",
+  "dek": "A systematic review of 51 studies found structured care before conception was consistently associated with lower HbA1c in early pregnancy, though evidence on other outcomes was mixed.",
+  "body": "A systematic review has examined whether structured care before conception improves outcomes for women with pre-existing type 1 or type 2 diabetes. The findings were published in BMC Pregnancy and Childbirth by Tine Storebjerg Knudsen, Line Sahlholdt Hansen, Ulla Kampmann and colleagues.\n\nThe authors noted that women with pre-existing diabetes face a markedly increased risk of adverse pregnancy outcomes. They said advances in diabetes management, and a rising prevalence of type 2 diabetes during pregnancy, made it necessary to reassess the effectiveness of pre-conception care.\n\nThe review included 51 studies that compared women who received structured care before conception with those who did not. Two reviewers independently screened records, extracted data and assessed risk of bias. Because of substantial heterogeneity in study design and in how care was defined, the findings were synthesised narratively by outcome and diabetes type. The included studies predominantly involved women with type 1 diabetes or populations that included both types.\n\nPre-pregnancy care was consistently associated with lower glycated haemoglobin (HbA1c) in early pregnancy, while differences later in gestation were smaller and less consistent. Several studies suggested a reduced risk of congenital malformations and perinatal mortality, though results varied and were often limited by sample size and residual confounding. Pre-pregnancy care may also facilitate earlier antenatal care and reduce miscarriage risk, whereas evidence for other maternal and neonatal outcomes was inconsistent.\n\nThe authors concluded that pre-pregnancy care remains an important strategy for improving outcomes in pregnancies complicated by pre-existing diabetes. They said effect estimates varied across studies and that evidence in type 2 diabetes was particularly limited, underscoring the need for contemporary studies in this growing population.",
+  "key_quote": "Pre-pregnancy care was consistently associated with lower glycated hemoglobin levels in early pregnancy, while differences later in gestation were smaller and less consistent.",
+  "tags": [
+    "type-1",
+    "type-2",
+    "pregnancy",
+    "diabetes"
+  ],
+  "people": [
+    "Tine Storebjerg Knudsen",
+    "Line Sahlholdt Hansen",
+    "Ulla Kampmann"
+  ],
+  "for_patients": "A review of 51 studies found that structured care before conception was linked to lower blood sugar (HbA1c) in early pregnancy for women with type 1 or type 2 diabetes. Evidence for type 2 diabetes was limited, and results for other outcomes varied.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-15T17:09:21+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43188059/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43188059",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43188059/",
+    "title": "Effects of pre-pregnancy care for women with type 1 or type 2 diabetes: a systematic review.",
+    "author_name": "Tine Storebjerg Knudsen, Line Sahlholdt Hansen, Ulla Kampmann et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-08-14T00:00:00+00:00",
+    "extra": {
+      "journal": "BMC pregnancy and childbirth",
+      "doi": "10.1186/s12884-026-09808-5",
+      "pub_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "first_author": "Tine Storebjerg Knudsen"
+    }
+  },
+  "status": "ready"
+}

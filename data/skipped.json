@@ -845,5 +845,38 @@
     "title": "WHO prequalifies Novo Nordisk's semaglutide",
     "url": "https://medwatch.com/News/Pharma___Biotech/article19926519.ece",
     "why": "writer: Paywalled teaser; only headline and one Novo comment, no further facts."
+  },
+  {
+    "at": "2026-12-15T17:09:10+00:00",
+    "id": "rss:8081795df44872ac",
+    "kind": "thin",
+    "score": 8.0,
+    "source": "rss",
+    "author": "JAMA",
+    "title": "FDA Approves Novel Treatment for Chronic Hepatitis B",
+    "url": "https://jamanetwork.com/journals/jama/fullarticle/2856883",
+    "why": "source too thin (30 words of text)"
+  },
+  {
+    "at": "2026-12-15T17:09:11+00:00",
+    "id": "rss:22f81daf61bb74d3",
+    "kind": "thin",
+    "score": 7.0,
+    "source": "rss",
+    "author": "Cell Metabolism (2026)",
+    "title": "Toward noninvasive assessment and fibrosis-directed therapy in MASLD",
+    "url": "https://www.cell.com/cell-metabolism/fulltext/S1550-4131(26)00505-X?rss=yes",
+    "why": "source too thin (44 words of text)"
+  },
+  {
+    "at": "2026-12-15T17:10:08+00:00",
+    "id": "rss:ecb1be95cab5069a",
+    "kind": "writer",
+    "score": 7.0,
+    "source": "rss",
+    "author": "Investor's Business Daily",
+    "title": "AstraZeneca Scoops Up Rhythm, Landing Rare Obesity Drug For $11.2 Billion",
+    "url": "https://www.investors.com/news/technology/astrazeneca-rhythm-pharmaceuticals-buyout-rare-obesity-treatment/",
+    "why": "writer: Paywalled teaser with only a few facts, too thin for an article"
   }
 ]

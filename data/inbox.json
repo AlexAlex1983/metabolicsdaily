@@ -1,40 +1,5 @@
 [
   {
-    "id": "pubmed:43188059",
-    "source": "pubmed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43188059/",
-    "title": "Effects of pre-pregnancy care for women with type 1 or type 2 diabetes: a systematic review.",
-    "text": "BACKGROUND: Women with pre-existing diabetes face a markedly increased risk of adverse pregnancy outcomes. Advances in diabetes management and a rising prevalence of type 2 diabetes during pregnancy underscore the need to reassess the effectiveness of care provided before conception. This review examined the impact of such care on maternal and perinatal outcomes in pregnancies affected by type 1 diabetes or type 2 diabetes. METHODS: We systematically identified studies comparing women who received structured care before conception with those who did not. Two reviewers independently screened records, extracted data, and assessed risk of bias. Owing to substantial heterogeneity in study design and definitions of care, findings were synthesized narratively by outcome domain and diabetes type. RESULTS: Fiftyone studies were included, predominantly involving women with type 1 diabetes or populations including both diabetes types. Pre-pregnancy care was consistently associated with lower glycated hemoglobin levels in early pregnancy, while differences later in gestation were smaller and less consistent. Several studies suggested reduced risk of congenital malformations and perinatal mortality, though results varied and were often constrained by sample size and residual confounding. Pre-pregnancy care may also facilitate earlier antenatal care and reduce miscarriage risk, whereas evidence for other maternal and neonatal outcomes was inconsistent. CONCLUSIONS: Pre-pregnancy care remains an important strategy for improving outcomes in pregnancies complicated by pre-existing diabetes despite advances in diabetes care. However, effect estimates varied across studies, and evidence in type 2 diabetes was particularly limited, underscoring the need for contemporary studies focusing on this growing population.",
-    "author_name": "Tine Storebjerg Knudsen, Line Sahlholdt Hansen, Ulla Kampmann et al.",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-08-14T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "journal": "BMC pregnancy and childbirth",
-      "doi": "10.1186/s12884-026-09808-5",
-      "pub_types": [
-        "Journal Article",
-        "Systematic Review"
-      ],
-      "first_author": "Tine Storebjerg Knudsen"
-    },
-    "collected_at": "2026-12-15T14:28:26+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "research",
-      "author_type": "person",
-      "duplicate": false,
-      "reason": "Systematic review of pre-pregnancy care outcomes in pregnancies with diabetes",
-      "at": "2026-12-15T14:28:41+00:00"
-    }
-  },
-  {
     "id": "rss:694c007d3240863e",
     "source": "rss",
     "url": "https://www.hcplive.com/view/semaglutide-in-mash-phase-3-fibrosis-data-and-weight-independent-effects",
@@ -56,41 +21,12 @@
     },
     "collected_at": "2026-12-15T14:28:26+00:00",
     "triage": {
-      "score": 7.0,
+      "score": 6.0,
       "category": "research",
       "author_type": "media",
       "duplicate": false,
-      "reason": "Phase 3 semaglutide MASH fibrosis data with weight-independent effects",
-      "at": "2026-12-15T14:28:41+00:00"
-    }
-  },
-  {
-    "id": "rss:78118e20a6ed6b21",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcDNVdHU3bUZuQ3ppX3JYc1BVVjYyRllkd240ZXF4UlpMTFM4TDJ0bmdmVnJhQlZhYllSQ0wxNTBfTFBOOVc3UUVNMkR1NVB5MXRUdldUR0JhRlRSbTlkSnF3bDZMc2RGS2IwRE91N0RxSmo3WVlWZ1BSQUZrZHlfZS0xMnhLVnZuX2JrS08ycGY3aVkyOTZJYnVoLXprTWtqbUE5YkM2aEJEOHFuWlNFR05PWUFHMFNwcFVEN0FHeEVrcVA5ZnRsd05EZkNJWXpfODM0?oc=5",
-    "title": "ENYO Pharma Receives FDA Fast Track Designation for Vonafexor in Alport Syndrome",
-    "text": "ENYO Pharma Receives FDA Fast Track Designation for Vonafexor in Alport Syndrome Business Wire",
-    "author_name": "Business Wire",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-15T12:30:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — metabolic trial results"
-    },
-    "collected_at": "2026-12-15T14:28:26+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "approvals",
-      "author_type": "organisation",
-      "duplicate": false,
-      "reason": "FDA Fast Track for Alport syndrome drug; kidney angle, press release",
-      "at": "2026-12-15T14:28:57+00:00"
+      "reason": "Podcast discussing semaglutide MASH phase 3 fibrosis data",
+      "at": "2026-12-15T17:08:49+00:00"
     }
   },
   {
@@ -118,8 +54,37 @@
       "category": "research",
       "author_type": "media",
       "duplicate": false,
-      "reason": "Medscape report on CGM metrics predicting kidney outcomes; thin detail",
-      "at": "2026-12-15T14:28:41+00:00"
+      "reason": "CGM metrics versus A1c predicting kidney outcomes, headline only",
+      "at": "2026-12-15T17:08:49+00:00"
+    }
+  },
+  {
+    "id": "rss:5e827df9159e3622",
+    "source": "rss",
+    "url": "https://link.springer.com/article/10.1007/s00125-026-06948-3",
+    "title": "HIVEP2 regulates beta cell susceptibility to inflammatory stress through TNFRSF14–CLIC4 signalling in primary human islets",
+    "text": "Aims/hypothesis",
+    "author_name": "Diabetologia",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-15T00:00:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Diabetologia"
+    },
+    "collected_at": "2026-12-15T17:08:37+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "Islet beta cell inflammatory stress study; abstract stub only",
+      "at": "2026-12-15T17:09:07+00:00"
     }
   }
 ]
