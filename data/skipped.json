@@ -790,5 +790,38 @@
     "title": "AstraZeneca agrees to acquire obesity drugmaker Rhythm for $11.2 billion",
     "url": "https://www.reuters.com/legal/litigation/astrazeneca-agrees-acquire-obesity-drugmaker-rhythm-112-billion-2026-12-15/",
     "why": "source too thin (12 words of text)"
+  },
+  {
+    "at": "2026-12-15T11:08:56+00:00",
+    "id": "rss:5a962a4f9a98814e",
+    "kind": "thin",
+    "score": 7.0,
+    "source": "rss",
+    "author": "The Guardian",
+    "title": "AstraZeneca to buy US obesity drugmaker Rhythm in $11.2bn deal",
+    "url": "https://www.theguardian.com/business/2026/dec/15/astrazeneca-buy-us-obesity-drugmaker-rhythm-pharmaceuticals",
+    "why": "source too thin (13 words of text)"
+  },
+  {
+    "at": "2026-12-15T11:08:56+00:00",
+    "id": "rss:bf5fb84d5ea47c0a",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "News-Medical",
+    "title": "Real-world tirzepatide users lose less weight than clinical trial participants",
+    "url": "https://www.news-medical.net/news/20261214/Real-world-tirzepatide-users-lose-less-weight-than-clinical-trial-participants.aspx",
+    "why": "source too thin (13 words of text)"
+  },
+  {
+    "at": "2026-12-15T11:09:09+00:00",
+    "id": "rss:82cc3009ba064422",
+    "kind": "writer",
+    "score": 6.0,
+    "source": "rss",
+    "author": "Journal of Hepatology (2026)",
+    "title": "A case series of drug-induced liver injury following recent use of grey-market peptides containing retatrutide in Victoria, Australia.",
+    "url": "https://www.journal-of-hepatology.eu/article/S0168-8278(26)03153-3/fulltext?rss=yes",
+    "why": "writer: Only title and background; no case findings or results stated"
   }
 ]

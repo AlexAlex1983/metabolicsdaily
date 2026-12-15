@@ -1,0 +1,50 @@
+{
+  "slug": "2026-12-15-active-glp-1-rises-above-healthy-levels-after-sleeve-gastrectomy-with",
+  "headline": "Active GLP-1 rises above healthy levels after sleeve gastrectomy with duodenal switch",
+  "seo_title": "Gut hormone changes after sleeve gastrectomy with BPD-DS",
+  "dek": "A small study found that active GLP-1 exceeded healthy-control levels after surgery, while GIP fell and glucose, insulin and glucagon moved towards normal-weight values.",
+  "body": "Researchers compared metabolic and incretin hormone responses in people with severe obesity, before and after sleeve gastrectomy combined with biliopancreatic diversion and duodenal switch (BPD-DS), with those of healthy controls. The study was published on nature.com.\n\nThirty-two individuals with obesity and 41 healthy participants consumed a 270-kcal meal. Glucose and triglycerides were measured by clinical standards, while insulin, glucagon, glucose-dependent insulinotropic peptide (GIP) and active glucagon-like peptide-1 (aGLP-1) were analysed by ELISA or electrochemiluminescence. After 1.5 to 2.5 years, 18 of the individuals who had undergone surgery repeated the protocol.\n\nBefore surgery, participants with obesity had higher plasma glucose, insulin and glucagon than healthy controls (all p < 0.001), whereas GIP and aGLP-1 were higher in the healthy group (both p < 0.001). After surgery, glucose, insulin and glucagon approached the concentrations seen in healthy controls. aGLP-1 increased beyond healthy levels (p < 0.0001), while GIP decreased (p < 0.0001). The timing of the response also changed: the insulin peak came before glucose, GIP and aGLP-1 after surgery, whereas before surgery the aGLP-1 peak came first.\n\nThe change in BMI after surgery correlated with changes in aGLP-1 and insulin area under the curve (both p < 0.05). The authors concluded that the rise in aGLP-1 correlates with weight loss, which they said corroborates the importance of GLP-1 receptor agonists for weight control. They also wrote that insulin, glucagon and GIP stay low because nutrients bypass the duodenum, which they said improves insulin-glucagon balance and mitigates insulin resistance.",
+  "key_quote": "After gastric sleeve with BPD/DS, aGLP-1 increases and correlates with bodyweight loss",
+  "tags": [
+    "obesity",
+    "glp-1",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [],
+  "for_patients": "A small study in people with severe obesity found that after a combined stomach-reducing and gut-bypass operation, levels of the gut hormone GLP-1 rose, and this was linked to how much weight people lost.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-15T11:09:47+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.nature.com/articles/s41366-026-02264-3"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:235bfd4ed5a43ade",
+    "source": "rss",
+    "url": "https://www.nature.com/articles/s41366-026-02264-3",
+    "title": "Entero-pancreatic endocrine response to sleeve gastrectomy and biliopancreatic diversion with duodenal switch in severe obesity: comparison with normal-weight subjects",
+    "author_name": "Nature",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-15T09:51:55+00:00",
+    "extra": {
+      "feed": "Google News — obesity",
+      "page_fetched": true
+    }
+  },
+  "figure": {
+    "file": "2026-12-15-active-glp-1-rises-above-healthy-levels-after-sleeve-gastrectomy-with.jpg",
+    "caption": "Fig. 1 : Graphs comparing blood measurements for healthy, pre-surgery obese and post-surgery obese groups over 180 minnutes after a meal.",
+    "credit": "Nature",
+    "licence": "CC BY 4.0",
+    "source_url": "https://www.nature.com/articles/s41366-026-02264-3"
+  },
+  "status": "ready"
+}

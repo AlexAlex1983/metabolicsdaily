@@ -1,0 +1,50 @@
+{
+  "slug": "2026-12-15-circadian-imbalance-linked-to-higher-type-2-diabetes-risk-especially-w",
+  "headline": "Circadian imbalance linked to higher type 2 diabetes risk, especially with high genetic susceptibility",
+  "seo_title": "Circadian imbalance and type 2 diabetes risk: UK Biobank",
+  "dek": "A UK Biobank analysis of 259,449 people found a higher circadian imbalance score was associated with incident type 2 diabetes, with added joint risk in those with high genetic susceptibility.",
+  "body": "Higher scores on a composite measure of lifestyle-related circadian imbalance were associated with a greater risk of developing type 2 diabetes, according to a prospective cohort study published in BMJ Open Diabetes Research & Care.\n\nThe researchers, led by Jinghe Li, Jiaxing Ke and Genlong Bai, analysed 259,449 participants from the UK Biobank. They built a Circadian Imbalance Index (CII), scored from 0 to 5, from five circadian-related factors. Cox proportional hazards models were used to test associations of the CII and of type 2 diabetes genetic susceptibility, measured by a polygenic risk score (PRS), with incident disease.\n\nOver a mean follow-up of 16.01 years, 15,839 incident cases of type 2 diabetes were identified. A higher CII was significantly associated with increased risk. The authors also reported a positive additive interaction between high CII and high PRS, with 22% of the excess risk attributable to the interaction.\n\nExploratory mediation analyses identified several multi-omics biomarkers statistically associated with the relationship between the CII and type 2 diabetes. The authors concluded that circadian imbalance was independently associated with incident type 2 diabetes, with excess joint risk among people with higher genetic susceptibility. They said targeting circadian-related behaviours may be a potential prevention strategy, although further interventional studies are needed.",
+  "key_quote": "Circadian imbalance was independently associated with incident T2D, with excess joint risk observed among individuals with higher genetic susceptibility.",
+  "tags": [
+    "type-2",
+    "diabetes",
+    "cardiometabolic"
+  ],
+  "people": [
+    "Jinghe Li",
+    "Jiaxing Ke",
+    "Genlong Bai"
+  ],
+  "for_patients": "A large UK study found that people with more disrupted body-clock-related habits were more likely to develop type 2 diabetes later, particularly if they also had higher genetic risk. The study shows an association, not proof of cause.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-15T11:09:19+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43187222/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43187222",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43187222/",
+    "title": "Circadian imbalance and risk of type 2 diabetes: a comprehensive analysis from population cohort to molecular insights.",
+    "author_name": "Jinghe Li, Jiaxing Ke, Genlong Bai et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-14T00:00:00+00:00",
+    "extra": {
+      "journal": "BMJ open diabetes research & care",
+      "doi": "10.1136/bmjdrc-2026-006591",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Jinghe Li"
+    }
+  },
+  "status": "ready"
+}
