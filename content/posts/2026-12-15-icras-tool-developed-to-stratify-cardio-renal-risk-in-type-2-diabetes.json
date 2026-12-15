@@ -49,5 +49,7 @@
       "first_author": "Sanjay Kalra"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-15T09:30:14+00:00",
+  "shared": {}
 }
