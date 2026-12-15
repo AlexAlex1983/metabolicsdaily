@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-15-medicare-glp-1-bridge-for-obesity-drugs-ends-in-2027-with-no-successor",
+  "headline": "Medicare GLP-1 Bridge for obesity drugs ends in 2027 with no successor, USC's Goldman writes",
+  "seo_title": "Medicare GLP-1 Bridge for obesity drugs ends 2027",
+  "dek": "In an opinion piece for STAT, Goldman of the USC Schaeffer Institute says about 1.1 million people joined the Medicare GLP-1 Bridge in three months, and urges CMS to secure longer-term coverage.",
+  "body": "Medicare's temporary GLP-1 Bridge programme is due to end on 31 December 2027, with nothing lined up to replace it, according to an opinion piece in STAT by Goldman, founding director of the USC Schaeffer Institute for Public Policy & Government Service. A longer-term plan was shelved this year, he wrote.\n\nGoldman said about 1.1 million Americans signed up in three months. The programme lets them obtain Wegovy, Zepbound and the new pill Foundayo for $50 a month. Before July, he wrote, most people paid close to full price, often hundreds of dollars a month, or went without.\n\nHe noted that the 2003 law creating Medicare Part D excluded drugs \"used for anorexia, weight loss, or weight gain\". He argued that the Centers for Medicare and Medicaid Services (CMS) has interpreted the rule flexibly before, citing drugs for AIDS wasting syndrome, which Part D covers. The Biden administration proposed treating obesity drugs similarly in late 2024, estimating costs of about $25 billion for Medicare and $15 billion for Medicaid over 10 years. The Trump administration declined to finalise the rule pending further study.\n\nGoldman cited modelling by his colleagues and him at the USC Schaeffer Center. Their latest simulation projects that wider Medicare coverage of GLP-1s for weight management, with lower prices for already covered uses, could save Medicare $21 billion to $27 billion over 10 years after about $15 billion in drug costs. He also noted that Medicare's negotiated semaglutide price falls to $274 a month in 2027, against $245 under the Bridge.\n\nHe called on CMS to extend the 2024 coverage proposal indefinitely, treating GLP-1s as drugs for chronic disease, and to find better ways to encourage private Part D plans to cover them.",
+  "key_quote": "The program, called the Medicare GLP-1 Bridge, is a temporary demonstration.",
+  "tags": [
+    "obesity",
+    "glp-1",
+    "policy",
+    "access",
+    "therapeutics"
+  ],
+  "people": [
+    "Goldman"
+  ],
+  "for_patients": "A temporary Medicare programme currently lets eligible people get certain obesity drugs for $50 a month. It is due to end on 31 December 2027, and no replacement has been set out yet.",
+  "category": "policy",
+  "score": 8.0,
+  "created_at": "2026-12-15T14:29:18+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.statnews.com/2026/12/15/medicare-obesity-drugs-coverage-glp-1-bridge-program/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:b403607b7929c065",
+    "source": "rss",
+    "url": "https://www.statnews.com/2026/12/15/medicare-obesity-drugs-coverage-glp-1-bridge-program/",
+    "title": "Medicare will end coverage of obesity drugs after 2027. It needs a new plan",
+    "author_name": "STAT",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-15T13:11:28+00:00",
+    "extra": {
+      "feed": "Google News — obesity",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

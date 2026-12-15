@@ -823,5 +823,27 @@
     "title": "A case series of drug-induced liver injury following recent use of grey-market peptides containing retatrutide in Victoria, Australia.",
     "url": "https://www.journal-of-hepatology.eu/article/S0168-8278(26)03153-3/fulltext?rss=yes",
     "why": "writer: Only title and background; no case findings or results stated"
+  },
+  {
+    "at": "2026-12-15T14:28:58+00:00",
+    "id": "rss:0bbafc55350a10de",
+    "kind": "thin",
+    "score": 8.0,
+    "source": "rss",
+    "author": "Pharmaceutical Technology",
+    "title": "AstraZeneca bolsters rare obesity portfolio with $11.2bn Rhythm acquisition",
+    "url": "https://www.pharmaceutical-technology.com/news/astrazeneca-bolsters-rare-obesity-portfolio-with-11-2bn-rhythm-acquisition/",
+    "why": "source too thin (12 words of text)"
+  },
+  {
+    "at": "2026-12-15T14:29:01+00:00",
+    "id": "rss:ad59415efef06675",
+    "kind": "writer",
+    "score": 8.0,
+    "source": "rss",
+    "author": "MedWatch",
+    "title": "WHO prequalifies Novo Nordisk's semaglutide",
+    "url": "https://medwatch.com/News/Pharma___Biotech/article19926519.ece",
+    "why": "writer: Paywalled teaser; only headline and one Novo comment, no further facts."
   }
 ]

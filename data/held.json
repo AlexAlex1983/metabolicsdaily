@@ -1109,5 +1109,58 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-15-higher-mortality-after-severe-hypoglycaemia-or-dka-in-young-onset-type",
+    "headline": "Higher mortality after severe hypoglycaemia or DKA in young-onset type 2 than type 1 diabetes linked to comorbidities",
+    "seo_title": "Mortality after hypoglycaemia or DKA: young-onset T2D vs T1D",
+    "dek": "A study of emergency department attendances found higher post-event mortality in young-onset type 2 diabetes, which was attenuated after adjustment for comorbidity burden.",
+    "body": "Adults with young-onset type 2 diabetes had higher mortality than those with young-onset type 1 diabetes after an emergency presentation with severe hypoglycaemia or diabetic ketoacidosis (DKA), according to a study in Diabetic Medicine by Soon H Song and Brian M Frier. The difference was attenuated after adjusting for comorbidity.\n\nThe researchers reviewed adults with type 1 or type 2 diabetes who attended an emergency department with severe hypoglycaemia or DKA between 1 January 2019 and 31 December 2025. Young-onset was defined as diabetes developing before age 40. The young-onset cohort had 306 episodes of severe hypoglycaemia and 349 of DKA, mostly in young-onset type 1 diabetes (84% and 92% respectively). The older-onset cohort had 381 episodes of severe hypoglycaemia and 142 of DKA, mostly in type 2 diabetes (85% and 62.7%).\n\nThe Charlson comorbidity index was higher in young-onset type 2 diabetes (p < 0.05), with cardiorenal disease and heart failure more prevalent. Among people with type 2 diabetes, a higher proportion of DKA episodes in the young-onset group were associated with SGLT2-inhibitor use than in the older-onset group (50.0% vs 25.8%, p = 0.02).\n\nMortality after an event was higher in young-onset type 2 diabetes (HR 1.75, 95% CI 1.11-2.78), and median time to death was shorter (396 vs 771 days). After adjustment for the Charlson index, the hazard ratio was 1.09 (95% CI 0.68-1.73, not significant). Cardiorenal disease and heart failure predicted mortality in young-onset type 2 diabetes, and most deaths were from non-cardiovascular causes.\n\nThe authors concluded that the higher mortality may be driven by co-existing comorbidities.",
+    "key_quote": "The higher mortality observed in YOT2D compared to YOT1D following severe metabolic emergencies may be driven by co-existing comoridities.",
+    "tags": [
+      "type-1",
+      "type-2",
+      "diabetes",
+      "cardiometabolic"
+    ],
+    "people": [
+      "Soon H Song",
+      "Brian M Frier"
+    ],
+    "for_patients": "A study found that younger adults with type 2 diabetes were more likely to die after a severe low blood sugar or ketoacidosis emergency than those with type 1. The gap appeared to be explained by other health conditions.",
+    "category": "research",
+    "score": 6.0,
+    "created_at": "2026-12-15T14:29:29+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "key_quote is not verbatim from source",
+        "key_quote is not verbatim. It reads \"co-existing comoridities\", but the source says \"co-existing comorbidities\". The misspelling means the quote does not match the source exactly."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43188682/"
+    },
+    "mentions": [],
+    "source": {
+      "id": "pubmed:43188682",
+      "source": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43188682/",
+      "title": "Mortality outcomes after severe hypoglycaemia or diabetic ketoacidosis: Poorer prognosis in young-onset type 2 diabetes than in young-onset type 1 diabetes may be attributed to co-existing comorbidities.",
+      "author_name": "Soon H Song, Brian M Frier",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "extra": {
+        "journal": "Diabetic medicine : a journal of the British Diabetic Association",
+        "doi": "10.1111/dme.70552",
+        "pub_types": [
+          "Journal Article"
+        ],
+        "first_author": "Soon H Song"
+      }
+    },
+    "status": "held"
   }
 ]

@@ -1,61 +1,96 @@
 [
   {
-    "id": "rss:90f38cf59e5f9105",
-    "source": "rss",
-    "url": "https://bioengineer.org/review-tirzepatide-reduced-sleep-apnea-severity-in-adults-with-obesity/",
-    "title": "Review: Tirzepatide Reduced Sleep Apnea Severity in Adults With Obesity",
-    "text": "Review: Tirzepatide Reduced Sleep Apnea Severity in Adults With Obesity Bioengineer.org\n\nARTICLE PAGE TEXT:\nReview: Tirzepatide Reduced Sleep Apnea Severity in Adults With Obesity\nA narrative review of obesity and sleep apnea research reports that tirzepatide reduced the severity of obstructive sleep apnea (OSA) in two phase 3 trials involving adults with obesity and moderate-to-severe disease. At 52 weeks, average AHI reductions were greater with tirzepatide than with placebo in both trials. The review describes weight loss as the main established explanation for the improvement. It also discusses possible effects on inflammation, blood vessels and respiratory control, but says these proposed weight-independent pathways have not been confirmed in OSA patients. The article distinguishes those direct sleep-apnea results from cardiovascular and heart-failure findings in broader patient groups.\nThe review searched PubMed/MEDLINE, Embase, the Cochrane Library and ClinicalTrials.gov from their inceptions through August 2026. Its authors prioritized phase 3 randomized controlled trials, prespecified secondary analyses, systematic reviews, meta-analyses and prospective observational studies published in peer-reviewed English-language journals. They separated trials that enrolled people with OSA and measured sleep-related outcomes from trials designed to study cardiovascular or metabolic disease. That distinction matters because a cardiovascular benefit in people with obesity or heart failure does not establish that a drug prevents cardiovascular events specifically by treating sleep apnea. The review is a synthesis of existing research, rather than a new clinical trial, and its conclusions depend on the designs and populations of the studies it summarizes.\nOSA involves repeated upper-airway collapse during sleep, with intermittent drops in oxygen and disrupted sleep. The review identifies excess body fat, including fat around the neck and tongue, as a major modifiable contributor: these deposits can narrow the airway and make collapse more likely. Tirzepatide activates receptors for both glucose-dependent insulinotropic polypeptide and glucagon-like peptide-1; liraglutide and semaglutide act on the GLP-1 receptor. The review says tirzepatide is FDA-approved for moderate-to-severe OSA in adults with obesity, while selective GLP-1 drugs do not have a standalone OSA indication. It places medication evidence alongside continuous positive airway pressure (CPAP), a treatment that supports the airway during sleep, while noting that the trials tested different patterns of CPAP use.\nThe SURMOUNT-OSA program comprised two double-blind, placebo-controlled phase 3 trials lasting 52 weeks, with 469 participants in total. Both enrolled adults with moderate-to-severe OSA and obesity and excluded people with type 2 diabetes. In Study 1, 234 participants who were unable or unwilling to use CPAP received weekly tirzepatide, at 10 or 15 milligrams, or placebo. Mean AHI fell by 25.3 events per hour with tirzepatide and by 5.3 with placebo, an estimated treatment difference of 20.0 fewer events per hour with the drug (P<0.001). This is an average difference between trial groups; it does not mean every participant had the same response or that OSA was eliminated.\nStudy 2 enrolled 235 participants who had been using CPAP consistently for at least three months. Their mean AHI fell by 29.3 events per hour with tirzepatide and by 5.5 with placebo, for an estimated treatment difference of 23.8 fewer events per hour (P<0.001). Sleep testing followed a seven-day CPAP washout, so the measured results describe breathing after that pause rather than while participants were using the device. In both studies, a greater share of participants receiving tirzepatide reached a secondary combined outcome: either AHI below five, or AHI from five to 14 together with an Epworth Sleepiness Scale score of 10 or lower. The result occurred in 42.2% versus 15.9% in Study 1, and 50.2% versus 14.3% in Study 2.\nThe review also reports improvements with tirzepatide in sleep-apnea-related",
-    "author_name": "Bioengineer.org",
+    "id": "pubmed:43188059",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43188059/",
+    "title": "Effects of pre-pregnancy care for women with type 1 or type 2 diabetes: a systematic review.",
+    "text": "BACKGROUND: Women with pre-existing diabetes face a markedly increased risk of adverse pregnancy outcomes. Advances in diabetes management and a rising prevalence of type 2 diabetes during pregnancy underscore the need to reassess the effectiveness of care provided before conception. This review examined the impact of such care on maternal and perinatal outcomes in pregnancies affected by type 1 diabetes or type 2 diabetes. METHODS: We systematically identified studies comparing women who received structured care before conception with those who did not. Two reviewers independently screened records, extracted data, and assessed risk of bias. Owing to substantial heterogeneity in study design and definitions of care, findings were synthesized narratively by outcome domain and diabetes type. RESULTS: Fiftyone studies were included, predominantly involving women with type 1 diabetes or populations including both diabetes types. Pre-pregnancy care was consistently associated with lower glycated hemoglobin levels in early pregnancy, while differences later in gestation were smaller and less consistent. Several studies suggested reduced risk of congenital malformations and perinatal mortality, though results varied and were often constrained by sample size and residual confounding. Pre-pregnancy care may also facilitate earlier antenatal care and reduce miscarriage risk, whereas evidence for other maternal and neonatal outcomes was inconsistent. CONCLUSIONS: Pre-pregnancy care remains an important strategy for improving outcomes in pregnancies complicated by pre-existing diabetes despite advances in diabetes care. However, effect estimates varied across studies, and evidence in type 2 diabetes was particularly limited, underscoring the need for contemporary studies focusing on this growing population.",
+    "author_name": "Tine Storebjerg Knudsen, Line Sahlholdt Hansen, Ulla Kampmann et al.",
     "author_handle": "",
     "author_url": "",
     "author_headline": "",
-    "published_at": "2026-12-15T11:03:53+00:00",
+    "published_at": "2026-08-14T00:00:00+00:00",
     "metrics": {
       "likes": 0,
       "reposts": 0,
       "comments": 0
     },
     "extra": {
-      "feed": "Google News — obesity",
-      "page_fetched": true
+      "journal": "BMC pregnancy and childbirth",
+      "doi": "10.1186/s12884-026-09808-5",
+      "pub_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "first_author": "Tine Storebjerg Knudsen"
     },
-    "collected_at": "2026-12-15T11:08:36+00:00",
+    "collected_at": "2026-12-15T14:28:26+00:00",
     "triage": {
       "score": 6.0,
       "category": "research",
-      "author_type": "media",
+      "author_type": "person",
       "duplicate": false,
-      "reason": "Review of tirzepatide on sleep apnoea severity in obesity",
-      "at": "2026-12-15T11:08:47+00:00"
+      "reason": "Systematic review of pre-pregnancy care outcomes in pregnancies with diabetes",
+      "at": "2026-12-15T14:28:41+00:00"
     }
   },
   {
-    "id": "rss:5645405b504864e5",
+    "id": "rss:694c007d3240863e",
     "source": "rss",
-    "url": "https://www.nature.com/articles/s41366-026-02264-3",
-    "title": "Entero-pancreatic endocrine response to sleeve gastrectomy and biliopancreatic diversion with duodenal switch in severe obesity: comparison with normal-weight subjects",
-    "text": "International Journal of Obesity, Published online: 15 December 2026; doi:10.1038/s41366-026-02264-3 Entero-pancreatic endocrine response to sleeve gastrectomy and biliopancreatic diversion with duodenal switch in severe obesity: comparison with normal-weight subjects",
-    "author_name": "International Journal of Obesity, Published online: 2026-12-15; | doi:10.1038/s41366-026-02264-3",
+    "url": "https://www.hcplive.com/view/semaglutide-in-mash-phase-3-fibrosis-data-and-weight-independent-effects",
+    "title": "Semaglutide in MASH: Phase 3 Fibrosis Data and Weight-Independent Effects",
+    "text": "Semaglutide in MASH: Phase 3 Fibrosis Data and Weight-Independent Effects HCPLive\n\nARTICLE PAGE TEXT:\nSemaglutide improves fibrosis in phase 3 data, but whether that benefit is weight dependent remains contested. The panel examines what mediation analyses can and cannot answer.\nThis episode, \"Semaglutide in MASH: Phase 3 Fibrosis Data and Weight-Independent Effects,\" centers on the second approved therapy and a debate over how it works.\nDr. Allen reviews ESSENCE, the phase 3 trial that led to conditional approval of semaglutide 2.4 mg weekly for MASH. The dose matches the one approved for weight management. The trial enrolled more than 1100 participants and is planned to continue for 240 weeks to capture outcomes. Conditional approval rested on the first 72-week histology phase. Fibrosis improved by at least one stage in about 37% of patients on semaglutide versus about 22% on placebo. Dr. Allen notes that the placebo-adjusted difference of roughly 15% resembles that seen with resmetirom.\nGI adverse events affected up to a third of patients. Nausea, vomiting, diarrhea, and constipation were usually mild and manageable with symptomatic care. Dr. Allen says patients frequently ask whether the drug works through weight loss or direct liver effects. Unlike resmetirom, which acts on hepatic thyroid hormone receptor beta, semaglutide has no receptors in the liver. Patients lost about 10.5% of body weight in ESSENCE, whereas resmetirom is weight neutral. Mediation analyses attribute part of the fibrosis benefit to weight loss but leave some unexplained. Dr. Allen believes GLP-1 receptor agonists also improve insulin resistance, glycemia, adipocyte biology, and inflammation. The result is a healthier metabolic environment that lets the liver repair.\nDr. Bril agrees offers his view of how mediation analyses are read. Once treatment starts, patients eat less and secrete less insulin long before weight drops. Liver improvement is also not linear with weight loss. One patient may regress fibrosis after losing 10 pounds, while another needs 40. Because of this, mediation models will always find weight-independent effects. Animal data suggest endothelial GLP-1 receptors may contribute, but rodent models differ substantially from human MASH. Dr. Bril concludes that these remain good drugs even if benefit is purely weight mediated. Healthier adipose tissue ultimately helps the liver.\nIn \"Choosing Between MASH Therapies and the Unmet Needs That Remain,\" Dr. Samala explains how she selects between the two approved drugs and where needs remain unmet.",
+    "author_name": "HCPLive",
     "author_handle": "",
     "author_url": "",
     "author_headline": "",
-    "published_at": "2026-12-15T00:00:00+00:00",
+    "published_at": "2026-12-15T13:09:55+00:00",
     "metrics": {
       "likes": 0,
       "reposts": 0,
       "comments": 0
     },
     "extra": {
-      "feed": "International Journal of Obesity"
+      "feed": "Google News — GLP-1",
+      "page_fetched": true
     },
-    "collected_at": "2026-12-15T11:08:36+00:00",
+    "collected_at": "2026-12-15T14:28:26+00:00",
+    "triage": {
+      "score": 7.0,
+      "category": "research",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "Phase 3 semaglutide MASH fibrosis data with weight-independent effects",
+      "at": "2026-12-15T14:28:41+00:00"
+    }
+  },
+  {
+    "id": "rss:78118e20a6ed6b21",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcDNVdHU3bUZuQ3ppX3JYc1BVVjYyRllkd240ZXF4UlpMTFM4TDJ0bmdmVnJhQlZhYllSQ0wxNTBfTFBOOVc3UUVNMkR1NVB5MXRUdldUR0JhRlRSbTlkSnF3bDZMc2RGS2IwRE91N0RxSmo3WVlWZ1BSQUZrZHlfZS0xMnhLVnZuX2JrS08ycGY3aVkyOTZJYnVoLXprTWtqbUE5YkM2aEJEOHFuWlNFR05PWUFHMFNwcFVEN0FHeEVrcVA5ZnRsd05EZkNJWXpfODM0?oc=5",
+    "title": "ENYO Pharma Receives FDA Fast Track Designation for Vonafexor in Alport Syndrome",
+    "text": "ENYO Pharma Receives FDA Fast Track Designation for Vonafexor in Alport Syndrome Business Wire",
+    "author_name": "Business Wire",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-15T12:30:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — metabolic trial results"
+    },
+    "collected_at": "2026-12-15T14:28:26+00:00",
     "triage": {
       "score": 6.0,
-      "category": "research",
+      "category": "approvals",
       "author_type": "organisation",
       "duplicate": false,
-      "reason": "Bariatric surgery incretin response study in severe obesity",
-      "at": "2026-12-15T11:08:55+00:00"
+      "reason": "FDA Fast Track for Alport syndrome drug; kidney angle, press release",
+      "at": "2026-12-15T14:28:57+00:00"
     }
   },
   {
@@ -83,8 +118,8 @@
       "category": "research",
       "author_type": "media",
       "duplicate": false,
-      "reason": "CGM metrics versus A1c for kidney outcomes, news summary",
-      "at": "2026-12-15T11:08:55+00:00"
+      "reason": "Medscape report on CGM metrics predicting kidney outcomes; thin detail",
+      "at": "2026-12-15T14:28:41+00:00"
     }
   }
 ]
