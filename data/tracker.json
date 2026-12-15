@@ -389,5 +389,17 @@
     "kind": "none",
     "v": 1,
     "at": "2026-12-15T14:32:02+00:00"
+  },
+  "2026-12-15-medicare-s-50-obesity-drug-pilot-reaches-1-1-million-seniors-costing-a": {
+    "kind": "policy",
+    "body": "US government",
+    "subject": "GLP-1 Bridge",
+    "condition": "obesity",
+    "country": "",
+    "outcome": "other",
+    "date": "2026-12-15",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-15T19:43:57+00:00"
   }
 }
