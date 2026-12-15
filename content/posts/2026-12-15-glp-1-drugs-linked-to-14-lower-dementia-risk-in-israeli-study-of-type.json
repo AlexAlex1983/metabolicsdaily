@@ -1,5 +1,5 @@
 {
-  "slug": "2026-12-14-glp-1-drugs-linked-to-14-lower-dementia-risk-in-israeli-study-of-type",
+  "slug": "2026-12-15-glp-1-drugs-linked-to-14-lower-dementia-risk-in-israeli-study-of-type",
   "headline": "GLP-1 drugs linked to 14% lower dementia risk in Israeli study of type 2 diabetes and obesity",
   "seo_title": "GLP-1 drugs linked to 14% lower dementia risk in study",
   "dek": "An observational study of about 47,000 Clalit Health Services patients found lower dementia risk with GLP-1 receptor agonists than with other diabetes medications, with larger associations in women and older adults.",
@@ -43,5 +43,7 @@
       "page_fetched": true
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-15T10:00:14+00:00",
+  "shared": {}
 }
