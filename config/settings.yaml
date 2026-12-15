@@ -224,6 +224,27 @@ dashboard:
   role_field: "Role and specialty"
   to: "editor@metabolicsdaily.com"
 
+# Monthly "Top 10" lead magnet: a free two-page PDF of the month's ten most important studies
+# (metabolicsdaily/top10.py, .github/workflows/top10.yml on the 1st of each month). Sign-up page /top10/;
+# beehiiv's welcome email links to <base_url>/top10/latest.pdf (always the newest edition).
+top10:
+  enabled: true
+  title: "Top 10 in Metabolic Health"
+  categories: [research, approvals]  # sections the ten come from (editor pins: "top10_include": true on a post)
+  n: 10
+  min_items: 6                    # fewer eligible articles in the month = no edition
+  max_per_source: 2               # same journal / publisher at most twice
+  max_per_tag: 3                  # same main topic (obesity, type-2, glp-1, masld...) at most three times
+  min_body_words: 170             # skip thin articles (e.g. a post that gave no study details)
+  require_review: true            # new edition waits as "review" until approved (workflow: Top 10 -> approve)
+  reviewer: ""                    # e.g. "Dr Jane Doe, endocrinologist" — printed on the PDF once approved
+  email_draft: true               # on approval: newsletter text emailed to the editor inbox to paste into beehiiv
+  social_cta: true                # social posts invite to the free Top 10 instead of the weekly digest (once an edition is out)
+  banner: true                    # "Free PDF" box on the home page and under articles
+  brand_color: "#5b2a5e"
+  accent_color: "#e4572e"
+  tint_color: "#f7f3f7"
+
 # Twice-weekly LinkedIn round-up ("The Week So Far" Tue / "The Week in Review" Fri), EMAILED as a draft
 # to the editor inbox; you tag the pages and post it yourself (.github/workflows/linkedin-digest.yml)
 linkedin_digest:
