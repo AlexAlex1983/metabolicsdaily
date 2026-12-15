@@ -757,5 +757,27 @@
     "title": "Dexcom to expand its CGM reach in Japan, Philippines",
     "url": "https://www.massdevice.com/dexcom-to-expand-its-cgm-reach-in-japan-philippines/",
     "why": "source too thin (10 words of text)"
+  },
+  {
+    "at": "2026-12-15T08:09:08+00:00",
+    "id": "rss:fe22713fae5ff3c9",
+    "kind": "thin",
+    "score": 8.0,
+    "source": "rss",
+    "author": "Reuters",
+    "title": "WHO prequalifies Novo Nordisk's injectable semaglutide for type 2 diabetes",
+    "url": "https://www.reuters.com/legal/litigation/who-prequalifies-novo-nordisks-injectable-semaglutide-type-2-diabetes-2026-12-14/",
+    "why": "source too thin (12 words of text)"
+  },
+  {
+    "at": "2026-12-15T08:09:09+00:00",
+    "id": "rss:20b9f17853beb723",
+    "kind": "thin",
+    "score": 7.0,
+    "source": "rss",
+    "author": "TradingView",
+    "title": "AZN: Rhythm deal adds a rare-obesity franchise for $10.1B upfront plus a potential CVR",
+    "url": "https://www.tradingview.com/news/urn:summary_document_report:quartr.com:5485339:0-azn-rhythm-deal-adds-a-rare-obesity-franchise-for-10-1b-upfront-plus-a-potential-cvr/",
+    "why": "source too thin (17 words of text)"
   }
 ]

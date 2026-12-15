@@ -1,0 +1,53 @@
+{
+  "slug": "2026-12-15-icras-tool-developed-to-stratify-cardio-renal-risk-in-type-2-diabetes",
+  "headline": "ICRAS tool developed to stratify cardio-renal risk in type 2 diabetes from 431-study meta-analysis",
+  "seo_title": "ICRAS cardio-renal risk tool for type 2 diabetes",
+  "dek": "Researchers combined a systematic review, meta-regression and expert input to build three algorithms estimating coronary, cardiovascular and kidney risk in people with type 2 diabetes.",
+  "body": "Researchers have described the development of the International Cardio-Renal Risk Assessment and Stratification (ICRAS) Tool, designed to stratify the risk of coronary heart disease (CHD), major adverse cardiovascular events (MACE) and diabetic kidney disease (DKD), including end-stage renal disease (ESRD), in people with type 2 diabetes. The work, led by Sanjay Kalra, Viswanathan Mohan, Atul Dhingra and colleagues, is published in Diabetes Therapy.\n\nThe team searched PubMed, Web of Science, Scopus, Embase, the Cochrane Library and other databases for biomarkers and risk factors predicting these outcomes. Of 17,948 articles screened, 431 studies were included: 192 on CHD, 102 on DKD (including ESRD), and 137 covering both DKD and CHD/MACE.\n\nThe meta-analysis identified 18 biomarkers and risk factors significantly associated with the development and progression of CHD, MACE and DKD/ESRD. Regression analysis identified nine factors associated with CHD/MACE and seven with DKD, including ESRD. Meta-regression coefficients were standardised and converted into relative predictor weights, which were then evaluated using a publicly available individual patient dataset.\n\nThree meetings of key opinion leaders reviewed the direction, magnitude and clinical significance of the prioritised predictors, refined their weighting and classified them as mandatory or optional. The weighted scores were built into three algorithms that generate a comprehensive risk score.\n\nThe authors write that the tool may enable early risk stratification, but that prospective validation and real-world evaluation are needed to establish its clinical utility and guide implementation at the grassroots level.",
+  "key_quote": "prospective validation and real-world evaluation are warranted to establish its clinical utility and guide implementation at the grassroots level",
+  "tags": [
+    "type-2",
+    "cardiometabolic",
+    "ckd",
+    "screening",
+    "diagnostics"
+  ],
+  "people": [
+    "Sanjay Kalra",
+    "Viswanathan Mohan",
+    "Atul Dhingra"
+  ],
+  "for_patients": "Researchers have built a risk tool that may help identify people with type 2 diabetes at higher risk of heart disease and kidney disease earlier. It still needs testing in real-world settings before its usefulness is known.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-15T08:09:34+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43184927/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43184927",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43184927/",
+    "title": "Development of the International Cardio-Renal Risk Assessment and Stratification (ICRAS) Tool Informed by Systematic Review, Meta-analysis and Meta-regression.",
+    "author_name": "Sanjay Kalra, Viswanathan Mohan, Atul Dhingra et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-14T00:00:00+00:00",
+    "extra": {
+      "journal": "Diabetes therapy : research, treatment and education of diabetes and related disorders",
+      "doi": "10.1007/s13300-026-01930-z",
+      "pub_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "first_author": "Sanjay Kalra"
+    }
+  },
+  "status": "ready"
+}

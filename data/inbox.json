@@ -1,11 +1,11 @@
 [
   {
-    "id": "pubmed:43187287",
-    "source": "pubmed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43187287/",
-    "title": "Weight Change From Sustained Exposure to Four Classes of Glucose-Lowering Medications Over 2.5 Years.",
-    "text": "AIMS: To evaluate weight changes associated with initiation and sustained use of four glucose-lowering medication classes in adults with Type 2 diabetes (T2D), and to assess effect modification by sex and baseline BMI. MATERIALS AND METHODS: Using a target trial emulation framework, we conducted six pairwise comparisons of sodium-glucose co-transporter 2 inhibitor (SGLT2i), glucagon-like peptide-1 receptor agonist (GLP-1RA), sulfonylureas (SU) and dipeptidyl peptidase-4 inhibitors (DPP4i) on absolute and percent weight change at 2.5 years in adults with T2D, adjusting for baseline and time-varying confounders in per-protocol analyses with Targeted Learning. Sample sizes in the six comparisons ranged from 52 753 to 203 082 eligible index fills. Secondary analyses comparing SGLT2i to GLP-1RA evaluated effect modification by baseline BMI category and sex. RESULTS: At 2.5 years, sustained use of SU was the only class associated with weight gain (+2.0 to +2.1 lb); SGLT2i (-9.2 to -9.5 lb., -4.3 to -4.4%), GLP-1RA and DPP4i were associated with weight loss. Adjusted mean differences (95% CI) for SGLT2i were largest versus SU (-11.5 lb. [-11.9, -11.2]; -5.7% [-5.8, -5.5]) and DPP4i (-6.1 lb. [-6.6, -5.5]; -3.0% [-3.2, -2.7]), and smallest versus GLP-1RA (-0.9 lb. [-1.4, -0.5]; -0.5% [-0.7, -0.3]). CONCLUSIONS: Sustained SGLT2i and GLP-1RA use were associated with greater weight loss than with DPP4i and SU. The SGLT2i versus GLP-1RA comparison should be interpreted cautiously given the predominant use of older GLP-1RA and the lack of dual agonist use in this cohort. Findings support individualized treatment selection for glycaemic and weight-related goals.",
-    "author_name": "Caryn E S Oshiro, Stephanie A Hooker, Julie A Schmittdiel et al.",
+    "id": "rss:82cc3009ba064422",
+    "source": "rss",
+    "url": "https://www.journal-of-hepatology.eu/article/S0168-8278(26)03153-3/fulltext?rss=yes",
+    "title": "A case series of drug-induced liver injury following recent use of grey-market peptides containing retatrutide in Victoria, Australia.",
+    "text": "Retatrutide is an investigational triple agonist (GLP-1/GIP/glucagon). Phase 2 and 3 trials have demonstrated substantial reductions in body weight and hepatic fat fraction with an acceptable safety profile(1–3). It has not received Food and Drug Administration (FDA) approval, and its use remains confined to clinical trials. Nevertheless, online marketplaces have proliferated with unregulated \"peptide\" products purportedly containing retatrutide, sold without prescription, pharmacovigilance or medical supervision.",
+    "author_name": "Journal of Hepatology (2026)",
     "author_handle": "",
     "author_url": "",
     "author_headline": "",
@@ -16,21 +16,103 @@
       "comments": 0
     },
     "extra": {
-      "journal": "Diabetes, obesity & metabolism",
-      "doi": "10.1111/dom.71670",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "first_author": "Caryn E S Oshiro"
+      "feed": "Journal of Hepatology"
     },
     "collected_at": "2026-12-15T05:09:59+00:00",
     "triage": {
-      "score": 6.0,
+      "score": 7.0,
       "category": "research",
-      "author_type": "person",
+      "author_type": "organisation",
       "duplicate": false,
-      "reason": "Target trial emulation of weight change across four T2D drug classes",
-      "at": "2026-12-15T05:10:08+00:00"
+      "reason": "Drug-induced liver injury from grey-market retatrutide peptides, Journal of Hepatology",
+      "at": "2026-12-15T08:08:42+00:00"
+    }
+  },
+  {
+    "id": "rss:a1b8a8e0b050c545",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQV3UzRDE4UjUzeWcyVzBhcDQ5QWhLcXFjV2s2cTAwWDdIakhjenV2clJ4YjBtX3FobDViX1VwZE1LSGtGR3hPSU1PcDhyZjdadHJuc0ZSOU5RdXRHSGhTODhRcm1xMVZzb0toSW4tbmF3WmxVVi1Ib1hvZFBxSU92aHUxMUI3N1BhQ3JzNEFoTVRIdENWSEd4LU9pbzdKVEw4T05aS2dWaGN5bmg0dHE1ZVpoVk94WnM?oc=5",
+    "title": "AstraZeneca agrees to acquire obesity drugmaker Rhythm for $11.2 billion",
+    "text": "AstraZeneca agrees to acquire obesity drugmaker Rhythm for $11.2 billion Reuters",
+    "author_name": "Reuters",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-15T07:16:42+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — obesity"
+    },
+    "collected_at": "2026-12-15T08:08:29+00:00",
+    "triage": {
+      "score": 7.0,
+      "category": "events",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "AstraZeneca agrees $11.2bn acquisition of obesity drugmaker Rhythm",
+      "at": "2026-12-15T08:08:42+00:00"
+    }
+  },
+  {
+    "id": "rss:bf5fb84d5ea47c0a",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdFlYZGIza1R0MmdtcDJoNWYzQTZLb1JoUDA0QVAxLS1zTW16bEQ4QzVqdnoyU3JOV1gyZ2t6VTN5T09VR3Y4WEpMMmQwUHVnTmxnVC1kOXVpZGlnbkZ6ZzBfQklEWTNOdlAtWkZwNVhsVklnSkI5T25LM2preE9xTmhhcHByVUMwcU91T0R3RTlUOHVqQVcwUUFtUTRBWTJOYUE0UWtqUjFjWk9TNy1WYTdtclpvLWVKU214bU5nNzZxVWV3?oc=5",
+    "title": "Real-world tirzepatide users lose less weight than clinical trial participants",
+    "text": "Real-world tirzepatide users lose less weight than clinical trial participants News-Medical",
+    "author_name": "News-Medical",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-15T02:59:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — GLP-1"
+    },
+    "collected_at": "2026-12-15T08:08:29+00:00",
+    "triage": {
+      "score": 7.0,
+      "category": "research",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "Real-world tirzepatide weight loss versus trial results, notable comparison",
+      "at": "2026-12-15T08:08:54+00:00"
+    }
+  },
+  {
+    "id": "rss:93ac1f5199232b91",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOR3RfRXpEVV9odzdXanJiLUR5VUs0T3loTjFEM2tkZzJBTTlKcUh6V1R5b29scjdQV1hHWDRtN2pJMG95WC1RU1ZCVm9kejhxT3BfYVBmTmVuQWdPMzVLLS1OVV9RTTQ1aGR3Zkx1TGo3czJyMkhvaG01aUVzcFRZTm8xRUNrLTRQWXJlYkRrZy11VnFxZE5FYndTLXZNVUkydmpNREFROGQ?oc=5",
+    "title": "Tricare permanently expands coverage for dialysis patients",
+    "text": "Tricare permanently expands coverage for dialysis patients Military Times",
+    "author_name": "Military Times",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-14T23:14:54+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — kidney disease"
+    },
+    "collected_at": "2026-12-15T08:08:29+00:00",
+    "triage": {
+      "score": 7.0,
+      "category": "policy",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "Permanent Tricare dialysis coverage expansion is a substantive policy decision",
+      "at": "2026-12-15T08:08:54+00:00"
     }
   },
   {
@@ -61,54 +143,135 @@
     "triage": {
       "score": 6.0,
       "category": "research",
-      "author_type": "person",
+      "author_type": "organisation",
       "duplicate": false,
-      "reason": "UK Biobank circadian imbalance index and incident type 2 diabetes",
-      "at": "2026-12-15T05:10:08+00:00"
+      "reason": "UK Biobank circadian imbalance index and type 2 diabetes risk cohort",
+      "at": "2026-12-15T08:08:42+00:00"
     }
   },
   {
-    "id": "pubmed:43184927",
-    "source": "pubmed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43184927/",
-    "title": "Development of the International Cardio-Renal Risk Assessment and Stratification (ICRAS) Tool Informed by Systematic Review, Meta-analysis and Meta-regression.",
-    "text": "INTRODUCTION: Persons with type 2 diabetes mellitus (T2DM) have an increased risk of coronary heart disease (CHD), major adverse cardiovascular events (MACE), and diabetic kidney disease (DKD), including end-stage renal disease (ESRD). Early risk stratification is crucial for guiding prevention and optimizing outcomes. This study aimed to develop a comprehensive, evidence-based risk assessment tool to stratify the risk of CHD, MACE, and DKD in persons with T2DM. METHODS: A systematic review and meta-analysis was conducted in PubMed, Web of Science, Scopus, Embase, Cochrane Library, and other databases to identify biomarkers/risk factors predicting CHD, MACE, and DKD/ESRD in persons with T2DM. Statistically and clinically relevant meta-regression coefficients were standardized and transformed into relative predictor weights, then evaluated using a publicly available individual patient dataset (IPD). Three meetings of key opinion leaders (KOLs) assessed the direction, magnitude, and clinical significance of prioritized predictors, refined their relative weighting, and classified them as mandatory or optional. The resulting weighted scores were incorporated into the respective risk-prediction algorithms. RESULTS: Of 17,948 articles screened, 431 studies [CHD: 192; DKD: 102 (including ESRD); both DKD and CHD/MACE: 137] were included. The meta-analysis identified 18 biomarkers and risk factors significantly associated with the development and progression of CHD, MACE, and DKD/ESRD in persons with T2DM. Regression analysis identified nine factors associated with CHD/MACE and seven with DKD (including ESRD) development. Three algorithms were developed to generate a comprehensive risk score. CONCLUSION: This study synthesizes evidence from a systematic review, meta-analysis, meta-regression, and KOLs' recommendations to support the development of the International Cardio-Renal Risk Assessment and Stratification (ICRAS) Tool for persons with T2DM. By combining these predictors, this tool may enable early risk stratification for CHD, MACE, and DKD. However, prospective validation and real-world evaluation are warranted to establish its clinical utility and guide implementation at the grassroots level.",
-    "author_name": "Sanjay Kalra, Viswanathan Mohan, Atul Dhingra et al.",
+    "id": "rss:3b9647c92de811ba",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1GNkpZRjdwQ1dPZE1ib3FmeGpwdHQ1ckMtenFoVWk5UzFpOTdseFJIRFRjUTRCSjlxUTNKSGpmQWxlT3IxdVM1RmZGVzhxWXdRQ1l5VDQtQnZMUDFsYjFEYzhhdw?oc=5",
+    "title": "The CGM Coverage Cliff: Why People With Type 2 Diabetes Still Can’t Get One",
+    "text": "The CGM Coverage Cliff: Why People With Type 2 Diabetes Still Can’t Get One Beyond Type 1",
+    "author_name": "Beyond Type 1",
     "author_handle": "",
     "author_url": "",
     "author_headline": "",
-    "published_at": "2026-12-14T00:00:00+00:00",
+    "published_at": "2026-12-15T02:22:56+00:00",
     "metrics": {
       "likes": 0,
       "reposts": 0,
       "comments": 0
     },
     "extra": {
-      "journal": "Diabetes therapy : research, treatment and education of diabetes and related disorders",
-      "doi": "10.1007/s13300-026-01930-z",
-      "pub_types": [
-        "Journal Article",
-        "Systematic Review"
-      ],
-      "first_author": "Sanjay Kalra"
+      "feed": "Google News — diabetes"
     },
-    "collected_at": "2026-12-15T05:09:59+00:00",
+    "collected_at": "2026-12-15T08:08:29+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "voices",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "Advocacy piece on CGM coverage gap for type 2 diabetes; no new data",
+      "at": "2026-12-15T08:08:42+00:00"
+    }
+  },
+  {
+    "id": "rss:fcb642ef665f0385",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWGFsU0hSNjY1OWtKakdROS1ZWTNxV1oxNXc5eUpncXBZUmN1VkxBUEQ4VEN2Vkd3aWVZTTlLWW9ndG93YU1aY2JGUjlfWUx1elZfVkUzeVdXWWpUUU1LYzlzbWdKWExKczhwUHFYSGdzcllZclRTNzdiT05sN1dlRnA0a2hWbnRnNThKclljV0liN3AwT2VaNUlsZTNUMUdINzNSQjNpdw?oc=5",
+    "title": "Number of missing or replaced teeth tied to chronic kidney disease risk",
+    "text": "Number of missing or replaced teeth tied to chronic kidney disease risk Bite Magazine",
+    "author_name": "Bite Magazine",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-14T22:00:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — kidney disease"
+    },
+    "collected_at": "2026-12-15T08:08:29+00:00",
     "triage": {
       "score": 6.0,
       "category": "research",
-      "author_type": "person",
+      "author_type": "media",
       "duplicate": false,
-      "reason": "Meta-analysis-based cardio-renal risk tool for type 2 diabetes",
-      "at": "2026-12-15T05:10:08+00:00"
+      "reason": "Observational link between missing teeth and CKD risk",
+      "at": "2026-12-15T08:09:02+00:00"
     }
   },
   {
-    "id": "rss:82cc3009ba064422",
+    "id": "rss:374c60d3819a9c47",
     "source": "rss",
-    "url": "https://www.journal-of-hepatology.eu/article/S0168-8278(26)03153-3/fulltext?rss=yes",
-    "title": "A case series of drug-induced liver injury following recent use of grey-market peptides containing retatrutide in Victoria, Australia.",
-    "text": "Retatrutide is an investigational triple agonist (GLP-1/GIP/glucagon). Phase 2 and 3 trials have demonstrated substantial reductions in body weight and hepatic fat fraction with an acceptable safety profile(1–3). It has not received Food and Drug Administration (FDA) approval, and its use remains confined to clinical trials. Nevertheless, online marketplaces have proliferated with unregulated \"peptide\" products purportedly containing retatrutide, sold without prescription, pharmacovigilance or medical supervision.",
-    "author_name": "Journal of Hepatology (2026)",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOM3U0b3FPcUtNQWhieVF6Q01CRmwtSVhJUHVHNl8wdkgwTUk3WmlaLUtGV0VkYTd5MmM3SmcyUXBBd01vVkNJUWRIa281eTdlTjdZU18yN0JwMlRfTjQ0T2REaFRBWmlBc0RQMjNLWHZBTm5PbF9FTUhGaTlvZ1VOTjVfQkV1QWFmMEtkQ1VFbWFSZld1VHMtRGdUdG9JY3BU?oc=5",
+    "title": "Chronic Kidney Disease Triples Tinnitus Risk, Study Finds",
+    "text": "Chronic Kidney Disease Triples Tinnitus Risk, Study Finds Seoul Economic Daily",
+    "author_name": "Seoul Economic Daily",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-14T21:43:41+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — kidney disease"
+    },
+    "collected_at": "2026-12-15T08:08:29+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "Study linking CKD to tinnitus risk; kidney angle",
+      "at": "2026-12-15T08:09:02+00:00"
+    }
+  },
+  {
+    "id": "rss:e5f879c3c874e992",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVjJQV2FpTkN4SGY5R3ZVSVZmTkJjUTg1WW96M2RtMGw1MmtTMWJHMkV0RnVqclNvNFZyOU1BZnBVUjJNLU1BZGhXTEduYW5MMnpTSTFobnpvVUNDX2pfVzNuUXpJOWVlWDh5bVIyeDJjNEIyaG5QZnlFVW0wZHBHem5kbzI5aHNtQjA4UlJINVJIcDVET3RXNmRJa0w?oc=5",
+    "title": "Legume and Soy Intake Showed Different MASLD Associations by HBV Status",
+    "text": "Legume and Soy Intake Showed Different MASLD Associations by HBV Status Bioengineer.org",
+    "author_name": "Bioengineer.org",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-15T05:51:51+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — liver disease"
+    },
+    "collected_at": "2026-12-15T08:08:29+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "Legume and soy intake with MASLD, stratified by HBV status",
+      "at": "2026-12-15T08:09:02+00:00"
+    }
+  },
+  {
+    "id": "rss:4f4cde3c29a6c47f",
+    "source": "rss",
+    "url": "https://www.kidney-international.org/article/S0085-2538(26)01059-8/fulltext?rss=yes",
+    "title": "The Role of CD38 in Immune-Mediated Kidney Diseases",
+    "text": "Cluster of differentiation 38 (CD38) is a transmembrane glycoprotein that plays a central role in immune signaling through both receptor-mediated interactions and enzymatic activity, and is highly expressed on plasmablasts, plasma cells, natural killer (NK) cells, and other immune cell subsets. CD38 contributes to the regulation of plasmablast and plasma cell biology, including proliferation and differentiation into antibody-secreting plasma cells. Antibodies targeting CD38 were first developed for the treatment of multiple myeloma; however, because of their ability to deplete plasmablasts and plasma cells, they are being explored in antibody-driven, immune-mediated kidney diseases such as immunoglobulin A nephropathy (IgAN), primary membranous nephropathy (PMN), and antibody-mediated rejection (AMR) following kidney transplantation.",
+    "author_name": "Kidney International (2026)",
     "author_handle": "",
     "author_url": "",
     "author_headline": "",
@@ -119,16 +282,16 @@
       "comments": 0
     },
     "extra": {
-      "feed": "Journal of Hepatology"
+      "feed": "Kidney International"
     },
-    "collected_at": "2026-12-15T05:09:59+00:00",
+    "collected_at": "2026-12-15T08:08:29+00:00",
     "triage": {
-      "score": 7.0,
+      "score": 6.0,
       "category": "research",
       "author_type": "organisation",
       "duplicate": false,
-      "reason": "Case series of liver injury from grey-market retatrutide peptides",
-      "at": "2026-12-15T05:10:08+00:00"
+      "reason": "Review of CD38 targeting in immune-mediated kidney diseases",
+      "at": "2026-12-15T08:09:02+00:00"
     }
   }
 ]

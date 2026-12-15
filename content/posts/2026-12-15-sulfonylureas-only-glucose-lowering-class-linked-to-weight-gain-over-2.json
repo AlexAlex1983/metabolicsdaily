@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-15-sulfonylureas-only-glucose-lowering-class-linked-to-weight-gain-over-2",
+  "headline": "Sulfonylureas only glucose-lowering class linked to weight gain over 2.5 years in type 2 diabetes",
+  "seo_title": "Sulfonylureas linked to weight gain; SGLT2i, GLP-1RA to loss",
+  "dek": "A target trial emulation of adults with type 2 diabetes found sustained SGLT2 inhibitor and GLP-1 receptor agonist use was associated with greater weight loss than DPP-4 inhibitors or sulfonylureas.",
+  "body": "Sustained use of sulfonylureas was the only one of four glucose-lowering drug classes associated with weight gain over 2.5 years in adults with type 2 diabetes, according to a study in Diabetes, Obesity & Metabolism.\n\nThe team, led by Caryn E S Oshiro, Stephanie A Hooker and Julie A Schmittdiel, used a target trial emulation framework. They ran six pairwise comparisons of SGLT2 inhibitors (SGLT2i), GLP-1 receptor agonists (GLP-1RA), sulfonylureas (SU) and DPP-4 inhibitors (DPP4i). The outcome was absolute and percent weight change at 2.5 years. Sample sizes ranged from 52,753 to 203,082 eligible index fills. Per-protocol analyses adjusted for baseline and time-varying confounders using Targeted Learning.\n\nSU use was associated with a gain of 2.0 to 2.1 lb. SGLT2i use was associated with a loss of 9.2 to 9.5 lb (4.3 to 4.4%), while GLP-1RA and DPP4i were also associated with weight loss. Adjusted mean differences for SGLT2i were largest against SU (-11.5 lb; -5.7%) and DPP4i (-6.1 lb; -3.0%), and smallest against GLP-1RA (-0.9 lb; -0.5%).\n\nThe authors said the SGLT2i versus GLP-1RA comparison should be interpreted cautiously, given the predominant use of older GLP-1RA and the absence of dual agonist use in the cohort. Secondary analyses compared SGLT2i with GLP-1RA to assess effect modification by baseline BMI category and sex. The authors concluded that the findings support individualised treatment selection for glycaemic and weight-related goals.",
+  "key_quote": "Sustained SGLT2i and GLP-1RA use were associated with greater weight loss than with DPP4i and SU.",
+  "tags": [
+    "type-2",
+    "diabetes",
+    "glp-1",
+    "obesity",
+    "therapeutics"
+  ],
+  "people": [
+    "Caryn E S Oshiro",
+    "Stephanie A Hooker",
+    "Julie A Schmittdiel"
+  ],
+  "for_patients": "In a large study of adults with type 2 diabetes, people who stayed on sulfonylureas gained a little weight over 2.5 years. Those on SGLT2 inhibitors or GLP-1 medicines lost weight.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-15T08:09:24+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43187287/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43187287",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43187287/",
+    "title": "Weight Change From Sustained Exposure to Four Classes of Glucose-Lowering Medications Over 2.5 Years.",
+    "author_name": "Caryn E S Oshiro, Stephanie A Hooker, Julie A Schmittdiel et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-14T00:00:00+00:00",
+    "extra": {
+      "journal": "Diabetes, obesity & metabolism",
+      "doi": "10.1111/dom.71670",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Caryn E S Oshiro"
+    }
+  },
+  "status": "ready"
+}
