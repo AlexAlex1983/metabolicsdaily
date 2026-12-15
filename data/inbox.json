@@ -1,5 +1,35 @@
 [
   {
+    "id": "rss:93ac1f5199232b91",
+    "source": "rss",
+    "url": "https://www.militarytimes.com/news/2026/12/14/tricare-permanently-expands-coverage-for-dialysis-patients/",
+    "title": "Tricare permanently expands coverage for dialysis patients",
+    "text": "Tricare permanently expands coverage for dialysis patients Military Times\n\nARTICLE PAGE TEXT:\nThe Defense Department has made a COVID-era Tricare benefit permanent, allowing beneficiaries with failing kidneys to receive dialysis — and related services — at approved, stand-alone end-stage renal disease clinics.\nIn a notice Thursday in the Federal Register, the Defense Health Agency (DHA) finalized a 2023 rule authorizing Tricare reimbursement for these facilities, known as ESRD clinics. Until then, Tricare covered only dialysis at these stand-alone clinics, excluding separate services like nursing care.\nThe final rule allows all services and establishes a reimbursement system that eases billing for providers.\n“Permanently adopting freestanding ESRD facilities as a type of TRICARE-authorized institutional provider and implementing an ESRD-specific reimbursement system will help ensure beneficiaries receive critical dialysis services,” DHA officials said in the notice.\nThe department said the benefit would give beneficiaries with end-stage kidney failure easier access to treatment. Kidney issues — including chronic kidney disease — were one of several complications of COVID-19.\nDialysis treatments filter blood for patients with kidney failure who are awaiting a transplant or experiencing end-stage disease.\nUnder the new rule, patients may receive treatment at a freestanding dialysis center that meets Medicare certification requirements and expect dialysis, nursing services and use of treatment rooms to be covered.\nTreatment will be categorized as outpatient specialty care for cost-sharing purposes under Tricare. The military health system estimates that in fiscal 2024 it covered 31,379 dialysis sessions at a cost of roughly $3.24 million.\nAs part of the rulemaking process, the agency solicited public input before finalizing the rule. It received one comment from a dialysis provider that “expressed strong support.”\nThe commenter said the rule would ensure that Tricare beneficiaries “receive these life sustaining services” and would improve access to care.\nPatricia Kime is a senior writer covering military and veterans health care, medicine and personnel issues.",
+    "author_name": "Military Times",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-14T23:14:54+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — kidney disease",
+      "page_fetched": true
+    },
+    "collected_at": "2026-12-15T08:08:29+00:00",
+    "triage": {
+      "score": 7.0,
+      "category": "policy",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "Tricare permanently expands dialysis coverage; kidney access policy news.",
+      "at": "2026-12-15T08:24:44+00:00"
+    }
+  },
+  {
     "id": "rss:82cc3009ba064422",
     "source": "rss",
     "url": "https://www.journal-of-hepatology.eu/article/S0168-8278(26)03153-3/fulltext?rss=yes",
@@ -20,41 +50,12 @@
     },
     "collected_at": "2026-12-15T05:09:59+00:00",
     "triage": {
-      "score": 7.0,
+      "score": 6.0,
       "category": "research",
       "author_type": "organisation",
       "duplicate": false,
-      "reason": "Drug-induced liver injury from grey-market retatrutide peptides, Journal of Hepatology",
-      "at": "2026-12-15T08:08:42+00:00"
-    }
-  },
-  {
-    "id": "rss:a1b8a8e0b050c545",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQV3UzRDE4UjUzeWcyVzBhcDQ5QWhLcXFjV2s2cTAwWDdIakhjenV2clJ4YjBtX3FobDViX1VwZE1LSGtGR3hPSU1PcDhyZjdadHJuc0ZSOU5RdXRHSGhTODhRcm1xMVZzb0toSW4tbmF3WmxVVi1Ib1hvZFBxSU92aHUxMUI3N1BhQ3JzNEFoTVRIdENWSEd4LU9pbzdKVEw4T05aS2dWaGN5bmg0dHE1ZVpoVk94WnM?oc=5",
-    "title": "AstraZeneca agrees to acquire obesity drugmaker Rhythm for $11.2 billion",
-    "text": "AstraZeneca agrees to acquire obesity drugmaker Rhythm for $11.2 billion Reuters",
-    "author_name": "Reuters",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-15T07:16:42+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — obesity"
-    },
-    "collected_at": "2026-12-15T08:08:29+00:00",
-    "triage": {
-      "score": 7.0,
-      "category": "events",
-      "author_type": "media",
-      "duplicate": false,
-      "reason": "AstraZeneca agrees $11.2bn acquisition of obesity drugmaker Rhythm",
-      "at": "2026-12-15T08:08:42+00:00"
+      "reason": "Case series of liver injury from grey-market retatrutide peptides; safety signal.",
+      "at": "2026-12-15T08:24:44+00:00"
     }
   },
   {
@@ -78,41 +79,12 @@
     },
     "collected_at": "2026-12-15T08:08:29+00:00",
     "triage": {
-      "score": 7.0,
+      "score": 6.0,
       "category": "research",
       "author_type": "media",
       "duplicate": false,
-      "reason": "Real-world tirzepatide weight loss versus trial results, notable comparison",
-      "at": "2026-12-15T08:08:54+00:00"
-    }
-  },
-  {
-    "id": "rss:93ac1f5199232b91",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOR3RfRXpEVV9odzdXanJiLUR5VUs0T3loTjFEM2tkZzJBTTlKcUh6V1R5b29scjdQV1hHWDRtN2pJMG95WC1RU1ZCVm9kejhxT3BfYVBmTmVuQWdPMzVLLS1OVV9RTTQ1aGR3Zkx1TGo3czJyMkhvaG01aUVzcFRZTm8xRUNrLTRQWXJlYkRrZy11VnFxZE5FYndTLXZNVUkydmpNREFROGQ?oc=5",
-    "title": "Tricare permanently expands coverage for dialysis patients",
-    "text": "Tricare permanently expands coverage for dialysis patients Military Times",
-    "author_name": "Military Times",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-14T23:14:54+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — kidney disease"
-    },
-    "collected_at": "2026-12-15T08:08:29+00:00",
-    "triage": {
-      "score": 7.0,
-      "category": "policy",
-      "author_type": "media",
-      "duplicate": false,
-      "reason": "Permanent Tricare dialysis coverage expansion is a substantive policy decision",
-      "at": "2026-12-15T08:08:54+00:00"
+      "reason": "Real-world tirzepatide weight loss smaller than trials; news summary, no detail.",
+      "at": "2026-12-15T08:24:44+00:00"
     }
   },
   {
@@ -145,8 +117,8 @@
       "category": "research",
       "author_type": "organisation",
       "duplicate": false,
-      "reason": "UK Biobank circadian imbalance index and type 2 diabetes risk cohort",
-      "at": "2026-12-15T08:08:42+00:00"
+      "reason": "UK Biobank cohort linking circadian imbalance to type 2 diabetes risk.",
+      "at": "2026-12-15T08:24:44+00:00"
     }
   },
   {
@@ -174,124 +146,8 @@
       "category": "voices",
       "author_type": "organisation",
       "duplicate": false,
-      "reason": "Advocacy piece on CGM coverage gap for type 2 diabetes; no new data",
-      "at": "2026-12-15T08:08:42+00:00"
-    }
-  },
-  {
-    "id": "rss:fcb642ef665f0385",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWGFsU0hSNjY1OWtKakdROS1ZWTNxV1oxNXc5eUpncXBZUmN1VkxBUEQ4VEN2Vkd3aWVZTTlLWW9ndG93YU1aY2JGUjlfWUx1elZfVkUzeVdXWWpUUU1LYzlzbWdKWExKczhwUHFYSGdzcllZclRTNzdiT05sN1dlRnA0a2hWbnRnNThKclljV0liN3AwT2VaNUlsZTNUMUdINzNSQjNpdw?oc=5",
-    "title": "Number of missing or replaced teeth tied to chronic kidney disease risk",
-    "text": "Number of missing or replaced teeth tied to chronic kidney disease risk Bite Magazine",
-    "author_name": "Bite Magazine",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-14T22:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — kidney disease"
-    },
-    "collected_at": "2026-12-15T08:08:29+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "research",
-      "author_type": "media",
-      "duplicate": false,
-      "reason": "Observational link between missing teeth and CKD risk",
-      "at": "2026-12-15T08:09:02+00:00"
-    }
-  },
-  {
-    "id": "rss:374c60d3819a9c47",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOM3U0b3FPcUtNQWhieVF6Q01CRmwtSVhJUHVHNl8wdkgwTUk3WmlaLUtGV0VkYTd5MmM3SmcyUXBBd01vVkNJUWRIa281eTdlTjdZU18yN0JwMlRfTjQ0T2REaFRBWmlBc0RQMjNLWHZBTm5PbF9FTUhGaTlvZ1VOTjVfQkV1QWFmMEtkQ1VFbWFSZld1VHMtRGdUdG9JY3BU?oc=5",
-    "title": "Chronic Kidney Disease Triples Tinnitus Risk, Study Finds",
-    "text": "Chronic Kidney Disease Triples Tinnitus Risk, Study Finds Seoul Economic Daily",
-    "author_name": "Seoul Economic Daily",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-14T21:43:41+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — kidney disease"
-    },
-    "collected_at": "2026-12-15T08:08:29+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "research",
-      "author_type": "media",
-      "duplicate": false,
-      "reason": "Study linking CKD to tinnitus risk; kidney angle",
-      "at": "2026-12-15T08:09:02+00:00"
-    }
-  },
-  {
-    "id": "rss:e5f879c3c874e992",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVjJQV2FpTkN4SGY5R3ZVSVZmTkJjUTg1WW96M2RtMGw1MmtTMWJHMkV0RnVqclNvNFZyOU1BZnBVUjJNLU1BZGhXTEduYW5MMnpTSTFobnpvVUNDX2pfVzNuUXpJOWVlWDh5bVIyeDJjNEIyaG5QZnlFVW0wZHBHem5kbzI5aHNtQjA4UlJINVJIcDVET3RXNmRJa0w?oc=5",
-    "title": "Legume and Soy Intake Showed Different MASLD Associations by HBV Status",
-    "text": "Legume and Soy Intake Showed Different MASLD Associations by HBV Status Bioengineer.org",
-    "author_name": "Bioengineer.org",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-15T05:51:51+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — liver disease"
-    },
-    "collected_at": "2026-12-15T08:08:29+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "research",
-      "author_type": "media",
-      "duplicate": false,
-      "reason": "Legume and soy intake with MASLD, stratified by HBV status",
-      "at": "2026-12-15T08:09:02+00:00"
-    }
-  },
-  {
-    "id": "rss:4f4cde3c29a6c47f",
-    "source": "rss",
-    "url": "https://www.kidney-international.org/article/S0085-2538(26)01059-8/fulltext?rss=yes",
-    "title": "The Role of CD38 in Immune-Mediated Kidney Diseases",
-    "text": "Cluster of differentiation 38 (CD38) is a transmembrane glycoprotein that plays a central role in immune signaling through both receptor-mediated interactions and enzymatic activity, and is highly expressed on plasmablasts, plasma cells, natural killer (NK) cells, and other immune cell subsets. CD38 contributes to the regulation of plasmablast and plasma cell biology, including proliferation and differentiation into antibody-secreting plasma cells. Antibodies targeting CD38 were first developed for the treatment of multiple myeloma; however, because of their ability to deplete plasmablasts and plasma cells, they are being explored in antibody-driven, immune-mediated kidney diseases such as immunoglobulin A nephropathy (IgAN), primary membranous nephropathy (PMN), and antibody-mediated rejection (AMR) following kidney transplantation.",
-    "author_name": "Kidney International (2026)",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-14T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Kidney International"
-    },
-    "collected_at": "2026-12-15T08:08:29+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "research",
-      "author_type": "organisation",
-      "duplicate": false,
-      "reason": "Review of CD38 targeting in immune-mediated kidney diseases",
-      "at": "2026-12-15T08:09:02+00:00"
+      "reason": "Charity commentary on CGM coverage gaps for type 2 diabetes.",
+      "at": "2026-12-15T08:24:44+00:00"
     }
   }
 ]
