@@ -48,5 +48,10 @@
       "first_author": "Neha Parimi"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-15T08:00:16+00:00",
+  "shared": {
+    "x": "2132747874874069308",
+    "x_at": "2026-12-15T08:01:32+00:00"
+  }
 }
