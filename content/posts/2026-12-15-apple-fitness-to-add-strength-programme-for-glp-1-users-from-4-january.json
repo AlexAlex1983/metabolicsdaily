@@ -1,5 +1,5 @@
 {
-  "slug": "2026-12-14-apple-fitness-to-add-strength-programme-for-glp-1-users-from-4-january",
+  "slug": "2026-12-15-apple-fitness-to-add-strength-programme-for-glp-1-users-from-4-january",
   "headline": "Apple Fitness+ to add strength programme for GLP-1 users from 4 January",
   "seo_title": "Apple Fitness+ adds strength programme for GLP-1 users",
   "dek": "Apple has announced a Fitness+ programme for people using a GLP-1, alongside a new Gym Strength feature released with iOS 27.3.",
@@ -38,5 +38,7 @@
       "page_fetched": true
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-15T10:45:14+00:00",
+  "shared": {}
 }
