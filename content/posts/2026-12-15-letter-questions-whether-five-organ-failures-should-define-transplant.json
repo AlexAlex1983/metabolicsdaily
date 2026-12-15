@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-15-letter-questions-whether-five-organ-failures-should-define-transplant",
+  "headline": "Letter questions whether five organ failures should define transplant futility in ACLF",
+  "seo_title": "Five organ failures in ACLF: futility threshold questioned",
+  "dek": "Writers of a letter in the Journal of Hepatology say available data cannot establish five organ failures as a futility threshold for liver transplantation in ACLF.",
+  "body": "A letter published in the Journal of Hepatology responds to the CHANCE study by Gustot et al., which the letter's authors describe as the first prospective study worldwide to evaluate liver transplantation (LT) in patients with cirrhosis and severe acute-on-chronic liver failure (ACLF).\n\nAccording to the letter, the CHANCE authors reported that LT was associated with markedly improved survival in patients with ACLF-2/3 compared with those who did not undergo LT.\n\nThe letter's authors note that the study's abstract expresses caution about routine LT in patients with five or six organ failures, while the Highlights section describes transplant outcomes in this subgroup as \"unacceptable\". They said they fully agree that patients with five or more organ failures are a high-risk population, but argued that the available data are insufficient to define five organ failures as a threshold for LT futility.",
+  "key_quote": "we believe the available data are insufficient to define 5 OFs as a threshold for LT futility",
+  "tags": [
+    "liver",
+    "cirrhosis",
+    "transplant",
+    "trial"
+  ],
+  "people": [
+    "Gustot"
+  ],
+  "for_patients": "Doctors writing in a medical journal say there is not enough evidence to set five failing organs as the point at which liver transplant is pointless in acute-on-chronic liver failure, though they agree these patients are at high risk.",
+  "category": "voices",
+  "score": 6.0,
+  "created_at": "2026-12-15T20:09:31+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.journal-of-hepatology.eu/article/S0168-8278(26)02932-6/fulltext?rss=yes"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:d4226c6e18caec69",
+    "source": "rss",
+    "url": "https://www.journal-of-hepatology.eu/article/S0168-8278(26)02932-6/fulltext?rss=yes",
+    "title": "Five organ failures in ACLF: A marker of high risk or a futility threshold?",
+    "author_name": "Journal of Hepatology (2026)",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-15T00:00:00+00:00",
+    "extra": {
+      "feed": "Journal of Hepatology"
+    }
+  },
+  "status": "ready"
+}
