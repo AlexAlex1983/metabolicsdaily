@@ -125,6 +125,21 @@ def main(argv: list[str]) -> int:
     elif cmd == "linkedin-digest":
         from . import linkedin_digest
         linkedin_digest.run(force=len(argv) > 1 and argv[1] == "force")
+    elif cmd == "top10":
+        # top10 create [YYYY-MM] [force] · top10 approve [YYYY-MM] (reviewer in env TOP10_REVIEWER)
+        # · top10 preview [YYYY-MM] (PDFs marked FOR REVIEW into ./top10-preview)
+        from pathlib import Path
+        from . import top10
+        sub = argv[1] if len(argv) > 1 else "create"
+        month = next((a for a in argv[2:] if len(a) == 7 and a[4] == "-"), None)
+        if sub == "create":
+            top10.create(month, force="force" in argv[2:])
+        elif sub == "approve":
+            if not top10.approve(month, os.environ.get("TOP10_REVIEWER", "").strip()):
+                return 2
+        if sub in ("create", "preview"):
+            for p in top10.preview(month, Path("top10-preview")):
+                log.info("Top 10 preview PDF: %s", p)
     elif cmd == "newsletter":
         from . import newsletter
         newsletter.run(force=len(argv) > 1 and argv[1] == "force")

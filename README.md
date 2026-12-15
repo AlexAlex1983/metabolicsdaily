@@ -121,6 +121,16 @@ Articles go out one at a time at fixed slots (`publishing.slots` in `config/sett
 - Runs are started by the **Slot clock** workflow (`slot-clock.yml`, `scripts/slot_clock.py`), not by GitHub cron (which was often hours late or skipped). It waits inside a runner, starts Pipeline at each time in `publishing.slots` (publish-slot) and `publishing.write_times` (write), and hands over to a fresh copy of itself every ~5h40m; a 2-hourly cron restarts it if the chain breaks. Times are local (`publishing.timezone`), so summer time needs no change. To change times, edit settings.yaml only. To restart the clock by hand: Actions → Slot clock → Run workflow.
 - To go back to publishing straight away, delete `slots` from settings.yaml.
 
+## Monthly Top 10 (free PDF, lead magnet)
+
+"Top 10 in Metabolic Health": the month's ten most important studies and decisions in two pages, offered free at **/top10/** in return for a newsletter sign-up (`metabolicsdaily/top10.py`, settings `top10`). Same engine as LungDaily's.
+
+- **1st of each month** the **Top 10** workflow picks last month's best New Paper Alert and Approvals & Trials articles (no thin items, no duplicate stories, max 2 per journal, max 3 per topic), writes a short summary and a "why it matters" line for each from our own fact-checked article (any number not in the article is caught by code), and saves `content/top10/YYYY-MM.json` as **review**. The PDF preview (marked FOR REVIEW) is under **Artifacts** on the run page. First edition: December 2026, on 1 January 2027.
+- **Review:** the reviewer reads the PDF. To fix a line, edit the JSON on GitHub. To force an article in or out, add `"top10_include": true` or `"top10_exclude": true` to its post file and run **create** with force.
+- **Approve:** Actions → Top 10 → Run workflow → `approve` (+ reviewer name, printed on the PDF). The site rebuilds: `/top10/2026-12.pdf`, `/top10/latest.pdf`, the sign-up page and a "Free PDF" box on the home page and under every article. The newsletter text is emailed to the editor inbox (SMTP secrets) to paste into beehiiv.
+- **One-off beehiiv setup:** Settings → Welcome email: add "Your free Top 10: https://metabolicsdaily.com/top10/latest.pdf".
+- Social posts then say "Free monthly Top 10 studies (PDF): …/top10/" instead of the weekly-digest line (`top10.social_cta`).
+
 ## Day-to-day
 
 - **Nothing is required day to day:** the pipeline runs, publishes and reports to you on Telegram.
