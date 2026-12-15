@@ -48,5 +48,10 @@
       "first_author": "Caryn E S Oshiro"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-15T09:00:26+00:00",
+  "shared": {
+    "x": "2132762946724139294",
+    "x_at": "2026-12-15T09:01:26+00:00"
+  }
 }
