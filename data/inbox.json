@@ -1,1 +1,134 @@
-[]
+[
+  {
+    "id": "pubmed:43187287",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43187287/",
+    "title": "Weight Change From Sustained Exposure to Four Classes of Glucose-Lowering Medications Over 2.5 Years.",
+    "text": "AIMS: To evaluate weight changes associated with initiation and sustained use of four glucose-lowering medication classes in adults with Type 2 diabetes (T2D), and to assess effect modification by sex and baseline BMI. MATERIALS AND METHODS: Using a target trial emulation framework, we conducted six pairwise comparisons of sodium-glucose co-transporter 2 inhibitor (SGLT2i), glucagon-like peptide-1 receptor agonist (GLP-1RA), sulfonylureas (SU) and dipeptidyl peptidase-4 inhibitors (DPP4i) on absolute and percent weight change at 2.5 years in adults with T2D, adjusting for baseline and time-varying confounders in per-protocol analyses with Targeted Learning. Sample sizes in the six comparisons ranged from 52 753 to 203 082 eligible index fills. Secondary analyses comparing SGLT2i to GLP-1RA evaluated effect modification by baseline BMI category and sex. RESULTS: At 2.5 years, sustained use of SU was the only class associated with weight gain (+2.0 to +2.1 lb); SGLT2i (-9.2 to -9.5 lb., -4.3 to -4.4%), GLP-1RA and DPP4i were associated with weight loss. Adjusted mean differences (95% CI) for SGLT2i were largest versus SU (-11.5 lb. [-11.9, -11.2]; -5.7% [-5.8, -5.5]) and DPP4i (-6.1 lb. [-6.6, -5.5]; -3.0% [-3.2, -2.7]), and smallest versus GLP-1RA (-0.9 lb. [-1.4, -0.5]; -0.5% [-0.7, -0.3]). CONCLUSIONS: Sustained SGLT2i and GLP-1RA use were associated with greater weight loss than with DPP4i and SU. The SGLT2i versus GLP-1RA comparison should be interpreted cautiously given the predominant use of older GLP-1RA and the lack of dual agonist use in this cohort. Findings support individualized treatment selection for glycaemic and weight-related goals.",
+    "author_name": "Caryn E S Oshiro, Stephanie A Hooker, Julie A Schmittdiel et al.",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-14T00:00:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "journal": "Diabetes, obesity & metabolism",
+      "doi": "10.1111/dom.71670",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Caryn E S Oshiro"
+    },
+    "collected_at": "2026-12-15T05:09:59+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "person",
+      "duplicate": false,
+      "reason": "Target trial emulation of weight change across four T2D drug classes",
+      "at": "2026-12-15T05:10:08+00:00"
+    }
+  },
+  {
+    "id": "pubmed:43187222",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43187222/",
+    "title": "Circadian imbalance and risk of type 2 diabetes: a comprehensive analysis from population cohort to molecular insights.",
+    "text": "BACKGROUND: Circadian disruption has been increasingly recognized as a contributor to metabolic dysfunction; however, the combined impact of lifestyle-related circadian imbalance and genetic susceptibility on type 2 diabetes (T2D) risk remains unclear. OBJECTIVE: To investigate the association between a composite Circadian Imbalance Index (CII) and incident T2D, evaluate its interaction with genetic susceptibility and explore potential biomarker pathways underlying this association. METHODS: This prospective cohort study included 259 449 participants from the UK Biobank (UKB). The primary outcome was incident T2D. The CII (0-5 points) was constructed using five circadian-related factors. Cox proportional hazards models were used to evaluate associations of CII and T2D genetic susceptibility with incident T2D. We further assessed joint associations and interactions between CII and polygenic risk score (PRS). Sensitivity analyses were conducted to evaluate the robustness of findings. Exploratory mediation analyses were performed to identify potential multi-omics biomarker pathways. RESULTS: During a mean follow-up of 16.01 years, 15 839 incident T2D were identified. Higher CII was significantly associated with increased T2D risk. A positive additive interaction was observed between high CII and high PRS, with 22% of the excess risk attributable to their interaction. Exploratory mediation analyses identified several multi-omics biomarkers statistically associated with the relationship between CII and T2D. CONCLUSIONS: Circadian imbalance was independently associated with incident T2D, with excess joint risk observed among individuals with higher genetic susceptibility. These findings suggest that targeting circadian-related behaviors may represent a potential strategy for T2D prevention, although further interventional studies are needed.",
+    "author_name": "Jinghe Li, Jiaxing Ke, Genlong Bai et al.",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-14T00:00:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "journal": "BMJ open diabetes research & care",
+      "doi": "10.1136/bmjdrc-2026-006591",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Jinghe Li"
+    },
+    "collected_at": "2026-12-15T05:09:59+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "person",
+      "duplicate": false,
+      "reason": "UK Biobank circadian imbalance index and incident type 2 diabetes",
+      "at": "2026-12-15T05:10:08+00:00"
+    }
+  },
+  {
+    "id": "pubmed:43184927",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43184927/",
+    "title": "Development of the International Cardio-Renal Risk Assessment and Stratification (ICRAS) Tool Informed by Systematic Review, Meta-analysis and Meta-regression.",
+    "text": "INTRODUCTION: Persons with type 2 diabetes mellitus (T2DM) have an increased risk of coronary heart disease (CHD), major adverse cardiovascular events (MACE), and diabetic kidney disease (DKD), including end-stage renal disease (ESRD). Early risk stratification is crucial for guiding prevention and optimizing outcomes. This study aimed to develop a comprehensive, evidence-based risk assessment tool to stratify the risk of CHD, MACE, and DKD in persons with T2DM. METHODS: A systematic review and meta-analysis was conducted in PubMed, Web of Science, Scopus, Embase, Cochrane Library, and other databases to identify biomarkers/risk factors predicting CHD, MACE, and DKD/ESRD in persons with T2DM. Statistically and clinically relevant meta-regression coefficients were standardized and transformed into relative predictor weights, then evaluated using a publicly available individual patient dataset (IPD). Three meetings of key opinion leaders (KOLs) assessed the direction, magnitude, and clinical significance of prioritized predictors, refined their relative weighting, and classified them as mandatory or optional. The resulting weighted scores were incorporated into the respective risk-prediction algorithms. RESULTS: Of 17,948 articles screened, 431 studies [CHD: 192; DKD: 102 (including ESRD); both DKD and CHD/MACE: 137] were included. The meta-analysis identified 18 biomarkers and risk factors significantly associated with the development and progression of CHD, MACE, and DKD/ESRD in persons with T2DM. Regression analysis identified nine factors associated with CHD/MACE and seven with DKD (including ESRD) development. Three algorithms were developed to generate a comprehensive risk score. CONCLUSION: This study synthesizes evidence from a systematic review, meta-analysis, meta-regression, and KOLs' recommendations to support the development of the International Cardio-Renal Risk Assessment and Stratification (ICRAS) Tool for persons with T2DM. By combining these predictors, this tool may enable early risk stratification for CHD, MACE, and DKD. However, prospective validation and real-world evaluation are warranted to establish its clinical utility and guide implementation at the grassroots level.",
+    "author_name": "Sanjay Kalra, Viswanathan Mohan, Atul Dhingra et al.",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-14T00:00:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "journal": "Diabetes therapy : research, treatment and education of diabetes and related disorders",
+      "doi": "10.1007/s13300-026-01930-z",
+      "pub_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "first_author": "Sanjay Kalra"
+    },
+    "collected_at": "2026-12-15T05:09:59+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "person",
+      "duplicate": false,
+      "reason": "Meta-analysis-based cardio-renal risk tool for type 2 diabetes",
+      "at": "2026-12-15T05:10:08+00:00"
+    }
+  },
+  {
+    "id": "rss:82cc3009ba064422",
+    "source": "rss",
+    "url": "https://www.journal-of-hepatology.eu/article/S0168-8278(26)03153-3/fulltext?rss=yes",
+    "title": "A case series of drug-induced liver injury following recent use of grey-market peptides containing retatrutide in Victoria, Australia.",
+    "text": "Retatrutide is an investigational triple agonist (GLP-1/GIP/glucagon). Phase 2 and 3 trials have demonstrated substantial reductions in body weight and hepatic fat fraction with an acceptable safety profile(1–3). It has not received Food and Drug Administration (FDA) approval, and its use remains confined to clinical trials. Nevertheless, online marketplaces have proliferated with unregulated \"peptide\" products purportedly containing retatrutide, sold without prescription, pharmacovigilance or medical supervision.",
+    "author_name": "Journal of Hepatology (2026)",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-14T00:00:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Journal of Hepatology"
+    },
+    "collected_at": "2026-12-15T05:09:59+00:00",
+    "triage": {
+      "score": 7.0,
+      "category": "research",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "Case series of liver injury from grey-market retatrutide peptides",
+      "at": "2026-12-15T05:10:08+00:00"
+    }
+  }
+]
