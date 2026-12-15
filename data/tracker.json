@@ -348,5 +348,17 @@
     "date_basis": "event",
     "v": 1,
     "at": "2026-12-14T14:00:17+00:00"
+  },
+  "2026-12-15-us-reps-joyce-and-schrier-introduce-bill-to-keep-cgms-and-insulin-pump": {
+    "kind": "policy",
+    "body": "Reps. John Joyce (R-Pa.) and Kim Schrier (D-Wash.)",
+    "subject": "Access to Continuous Glucose Monitors and Insulin Pumps Act",
+    "condition": "diabetes",
+    "country": "US",
+    "outcome": "proposed / consultation",
+    "date": "2026-12-15",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-15T06:00:16+00:00"
   }
 }

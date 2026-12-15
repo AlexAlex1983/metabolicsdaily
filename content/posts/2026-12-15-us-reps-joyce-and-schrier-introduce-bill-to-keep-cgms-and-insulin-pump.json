@@ -1,5 +1,5 @@
 {
-  "slug": "2026-12-14-us-reps-joyce-and-schrier-introduce-bill-to-keep-cgms-and-insulin-pump",
+  "slug": "2026-12-15-us-reps-joyce-and-schrier-introduce-bill-to-keep-cgms-and-insulin-pump",
   "headline": "US Reps Joyce and Schrier introduce bill to keep CGMs and insulin pumps out of Medicare competitive bidding",
   "seo_title": "Bill would exempt CGMs and insulin pumps from bidding",
   "dek": "The bipartisan Access to Continuous Glucose Monitors and Insulin Pumps Act would exclude the devices from Medicare's competitive bidding programme for five years, according to AAHomecare.",
@@ -47,5 +47,10 @@
       "page_fetched": true
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-15T06:00:13+00:00",
+  "shared": {
+    "x": "2132717577436602409",
+    "x_at": "2026-12-15T06:01:09+00:00"
+  }
 }
