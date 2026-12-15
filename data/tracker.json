@@ -372,5 +372,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-15T10:30:20+00:00"
+  },
+  "2026-12-15-tricare-makes-covid-era-dialysis-coverage-at-stand-alone-clinics-perma": {
+    "kind": "policy",
+    "body": "Defense Health Agency",
+    "subject": "",
+    "condition": "end-stage renal disease",
+    "country": "",
+    "outcome": "adopted / enacted",
+    "date": "2026-12-15",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-15T13:00:25+00:00"
   }
 }
