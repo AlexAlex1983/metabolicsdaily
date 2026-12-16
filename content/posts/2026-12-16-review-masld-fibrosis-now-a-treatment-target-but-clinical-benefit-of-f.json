@@ -49,5 +49,7 @@
       "first_author": "Eliabe S Abreu"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-16T13:00:14+00:00",
+  "shared": {}
 }
