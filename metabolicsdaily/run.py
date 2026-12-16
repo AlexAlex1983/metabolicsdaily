@@ -23,7 +23,9 @@
   python -m metabolicsdaily.run reshares         check X for shares of Metabolics Daily now and print the sharing-loop report
   python -m metabolicsdaily.run tracker [N]      read up to N published Approvals/Policy articles into the open-data tracker
   python -m metabolicsdaily.run qa-invite [force]  email this week's Q&A invitation drafts to the editor
-  python -m metabolicsdaily.run week-review [force]  The Week in Review (Wednesdays; force = now, published at once)
+  python -m metabolicsdaily.run week-review [force|draft]  The Week in Review (Wednesdays; force = now, published at once;
+                                               draft = now, on the site but X/LinkedIn held)
+  python -m metabolicsdaily.run week-review-share <slug>  release a held Review to X and LinkedIn
   python -m metabolicsdaily.run release <slug> publish a held article
   python -m metabolicsdaily.run discard <slug> drop a held article
 """
@@ -157,14 +159,22 @@ def main(argv: list[str]) -> int:
         build.build()
     elif cmd == "week-review":
         from . import week_review
-        slug = week_review.make(force=len(argv) > 1 and argv[1] == "force")
-        if slug and len(argv) > 1 and argv[1] == "force":   # manual run: publish straight away
+        mode = argv[1] if len(argv) > 1 else ""
+        slug = week_review.make(force=mode in ("force", "draft"))
+        if slug and mode == "draft":       # on the site now, X / LinkedIn wait for week-review-share
+            week_review.publish_draft(slug)
+        elif slug and mode == "force":     # manual run: publish straight away
             rec = process.read_json(process.POSTS / f"{slug}.json", None)
             if rec:
                 process.publish_record(rec)
         build.build()
         amplify.run()
         return 0 if slug else 2
+    elif cmd == "week-review-share" and len(argv) > 1:
+        from . import week_review
+        ok = week_review.share(argv[1])
+        amplify.run()
+        return 0 if ok else 2
     elif cmd == "qa-invite":
         from . import qa_invite
         qa_invite.run(force=len(argv) > 1 and argv[1] == "force")

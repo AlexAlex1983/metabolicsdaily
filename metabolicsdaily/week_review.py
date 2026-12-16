@@ -274,3 +274,53 @@ def x_text(rec: dict, hashtags: list[str]) -> str:
 def linkedin_lines(rec: dict) -> list[str]:
     """One "🔹 label: headline" line per story, for the LinkedIn post."""
     return [f"🔹 {it['label']}: {it['headline']}" for it in (rec.get("review") or {}).get("items") or []]
+
+
+HELD = "held for the editor"
+
+
+def publish_draft(slug: str) -> dict | None:
+    """Put a made Review on the site now, but hold X / LinkedIn / Bluesky until share() (editor checks
+    the text first). Writes the post texts to the run summary."""
+    import os
+    from .util import POSTS
+    path = POSTS / f"{slug}.json"
+    rec = read_json(path, None)
+    if not rec:
+        return None
+    rec["status"] = "published"
+    rec["published_at"] = now().isoformat(timespec="seconds")
+    rec["shared"] = {"x": HELD, "linkedin": HELD, "bluesky": HELD}
+    write_json(path, rec)
+    base = settings()["site"]["base_url"].rstrip("/")
+    url = f"{base}/news/{slug}/"
+    from . import amplify, linkedin_share
+    acfg = settings()["amplify"]
+    tags = [amplify.HASHTAGS[t][1:] for t in rec.get("tags") or [] if t in amplify.HASHTAGS][:3]
+    text = (f"# {rec['headline']}\n\n{url}\n\nslug: {slug}\n\n## Article\n\n{rec['dek']}\n\n{rec['body']}\n\n"
+            f"## X post\n\n```\n{amplify.x_text(rec, url, acfg, settings()['site'])}\n```\n\n"
+            f"## LinkedIn post\n\n```\n{linkedin_share.plain_text(rec, url, tags)}\n```\n")
+    summary = os.environ.get("GITHUB_STEP_SUMMARY")
+    if summary:
+        with open(summary, "a", encoding="utf-8") as f:
+            f.write(text)
+    log.info("Week in Review on the site, social posts held: %s", url)
+    return rec
+
+
+def share(slug: str) -> bool:
+    """Release a held Review to X / LinkedIn / Bluesky (they post in this run's social steps)."""
+    from .process import AMPLIFY_QUEUE
+    from .util import POSTS
+    path = POSTS / f"{slug}.json"
+    rec = read_json(path, None)
+    if not rec or rec.get("kind") != KIND:
+        log.warning("Week in Review share: %s not found", slug)
+        return False
+    rec["shared"] = {k: v for k, v in (rec.get("shared") or {}).items() if v != HELD}
+    write_json(path, rec)
+    q = read_json(AMPLIFY_QUEUE, [])
+    if slug not in q:
+        write_json(AMPLIFY_QUEUE, q + [slug])
+    log.info("Week in Review released to X and LinkedIn: %s", slug)
+    return True

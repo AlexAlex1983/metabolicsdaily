@@ -525,6 +525,17 @@ assert _xt.startswith("The Week in Review") and "1. " in _xt and "http" not in _
 _lt = _ls2.plain_text(_wrec, "https://metabolicsdaily.com/news/x/", ["Diabetes"])
 assert _lt.count("🔹") == len(_wrec["review"]["items"]) and "Read more: https://metabolicsdaily.com/news/x/" in _lt, _lt
 (POSTS / f"{_ws}.json").unlink()   # later checks count articles
+# draft mode: on the site, X/LinkedIn held until week-review-share
+(DATA / "week_review.json").unlink()
+_wd = _wr.make(force=True); _wdr = _wr.publish_draft(_wd)
+assert _wdr["status"] == "published" and _wdr["shared"]["linkedin"] == _wr.HELD
+assert _ls2.run_pending() == 0 or "linkedin" in json.loads((POSTS / f"{_wd}.json").read_text())["shared"]
+assert _wr.share(_wd) and "linkedin" not in json.loads((POSTS / f"{_wd}.json").read_text())["shared"]
+assert _wd in read_json(DATA / "amplify_queue.json", [])
+(POSTS / f"{_wd}.json").unlink()
+from metabolicsdaily.process import AMPLIFY_QUEUE as _aq
+from metabolicsdaily.util import write_json as _wj
+_wj(_aq, [s for s in read_json(_aq, []) if s != _wd])
 print("OK week in review")
 # monthly report (needs >= 10 articles in a finished month)
 from metabolicsdaily.reports import build_reports as _br

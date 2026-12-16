@@ -7,9 +7,9 @@ on:
   workflow_dispatch:
     inputs:
       action:
-        description: "all = full run · publish-slot = publish one ready article if a slot is due · write = collect + write into ready queue · release/discard = act on a held article · build = rebuild site only · linkedin-test = send one sample to Make · check-handles = look up X handles given in slug (comma-separated) · add-image = download image_url as the picture for slug, then build · from-url = write an article from the page at url (press release, announcement) and publish it at the next slot · qa = publish the email Q&A file given in slug (content/qa/<name>.md) · featured-test = send one sample featured email to editor@ only · tracker = fill the open-data tracker from published Approvals/Policy articles (backfill), then build · week-review = write The Week in Review now (any day) and publish it at once"
+        description: "all = full run · publish-slot = publish one ready article if a slot is due · write = collect + write into ready queue · release/discard = act on a held article · build = rebuild site only · linkedin-test = send one sample to Make · check-handles = look up X handles given in slug (comma-separated) · add-image = download image_url as the picture for slug, then build · from-url = write an article from the page at url (press release, announcement) and publish it at the next slot · qa = publish the email Q&A file given in slug (content/qa/<name>.md) · featured-test = send one sample featured email to editor@ only · tracker = fill the open-data tracker from published Approvals/Policy articles (backfill), then build · week-review = write The Week in Review now (any day) and publish it at once · week-review-draft = write it now, on the site only (X/LinkedIn held; texts in the run summary) · week-review-share = post the held Review given in slug to X and LinkedIn"
         type: choice
-        options: [all, publish-slot, write, release, discard, build, linkedin-test, check-handles, add-image, from-url, qa, featured-test, tracker, week-review]
+        options: [all, publish-slot, write, release, discard, build, linkedin-test, check-handles, add-image, from-url, qa, featured-test, tracker, week-review, week-review-draft, week-review-share]
         default: all
       slug:
         description: "Article slug (for release/discard/add-image)"
@@ -116,6 +116,11 @@ jobs:
             python -m metabolicsdaily.run build
           elif [ "$ACTION" = "week-review" ]; then
             python -m metabolicsdaily.run week-review force
+          elif [ "$ACTION" = "week-review-draft" ]; then
+            python -m metabolicsdaily.run week-review draft
+          elif [ "$ACTION" = "week-review-share" ]; then
+            python -m metabolicsdaily.run week-review-share "${{ github.event.inputs.slug }}"
+            python -m metabolicsdaily.run build
           elif [ "$ACTION" = "tracker" ]; then
             python -m metabolicsdaily.run tracker 80
           else
