@@ -1,5 +1,5 @@
 {
-  "slug": "2026-12-15-letter-questions-whether-five-organ-failures-should-define-transplant",
+  "slug": "2026-12-16-letter-questions-whether-five-organ-failures-should-define-transplant",
   "headline": "Letter questions whether five organ failures should define transplant futility in ACLF",
   "seo_title": "Five organ failures in ACLF: futility threshold questioned",
   "dek": "Writers of a letter in the Journal of Hepatology say available data cannot establish five organ failures as a futility threshold for liver transplantation in ACLF.",
@@ -40,5 +40,7 @@
       "feed": "Journal of Hepatology"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-16T10:45:18+00:00",
+  "shared": {}
 }
