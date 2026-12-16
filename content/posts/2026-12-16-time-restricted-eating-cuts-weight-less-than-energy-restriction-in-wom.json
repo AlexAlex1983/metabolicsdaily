@@ -1,5 +1,5 @@
 {
-  "slug": "2026-12-15-time-restricted-eating-cuts-weight-less-than-energy-restriction-in-wom",
+  "slug": "2026-12-16-time-restricted-eating-cuts-weight-less-than-energy-restriction-in-wom",
   "headline": "Time-restricted eating cuts weight less than energy restriction in women with dyslipidaemia, trial finds",
   "seo_title": "Time-restricted eating vs calorie cutting in dyslipidaemic women",
   "dek": "In an eight-week randomised trial, time-restricted eating produced smaller reductions in weight, fat mass and waist circumference than energy restriction, and none of the approaches improved lipids.",
@@ -48,5 +48,10 @@
       "first_author": "İrem Özkan"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-16T08:00:17+00:00",
+  "shared": {
+    "x": "2133110323808960522",
+    "x_at": "2026-12-16T08:01:47+00:00"
+  }
 }
