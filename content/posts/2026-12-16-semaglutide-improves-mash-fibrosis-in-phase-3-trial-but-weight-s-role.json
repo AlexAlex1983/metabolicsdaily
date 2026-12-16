@@ -1,5 +1,5 @@
 {
-  "slug": "2026-12-15-semaglutide-improves-mash-fibrosis-in-phase-3-trial-but-weight-s-role",
+  "slug": "2026-12-16-semaglutide-improves-mash-fibrosis-in-phase-3-trial-but-weight-s-role",
   "headline": "Semaglutide improves MASH fibrosis in phase 3 trial, but weight's role is debated",
   "seo_title": "Semaglutide and MASH fibrosis: phase 3 data, weight debate",
   "dek": "A panel discussion reviews phase 3 ESSENCE fibrosis results for semaglutide in MASH and debates how much of the benefit depends on weight loss.",
@@ -44,5 +44,10 @@
       "page_fetched": true
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-16T14:00:17+00:00",
+  "shared": {
+    "x": "2133200947157295450",
+    "x_at": "2026-12-16T14:01:53+00:00"
+  }
 }
