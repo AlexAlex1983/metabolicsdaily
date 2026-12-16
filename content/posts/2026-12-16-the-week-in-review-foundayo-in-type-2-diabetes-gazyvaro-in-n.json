@@ -94,9 +94,5 @@
   },
   "status": "published",
   "published_at": "2026-12-16T11:56:21+00:00",
-  "shared": {
-    "x": "held for the editor",
-    "linkedin": "held for the editor",
-    "bluesky": "held for the editor"
-  }
+  "shared": {}
 }
