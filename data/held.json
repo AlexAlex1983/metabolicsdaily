@@ -1218,5 +1218,51 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-16-european-commission-approves-lilly-s-foundayo-for-weight-management-an",
+    "headline": "European Commission approves Lilly's Foundayo for weight management and type 2 diabetes",
+    "seo_title": "EU approves Foundayo for obesity and type 2 diabetes",
+    "dek": "The European Commission has authorised orforglipron for adults with obesity or type 2 diabetes; Lilly expects launches before the end of 2026, subject to national pricing and reimbursement.",
+    "body": "The European Commission has authorised Foundayo (orforglipron) for weight management and for the treatment of type 2 diabetes in adults, according to a news item based on a press release from Eli Lilly and Company.\n\nLilly expects launches to begin before the end of 2026, subject to national pricing and reimbursement processes.\n\nThe news item describes the decision as a commercial-stage regulatory milestone for Lilly's oral GLP-1 medicine. It says the approval follows earlier approvals in other markets and established Phase 3 results. According to the item, country-level pricing and reimbursement decisions, followed by launches and sales uptake, will determine the scale and timing of the commercial impact.",
+    "key_quote": "Lilly expects launches to begin before the end of 2026, subject to national pricing and reimbursement processes.",
+    "tags": [
+      "obesity",
+      "type-2",
+      "glp-1",
+      "therapeutics"
+    ],
+    "people": [],
+    "for_patients": "The European Commission has approved orforglipron, an oral GLP-1 medicine, for weight management and type 2 diabetes in adults. Lilly expects launches to begin before the end of 2026, subject to national pricing and reimbursement processes.",
+    "category": "approvals",
+    "score": 9.0,
+    "created_at": "2026-12-16T14:29:18+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The article is thin. Beyond the headline (EC approval for weight management and type 2 diabetes in adults), it adds only the expected launch timing before the end of 2026, subject to national pricing and reimbursement. The rest of the body is generic commentary taken from the source: a 'commercial-stage milestone', 'earlier approvals in other markets', 'established Phase 3 results', and a note that pricing and reimbursement will determine commercial impact. It gives no specifics on the indications, the data, the markets or the dosing, so a reader learns almost nothing beyond the headline.",
+        "The dek says 'adults with obesity or type 2 diabetes', while the source says 'weight management and treatment of type 2 diabetes in adults'. This is a minor paraphrase drift in the indication wording."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://www.tradingview.com/news/tradingview:6277d6a699fe4:0-eli-lilly-and-company-lly-wins-eu-approval-for-foundayo-in-obesity-and-type-2-diabetes/"
+    },
+    "mentions": [],
+    "source": {
+      "id": "rss:278c26aa3d8b078b",
+      "source": "rss",
+      "url": "https://www.tradingview.com/news/tradingview:6277d6a699fe4:0-eli-lilly-and-company-lly-wins-eu-approval-for-foundayo-in-obesity-and-type-2-diabetes/",
+      "title": "Eli Lilly and Company (LLY) Wins EU Approval for Foundayo in Obesity and Type 2 Diabetes",
+      "author_name": "TradingView",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-16T11:45:00+00:00",
+      "extra": {
+        "feed": "Google News — metabolic trial results",
+        "page_fetched": true
+      }
+    },
+    "status": "held"
   }
 ]

@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-16-nice-recommends-semaglutide-for-adults-with-mash-and-moderate-to-advan",
+  "headline": "NICE recommends semaglutide for adults with MASH and moderate to advanced liver fibrosis",
+  "seo_title": "NICE recommends semaglutide for MASH with liver fibrosis",
+  "dek": "NICE guidance recommends once-weekly semaglutide for adults with non-cirrhotic MASH and fibrosis stages F2 to F3, to be funded by the NHS in England within 90 days of final publication.",
+  "body": "The National Institute for Health and Care Excellence (NICE) has recommended semaglutide as an option for adults with non-cirrhotic metabolic dysfunction-associated steatohepatitis (MASH) with moderate to advanced liver fibrosis, consistent with stages F2 to F3, in new Technology Appraisal guidance. The drug is made by Novo Nordisk and sold as Ozempic and Wegovy.\n\nSemaglutide, at a maintenance dose of up to 2.4mg once weekly, should be used alongside diet and exercise and will be available to the NHS under a commercial agreement with Novo Nordisk. The NHS in England must fund the treatment within 90 days of final guidance publication where it is considered the most suitable option.\n\nThe recommendation draws on the ongoing phase 3 ESSENCE trial, in which 56 per cent of participants had type 2 diabetes. At 72 weeks, MASH resolution without worsening of fibrosis was achieved in 62.9 per cent of those given semaglutide plus standard care, against 34.3 per cent on placebo plus standard care. Fibrosis improvement without worsening of MASH was seen in 36.8 per cent and 22.4 per cent respectively. NICE acknowledged uncertainty over long-term benefits but concluded that semaglutide is a cost-effective use of NHS resources. Further ESSENCE results, including advanced liver complications and mortality, are expected around 2029.\n\nThe guidance recommends non-invasive tests with evidence-based thresholds to identify eligible patients. Clinical experts highlighted Fibrosis-4 (FIB-4) testing in primary care, followed by vibration-controlled transient elastography (VCTE) or enhanced liver fibrosis (ELF) testing where appropriate. A VCTE score of 10kPa was identified as a reasonable threshold, although NICE stressed that it does not definitively establish fibrosis stage or determine the diagnostic pathway. NICE is updating its MASLD guideline (NG49) to clarify diagnostic pathways and referral thresholds.\n\nSemaglutide is expected to be started in secondary care, with possible shared-care arrangements with primary care once patients are stable. The committee said previous engagement with lifestyle interventions should not be a prerequisite for treatment. NHS England highlighted potential implementation challenges, including geographical variation in access to specialist services.",
+  "key_quote": "previous engagement with lifestyle interventions should not be a prerequisite for accessing treatment",
+  "tags": [
+    "masld",
+    "glp-1",
+    "type-2",
+    "policy",
+    "therapeutics"
+  ],
+  "people": [],
+  "for_patients": "NICE has recommended semaglutide, a weekly injection, for adults with a progressive liver disease called MASH and moderate to advanced scarring (but not cirrhosis). In the NHS in England, it is to be used alongside diet and exercise.",
+  "category": "policy",
+  "score": 8.0,
+  "created_at": "2026-12-16T14:29:29+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://diabetestimes.co.uk/nice-recommends-semaglutide-for-people-with-liver-disease-associated-with-type-2-diabetes/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:4a51ad019c985850",
+    "source": "rss",
+    "url": "https://diabetestimes.co.uk/nice-recommends-semaglutide-for-people-with-liver-disease-associated-with-type-2-diabetes/",
+    "title": "NICE recommends semaglutide for people with liver disease associated with type 2 diabetes",
+    "author_name": "The Diabetes Times",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-16T11:50:14+00:00",
+    "extra": {
+      "feed": "Google News — diabetes",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

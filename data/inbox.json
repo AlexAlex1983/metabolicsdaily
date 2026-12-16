@@ -1,35 +1,5 @@
 [
   {
-    "id": "rss:ce7187653c9289e2",
-    "source": "rss",
-    "url": "https://medicalxpress.com/news/2026-12-glp-drug-shown-effective-real.html",
-    "title": "GLP-1 drug shown to be less effective in the 'real world' than in clinical trials",
-    "text": "GLP-1 drug shown to be less effective in the 'real world' than in clinical trials Medical Xpress\n\nARTICLE PAGE TEXT:\nby University of California, Los Angeles\nedited by Sadie Harley , reviewed by Robert Egan\nThis article has been reviewed according to Science X's editorial process and policies . Editors have highlighted the following attributes while ensuring the content's credibility:\nAmong 135,072 adults who started tirzepatide in routine care, 31% remained on treatment at 1 year and about 10% at 2 years; only 14% reached 15 mg. Among those who continued treatment, mean weight loss was 8% at 1 year and 9.8% at 2 years, versus at least 15% in obesity trials. Patients with type 2 diabetes were more likely to continue treatment but lost less weight.\nThis summary was automatically generated using AI. Full disclaimer\nA new UCLA Health study found that adults who took the GLP-1 drug tirzepatide (commonly known as Mounjaro and Zepbound) lost substantially less weight than those who took the medication in randomized clinical trials. A major reason for the difference was that most patients did not stay on the treatment long enough to realize the full potential of the medication.\nThe study, which examined the health records of more than 135,000 adults, revealed that only 31% of patients remained on tirzepatide after one year, and about 10% remained on it at two years. Only 14% of patients reached the highest approved maintenance dose of the drug, 15 mg.\nAmong those who stayed on the medication, average total body weight loss was 8% after one year and 9.8% at two years, compared with an average weight loss of at least 15% reported in obesity trials.\n\"Most patients don't take the medication for very long, and they rarely get to the higher doses tested in the clinical trials,\" said lead author Dr. Edward H. Livingston, a health sciences clinical professor in the David Geffen School of Medicine at UCLA. \"That may be because of the side effects at higher doses, or because of medication costs, insurance coverage, prior-authorization requirements or medication shortages.\"\nThe research, published in eClinicalMedicine , tapped the electronic health records (stripped of identifying information) of the University of California Data Discovery Platform, which combines clinical data from six UC health systems. In all, 135,072 adults started taking tirzepatide between May 2022 and March 2026, and researchers evaluated their treatment experience for up to two years.\n\"The large patient population and extended follow-up enabled us to evaluate how effective treatment was under conditions more like those in routine practice than the conditions in randomized clinical trials,\" said Livingston, who has been treating patients with obesity since 1993.\nIt's important to study real-world use of medication, said Livingston, who co-authored a previous study finding that although bariatric surgery can reverse diabetes, 43% of patients who undergo the operation to treat diabetes go back on medication in about a year.\nGLP-1 RAs are a class of medications technically known as glucagon-like peptide-1 receptor agonists , which mimic the GLP-1 hormone released in the gut in response to eating. One role of GLP-1 is to prompt the body to produce insulin, reducing blood sugar—which is why these drugs have long been used to treat type 2 diabetes. GLP-1 in higher amounts also interacts with parts of the brain that suppress appetite and signal fullness.\nThe report addresses the significance of GLP-1 RAs. \"GLP-1 receptor agonists have transformed obesity treatment because of their unprecedented ability to induce weight loss,\" the report states.\nBut Livingston added, \"Pharma-sponsored clinical trials show how well a drug affects some disease processes. These are done under optimal conditions with substantial resources applied to the study. These conditions do not exist in routine clinical practice. For obesity treatment, it's particularly important to present realistic results because if they expect too much weight loss, they become frustrated and consider their treatment a",
-    "author_name": "Medical Xpress",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-15T17:40:03+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — GLP-1",
-      "page_fetched": true
-    },
-    "collected_at": "2026-12-15T20:08:42+00:00",
-    "triage": {
-      "score": 7.0,
-      "category": "research",
-      "author_type": "media",
-      "duplicate": false,
-      "reason": "Large real-world tirzepatide cohort shows lower persistence and weight loss than trials",
-      "at": "2026-12-16T11:09:31+00:00"
-    }
-  },
-  {
     "id": "rss:96ce66d7ae9e2712",
     "source": "rss",
     "url": "https://www.managedhealthcareexecutive.com/view/national-guidance-use-tzield-children-type-1-diabetes",
@@ -55,8 +25,130 @@
       "category": "policy",
       "author_type": "media",
       "duplicate": false,
-      "reason": "New national guidance on teplizumab use in newly diagnosed children with T1D",
-      "at": "2026-12-16T11:09:31+00:00"
+      "reason": "National clinical guidance on teplizumab use in newly diagnosed children",
+      "at": "2026-12-16T14:28:45+00:00"
+    }
+  },
+  {
+    "id": "pubmed:43193820",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43193820/",
+    "title": "Cardiovascular Outcomes of GLP-1 Receptor Agonists or Dual Agonists in Patients With Chronic Kidney Disease on Dialysis: A TriNetX Cohort Study.",
+    "text": "BACKGROUND: Although incretin-based therapies reduce cardiovascular risk, their efficacy and safety in patients with chronic kidney disease (CKD) on dialysis remain uncertain. OBJECTIVE: To evaluate whether the use of glucagon-like peptide-1 (GLP-1) and GLP-1/glucose-dependent insulinotropic polypeptide (GIP) agonists is associated with a reduction in cardiovascular events and mortality in patients with CKD on dialysis. METHODS: We performed a retrospective cohort analysis using the TriNetX Global Health Research Network through anonymized electronic records. We identified adults with diabetes mellitus and/or obesity and CKD on dialysis with and without GLP-1 agonists/tirzepatide use. Patients who underwent bariatric surgery or kidney transplantation were excluded. Patients were matched to the reference cohort using 1:1 propensity score matching. The primary outcome was the composite of death, MI, or stroke. The maximum follow-up time was 4 years. RESULTS: After propensity score matching adjustment, GLP-1/dual agonists were associated with a lower risk of MACE (HR 0.71; 95% CI 0.699-0.734; p < 0.001). Individual reductions were observed for death (HR 0.5 9; 95% CI 0.5 7-0.6 15) and MI (HR 0.82; 95% CI 0.7 97-0.863) (both p < 0.001), and stroke (HR 0.94; 95% CI 0.902-0.993; p = 0.0235). Results were consistent across all subgroups stratified according to diabetes status, BMI and prior history of atherosclerotic cardiovascular disease. CONCLUSIONS: In patients on dialysis, the use of GLP-1 agonists and tirzepatide was associated with a reduction in MACE and death.",
+    "author_name": "Beatriz Santana Prado, Luciano F Drager, Roberta Saretta et al.",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-15T00:00:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "journal": "Diabetes, obesity & metabolism",
+      "doi": "10.1111/dom.71666",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Beatriz Santana Prado"
+    },
+    "collected_at": "2026-12-16T11:09:19+00:00",
+    "triage": {
+      "score": 7.0,
+      "category": "research",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "TriNetX cohort on GLP-1 cardiovascular outcomes in dialysis patients",
+      "at": "2026-12-16T14:28:45+00:00"
+    }
+  },
+  {
+    "id": "rss:3dd3375149fc8882",
+    "source": "rss",
+    "url": "https://en.abna24.com/news/1902377/Gaza-s-health-ministry-warned-dialysis-services-could-stop-within",
+    "title": "Gaza’s health ministry warned dialysis services could stop within two weeks",
+    "text": "Gaza’s health ministry warned dialysis services could stop within two weeks ABNA English\n\nARTICLE PAGE TEXT:\nGaza’s health ministry has warned that kidney dialysis services could grind to a halt within two weeks as stocks of a key solution used to operate and disinfect dialysis machines are running critically low, putting the lives of 683 kidney failure patients at risk.\nABNA24 - Gaza’s health ministry has warned that kidney dialysis services could grind to a halt within two weeks as stocks of a key solution used to operate and disinfect dialysis machines are running critically low, putting the lives of 683 kidney failure patients at risk.\nIn a press release on Wednesday, the ministry said its central warehouses had completely run out of citric acid solution, while hospitals’ remaining stocks would last for only 14 days.\nThe ministry affirmed that 683 patients rely on dialysis services, requiring a total of 8,690 sessions, adding that maintaining a steady supply of the solution is vital to ensuring their treatment continues without interruption.\nIt issued an urgent appeal to the World Health Organization, the UN Children’s Fund, international humanitarian organizations, and donor countries to intervene immediately and secure the required quantities of the solution before the remaining stocks run out. /129",
+    "author_name": "ABNA English",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-16T10:23:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — kidney disease",
+      "page_fetched": true
+    },
+    "collected_at": "2026-12-16T11:09:19+00:00",
+    "triage": {
+      "score": 7.0,
+      "category": "policy",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "Warning that Gaza dialysis services could halt within two weeks",
+      "at": "2026-12-16T14:28:45+00:00"
+    }
+  },
+  {
+    "id": "rss:d7fde211393fb6e2",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMkFqNFlfOC0tMnJqOHpGWEpCczVSQ3I0cFlaMEwyTXZfRVhpeWJ4NWZiOWc3WDI3WWZBNklTSHVuYVRjaFhWVE9hQlYzZnhRZzBobmFkNmV5NGlON1hyMEJJUENNY3FZNVJNQ2dDUm8zSzlxMGNWQjNpOTE0bEZsWjZaNUZyS2lsN1dyZkRIWk1Rd3J6VkZWdEJFLWxIUnlzTm1JZ281dHk4UWpaWmR4REc1NDdOWE85VWtnNUlhVkdiN1FWU184?oc=5",
+    "title": "Gaza Health Ministry warns nearly 700 patients at risk as dialysis supplies run low",
+    "text": "Gaza Health Ministry warns nearly 700 patients at risk as dialysis supplies run low Anadolu Ajansı",
+    "author_name": "Anadolu Ajansı",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-16T12:50:27+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — kidney disease"
+    },
+    "collected_at": "2026-12-16T14:28:34+00:00",
+    "triage": {
+      "score": 7.0,
+      "category": "policy",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "Gaza dialysis supply shortage threatens nearly 700 patients",
+      "at": "2026-12-16T14:28:54+00:00"
+    }
+  },
+  {
+    "id": "rss:f637730466d4e53d",
+    "source": "rss",
+    "url": "https://www.nature.com/articles/s41366-026-02283-0",
+    "title": "Gastrointestinal and hepatobiliary safety of glucagon-like peptide-1 receptor agonists in patients with type 2 diabetes after bariatric surgery",
+    "text": "International Journal of Obesity, Published online: 16 December 2026; doi:10.1038/s41366-026-02283-0 Gastrointestinal and hepatobiliary safety of glucagon-like peptide-1 receptor agonists in patients with type 2 diabetes after bariatric surgery",
+    "author_name": "International Journal of Obesity, Published online: 2026-12-16; | doi:10.1038/s41366-026-02283-0",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-16T00:00:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "International Journal of Obesity"
+    },
+    "collected_at": "2026-12-16T14:28:34+00:00",
+    "triage": {
+      "score": 7.0,
+      "category": "research",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "GLP-1 GI and hepatobiliary safety after bariatric surgery in T2D",
+      "at": "2026-12-16T14:28:54+00:00"
     }
   },
   {
@@ -88,108 +180,10 @@
     "triage": {
       "score": 6.0,
       "category": "research",
-      "author_type": "person",
+      "author_type": "organisation",
       "duplicate": false,
-      "reason": "Systematic review of reach and implementation of app-based T2D prevention",
-      "at": "2026-12-16T11:09:31+00:00"
-    }
-  },
-  {
-    "id": "pubmed:43194254",
-    "source": "pubmed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43194254/",
-    "title": "Metabolic Mechanisms of Resistance Training: Multi-Organ Adaptations and Relevance to Obesity and Metabolic Disease.",
-    "text": "Resistance training (RT) is widely recommended in the management of obesity and type 2 diabetes (T2D), yet its role is often framed narrowly as a means of preserving skeletal muscle mass, particularly during pharmacologically induced weight loss. This framing understates the broader physiological influence of RT, which extends beyond muscle hypertrophy and lean mass retention. Here, we review the metabolic mechanisms of RT as a systemic, multi-organ intervention. We highlight that RT exerts tissue-specific metabolic adaptations across skeletal muscle, the liver, adipose tissue, the pancreas, and the cardiovascular system, many of which occur with little or no change in body weight. These include improved insulin sensitivity, with clamp-measured glucose disposal rising 48% per kilogram of lean mass in T2D, HbA1c reductions of 0.39 percentage points versus nonexercising controls, and relative liver fat reductions of 13%-26%, alongside reduced circulating myostatin, together with increased follistatin, its liver-derived inhibitor. We also compare RT-induced and pharmacologically induced muscle hypertrophy, finding that RT produces modest fat loss (~1.0 kg) alongside lean mass gain (~0.8 kg) with benefits independent of fat mass or body weight change, and summarize evidence-graded recommendations for RT prescription in adults with obesity. We argue that RT should be understood as a metabolic therapy whose benefits do not depend on weight loss, rather than solely as a strategy for muscle preservation. This mechanistic perspective provides a physiological foundation for growing clinical calls to integrate structured exercise into obesity and T2D management, including alongside modern anti-obesity pharmacotherapy.",
-    "author_name": "Mitchell J Sammut, Magdalene K Montgomery, Benjamin R Thorne et al.",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-15T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "journal": "Obesity reviews : an official journal of the International Association for the Study of Obesity",
-      "doi": "10.1111/obr.70279",
-      "pub_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "first_author": "Mitchell J Sammut"
-    },
-    "collected_at": "2026-12-16T11:09:19+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "research",
-      "author_type": "person",
-      "duplicate": false,
-      "reason": "Review of resistance training's multi-organ metabolic effects in obesity and T2D",
-      "at": "2026-12-16T11:09:43+00:00"
-    }
-  },
-  {
-    "id": "pubmed:43193820",
-    "source": "pubmed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43193820/",
-    "title": "Cardiovascular Outcomes of GLP-1 Receptor Agonists or Dual Agonists in Patients With Chronic Kidney Disease on Dialysis: A TriNetX Cohort Study.",
-    "text": "BACKGROUND: Although incretin-based therapies reduce cardiovascular risk, their efficacy and safety in patients with chronic kidney disease (CKD) on dialysis remain uncertain. OBJECTIVE: To evaluate whether the use of glucagon-like peptide-1 (GLP-1) and GLP-1/glucose-dependent insulinotropic polypeptide (GIP) agonists is associated with a reduction in cardiovascular events and mortality in patients with CKD on dialysis. METHODS: We performed a retrospective cohort analysis using the TriNetX Global Health Research Network through anonymized electronic records. We identified adults with diabetes mellitus and/or obesity and CKD on dialysis with and without GLP-1 agonists/tirzepatide use. Patients who underwent bariatric surgery or kidney transplantation were excluded. Patients were matched to the reference cohort using 1:1 propensity score matching. The primary outcome was the composite of death, MI, or stroke. The maximum follow-up time was 4 years. RESULTS: After propensity score matching adjustment, GLP-1/dual agonists were associated with a lower risk of MACE (HR 0.71; 95% CI 0.699-0.734; p < 0.001). Individual reductions were observed for death (HR 0.5 9; 95% CI 0.5 7-0.6 15) and MI (HR 0.82; 95% CI 0.7 97-0.863) (both p < 0.001), and stroke (HR 0.94; 95% CI 0.902-0.993; p = 0.0235). Results were consistent across all subgroups stratified according to diabetes status, BMI and prior history of atherosclerotic cardiovascular disease. CONCLUSIONS: In patients on dialysis, the use of GLP-1 agonists and tirzepatide was associated with a reduction in MACE and death.",
-    "author_name": "Beatriz Santana Prado, Luciano F Drager, Roberta Saretta et al.",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-15T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "journal": "Diabetes, obesity & metabolism",
-      "doi": "10.1111/dom.71666",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "first_author": "Beatriz Santana Prado"
-    },
-    "collected_at": "2026-12-16T11:09:19+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "research",
-      "author_type": "person",
-      "duplicate": false,
-      "reason": "TriNetX cohort of GLP-1 cardiovascular outcomes in dialysis patients",
-      "at": "2026-12-16T11:09:43+00:00"
-    }
-  },
-  {
-    "id": "rss:a17eab98ee34f6a5",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUjYxRVFoRkx5dUh5U19lTFJXWmx3TTdNYnFYLUQwQ1RvY2lYVklZZ25OZkw3SHlEUG5ybzE5OXlkYmh1THJOSWc2cTJGMUlRN3hkbWpoZVV6ZXNDcVh3NlV4SlBkTlZfTVB2YW5LNXVRSXRuMWN3Wl9hM0pJcWVWdEZGQmF5cmZIeXBKdWMzakRKQQ?oc=5",
-    "title": "Video Interview With Ania Jastreboff, MD: TRIUMPH-1 and EloraTZP Trials in Obesity and T2D",
-    "text": "Video Interview With Ania Jastreboff, MD: TRIUMPH-1 and EloraTZP Trials in Obesity and T2D Endocrinology Advisor",
-    "author_name": "Endocrinology Advisor",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-15T05:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — metabolic trial results"
-    },
-    "collected_at": "2026-12-16T08:08:25+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "voices",
-      "author_type": "media",
-      "duplicate": false,
-      "reason": "Video interview with Jastreboff on TRIUMPH-1 and EloraTZP trials",
-      "at": "2026-12-16T11:09:31+00:00"
+      "reason": "Systematic review of app-based diabetes prevention beyond effectiveness, RE-AIM",
+      "at": "2026-12-16T14:28:45+00:00"
     }
   },
   {
@@ -217,21 +211,79 @@
       "category": "research",
       "author_type": "organisation",
       "duplicate": false,
-      "reason": "Meta-analysis of exergaming and VR for overweight and obesity",
-      "at": "2026-12-16T11:09:31+00:00"
+      "reason": "Meta-analysis of exergaming and VR for obesity; digital angle, modest significance",
+      "at": "2026-12-16T14:28:45+00:00"
     }
   },
   {
-    "id": "rss:3dd3375149fc8882",
+    "id": "rss:093d300c1452a6f2",
     "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNN3F2MDRTM3prWXNSMDlkQThrbTNJTnhWZ1hVNVFKb3VIeWhxemJVR3V2em1aMGJSNlMyc05Oa1hoWXFXUjdGQjBxcFloQ0hZWGUtdFhsdFRqby1FLWw2Z3JfU3RhQ0VMZHp4Wk5ZVEQxSDFwT1JGTllLN3RKVXUzQlJiMTIwN1d0WmhleTV2X2l0ZHpDLUtId1hGY3RTTDFvVlE?oc=5",
-    "title": "Gaza’s health ministry warned dialysis services could stop within two weeks",
-    "text": "Gaza’s health ministry warned dialysis services could stop within two weeks ABNA English",
-    "author_name": "ABNA English",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQUMwYTg0cDdnTlpvUEVoRmRoc3pKb01mb0hTUVBNN1JKeGRDdnZJa1VMUnhyVWFmanBLYjlObzBIQW1Pckt5QVVwQ2lUSG9zZEg2VFhTcXQySzE1VmRvcUs4NDh1TllVZE1xR3pUdkRXaVlsWEk1YUlpQVNrUWt2Vkd4MkllSzR6ZGF0NVRBSWxxSHdta1hVbVNIdmQ3RE1VaWpsMVo2YzVBQdIBqgFBVV95cUxOQUMwYTg0cDdnTlpvUEVoRmRoc3pKb01mb0hTUVBNN1JKeGRDdnZJa1VMUnhyVWFmanBLYjlObzBIQW1Pckt5QVVwQ2lUSG9zZEg2VFhTcXQySzE1VmRvcUs4NDh1TllVZE1xR3pUdkRXaVlsWEk1YUlpQVNrUWt2Vkd4MkllSzR6ZGF0NVRBSWxxSHdta1hVbVNIdmQ3RE1VaWpsMVo2YzVBQQ?oc=5",
+    "title": "Obesity diagnosed by BMI alone misses true health risks, Nature study finds",
+    "text": "Obesity diagnosed by BMI alone misses true health risks, Nature study finds Новости GxP",
+    "author_name": "Новости GxP",
     "author_handle": "",
     "author_url": "",
     "author_headline": "",
-    "published_at": "2026-12-16T10:23:00+00:00",
+    "published_at": "2026-12-16T11:12:51+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — obesity"
+    },
+    "collected_at": "2026-12-16T14:28:34+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "Nature study says BMI alone misses obesity-related health risks",
+      "at": "2026-12-16T14:28:45+00:00"
+    }
+  },
+  {
+    "id": "rss:e76cfed9b7d0155f",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWlloLUpMMExnTmxSaExyT1ZKNEJGXzFHLVFxWE1UNjZVSmh6c0cwcHZkNWZhZU5ua1ZnSlpKUmlXYV9DUGpiVEk1Mm1fUFlRTzQzRWJUVjNrcngyUk9DVFpFSTJiVnd6YlNDNFBTSW9RZ2VMZ3Y4ZG03aWVCdGx6UW9wNzRkOVRGcTJ5YzNvR1RYd3NwRFN3am5SczFDaFR6UGxNSExTVTBHLXVnNy01Qw?oc=5",
+    "title": "GLP-1 users may miss essential nutrients despite eating protein",
+    "text": "GLP-1 users may miss essential nutrients despite eating protein News-Medical",
+    "author_name": "News-Medical",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-16T11:12:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — GLP-1"
+    },
+    "collected_at": "2026-12-16T14:28:34+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "Nutrient gaps in GLP-1 users; relevant but no new study detail",
+      "at": "2026-12-16T14:28:54+00:00"
+    }
+  },
+  {
+    "id": "rss:6324939b11235c65",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSGVQU0x6Q2JKN1MxbFk3MnJoMndrOTBldnZhYm9XUThEMHNtWUloc0RXZUJBSXdVSzgxNFBQeFJJLUNjd2RrNkFrMVg4ajEwTVVRRkZnZnMxYjhwbTRfZl81M3dibnk4UG9hZzAyckVSZUdBV0dTRHUyVko4c2RrdGFmZzd4cDZ5aVdHN0NPYS1LbVoyTzczS1JVVUEyOVA0OTZvMzI0ejdFNDB5cnpfOXp3U0g2WEZ3QnNKU0R2bXJycGt4ZEVwRFNfZlNJbkxRTVpz?oc=5",
+    "title": "Kidney patients skipping dialysis, food and medication to cover care costs: new report",
+    "text": "Kidney patients skipping dialysis, food and medication to cover care costs: new report PR Newswire Canada",
+    "author_name": "PR Newswire Canada",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-16T13:00:00+00:00",
     "metrics": {
       "likes": 0,
       "reposts": 0,
@@ -240,14 +292,72 @@
     "extra": {
       "feed": "Google News — kidney disease"
     },
-    "collected_at": "2026-12-16T11:09:19+00:00",
+    "collected_at": "2026-12-16T14:28:34+00:00",
     "triage": {
       "score": 6.0,
-      "category": "events",
-      "author_type": "media",
+      "category": "research",
+      "author_type": "organisation",
       "duplicate": false,
-      "reason": "Gaza health ministry warns dialysis services may halt; access crisis",
-      "at": "2026-12-16T11:09:43+00:00"
+      "reason": "Survey report on kidney patients rationing dialysis due to costs",
+      "at": "2026-12-16T14:28:54+00:00"
+    }
+  },
+  {
+    "id": "rss:912f6e89e5cb80ca",
+    "source": "rss",
+    "url": "https://link.springer.com/article/10.1007/s00125-026-06953-6",
+    "title": "Family knowledge and education for islet autoimmunity screening and monitoring: perspectives and experiences of youth, caregivers and healthcare professionals",
+    "text": "Aims/hypothesis",
+    "author_name": "Diabetologia",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-16T00:00:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Diabetologia"
+    },
+    "collected_at": "2026-12-16T14:28:34+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "Qualitative study on islet autoimmunity screening education",
+      "at": "2026-12-16T14:28:54+00:00"
+    }
+  },
+  {
+    "id": "rss:ad341b19d577b17c",
+    "source": "rss",
+    "url": "https://link.springer.com/article/10.1007/s00125-026-06947-4",
+    "title": "Sciatic nerve microstructure assessed via magnetic resonance neurography predicts future sensory loss in diabetes",
+    "text": "Aims/hypothesis",
+    "author_name": "Diabetologia",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-16T00:00:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Diabetologia"
+    },
+    "collected_at": "2026-12-16T14:28:34+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "MR neurography study predicting diabetic sensory loss; modest novelty",
+      "at": "2026-12-16T14:28:54+00:00"
     }
   }
 ]
