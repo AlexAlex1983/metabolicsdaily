@@ -413,5 +413,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-16T09:00:24+00:00"
+  },
+  "2026-12-16-chmp-recommends-roche-s-gazyvaro-for-adults-with-primary-membranous-ne": {
+    "kind": "approval",
+    "body": "Committee for Medicinal Products for Human Use (CHMP) of the European Medicines Agency",
+    "subject": "Gazyvaro (obinutuzumab)",
+    "condition": "primary membranous nephropathy",
+    "country": "EU",
+    "outcome": "recommended for approval",
+    "date": "2026-12-16",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-16T09:30:18+00:00"
   }
 }
