@@ -225,7 +225,7 @@ def make(force: bool = False) -> str | None:
                 "headline": r["headline"], "dek": r.get("dek", ""), "body": r.get("body", ""),
                 "source": (r.get("source") or {}).get("author_name") or ""} for r in recs]
     try:
-        res = ask_json("writer", SYSTEM, json.dumps(stories, ensure_ascii=False), fake=lambda: _fake(recs))
+        res = ask_json("review", SYSTEM, json.dumps(stories, ensure_ascii=False), fake=lambda: _fake(recs))
     except Exception as e:
         log.warning("Week in Review: writer failed (%s), will try again at the next run", e)
         return None
