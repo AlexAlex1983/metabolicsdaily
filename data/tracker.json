@@ -425,5 +425,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-16T09:30:18+00:00"
+  },
+  "2026-12-16-nice-recommends-semaglutide-for-adults-with-mash-and-moderate-to-advan": {
+    "kind": "approval",
+    "body": "NICE",
+    "subject": "semaglutide",
+    "condition": "MASH",
+    "country": "England",
+    "outcome": "recommended for approval",
+    "date": "2026-12-16",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-16T14:33:31+00:00"
   }
 }
