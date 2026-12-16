@@ -34,6 +34,8 @@ def source_type(p: dict) -> dict:
     host = _host(src.get("url", ""))
     if p.get("kind") == "qa":
         return {"key": "qa", "label": "Email Q&A"}
+    if p.get("kind") == "review":
+        return {"key": "review", "label": "Round-up of our week's stories"}
     if kind == "pubmed" or any(j in host for j in JOURNALS):
         return {"key": "paper", "label": "Peer-reviewed paper"}
     if any(x in host for x in PREPRINTS):

@@ -179,7 +179,7 @@ def recent_headlines(days: int = 10) -> list[str]:
     out = []
     for p in _all_posts() + read_json(HELD, []):
         d = parse_date(p.get("published_at") or p.get("created_at"))
-        if d and d >= cutoff:
+        if d and d >= cutoff and p.get("kind") != "review":   # the Week in Review is not news
             out.append(p["headline"])
     return out
 

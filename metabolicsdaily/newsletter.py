@@ -34,7 +34,7 @@ BEEHIIV = "https://api.beehiiv.com/v2"
 def _recent(days: int) -> list[dict]:
     from .build import load_posts   # published articles with their area (diabetes/obesity/kidney/liver/digital)
     since = now() - dt.timedelta(days=days)
-    return [r for r in load_posts() if r["date"] >= since]
+    return [r for r in load_posts() if r["date"] >= since and r.get("kind") != "review"]   # not the Week in Review
 
 
 def _author(r: dict) -> str:

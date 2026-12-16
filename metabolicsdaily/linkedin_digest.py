@@ -57,6 +57,7 @@ def pick(since: dt.datetime, exclude: set[str], n: int = 8, min_score: float = 7
         r = read_json(p, {})
         d = parse_date(r.get("published_at"))
         if (r.get("status") == "published" and d and since <= d <= now() and r["slug"] not in exclude
+                and r.get("kind") != "review"
                 and r["slug"] not in takedown):
             recs.append(r)
     good = [r for r in recs if float(r.get("score") or 0) >= min_score]
