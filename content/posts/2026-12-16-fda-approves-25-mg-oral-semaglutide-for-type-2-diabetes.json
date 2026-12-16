@@ -1,0 +1,47 @@
+{
+  "slug": "2026-12-16-fda-approves-25-mg-oral-semaglutide-for-type-2-diabetes",
+  "headline": "FDA approves 25 mg oral semaglutide for type 2 diabetes",
+  "seo_title": "FDA approves 25 mg oral semaglutide for type 2 diabetes",
+  "dek": "The US regulator has cleared a higher oral dose of the GLP-1 receptor agonist, supported by phase 3b PIONEER PLUS data on HbA1c and weight, with launch expected in January 2027.",
+  "body": "The US Food and Drug Administration (FDA) has approved a 25 mg dose of oral semaglutide for type 2 diabetes, HCPLive reported. The outlet said the strength adds glycaemic and weight benefit to the cardiovascular risk-reduction indication already held by the oral formulation. Oral semaglutide was formerly marketed as Rybelsus and was rebranded earlier this year. The 25 mg strength is also sold as oral Wegovy.\n\nAccording to the report, approval rests on the phase 3b PIONEER PLUS trial. It randomised 1,606 adults with inadequately controlled type 2 diabetes to once-daily oral semaglutide 14 mg, 25 mg or 50 mg. At week 52, HbA1c fell by 1.9 percentage points with 25 mg versus 1.5 points with 14 mg, from a mean baseline of 9.0%. Mean body weight fell by 7.0 kg with 25 mg compared with 4.5 kg with 14 mg.\n\nThe 14 mg trial dose is bioequivalent to the currently marketed 9 mg tablet, so the gains represent incremental benefit over today's highest available oral dose. Gastrointestinal adverse events, mostly mild to moderate, were more frequent at higher doses but matched the established class profile and tended to wane over time.\n\nThe reformulated tablet is absorbed more efficiently, so its doses differ from the original product. Titration begins at 1.5 mg for 30 days, then 4 mg for 30 days, then 9 mg, with escalation to 25 mg when additional glycaemic control is needed. Launch is expected in January 2027.\n\nThe approval was discussed on the Diabetes Dialogue podcast by co-hosts Diana Isaacs, PharmD, and Natalie Bellini, DNP.",
+  "key_quote": "raises the ceiling for oral glucagon-like peptide-1 receptor agonist (GLP-1 RA) therapy in type 2 diabetes",
+  "tags": [
+    "type-2",
+    "glp-1",
+    "diabetes",
+    "therapeutics",
+    "trial"
+  ],
+  "people": [
+    "Diana Isaacs",
+    "Natalie Bellini"
+  ],
+  "for_patients": "A higher 25 mg dose of oral semaglutide tablets has been approved in the US for type 2 diabetes. In a year-long trial it lowered blood sugar and body weight more than a lower dose. Launch is expected in January 2027.",
+  "category": "approvals",
+  "score": 8.0,
+  "created_at": "2026-12-16T08:08:48+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.hcplive.com/view/oral-semaglutide-25-mg-approved-for-type-2-diabetes"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:cea518e8cf3a43df",
+    "source": "rss",
+    "url": "https://www.hcplive.com/view/oral-semaglutide-25-mg-approved-for-type-2-diabetes",
+    "title": "Oral Semaglutide 25 mg Approved for Type 2 Diabetes",
+    "author_name": "HCPLive",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-16T00:04:41+00:00",
+    "extra": {
+      "feed": "Google News — diabetes",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

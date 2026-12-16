@@ -1,0 +1,43 @@
+{
+  "slug": "2026-12-16-chmp-recommends-roche-s-gazyvaro-for-adults-with-primary-membranous-ne",
+  "headline": "CHMP recommends Roche's Gazyvaro for adults with primary membranous nephropathy in the EU",
+  "seo_title": "CHMP backs Gazyvaro for primary membranous nephropathy",
+  "dek": "The EMA committee has issued a positive opinion on obinutuzumab for adults with primary membranous nephropathy at moderate to high risk of progressive kidney function loss.",
+  "body": "Roche announced that the Committee for Medicinal Products for Human Use (CHMP) of the European Medicines Agency has issued a positive opinion recommending approval of Gazyva/Gazyvaro (obinutuzumab) for adults with primary membranous nephropathy (pMN) who are at moderate to high risk of progressive kidney function loss. The European Commission's final decision is expected in the near future. According to the report, it would be the first available therapy for pMN in the European Union if approved.\n\nThe recommendation was supported by data from the late-stage MAJESTY study, which compared Gazyva/Gazyvaro with tacrolimus. At two years, 37% of patients receiving the drug achieved complete remission of proteinuria, the primary treatment goal in pMN, compared with 6% on tacrolimus. This represented a statistically significant adjusted difference of 31 percentage points.\n\npMN is a rare, chronic autoimmune kidney disease that damages the kidneys' filtering units, causing protein leakage in urine, swelling, fatigue and declining kidney function. Up to 8,000 new cases are reported annually in the EU, and the disease can cause kidney failure in as many as 30% of untreated patients within 10 years.\n\nThe drug was approved in the United States for this patient population in November 2026. In the EU, Gazyvaro is already approved for active lupus nephritis. Last month, the CHMP recommended it as an add-on therapy for adults with moderate-to-severe, active, autoantibody-positive systemic lupus erythematosus who do not respond adequately to standard treatment; the European Commission's decision on that indication is awaited.",
+  "key_quote": "",
+  "tags": [
+    "kidney",
+    "ckd",
+    "therapeutics",
+    "policy"
+  ],
+  "people": [],
+  "for_patients": "European regulators' scientific committee has recommended obinutuzumab for adults with primary membranous nephropathy, a rare autoimmune kidney disease, who are at moderate to high risk of worsening kidney function. The European Commission has yet to make its final decision.",
+  "category": "approvals",
+  "score": 8.0,
+  "created_at": "2026-12-16T08:08:53+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://finance.yahoo.com/healthcare/articles/roches-gazyva-gazyvaro-wins-chmp-152100457.html"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:fd32d53f2af1c59f",
+    "source": "rss",
+    "url": "https://finance.yahoo.com/healthcare/articles/roches-gazyva-gazyvaro-wins-chmp-152100457.html",
+    "title": "Roche's Gazyva/Gazyvaro Wins CHMP Nod for Kidney Disease in EU",
+    "author_name": "Yahoo Finance",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-14T15:21:00+00:00",
+    "extra": {
+      "feed": "Google News — metabolic approvals",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
