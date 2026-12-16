@@ -245,6 +245,19 @@ top10:
   accent_color: "#e4572e"
   tint_color: "#f7f3f7"
 
+# The Week in Review (Alex, 16 Dec 2026): every Wednesday, an editor's take on the 3 to 5 biggest stories of
+# the past 7 days, published on the site (/week-in-review/) at the next slot and shared on X and LinkedIn.
+# Kept different from the Friday newsletter (best story per area). Made by the first write run after `after`.
+week_review:
+  enabled: true
+  day: wed                        # Europe/Berlin
+  after: "06:00"                  # the 06:07 write run makes it; it goes out at the 07:00 slot
+  days: 7                         # stories published in the last 7 days
+  candidates: 15                  # best-scored articles Claude chooses from (one per story)
+  min_score: 6.5                  # falls back to lower scores if fewer than 5 qualify
+  min_stories: 3
+  max_stories: 5
+
 # Twice-weekly LinkedIn round-up ("The Week So Far" Tue / "The Week in Review" Fri), EMAILED as a draft
 # to the editor inbox; you tag the pages and post it yourself (.github/workflows/linkedin-digest.yml)
 linkedin_digest:

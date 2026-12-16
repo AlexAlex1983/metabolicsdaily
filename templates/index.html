@@ -87,6 +87,24 @@
     </aside>
   </section>
 
+  {# ---- The Week in Review (every Wednesday): the week's 3 to 5 biggest stories ---- #}
+  {% if front.review %}{% set r = front.review %}
+  <section class="review-band" aria-labelledby="review-h">
+    <div class="review-head">
+      <p class="band-eyebrow">Every Wednesday · {{ r.review.period }}</p>
+      <h2 id="review-h"><a href="{{ root }}news/{{ r.slug }}/">The Week in Review</a></h2>
+      <p class="dek">{{ r.dek }}</p>
+      <a class="more" href="{{ root }}news/{{ r.slug }}/">Read the editor's take <span aria-hidden="true">→</span></a>
+    </div>
+    <ol class="review-list">
+    {% for it in r.review["items"] %}
+      <li style="--a:{{ it.colour }}"><span class="n">{{ loop.index }}</span><div><span class="lab">{{ it.label }}</span>
+        <a class="hl" href="{{ root }}news/{{ it.slug }}/">{{ it.headline }}</a></div></li>
+    {% endfor %}
+    </ol>
+  </section>
+  {% endif %}
+
   {# ---- the fifth pillar: AI & digital health, the coral sun that touches all four quarters ---- #}
   {% set d = front.digital %}
   <section class="area-band digital-band" {{ av(d.area) }} aria-labelledby="a-{{ d.area.slug }}">

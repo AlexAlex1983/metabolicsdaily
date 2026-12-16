@@ -596,3 +596,56 @@ def render_roundup_list(title: str, tag: str, labels: list[str], out: Path) -> P
     out.parent.mkdir(parents=True, exist_ok=True)
     img.save(out, "PNG", optimize=True)
     return out
+
+
+PLUM, PLUM_DARK = (91, 42, 94), (67, 30, 70)
+
+
+def _hex(c: str, default=(255, 255, 255)):
+    c = (c or "").lstrip("#")
+    return tuple(int(c[i:i + 2], 16) for i in (0, 2, 4)) if len(c) == 6 else default
+
+
+def render_review(rec: dict, out: Path) -> Path:
+    """Share card (1200x630) for The Week in Review: coral pill with the week, the title, and one
+    numbered line per story with its area's colour dot. Plum background (the brand colour)."""
+    rv = rec.get("review") or {}
+    items = rv.get("items") or []
+    img = Image.new("RGB", (W, H), PLUM)
+    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    draw_mark(ImageDraw.Draw(layer), 1085, 515, 300, fill=(255, 255, 255, 22), bg=(0, 0, 0, 0),
+              accent=(228, 87, 46, 210))
+    img.paste(layer, (0, 0), layer)
+    d = ImageDraw.Draw(img)
+    pad = 72
+    kf = font("SemiBold", 24)
+    pill = ("Every Wednesday" + (f" · {rv['period']}" if rv.get("period") else "")).upper()
+    d.rounded_rectangle([pad, 56, pad + kf.getlength(pill) + 36, 100], radius=22, fill=CORAL)
+    d.text((pad + 18, 78), pill, font=kf, fill=WHITE, anchor="lm")
+    d.text((pad, 122), "The Week in Review", font=font("Bold", 64), fill=WHITE)
+    n = max(1, min(5, len(items)))
+    size = 34 if n <= 4 else 31
+    step = 236 // n + (20 if n <= 3 else 8)
+    nf, lf = font("Bold", size), font("Medium", size)
+    y = 232
+    for i, it in enumerate(items[:5], 1):
+        dot = _hex(it.get("colour"), WHITE)
+        d.ellipse([pad, y + 6, pad + 26, y + 32], fill=dot, outline=WHITE, width=2)
+        num = f"{i}."
+        d.text((pad + 42, y), num, font=nf, fill=SOFT)
+        x = pad + 42 + nf.getlength(num) + 12
+        line = wrap(f"{it.get('label', '')}: {it.get('headline', '')}", lf, W - x - 230)[0]
+        if line != f"{it.get('label', '')}: {it.get('headline', '')}":
+            line = line.rstrip(" ,;:") + "…"
+        d.text((x, y), line, font=lf, fill=WHITE)
+        y += step
+    fy = H - 60
+    d.line([pad, fy - 30, W - pad, fy - 30], fill=WHITE, width=1)
+    draw_mark(d, pad + 20, fy + 4, 20, fill=WHITE, bg=PLUM)
+    bf = font("SemiBold", 30)
+    d.text((pad + 54, fy + 4), "Metabolics", font=bf, fill=WHITE, anchor="lm")
+    d.text((pad + 54 + bf.getlength("Metabolics"), fy + 4), "Daily", font=font("Regular", 30), fill=SOFT, anchor="lm")
+    d.text((W - pad, fy + 4), "metabolicsdaily.com/week-in-review", font=font("Medium", 22), fill=SOFT, anchor="rm")
+    out.parent.mkdir(parents=True, exist_ok=True)
+    img.save(out, "PNG", optimize=True)
+    return out

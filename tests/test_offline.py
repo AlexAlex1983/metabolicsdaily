@@ -486,6 +486,46 @@ _llm.ask_json = _orig
 _o.environ["METABOLICSDAILY_NOW"] = "2026-11-10T07:00:00+00:00"            # a Tuesday
 assert _ld.run() is False and not (DATA / "linkedin_digest.json").exists()   # no SMTP: composed only, state untouched
 _o.environ["METABOLICSDAILY_NOW"] = "2026-11-07T10:00:00+00:00"
+# The Week in Review (Wednesdays): picks, figure check, article record, site pages, X + LinkedIn text
+from metabolicsdaily import week_review as _wr
+assert _wr.is_due(_dt.datetime(2026, 12, 16, 6, 7), {}, {"day": "wed", "after": "06:00"})
+assert not _wr.is_due(_dt.datetime(2026, 12, 16, 5, 59), {}, {"day": "wed", "after": "06:00"})
+assert not _wr.is_due(_dt.datetime(2026, 12, 16, 9, 7), {"last_date": "2026-12-16"}, {"day": "wed"})
+assert not _wr.is_due(_dt.datetime(2026, 12, 17, 9, 7), {}, {"day": "wed"})
+_c2 = _y0.safe_load(open("config/settings.yaml")); _c2["week_review"] = {"enabled": True, "days": 30, "min_score": 0}
+_y0.safe_dump(_c2, open("config/settings.yaml", "w"))
+_wc = _wr.candidates(_now() - _dt.timedelta(days=30))
+assert len(_wc) >= 3 and all(r.get("kind") != "review" for r in _wc)
+_bad = {"teaser": "x", "stories": [{"slug": _wc[0]["slug"], "label": "A", "what": "Cuts deaths by 97.3%.", "why": "y"},
+                                   {"slug": "nope", "label": "B", "what": "w", "why": "y"}]}
+assert _wr.check(_bad, _wc)[0] is None                                   # invented figure + unknown slug -> no review
+_ok = {"teaser": "t", "intro": "i", "dek": "A week of 4242 trials.", "closing": "c",
+       "stories": [{"slug": r["slug"], "label": "L", "what": "w.", "why": "y."} for r in _wc[:3]]}
+_cl, _nt = _wr.check(_ok, _wc)
+assert _cl and len(_cl["stories"]) == 3 and "4242" not in _cl["dek"], _cl   # figure not in any article -> default dek
+_ws = _wr.make(force=True)
+assert _ws, "week review not made"
+_wrec = json.loads((POSTS / f"{_ws}.json").read_text())
+assert _wrec["status"] == "ready" and _wrec["kind"] == "review" and _wrec["category"] == "week-in-review"
+assert _wrec["headline"].startswith("The Week in Review: ") and 3 <= len(_wrec["review"]["items"]) <= 5
+assert "/news/" + _wrec["review"]["items"][0]["slug"] + "/" in _wrec["body"] and "newsletter" in _wrec["body"]
+assert _wr.make() is None or _wr.make() == None                            # once per day
+process.publish_record(_wrec)
+build.build()
+_wp = (site / "news" / _ws / "index.html").read_text()
+assert "The stories in this review" in _wp and "every figure checked against our articles" in _wp
+assert (site / "cards" / f"{_ws}.png").exists() and (site / "thumbs" / f"{_ws}.png").exists()
+assert _ws in (site / "week-in-review" / "index.html").read_text()
+assert "review-band" in (site / "index.html").read_text() and "Week in Review" in (site / "index.html").read_text()
+from metabolicsdaily import newsletter as _nl2, linkedin_share as _ls2
+assert all(r.get("kind") != "review" for r in _nl2._recent(60))           # Friday newsletter: news only
+_wrec = json.loads((POSTS / f"{_ws}.json").read_text())
+_xt = amplify.x_text(_wrec, "https://metabolicsdaily.com/news/x/", {"x_links": False}, {})
+assert _xt.startswith("The Week in Review") and "1. " in _xt and "http" not in _xt and len(_xt) <= 280, _xt
+_lt = _ls2.plain_text(_wrec, "https://metabolicsdaily.com/news/x/", ["Diabetes"])
+assert _lt.count("🔹") == len(_wrec["review"]["items"]) and "Read more: https://metabolicsdaily.com/news/x/" in _lt, _lt
+(POSTS / f"{_ws}.json").unlink()   # later checks count articles
+print("OK week in review")
 # monthly report (needs >= 10 articles in a finished month)
 from metabolicsdaily.reports import build_reports as _br
 import datetime as _dt

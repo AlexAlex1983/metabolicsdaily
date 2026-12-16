@@ -18,7 +18,21 @@ _BASE = {"url": ""}   # set by build(); used by _write to add a canonical link t
 CATEGORY_LABELS = {
     "voices": "Voices", "research": "New Paper Alert", "policy": "Policy & Prevention",
     "approvals": "Approvals & Trials", "people": "People", "events": "Events",
+    "week-in-review": "Week in Review",
 }
+# The Week in Review (every Wednesday, week_review.py) is not news from one area: it gets its own
+# "area" so it stays off the area boards, topic hubs and trackers, and lives at /week-in-review/.
+REVIEW_AREA = {"slug": "week-in-review", "name": "Week in Review", "long": "The Week in Review",
+               "strap": "Every Wednesday: our editor's take on the 3 to 5 stories that mattered most this week",
+               "colour": "#E4572E", "deep": "#B83F1C", "ink": "#A63A18", "tint": "#FCEDE7"}
+
+
+def is_review(p: dict) -> bool:
+    return p.get("kind") == "review"
+
+
+def news_only(posts: list[dict]) -> list[dict]:
+    return [p for p in posts if not is_review(p)]
 
 
 def load_posts() -> list[dict]:
@@ -36,13 +50,15 @@ def load_posts() -> list[dict]:
         rec["category_label"] = CATEGORY_LABELS.get(rec["category"], rec["category"].title())
         rec["has_picture"] = images.custom_image(rec["slug"]) is not None
         rec["picture_credit"] = images.custom_credit(rec["slug"]) if rec["has_picture"] else ""
-        rec["source_name"] = images.source_label(rec) if rec.get("kind") not in ("qa", "story") else ""
+        rec["source_name"] = images.source_label(rec) if rec.get("kind") not in ("qa", "story", "review") else ""
         emb = rec.get("embed") or {}
         rec["x_embed_url"] = emb.get("url") if emb.get("type") == "x" else None
         rec["read_min"] = max(1, round(len(rec["body"].split()) / 200))
         rec["source_type"] = portal.source_type(rec)
         rec["area"] = portal.area_of(rec, area_list, hub_by_slug, digital)
         rec["area_info"] = area_by_slug.get(rec["area"], digital)
+        if is_review(rec):
+            rec["area"], rec["area_info"], rec["category_label"] = REVIEW_AREA["slug"], REVIEW_AREA, "Editor's take"
         posts.append(rec)
     posts.sort(key=lambda r: r["date"], reverse=True)
     return posts
@@ -81,6 +97,7 @@ CATEGORY_TITLES = {
     "approvals": "Drug approvals and trial results in diabetes, obesity, kidney and liver disease",
     "people": "People in diabetes, obesity, kidney and liver medicine",
     "events": "Metabolic health events and congress news",
+    "week-in-review": "The Week in Review: the week's biggest stories in metabolic health",
 }
 PAGE_DESCRIPTIONS = {
     "voices/": "What clinicians, researchers, patient advocates and health organisations are saying about diabetes, obesity, kidney and liver health, summarised daily with links to the original.",
@@ -89,6 +106,7 @@ PAGE_DESCRIPTIONS = {
     "approvals/": "FDA, EMA and other regulatory decisions, plus clinical trial results, in diabetes, obesity, kidney and liver disease.",
     "people/": "Appointments, awards and people news from diabetes, obesity, nephrology and hepatology.",
     "events/": "News from congresses, meetings and awareness days in diabetes, obesity, kidney and liver health.",
+    "week-in-review/": "Every Wednesday, the 3 to 5 stories that mattered most in diabetes, obesity, kidney, liver and AI & digital health, and why they matter.",
     "news/": "Every Metabolics Daily article, newest first: diabetes, obesity, kidney, liver and AI & digital health news.",
     "topics/": "Topic pages on diabetes, obesity, kidney and liver disease, GLP-1 drugs, nutrition, children and global health.",
     "directory/": "Organisations and experts featured in Metabolics Daily coverage of diabetes, obesity, kidney and liver health.",
@@ -183,7 +201,10 @@ def build() -> int:
         try:
             pic = images.custom_image(p["slug"]) or lib_pics.get(p["slug"])
             sp = p.get("source_pic")
-            if sp and not pic:   # the publisher's picture is also the share card (LinkedIn, X, link previews)
+            if is_review(p):   # the week's story list, in the area colours
+                images.render_review(p, OUT / "cards" / f"{p['slug']}.png")
+                images.render_review(p, OUT / "thumbs" / f"{p['slug']}.png")
+            elif sp and not pic:   # the publisher's picture is also the share card (LinkedIn, X, link previews)
                 # Alex, 9 Dec 2026: the same picture the article page shows, no overlay
                 images.render_custom(p, source_pics.PICS / sp["file"], OUT / "cards" / f"{p['slug']}.png",
                                      p["category_label"], variant="thumb")
@@ -201,7 +222,7 @@ def build() -> int:
                 images.render_featured(OUT / "cards" / f"{p['slug']}.png", OUT / "cards" / "featured" / f"{p['slug']}.png")
             except Exception as e:
                 log.warning("Featured card failed for %s: %s", p["slug"], e)
-        related = [r for r in posts if r is not p and set(r["tags"]) & set(p["tags"])][:4]
+        related = [] if is_review(p) else [r for r in news_only(posts) if r is not p and set(r["tags"]) & set(p["tags"])][:4]
         same_cat = [r for r in posts if r is not p and r["area"] == p["area"] and r not in related][:3]   # "More in <area>"
         _write(OUT / "news" / p["slug"] / "index.html", env.get_template("article.html").render(
             **ctx, root="../../", post=p, related=related, more=same_cat,
@@ -221,7 +242,7 @@ def build() -> int:
     shutil.copy(ROOT / "static" / "featured-badge.svg", OUT / "badges" / "featured-in-metabolicsdaily.svg")
 
     day_slugs, day_list = [], []
-    for day, sel in awareness_pages(posts):
+    for day, sel in awareness_pages(news_only(posts)):
         day_slugs.append(day["slug"])
         until = day.get("until")
         when = f"{day['date'].strftime('%A')} {day['date'].day} {day['date'].strftime('%B %Y')}"
@@ -267,7 +288,7 @@ def build() -> int:
         active="calendar"))
     _write(OUT / "events.ics", ics(events, site, base))
 
-    portal_slugs = build_portal(env, ctx, posts, site, base, {d["slug"]: d for d in day_list}) + archive_paths
+    portal_slugs = build_portal(env, ctx, news_only(posts), site, base, {d["slug"]: d for d in day_list}) + archive_paths
     if ctx["top10"]:
         try:
             eds = _t10.build_files(OUT / "top10")
@@ -279,7 +300,7 @@ def build() -> int:
             log.warning("Top 10 page failed: %s", e)
 
     from .reports import build_reports
-    reps = build_reports(posts)
+    reps = build_reports(news_only(posts))
     try:
         from . import tracker_data as _td
         _rows = _td.rows(posts, base)
@@ -569,6 +590,9 @@ def front_page(posts: list[dict]) -> dict:
     (its newest four articles, whether or not they are elsewhere on the page).
     """
     import datetime as dt
+    import datetime as _d
+    review = next((p for p in posts if is_review(p) and now() - p["date"] <= _d.timedelta(days=7)), None)
+    posts = news_only(posts)
     area_list, digital = portal.areas()
     quad, shown = [], set()
     for a in area_list:
@@ -586,7 +610,7 @@ def front_page(posts: list[dict]) -> dict:
     shown.update(p["slug"] for s_ in sections for p in s_["posts"])
     digital_posts = [p for p in posts if p["area"] == digital["slug"]]
     return {"lead": posts[0] if posts else None, "quad": quad, "top": top, "stream": stream, "sections": sections,
-            "digital": {"area": digital, "posts": digital_posts[:4], "count": len(digital_posts)}}
+            "digital": {"area": digital, "posts": digital_posts[:4], "count": len(digital_posts)}, "review": review}
 
 
 def rss(posts, site, base) -> str:
