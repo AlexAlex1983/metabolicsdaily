@@ -1,0 +1,51 @@
+{
+  "slug": "2026-12-16-nut-intake-linked-to-gut-microbial-and-metabolite-profiles-associated",
+  "headline": "Nut intake linked to gut microbial and metabolite profiles associated with lower type 2 diabetes risk",
+  "seo_title": "Nut intake, gut microbiome and lower type 2 diabetes risk",
+  "dek": "A Gut study found eight gut microbial species linked to tree nut intake, with related microbial and metabolomic profiles associated with a lower risk of type 2 diabetes.",
+  "body": "Researchers have identified gut microbial and blood metabolomic signatures associated with nut consumption, and linked them to the risk of type 2 diabetes (T2D), according to a study published in Gut.\n\nThe team integrated 7-day diet records with microbiome and metabolome data from diverse populations. They then examined whether nut-related metabolomic and microbial signatures were associated with the later development of T2D and cardiovascular disease in independent cohorts.\n\nThey identified eight microbial species associated with intake of total nuts, walnuts and other tree nuts, but not peanuts. Species scores reflecting higher nut intake tended to be associated with a lower risk of T2D across independent studies.\n\nThe species Maccoyibacter intestinihominis showed the strongest association with tree nut intake and was linked to a favourable cardiometabolic biomarker profile. Each 1-SD higher abundance was significantly associated with a lower T2D risk in the Microbiome among Nurses Study (HR=0.66; 95% CI 0.51 to 0.87) and in the Hispanic Community Health Study/Study of Latinos (OR=0.71; 95% CI 0.52 to 0.97). Metabolomic profiles of tree nuts, reflecting both intake and the associated microbial profiles, strongly predicted a lower risk of incident T2D in multiple populations.\n\nThe authors concluded that, in healthy individuals, habitual nut consumption is associated with specific gut microbial and metabolomic profiles, which were in general associated with a lower T2D risk. They said the findings may inform future precision nutrition research and practice.",
+  "key_quote": "habitual nut consumption is associated with specific gut microbial and metabolomic profiles, which were in general associated with a lower risk of T2D",
+  "tags": [
+    "type-2",
+    "diabetes",
+    "nutrition",
+    "cardiometabolic"
+  ],
+  "people": [
+    "Guliyeerke Jigeer",
+    "Xiaowen Wang",
+    "Yang Hu"
+  ],
+  "for_patients": "A study in healthy people found that eating more nuts was linked to particular gut bacteria and blood markers, which in turn were associated with a lower chance of developing type 2 diabetes. The study shows an association, not proof of cause.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-16T11:10:09+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43193316/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43193316",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43193316/",
+    "title": "Nut intake, human gut microbiome, plasma metabolome and cardiometabolic disease risk in free-living individuals.",
+    "author_name": "Guliyeerke Jigeer, Xiaowen Wang, Yang Hu et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-15T00:00:00+00:00",
+    "extra": {
+      "journal": "Gut",
+      "doi": "10.1136/gutjnl-2026-339515",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Guliyeerke Jigeer"
+    }
+  },
+  "status": "ready"
+}

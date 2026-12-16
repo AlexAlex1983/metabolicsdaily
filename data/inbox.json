@@ -1,176 +1,5 @@
 [
   {
-    "id": "pubmed:43193316",
-    "source": "pubmed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43193316/",
-    "title": "Nut intake, human gut microbiome, plasma metabolome and cardiometabolic disease risk in free-living individuals.",
-    "text": "BACKGROUND: Biological pathways underlying associations between nut consumption and cardiometabolic diseases remain unclear. OBJECTIVE: To identify gut microbial and circulating metabolomic signatures associated with nut consumption and to evaluate their associations with the incidence of type 2 diabetes (T2D) and cardiovascular disease (CVD). DESIGN: We integrated 7-day diet records, microbiome and metabolome data across diverse populations, examining associations between nut-related metabolomic and microbial signatures and prospective cardiometabolic risk in independent cohorts. RESULTS: We identified eight microbial species associated with the consumption of total nuts, walnuts and other tree nuts, but not peanuts. Derived species scores reflecting higher nut intake tended to be associated with a lower risk of T2D across independent studies. Notably, the species Maccoyibacter intestinihominis showed the strongest association with tree nut intake and was linked to a favourable cardiometabolic biomarker profile, with each 1-SD higher abundance significantly associated with a lower risk of T2D in the Microbiome among Nurses Study (HR=0.66; 95% CI 0.51 to 0.87) and Hispanic Community Health Study/Study of Latinos (OR=0.71; 95% CI 0.52 to 0.97). Furthermore, metabolomic profiles of tree nuts reflecting both intake and the associated microbial profiles strongly predicted a lower risk of incident T2D in multiple populations. CONCLUSION: In healthy individuals, habitual nut consumption is associated with specific gut microbial and metabolomic profiles, which were in general associated with a lower risk of T2D. These findings highlight biological features related to both nut consumption and metabolic health and may inform future precision nutrition research and practice.",
-    "author_name": "Guliyeerke Jigeer, Xiaowen Wang, Yang Hu et al.",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-15T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "journal": "Gut",
-      "doi": "10.1136/gutjnl-2026-339515",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "first_author": "Guliyeerke Jigeer"
-    },
-    "collected_at": "2026-12-16T05:08:31+00:00",
-    "triage": {
-      "score": 7.0,
-      "category": "research",
-      "author_type": "person",
-      "duplicate": false,
-      "reason": "Gut microbiome and metabolome signatures of nut intake linked to T2D risk",
-      "at": "2026-12-16T05:08:42+00:00"
-    }
-  },
-  {
-    "id": "pubmed:43192549",
-    "source": "pubmed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43192549/",
-    "title": "Toward noninvasive assessment and fibrosis-directed therapy in MASLD.",
-    "text": "Metabolic dysfunction-associated steatotic liver disease (MASLD) affects approximately 38% of adults worldwide and is projected to exceed 55% by 2040, yet adverse outcomes concentrate in those who develop fibrosis. Fibrosis stage, not steatosis or inflammatory activity, determines prognosis and treatment eligibility. The approval of resmetirom and semaglutide for non-cirrhotic metabolic dysfunction-associated steatohepatitis with moderate-to-advanced fibrosis has made fibrosis an actionable target. Both were approved on histologic surrogates, rather than on clinical outcomes. Whether fibrosis regression prevents decompensation, hepatocellular carcinoma, and death remains unproven; compensated cirrhosis has resisted most mechanisms tested; and trials exclude significant alcohol use. We review MASLD epidemiology, noninvasive assessment, and pharmacotherapy and argue that the coming decade will be defined by matching mechanism to patient and by replacing surrogate endpoints with demonstrated clinical benefit.",
-    "author_name": "Eliabe S Abreu, Markos Kalligeros, Khalid M AlNaaman et al.",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-15T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "journal": "Cell metabolism",
-      "doi": "10.1016/j.cmet.2026.11.016",
-      "pub_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "first_author": "Eliabe S Abreu"
-    },
-    "collected_at": "2026-12-16T05:08:31+00:00",
-    "triage": {
-      "score": 7.0,
-      "category": "research",
-      "author_type": "person",
-      "duplicate": false,
-      "reason": "Cell Metabolism review on noninvasive MASLD assessment and fibrosis-directed therapy",
-      "at": "2026-12-16T05:08:42+00:00"
-    }
-  },
-  {
-    "id": "pubmed:43191885",
-    "source": "pubmed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43191885/",
-    "title": "Early Kidney Care and Health Inequities in Europe: From Detection Gaps to Equity-Oriented Implementation.",
-    "text": "Despite major breakthroughs in the prevention and treatment of chronic kidney disease (CKD), these advances have not been equitably realised across Europe. This evidence-informed, multi-perspective article examines inequities in early kidney care across European contexts. It integrates clinical evidence with perspectives from nephrology, primary care, renal nursing, patient advocacy, ethics and implementation science. We identify recurring weaknesses across the early kidney care pathway. People and communities who experience social disadvantage face a greater risk of CKD, but they also encounter poorer opportunities for detection, continuity of care and access to preventive interventions. These inequities persist even within systems that provide universal healthcare. Access and continuity difficulties are compounded by financial, cultural, administrative and workforce barriers. Evidence blind spots in Europe are concentrated around underserved communities, people at earlier stages of CKD, and middle-income European settings. Data, services and research are disproportionately oriented towards advantaged communities, people with more advanced disease, and people with kidney failure. Addressing the full breadth these inequities requires more than solely expanding access to effective treatments. We propose an equity-oriented approach to early kidney care that would: (1) strengthen prevention and detection; (2) embed biopsychosocial needs within care; (3) improve community and primary-specialist integration; and (4) explicitly consider who is reached and who benefits. Equity-focused implementation science provides practical approaches to identify and address multilevel barriers, to adapting care to contexts, and to evaluating whether new interventions reduce or reinforce inequalities. Achieving equitable early kidney care should be considered a core measure of quality and an ethical responsibility for the nephrology community.",
-    "author_name": "Magda Rzewuska Diaz, Kristin Veighey, Ilaria de Barbieri et al.",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-15T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "journal": "Nephrology, dialysis, transplantation : official publication of the European Dialysis and Transplant Association - European Renal Association",
-      "doi": "10.1093/ndt/gfag280",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "first_author": "Magda Rzewuska Diaz"
-    },
-    "collected_at": "2026-12-16T05:08:31+00:00",
-    "triage": {
-      "score": 7.0,
-      "category": "policy",
-      "author_type": "person",
-      "duplicate": false,
-      "reason": "Multi-perspective review of CKD inequities and early kidney care in Europe",
-      "at": "2026-12-16T05:08:42+00:00"
-    }
-  },
-  {
-    "id": "pubmed:43191495",
-    "source": "pubmed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43191495/",
-    "title": "Simultaneous Sleeve Gastrectomy and Liver Transplantation: Leveraging National Cohort Data.",
-    "text": "OBJECTIVE: The number of liver transplant (LT) candidates with obesity and metabolic disorders is increasing in the US. Metabolic and bariatric surgery is an established strategy for obesity management in LT recipients with excellent outcomes in small cohorts. However, the national landscape and outcomes of simultaneous sleeve gastrectomy and liver transplantation (LT-SG) are unknown. METHODS: Adult LT recipients who underwent sleeve gastrectomy within 5 days of LT from 2015 to 2025 were matched to LT alone based on age, obesity class, and MASLD within Epic Cosmos data. Post-transplant outcomes were quantified. RESULTS: We identified 53 LT-SG recipients and 265 matched LT controls across 14 LT centers. LT-SG patients were more likely to have diabetes (67.9% vs. 52.1%, p = 0.03) and had similar MELD scores (23 vs. 24, p = 0.31) compared to LT controls. LT-SG recipients were more likely to have post-LT malnutrition (26.4% vs. < 4.2%, p = 0.01) and hospital readmissions within 6 months (> 1 readmission: 35.8% vs. < 4.2%, p < 0.01). Mortality was similar between LT-SG and LT controls (9.3% vs. 6.8%, p = 0.3). CONCLUSIONS: Despite a higher incidence of short-term, manageable complications, LT-SG is an underutilized management strategy for obesity that can mitigate longer-term cardiometabolic risks. Identifying barriers to adoption of LT-SG is important to guide specialized clinical care and decision making in this growing population of LT recipients.",
-    "author_name": "Christine E Haugen, Suhani S Patel, Megan Jenkins et al.",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-15T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "journal": "Obesity (Silver Spring, Md.)",
-      "doi": "10.1002/oby.70346",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "first_author": "Christine E Haugen"
-    },
-    "collected_at": "2026-12-16T05:08:31+00:00",
-    "triage": {
-      "score": 7.0,
-      "category": "research",
-      "author_type": "person",
-      "duplicate": false,
-      "reason": "First national cohort of simultaneous sleeve gastrectomy and liver transplant",
-      "at": "2026-12-16T05:08:42+00:00"
-    }
-  },
-  {
-    "id": "pubmed:43191494",
-    "source": "pubmed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43191494/",
-    "title": "Beyond Weight Loss: Initiation of Semaglutide or Tirzepatide and the Risk of Incident Obstructive Sleep Apnea in Older Adults.",
-    "text": "OBJECTIVE: This study evalulated the association between initiation of GLP-1 receptor agonist semaglutide or dual GLP-1/GIP receptor agonist tirzepatide and the incidence of obstructive sleep apnea (OSA) in older adults with obesity. METHODS: This retrospective cohort study used linked Medicare claims and electronic medical records (2022-2024). Adults aged ≥ 65 years with obesity who initiated semaglutide or tirzepatide (n = 23,796) were compared to those who initiated no antiobesity medication (AOM) (n = 153,380). Incident OSA was identified using ICD-10-CM code G47.33. Cohorts were 1:1 propensity score-matched, and Cox proportional hazards models estimated adjusted hazard ratios (HRs). Effect modification by BMI class was assessed via interaction terms. RESULTS: AOM initiation was associated with a 33% lower hazard of incident OSA (HR, 0.67; 95% CI, 0.64-0.69) compared to no AOM. No significant difference was observed between semaglutide and tirzepatide (HR, 1.07; 95% CI, 0.96-1.19). BMI class did not modify the association (AOM vs. no AOM: p = 0.82; semaglutide vs. tirzepatide: p = 0.55). CONCLUSIONS: Initiation of semaglutide or tirzepatide was linked to a substantially lower OSA risk, with no evidence of differential effects by BMI or between agents. These findings support further evaluation of AOMs in OSA prevention strategies for older adults with obesity.",
-    "author_name": "Marjan Zakeri, Samuel Wagner, Erdem Baser et al.",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-15T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "journal": "Obesity (Silver Spring, Md.)",
-      "doi": "10.1002/oby.70335",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "first_author": "Marjan Zakeri"
-    },
-    "collected_at": "2026-12-16T05:08:31+00:00",
-    "triage": {
-      "score": 7.0,
-      "category": "research",
-      "author_type": "person",
-      "duplicate": false,
-      "reason": "Semaglutide and tirzepatide initiation linked to lower OSA risk in Medicare",
-      "at": "2026-12-16T05:08:42+00:00"
-    }
-  },
-  {
     "id": "rss:ce7187653c9289e2",
     "source": "rss",
     "url": "https://medicalxpress.com/news/2026-12-glp-drug-shown-effective-real.html",
@@ -196,50 +25,16 @@
       "category": "research",
       "author_type": "media",
       "duplicate": false,
-      "reason": "UCLA study: tirzepatide real-world persistence and weight loss far below trials",
-      "at": "2026-12-16T05:08:42+00:00"
-    }
-  },
-  {
-    "id": "pubmed:43190733",
-    "source": "pubmed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43190733/",
-    "title": "HIVEP2 regulates beta cell susceptibility to inflammatory stress through TNFRSF14-CLIC4 signalling in primary human islets.",
-    "text": "AIMS/HYPOTHESIS: Intrinsic beta cell factors contribute towards susceptibility to immune-mediated destruction in type 1 diabetes but the transcriptional regulators governing this process remain poorly defined. We investigated whether HIVEP2 regulates beta cell vulnerability to inflammatory stress and evaluated its therapeutic potential in primary human islets while defining the underlying molecular pathways. METHODS: Integration of publicly available single-cell RNA-seq datasets identified HIVEP2 as being upregulated in the remaining beta cells from donors with type 1 diabetes compared with non-diabetic donors, prompting functional studies in primary human pseudoislets. HIVEP2 was disrupted in primary human pseudoislets using CRISPR/Cas9 genome editing and shRNA-mediated knockdown. Beta cell apoptosis and inflammatory responses were assessed following exposure to proinflammatory cytokines. The therapeutic impact of HIVEP2 deficiency was evaluated after transplantation of edited pseudoislets into beta cell-depleted mice. Genome-wide mapping of HIVEP2 chromatin occupancy was performed to identify downstream regulatory targets, and mechanistic studies examined the roles of the targets TNFRSF14 and CLIC4 in HIVEP2-mediated beta cell death. RESULTS: Loss of HIVEP2 significantly reduced cytokine-induced beta cell apoptosis and inflammatory responses in primary human pseudoislets. Transplantation of HIVEP2-deficient pseudoislets into beta cell-depleted mice improved glycaemic regulation, consistent with enhanced beta cell survival. Genome-wide chromatin profiling demonstrated HIVEP2 occupancy at regulatory elements controlling inflammatory and pro-apoptotic pathways, including IFN, STAT and NF-κB signalling, and identified CIITA, HLA-A, CASP7, TNFRSF14 and CLIC4 as downstream targets. Inflammatory stress promoted coordinated nuclear translocation of HIVEP2 and the apoptosis regulator CLIC4. Furthermore, CRISPR/Cas9-mediated disruption of TNFRSF14 protected beta cells from inflammatory injury through inhibition of CLIC4 signalling. CONCLUSIONS/INTERPRETATION: HIVEP2 is a key transcriptional regulator of beta cell susceptibility to inflammatory stress and promotes beta cell apoptosis through a TNFRSF14-CLIC4 signalling axis. Targeting this pathway enhances the survival of primary human beta cells under inflammatory conditions and represents a promising strategy for preserving functional beta cell mass in type 1 diabetes. DATA AVAILABILITY: The data used for our integrated scRNA-seq analysis have been obtained from NCBI GEO Series Accession GSE84133, GSE124742, GSE81547, GSE114297, GSE195523, GSE234754, GSE81608 ( https://www.gaultonlab.org/pages/Islet_expression_HPAP/ ), ArrayExpress (EBI) E-MTAB-5061 and European Genome-Phenome Archive (EGA) EGAS00001004653. HIVEP2 CUT&RUN data generated in this study can be accessed from GSE349234. FASTQ files of HIVEP2 on-target and off-target amplicons used as input for CRISPResso2 can be accessed from GSE349593.",
-    "author_name": "Carolina Rosselot, Guilherme Lopes Gonçalves, Victoria Huhn et al.",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-15T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "journal": "Diabetologia",
-      "doi": "10.1007/s00125-026-06948-3",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "first_author": "Carolina Rosselot"
-    },
-    "collected_at": "2026-12-16T05:08:31+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "research",
-      "author_type": "person",
-      "duplicate": false,
-      "reason": "Preclinical HIVEP2 study of beta cell susceptibility in human islets",
-      "at": "2026-12-16T05:08:42+00:00"
+      "reason": "Large real-world tirzepatide cohort shows lower persistence and weight loss than trials",
+      "at": "2026-12-16T11:09:31+00:00"
     }
   },
   {
     "id": "rss:96ce66d7ae9e2712",
     "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPb1BzRmk3STJwOUZVYTBtU3U1Uk9MS1ZFUmI4UmNHaktxaTg1QmdKN0o2aEtDX0pjQlZWVmZUbWRwUHA0SjFWQkhfN1JvNVJrQ1FvU0JSY2VobklDMXd3SmtCaGE2M04wV3hpTDJrNGc2UzlOMjhOWnJhMm5TNWliQVhkNGp0Wms4UW1IOWxISURMb1h3WE9ZR0V2N2k4Z2hvd3Rj?oc=5",
+    "url": "https://www.managedhealthcareexecutive.com/view/national-guidance-use-tzield-children-type-1-diabetes",
     "title": "New national guidance maps out how to use Tzield in children newly diagnosed with Type 1 diabetes",
-    "text": "New national guidance maps out how to use Tzield in children newly diagnosed with Type 1 diabetes Managed Healthcare Executive",
+    "text": "New national guidance maps out how to use Tzield in children newly diagnosed with Type 1 diabetes Managed Healthcare Executive\n\nARTICLE PAGE TEXT:\nThe guidance covers patient selection, safety monitoring and the eight-week treatment window for teplizumab.\nChildren and teens who are newly diagnosed with Type 1 diabetes now have a national road map for treatment with Tzield (teplizumab), the first approved therapy that targets the autoimmune attack behind the disease at this stage. The clinical guidance was published in Diabetes Care by a group of clinical trial investigators and pediatric diabetes specialists, according to a news release by the University of Colorado Anschutz .\nType 1 diabetes is an autoimmune disease in which the immune system attacks the cells in the pancreas that make insulin. About 314,000 children and adolescents younger than 20 in the U.S. have been diagnosed with Type 1 diabetes, out of 2.1 million people with the disease overall, according to the CDC .\nThe disease moves through stages. In stages 1 and 2, the immune attack is underway, but there are no symptoms, though blood sugar starts to run abnormally in stage 2. Stage 3 comes once enough insulin-making cells are destroyed that symptoms appear and patients need insulin. Until this year, care after a stage 3 diagnosis focused on managing blood sugar with insulin rather than the immune attack itself.\nKimber Simmons, M.D., M.S., an associate professor of pediatrics at the University of Colorado Anschutz School of Medicine and a physician-scientist at the Barbara Davis Center for Diabetes, led the work on the new guidance for children. Breakthrough T1D supported it. The guidance covers how to pick appropriate patients, talk through benefits and risks with families, monitor safety and plan treatment.\n“Once a treatment is approved, the question becomes: ‘How do we actually do this in the clinic?’” Simmons said in the news release. “The way patients are treated in the real world doesn’t always line up perfectly with a clinical trial protocol.”\nThe FDA granted accelerated approval to Tzield earlier this year to delay the decline of insulin production in patients ages 8 through 17 who were recently diagnosed with stage 3 Type 1 diabetes. The agency called it the first approved treatment for this use.\nTzield was first approved in 2022 to delay the onset of stage 3 disease in those with stage 2 Type 1 diabetes, an earlier stage before symptoms start. This spring, the FDA expanded that indication to children as young as 1, Sanofi said . In the U.K., the National Institute for Health and Care Excellence said in final draft guidance this year that teplizumab offers benefits and value for money for people 8 and older with stage 2 disease.\nThe new indication rests on the phase 3 PROTECT trial, published in The New England Journal of Medicine . It enrolled 328 children and adolescents within six weeks of diagnosis. At 78 weeks, about 95% of children who received teplizumab still made a clinically meaningful amount of their own insulin, compared with about 79% of those on placebo.\nThe groups did not differ significantly on key secondary measures, including insulin dose, A1C, time in target glucose range and serious low blood sugar events.\nThe approval is based on C-peptide, a marker of the body’s own insulin production that the FDA considers reasonably likely to predict clinical benefit. A required follow-up study to confirm that benefit is underway, according to the FDA.\nThe approval “provides a chance for pediatric patients” with recently diagnosed stage 3 disease “to alter the course of their disease,” said Mahtab Niyyati, M.D., acting associate director for therapeutic review in the FDA’s Division of Diabetes, Lipid Disorders and Obesity.\nTreatment must begin within eight weeks of diagnosis, and the guidance stresses starting as soon as possible. Earlier studies suggest that treating soon after diagnosis leads to stronger responses.\nPatients receive two 12-day courses of daily IV infusions, usually about six months apart. The guidance noted that care requires an experienced team and close monitoring. Side",
     "author_name": "Managed Healthcare Executive",
     "author_handle": "",
     "author_url": "",
@@ -251,7 +46,8 @@
       "comments": 0
     },
     "extra": {
-      "feed": "Google News — diabetes"
+      "feed": "Google News — diabetes",
+      "page_fetched": true
     },
     "collected_at": "2026-12-16T05:08:31+00:00",
     "triage": {
@@ -259,66 +55,112 @@
       "category": "policy",
       "author_type": "media",
       "duplicate": false,
-      "reason": "New national guidance on teplizumab use in newly diagnosed children",
-      "at": "2026-12-16T05:08:53+00:00"
+      "reason": "New national guidance on teplizumab use in newly diagnosed children with T1D",
+      "at": "2026-12-16T11:09:31+00:00"
     }
   },
   {
-    "id": "rss:ddf02f018f2d0bea",
-    "source": "rss",
-    "url": "https://onlinelibrary.wiley.com/doi/10.1002/oby.70335?af=R",
-    "title": "Beyond Weight Loss: Initiation of Semaglutide or Tirzepatide and the Risk of Incident Obstructive Sleep Apnea in Older Adults",
-    "text": "Obesity, EarlyView.",
-    "author_name": "Wiley: Obesity: Table of Contents",
+    "id": "pubmed:43194034",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43194034/",
+    "title": "Beyond effectiveness: a systematic review of reach, implementation and other public health-relevant aspects of smartphone application-based interventions to prevent type 2 diabetes mellitus in individuals with prediabetes.",
+    "text": "BACKGROUND: Randomized controlled trials (RCTs) investigating the effectiveness of smartphone application (app)-based interventions to improve lifestyle and prevent type 2 diabetes mellitus (T2DM) are increasingly available. Yet little is known about how such studies address public health-relevant dimensions beyond effectiveness, including reach, implementation, adoption and maintenance for potential real-world rollout. METHODS: We included 17 RCT projects from a previous systematic review on the effectiveness of app-based interventions in persons with prediabetes that searched Web of Science, Embase, Scopus, PubMed Central, and Medline for RCTs. Supplementary publications relating to those RCT projects were identified to extract comprehensive information on evidence dimensions beyond effectiveness, guided by the Reach, Effectiveness, Adoption, Implementation and Maintenance (RE-AIM) framework. Specifically, we operationalized Reach through participation rates and representativeness compared to the general population and Implementation via app intervention characteristics, engagement and attrition. We synthesized the results narratively. RESULTS: Besides the 17 RCT publications, we identified 9 supplementary articles. Data were most frequently available for Reach followed by Implementation, while reporting on other RE-AIM dimensions was sparse. We found that recruitment mostly took place in a targeted way within healthcare (N = 7), followed by recruitment via self-identification within the general population (N = 4) with a minority of individuals who responded to initial outreach ultimately participating. All projects took place in upper-middle- and high-income countries, and where reported, mostly in urban settings and with study populations overrepresenting females, higher income and higher education groups, while occupation tended to be representative compared to the general population. App interventions in most projects included multiple app features, additional measures such as tracking devices (13/17 projects) and human components (11/17 projects). Most projects reported engagement measures (12/17 projects). Mean attrition was 16%. CONCLUSIONS: From a public health perspective, our study indicates that recruitment and implementation decisions within RCT projects on the effectiveness of app-based interventions in persons with prediabetes may influence who participates in these trials and consequently limit the generalizability of their results. Additional relevant dimensions remain to be investigated to inform policy makers on potential real-world impact. STUDY REGISTRATION: This study was prospectively registered with PROSPERO (CRD42023491693) and OSF (DOI https://doi.org/10.17605/OSF.IO/B89QP ).",
+    "author_name": "Laura Suhlrie, Nancy Abdelmalak, Jacob Burns et al.",
     "author_handle": "",
     "author_url": "",
     "author_headline": "",
-    "published_at": "2026-12-15T12:21:52+00:00",
+    "published_at": "2026-12-16T00:00:00+00:00",
     "metrics": {
       "likes": 0,
       "reposts": 0,
       "comments": 0
     },
     "extra": {
-      "feed": "Obesity"
+      "journal": "BMC public health",
+      "doi": "10.1186/s12889-026-30498-3",
+      "pub_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "first_author": "Laura Suhlrie"
     },
-    "collected_at": "2026-12-16T05:08:31+00:00",
+    "collected_at": "2026-12-16T11:09:19+00:00",
     "triage": {
-      "score": 7.0,
+      "score": 6.0,
       "category": "research",
-      "author_type": "organisation",
+      "author_type": "person",
       "duplicate": false,
-      "reason": "New Obesity journal study on GLP-1s and sleep apnoea risk",
-      "at": "2026-12-16T05:09:02+00:00"
+      "reason": "Systematic review of reach and implementation of app-based T2D prevention",
+      "at": "2026-12-16T11:09:31+00:00"
     }
   },
   {
-    "id": "rss:f493fbcd645e6f96",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTm9BUURiMHFaRF9lMmJZOUhmaklKVS15SUplLU5OVXZhX1p4NlFDR0dmekY2SE5wY0tsOUtvMHMzN1VFUUNsbWdCTnh1MkR1UXVCYkNFNVo0dTFUS3dQU3JCckowR0tIZXZFbVQ5OVFORkhTbmRCTk5pSE1YT25pZjNmMjJ1T05kcWd0WjItSGE0b2R4eHNESjhfZW1raEND0gGmAUFVX3lxTE9qX2dBbFkyazJNeUZ0WGQxT29LT1hSVGEzc0NtS2Y5cXVVZHhUY19Ed3JNMGdmcWpoa0hqOEh1OHVhQlBfSThtd0hyTzlOY0RIMXNjZjBydWhhNVBIajZxc293eWhjOGY5NXdVTVQ4ZjdKM1FYa0g4cmw0Uko1THR5LWdud1lXMmlnVXREX3o1UkVXSUNQRVl3V3Z3aGVBcnVSeTVNbGc?oc=5",
-    "title": "Breast cancer patients on GLP-1s had lower cancer recurrence, less likely to die from any cause: Study",
-    "text": "Breast cancer patients on GLP-1s had lower cancer recurrence, less likely to die from any cause: Study ABC News - Breaking News, Latest News and Videos",
-    "author_name": "ABC News - Breaking News, Latest News and Videos",
+    "id": "pubmed:43194254",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43194254/",
+    "title": "Metabolic Mechanisms of Resistance Training: Multi-Organ Adaptations and Relevance to Obesity and Metabolic Disease.",
+    "text": "Resistance training (RT) is widely recommended in the management of obesity and type 2 diabetes (T2D), yet its role is often framed narrowly as a means of preserving skeletal muscle mass, particularly during pharmacologically induced weight loss. This framing understates the broader physiological influence of RT, which extends beyond muscle hypertrophy and lean mass retention. Here, we review the metabolic mechanisms of RT as a systemic, multi-organ intervention. We highlight that RT exerts tissue-specific metabolic adaptations across skeletal muscle, the liver, adipose tissue, the pancreas, and the cardiovascular system, many of which occur with little or no change in body weight. These include improved insulin sensitivity, with clamp-measured glucose disposal rising 48% per kilogram of lean mass in T2D, HbA1c reductions of 0.39 percentage points versus nonexercising controls, and relative liver fat reductions of 13%-26%, alongside reduced circulating myostatin, together with increased follistatin, its liver-derived inhibitor. We also compare RT-induced and pharmacologically induced muscle hypertrophy, finding that RT produces modest fat loss (~1.0 kg) alongside lean mass gain (~0.8 kg) with benefits independent of fat mass or body weight change, and summarize evidence-graded recommendations for RT prescription in adults with obesity. We argue that RT should be understood as a metabolic therapy whose benefits do not depend on weight loss, rather than solely as a strategy for muscle preservation. This mechanistic perspective provides a physiological foundation for growing clinical calls to integrate structured exercise into obesity and T2D management, including alongside modern anti-obesity pharmacotherapy.",
+    "author_name": "Mitchell J Sammut, Magdalene K Montgomery, Benjamin R Thorne et al.",
     "author_handle": "",
     "author_url": "",
     "author_headline": "",
-    "published_at": "2026-12-16T05:16:16+00:00",
+    "published_at": "2026-12-15T00:00:00+00:00",
     "metrics": {
       "likes": 0,
       "reposts": 0,
       "comments": 0
     },
     "extra": {
-      "feed": "Google News — GLP-1"
+      "journal": "Obesity reviews : an official journal of the International Association for the Study of Obesity",
+      "doi": "10.1111/obr.70279",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "first_author": "Mitchell J Sammut"
     },
-    "collected_at": "2026-12-16T08:08:25+00:00",
+    "collected_at": "2026-12-16T11:09:19+00:00",
     "triage": {
-      "score": 7.0,
+      "score": 6.0,
       "category": "research",
-      "author_type": "media",
+      "author_type": "person",
       "duplicate": false,
-      "reason": "Notable study: GLP-1 use linked to lower breast cancer recurrence and mortality",
-      "at": "2026-12-16T08:08:32+00:00"
+      "reason": "Review of resistance training's multi-organ metabolic effects in obesity and T2D",
+      "at": "2026-12-16T11:09:43+00:00"
+    }
+  },
+  {
+    "id": "pubmed:43193820",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43193820/",
+    "title": "Cardiovascular Outcomes of GLP-1 Receptor Agonists or Dual Agonists in Patients With Chronic Kidney Disease on Dialysis: A TriNetX Cohort Study.",
+    "text": "BACKGROUND: Although incretin-based therapies reduce cardiovascular risk, their efficacy and safety in patients with chronic kidney disease (CKD) on dialysis remain uncertain. OBJECTIVE: To evaluate whether the use of glucagon-like peptide-1 (GLP-1) and GLP-1/glucose-dependent insulinotropic polypeptide (GIP) agonists is associated with a reduction in cardiovascular events and mortality in patients with CKD on dialysis. METHODS: We performed a retrospective cohort analysis using the TriNetX Global Health Research Network through anonymized electronic records. We identified adults with diabetes mellitus and/or obesity and CKD on dialysis with and without GLP-1 agonists/tirzepatide use. Patients who underwent bariatric surgery or kidney transplantation were excluded. Patients were matched to the reference cohort using 1:1 propensity score matching. The primary outcome was the composite of death, MI, or stroke. The maximum follow-up time was 4 years. RESULTS: After propensity score matching adjustment, GLP-1/dual agonists were associated with a lower risk of MACE (HR 0.71; 95% CI 0.699-0.734; p < 0.001). Individual reductions were observed for death (HR 0.5 9; 95% CI 0.5 7-0.6 15) and MI (HR 0.82; 95% CI 0.7 97-0.863) (both p < 0.001), and stroke (HR 0.94; 95% CI 0.902-0.993; p = 0.0235). Results were consistent across all subgroups stratified according to diabetes status, BMI and prior history of atherosclerotic cardiovascular disease. CONCLUSIONS: In patients on dialysis, the use of GLP-1 agonists and tirzepatide was associated with a reduction in MACE and death.",
+    "author_name": "Beatriz Santana Prado, Luciano F Drager, Roberta Saretta et al.",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-15T00:00:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "journal": "Diabetes, obesity & metabolism",
+      "doi": "10.1111/dom.71666",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Beatriz Santana Prado"
+    },
+    "collected_at": "2026-12-16T11:09:19+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "person",
+      "duplicate": false,
+      "reason": "TriNetX cohort of GLP-1 cardiovascular outcomes in dialysis patients",
+      "at": "2026-12-16T11:09:43+00:00"
     }
   },
   {
@@ -342,12 +184,12 @@
     },
     "collected_at": "2026-12-16T08:08:25+00:00",
     "triage": {
-      "score": 7.0,
+      "score": 6.0,
       "category": "voices",
       "author_type": "media",
       "duplicate": false,
-      "reason": "Expert interview on TRIUMPH-1 and EloraTZP obesity and diabetes trials",
-      "at": "2026-12-16T08:08:32+00:00"
+      "reason": "Video interview with Jastreboff on TRIUMPH-1 and EloraTZP trials",
+      "at": "2026-12-16T11:09:31+00:00"
     }
   },
   {
@@ -375,66 +217,37 @@
       "category": "research",
       "author_type": "organisation",
       "duplicate": false,
-      "reason": "Meta-analysis of exergaming and VR for obesity; title only",
-      "at": "2026-12-16T05:08:42+00:00"
+      "reason": "Meta-analysis of exergaming and VR for overweight and obesity",
+      "at": "2026-12-16T11:09:31+00:00"
     }
   },
   {
-    "id": "rss:6558908f9ca8bafa",
+    "id": "rss:3dd3375149fc8882",
     "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYTBPQ05pQ3JOSlBpbXc5MlRSSUJtVW56b05ueFpldnJ0ZU1GUEtVcHFCUllNVFVWcGhydndQeE5aMjBfTWxhdy1SX0JTaGdBU2VlSGJzQWRLclBTLUlIWGZhX2J0LW1NV2puY2tic09tbUxZOHBEX3g4VGZ6QVBsTlRXR2JTcFBPal94ZA?oc=5",
-    "title": "Harmful fats released during inflammation may damage insulin-producing cells in type 1 diabetes",
-    "text": "Harmful fats released during inflammation may damage insulin-producing cells in type 1 diabetes Medical Xpress",
-    "author_name": "Medical Xpress",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNN3F2MDRTM3prWXNSMDlkQThrbTNJTnhWZ1hVNVFKb3VIeWhxemJVR3V2em1aMGJSNlMyc05Oa1hoWXFXUjdGQjBxcFloQ0hZWGUtdFhsdFRqby1FLWw2Z3JfU3RhQ0VMZHp4Wk5ZVEQxSDFwT1JGTllLN3RKVXUzQlJiMTIwN1d0WmhleTV2X2l0ZHpDLUtId1hGY3RTTDFvVlE?oc=5",
+    "title": "Gaza’s health ministry warned dialysis services could stop within two weeks",
+    "text": "Gaza’s health ministry warned dialysis services could stop within two weeks ABNA English",
+    "author_name": "ABNA English",
     "author_handle": "",
     "author_url": "",
     "author_headline": "",
-    "published_at": "2026-12-15T23:00:09+00:00",
+    "published_at": "2026-12-16T10:23:00+00:00",
     "metrics": {
       "likes": 0,
       "reposts": 0,
       "comments": 0
     },
     "extra": {
-      "feed": "Google News — diabetes"
+      "feed": "Google News — kidney disease"
     },
-    "collected_at": "2026-12-16T05:08:31+00:00",
+    "collected_at": "2026-12-16T11:09:19+00:00",
     "triage": {
       "score": 6.0,
-      "category": "research",
+      "category": "events",
       "author_type": "media",
       "duplicate": false,
-      "reason": "Study news on inflammation-released fats damaging beta cells in T1D",
-      "at": "2026-12-16T05:08:42+00:00"
-    }
-  },
-  {
-    "id": "rss:b9022bb50261ddfd",
-    "source": "rss",
-    "url": "https://onlinelibrary.wiley.com/doi/10.1002/oby.70346?af=R",
-    "title": "Simultaneous Sleeve Gastrectomy and Liver Transplantation: Leveraging National Cohort Data",
-    "text": "Obesity, EarlyView.",
-    "author_name": "Wiley: Obesity: Table of Contents",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-15T12:20:38+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Obesity"
-    },
-    "collected_at": "2026-12-16T05:08:31+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "research",
-      "author_type": "organisation",
-      "duplicate": false,
-      "reason": "Journal article on sleeve gastrectomy with liver transplant, national cohort",
-      "at": "2026-12-16T05:09:02+00:00"
+      "reason": "Gaza health ministry warns dialysis services may halt; access crisis",
+      "at": "2026-12-16T11:09:43+00:00"
     }
   }
 ]

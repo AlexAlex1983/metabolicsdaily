@@ -1,0 +1,53 @@
+{
+  "slug": "2026-12-16-review-masld-fibrosis-now-a-treatment-target-but-clinical-benefit-of-f",
+  "headline": "Review: MASLD fibrosis now a treatment target, but clinical benefit of fibrosis regression remains unproven",
+  "seo_title": "MASLD review: fibrosis-directed therapy and unproven outcomes",
+  "dek": "A Cell Metabolism review says approvals of resmetirom and semaglutide have made fibrosis actionable in MASLD, but both rest on histologic surrogates rather than clinical outcomes.",
+  "body": "A review in Cell Metabolism examines noninvasive assessment and fibrosis-directed therapy in metabolic dysfunction-associated steatotic liver disease (MASLD). The authors are Eliabe S Abreu, Markos Kalligeros, Khalid M AlNaaman and colleagues.\n\nAccording to the paper, MASLD affects approximately 38% of adults worldwide and is projected to exceed 55% by 2040. Adverse outcomes, however, concentrate in people who develop fibrosis. The authors state that fibrosis stage, rather than steatosis or inflammatory activity, determines prognosis and treatment eligibility.\n\nThe approval of resmetirom and semaglutide for non-cirrhotic metabolic dysfunction-associated steatohepatitis (MASH) with moderate-to-advanced fibrosis has, in the authors' words, made fibrosis an actionable target. Both drugs were approved on histologic surrogates rather than clinical outcomes. The review notes that it remains unproven whether fibrosis regression prevents decompensation, hepatocellular carcinoma and death. It also says compensated cirrhosis has resisted most mechanisms tested, and that trials exclude significant alcohol use.\n\nThe review covers MASLD epidemiology, noninvasive assessment and pharmacotherapy. The authors argue that the coming decade will be defined by matching mechanism to patient and by replacing surrogate endpoints with demonstrated clinical benefit.",
+  "key_quote": "Fibrosis stage, not steatosis or inflammatory activity, determines prognosis and treatment eligibility.",
+  "tags": [
+    "masld",
+    "liver",
+    "therapeutics",
+    "diagnostics",
+    "cirrhosis"
+  ],
+  "people": [
+    "Eliabe S Abreu",
+    "Markos Kalligeros",
+    "Khalid M AlNaaman"
+  ],
+  "for_patients": "A review says fibrosis (scarring) is the key factor in how fatty liver disease progresses, and two drugs are now approved for people with moderate-to-advanced scarring without cirrhosis. It says their long-term benefit for outcomes such as liver failure or death is not yet proven.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-16T11:09:59+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43192549/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43192549",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43192549/",
+    "title": "Toward noninvasive assessment and fibrosis-directed therapy in MASLD.",
+    "author_name": "Eliabe S Abreu, Markos Kalligeros, Khalid M AlNaaman et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-15T00:00:00+00:00",
+    "extra": {
+      "journal": "Cell metabolism",
+      "doi": "10.1016/j.cmet.2026.11.016",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "first_author": "Eliabe S Abreu"
+    }
+  },
+  "status": "ready"
+}

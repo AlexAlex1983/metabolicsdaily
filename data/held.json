@@ -1162,5 +1162,61 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-16-advances-in-ckd-care-have-not-reached-all-of-europe-equally-evidence-i",
+    "headline": "Advances in CKD care have not reached all of Europe equally, evidence-informed article finds",
+    "seo_title": "Early kidney care inequities across Europe examined",
+    "dek": "A multi-perspective article says social disadvantage raises CKD risk and limits detection and care, even in universal healthcare systems, and proposes an equity-oriented approach.",
+    "body": "Advances in preventing and treating chronic kidney disease (CKD) have not been realised equitably across Europe, according to an evidence-informed article in Nephrology, Dialysis, Transplantation, the journal of the European Dialysis and Transplant Association and European Renal Association.\n\nThe authors, led by Magda Rzewuska Diaz, Kristin Veighey and Ilaria de Barbieri, combined clinical evidence with perspectives from nephrology, primary care, renal nursing, patient advocacy, ethics and implementation science. They identified recurring weaknesses along the early kidney care pathway. People and communities experiencing social disadvantage face a greater risk of CKD, but also have poorer opportunities for detection, continuity of care and access to preventive interventions. According to the article, these inequities persist even in systems with universal healthcare, and are compounded by financial, cultural, administrative and workforce barriers.\n\nThe article also describes evidence blind spots in Europe, concentrated around underserved communities, people at earlier stages of CKD and middle-income European settings. Data, services and research are disproportionately oriented towards advantaged communities, people with more advanced disease and people with kidney failure.\n\nThe authors argue that expanding access to effective treatments alone is not enough. They propose an equity-oriented approach to early kidney care that would strengthen prevention and detection, embed biopsychosocial needs within care, improve integration between community, primary care and specialist services, and explicitly consider who is reached and who benefits. They say equity-focused implementation science can help identify multilevel barriers, adapt care to context and assess whether new interventions reduce or reinforce inequalities.\n\nThe authors conclude that equitable early kidney care should be regarded as a core measure of quality and an ethical responsibility for the nephrology community.",
+    "key_quote": "Achieving equitable early kidney care should be considered a core measure of quality and an ethical responsibility for the nephrology community.",
+    "tags": [
+      "ckd",
+      "kidney",
+      "equity",
+      "primary-care",
+      "policy"
+    ],
+    "people": [
+      "Magda Rzewuska Diaz",
+      "Kristin Veighey",
+      "Ilaria de Barbieri"
+    ],
+    "for_patients": "An article by European kidney specialists says people facing social disadvantage are more likely to develop chronic kidney disease but less likely to have it detected early or to receive preventive care, even where healthcare is universal. The authors call for more equitable early kidney care.",
+    "category": "research",
+    "score": 6.0,
+    "created_at": "2026-12-16T11:10:22+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The article says the authors were \"led by\" Rzewuska Diaz, Veighey and de Barbieri. The source only lists them first, followed by \"et al.\", and says nothing about who led the work.",
+        "for_patients: it calls the authors \"European kidney specialists\". The source describes a multi-perspective article that draws on nephrology, primary care, renal nursing, patient advocacy, ethics and implementation science. It does not say the authors are all kidney specialists.",
+        "The headline says the article \"finds\" that advances have not reached all of Europe equally. The source is an evidence-informed, multi-perspective position article, not a study reporting new findings, so \"finds\" slightly overstates it."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43191885/"
+    },
+    "mentions": [],
+    "source": {
+      "id": "pubmed:43191885",
+      "source": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43191885/",
+      "title": "Early Kidney Care and Health Inequities in Europe: From Detection Gaps to Equity-Oriented Implementation.",
+      "author_name": "Magda Rzewuska Diaz, Kristin Veighey, Ilaria de Barbieri et al.",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "extra": {
+        "journal": "Nephrology, dialysis, transplantation : official publication of the European Dialysis and Transplant Association - European Renal Association",
+        "doi": "10.1093/ndt/gfag280",
+        "pub_types": [
+          "Journal Article"
+        ],
+        "first_author": "Magda Rzewuska Diaz"
+      }
+    },
+    "status": "held"
   }
 ]

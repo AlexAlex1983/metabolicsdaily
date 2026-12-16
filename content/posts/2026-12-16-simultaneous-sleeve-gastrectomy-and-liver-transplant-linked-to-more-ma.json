@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-16-simultaneous-sleeve-gastrectomy-and-liver-transplant-linked-to-more-ma",
+  "headline": "Simultaneous sleeve gastrectomy and liver transplant linked to more malnutrition and readmissions, similar mortality",
+  "seo_title": "Sleeve gastrectomy with liver transplant: US cohort outcomes",
+  "dek": "A US cohort of 53 recipients found simultaneous sleeve gastrectomy and liver transplantation carried more short-term complications than transplant alone, with similar mortality.",
+  "body": "Researchers have described the national experience of simultaneous sleeve gastrectomy and liver transplantation (LT-SG) in the United States, according to a study published in Obesity (Silver Spring). The authors, led by Christine E Haugen, noted that the number of liver transplant candidates with obesity and metabolic disorders is rising, and that the national landscape and outcomes of LT-SG had been unknown.\n\nUsing Epic Cosmos data, the team identified adult liver transplant recipients who underwent sleeve gastrectomy within five days of transplant between 2015 and 2025. They found 53 LT-SG recipients across 14 transplant centres and matched them to 265 recipients of liver transplant alone, based on age, obesity class and MASLD.\n\nLT-SG patients were more likely to have diabetes (67.9% vs 52.1%, p = 0.03), and MELD scores were similar (23 vs 24, p = 0.31). After transplant, LT-SG recipients were more likely to have malnutrition (26.4% vs less than 4.2%, p = 0.01) and more than one hospital readmission within six months (35.8% vs less than 4.2%, p < 0.01). Mortality did not differ significantly between the groups (9.3% vs 6.8%, p = 0.3).\n\nThe authors concluded that, despite a higher incidence of short-term, manageable complications, LT-SG is an underutilised strategy for managing obesity that can mitigate longer-term cardiometabolic risks. They said identifying barriers to its adoption is important to guide specialised clinical care and decision making in this growing population.",
+  "key_quote": "LT-SG is an underutilized management strategy for obesity that can mitigate longer-term cardiometabolic risks.",
+  "tags": [
+    "obesity",
+    "transplant",
+    "liver",
+    "masld",
+    "cardiometabolic"
+  ],
+  "people": [
+    "Christine E Haugen",
+    "Suhani S Patel",
+    "Megan Jenkins"
+  ],
+  "for_patients": "A US study of people who had a sleeve gastrectomy (weight-loss surgery) at the same time as a liver transplant found more malnutrition and hospital readmissions than with transplant alone, but similar death rates.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-16T11:10:31+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43191495/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43191495",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43191495/",
+    "title": "Simultaneous Sleeve Gastrectomy and Liver Transplantation: Leveraging National Cohort Data.",
+    "author_name": "Christine E Haugen, Suhani S Patel, Megan Jenkins et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-15T00:00:00+00:00",
+    "extra": {
+      "journal": "Obesity (Silver Spring, Md.)",
+      "doi": "10.1002/oby.70346",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Christine E Haugen"
+    }
+  },
+  "status": "ready"
+}
