@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-16-obesity-linked-to-both-cardia-and-non-cardia-stomach-cancer-in-pooled",
+  "headline": "Obesity linked to both cardia and non-cardia stomach cancer in pooled analysis of 2 million adults",
+  "seo_title": "Obesity linked to both main stomach cancer subtypes",
+  "dek": "A pooled analysis of 21 cohorts in The Lancet Oncology found higher BMI and waist size were associated with greater risk of cardia and non-cardia stomach cancer.",
+  "body": "Obesity may increase the risk of cancer in both the upper and lower parts of the stomach, according to a pooled analysis published in The Lancet Oncology. The study is described as one of the largest to date to examine the link.\n\nThe cardia is the upper part of the stomach, where food first enters from the oesophagus; the rest is known as the non-cardia. Obesity is a well-established risk factor for cardia cancer, but evidence on non-cardia cancer, which accounts for more than two-thirds of stomach cancers globally, had remained inconclusive. Few studies have used obesity measures beyond body mass index (BMI).\n\nThe analysis pooled 21 long-term studies across Asia, Australia, Europe and North America, covering more than 2 million adults. Over a median follow-up of 9 to 28 years, 8,450 people were diagnosed with stomach cancer, including more than 1,800 with cardia cancers and about 4,500 with non-cardia cancers.\n\nSeveral measures of obesity, including higher BMI, waist size and waist-to-hip ratio, were associated with an increased risk of stomach cancer overall. Higher BMI and waist size were linked to greater risk of both cardia and non-cardia cancer. The association was seen in people who had never smoked or had quit, and in white participants, but not in current smokers or in Asian or Black participants.\n\nThe authors said the findings suggest obesity may be an important modifiable risk factor for both subtypes, and that public health recommendations for stomach cancer prevention should consider emphasising obesity prevention and control alongside other measures. The study was led by Howard H-F Tang and colleagues.",
+  "key_quote": "obesity may be an important modifiable risk factor for both cardia and non-cardia stomach cancer",
+  "tags": [
+    "obesity",
+    "cardiometabolic",
+    "policy"
+  ],
+  "people": [
+    "Howard H-F Tang"
+  ],
+  "for_patients": "A large analysis of more than 2 million adults found that higher body weight and larger waist size were linked to a higher risk of stomach cancer. This was not seen in current smokers or in Asian or Black participants.",
+  "category": "research",
+  "score": 8.0,
+  "created_at": "2026-12-16T20:09:13+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://medicalxpress.com/news/2026-12-obesity-linked-common-stomach-cancer.html"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:fd4fd20effbb7a24",
+    "source": "rss",
+    "url": "https://medicalxpress.com/news/2026-12-obesity-linked-common-stomach-cancer.html",
+    "title": "Obesity linked to the most common form of stomach cancer for the first time",
+    "author_name": "Medical Xpress",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-16T16:40:10+00:00",
+    "extra": {
+      "feed": "Google News — obesity",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

@@ -1376,5 +1376,50 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-16-one-in-five-in-centre-haemodialysis-patients-in-canadian-survey-report",
+    "headline": "One in five in-centre haemodialysis patients in Canadian survey report missing treatment",
+    "seo_title": "Canadian survey: dialysis patients miss treatment over costs",
+    "dek": "A Kidney Foundation of Canada report says about one in five in-centre haemodialysis respondents missed a session because of transport costs, distance, time or access.",
+    "body": "About one in five people on in-centre haemodialysis who answered a national survey said they had missed a treatment because of transportation costs, distance, time or access, according to a report released on 16 December by The Kidney Foundation of Canada.\n\nThe report, *The Financial Burden of Living with Kidney Disease in Canada*, draws on a 2025 survey run with the Canadian Association of Nephrology Social Workers. It received 551 responses: 265 from people with kidney disease, 73 from caregivers and family members, and 213 from nephrology social workers. The authors say the results describe only the people who answered and may not represent everyone with kidney disease in Canada. They add that Indigenous and racialised patients were too few in the sample for firm conclusions.\n\nAmong all patient respondents, 49 per cent said household income fell after they started dialysis. Only nine per cent of the in-centre group had a job, and their average household income was $49,000, compared with $81,000 for transplant recipients. In-centre patients spent an average of $225 a month getting to and from dialysis. The foundation estimates average yearly costs of $3,300 for all patients, $4,500 for home dialysis and $6,000 for in-centre haemodialysis, excluding special diets, medical supplies and insurance premiums.\n\nTwenty-two per cent of respondents said they had gone without food, rent, bills or other necessities in the previous six months to pay for health care. Among in-centre patients, 12 per cent said they had considered palliative care or conservative kidney management instead of dialysis because they could not afford the travel. Of the social workers surveyed, 93 per cent said they worked with patients who skip or miss dialysis because of transportation.",
+    "key_quote": "Only 22 per cent of in-centre patients had any coverage for dialysis transportation.",
+    "tags": [
+      "kidney",
+      "dialysis",
+      "access",
+      "equity"
+    ],
+    "people": [],
+    "for_patients": "A Canadian survey found that some people on in-centre dialysis missed treatments or went without necessities because of travel and other costs. The results reflect only those who responded and may not apply to everyone.",
+    "category": "research",
+    "score": 7.0,
+    "created_at": "2026-12-16T20:09:39+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "seo_title overstates the source: 'dialysis patients miss treatment over costs' attributes missed treatment to costs alone and generalises to all dialysis patients. The source says about one in five in-centre haemodialysis respondents missed a treatment because of transportation costs, distance, time or access, and that the results may not represent everyone."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://thinkpol.ca/2026/12/16/kidney-patients-report-skipping-dialysis-and-necessities-to-cover-costs-foundation-survey-finds/"
+    },
+    "mentions": [],
+    "source": {
+      "id": "rss:a6123be016a0a187",
+      "source": "rss",
+      "url": "https://thinkpol.ca/2026/12/16/kidney-patients-report-skipping-dialysis-and-necessities-to-cover-costs-foundation-survey-finds/",
+      "title": "Kidney patients report skipping dialysis and necessities to cover costs, foundation survey finds",
+      "author_name": "thinkpol.ca",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-16T15:16:17+00:00",
+      "extra": {
+        "feed": "Google News — kidney disease",
+        "page_fetched": true
+      }
+    },
+    "status": "held"
   }
 ]
