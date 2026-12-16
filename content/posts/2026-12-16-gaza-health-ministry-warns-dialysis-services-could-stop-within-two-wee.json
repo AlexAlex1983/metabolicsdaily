@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-16-gaza-health-ministry-warns-dialysis-services-could-stop-within-two-wee",
+  "headline": "Gaza health ministry warns dialysis services could stop within two weeks",
+  "seo_title": "Gaza dialysis services could halt within two weeks",
+  "dek": "Gaza's health ministry said citric acid solution stocks for dialysis machines are critically low, putting 683 kidney failure patients at risk.",
+  "body": "Gaza's health ministry has warned that kidney dialysis services could stop within two weeks because stocks of a key solution used to operate and disinfect dialysis machines are running critically low.\n\nIn a press release on Wednesday, the ministry said its central warehouses had completely run out of citric acid solution. Remaining stocks held by hospitals would last for only 14 days, it said.\n\nThe ministry said 683 patients with kidney failure rely on dialysis services, requiring a total of 8,690 sessions. It said maintaining a steady supply of the solution is vital to ensuring their treatment continues without interruption, and that the lives of these patients are at risk.\n\nThe ministry issued an urgent appeal to the World Health Organization, the UN Children's Fund, international humanitarian organisations and donor countries. It called on them to intervene immediately and secure the required quantities of the solution before the remaining stocks run out.",
+  "key_quote": "its central warehouses had completely run out of citric acid solution, while hospitals' remaining stocks would last for only 14 days",
+  "tags": [
+    "dialysis",
+    "kidney",
+    "ckd",
+    "global-health",
+    "access"
+  ],
+  "people": [],
+  "for_patients": "Gaza's health ministry says supplies of a solution needed to run and clean dialysis machines could run out within two weeks, affecting 683 people with kidney failure who depend on dialysis. It has appealed for urgent international help.",
+  "category": "events",
+  "score": 6.0,
+  "created_at": "2026-12-16T17:10:12+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://en.abna24.com/news/1902377/Gaza-s-health-ministry-warned-dialysis-services-could-stop-within"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:3dd3375149fc8882",
+    "source": "rss",
+    "url": "https://en.abna24.com/news/1902377/Gaza-s-health-ministry-warned-dialysis-services-could-stop-within",
+    "title": "Gaza’s health ministry warned dialysis services could stop within two weeks",
+    "author_name": "ABNA English",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-16T10:23:00+00:00",
+    "extra": {
+      "feed": "Google News — kidney disease",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

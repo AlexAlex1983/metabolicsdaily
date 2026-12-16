@@ -1264,5 +1264,117 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-16-review-finds-app-based-prediabetes-trials-report-little-beyond-effecti",
+    "headline": "Review finds app-based prediabetes trials report little beyond effectiveness, limiting generalisability",
+    "seo_title": "Prediabetes app trials: reach and implementation review",
+    "dek": "A systematic review of 17 RCT projects found that reach and implementation were reported most often, while adoption and maintenance data were sparse.",
+    "body": "A systematic review published in BMC Public Health has examined how randomised controlled trials of smartphone app-based interventions to prevent type 2 diabetes in people with prediabetes address public health dimensions beyond effectiveness. The authors, led by Laura Suhlrie, used the Reach, Effectiveness, Adoption, Implementation and Maintenance (RE-AIM) framework.\n\nThe team included 17 RCT projects from an earlier systematic review of effectiveness and identified nine supplementary articles. Data were most often available for reach, followed by implementation. Reporting on the other RE-AIM dimensions was sparse.\n\nRecruitment mostly took place in a targeted way within healthcare (7 projects), followed by self-identification within the general population (4 projects). Only a minority of individuals who responded to initial outreach ultimately took part. All projects were conducted in upper-middle- and high-income countries and, where reported, mostly in urban settings. Study populations overrepresented women and groups with higher income and education, while occupation tended to be representative of the general population.\n\nMost interventions combined several app features. Tracking devices were used in 13 of 17 projects and human components in 11 of 17. Engagement measures were reported in 12 of 17 projects, and mean attrition was 16%.\n\nThe authors concluded that recruitment and implementation decisions in these trials may influence who participates and so limit the generalisability of results. They said additional dimensions remain to be investigated to inform policy makers about potential real-world impact. The review was prospectively registered with PROSPERO and OSF.",
+    "key_quote": "recruitment and implementation decisions within RCT projects on the effectiveness of app-based interventions in persons with prediabetes may influence who participates in these trials",
+    "tags": [
+      "type-2",
+      "diabetes",
+      "digital-health",
+      "trial",
+      "equity"
+    ],
+    "people": [
+      "Laura Suhlrie",
+      "Nancy Abdelmalak",
+      "Jacob Burns"
+    ],
+    "for_patients": "A review of 17 trials of smartphone apps to help prevent type 2 diabetes in people with prediabetes found the trials often included more women and people with higher income and education, so results may not apply equally to everyone.",
+    "category": "research",
+    "score": 6.0,
+    "created_at": "2026-12-16T17:09:55+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The headline overstates the source. It says the review finds the trials limit generalisability, but the authors only say recruitment and implementation decisions \"may influence who participates\" and \"consequently limit\" generalisability. That is a possibility, not a finding.",
+        "The headline says trials \"report little beyond effectiveness\". The source says reach and implementation data were the most frequently available, with only the other RE-AIM dimensions sparse. The headline is therefore misleading, and it is also inconsistent with the article's own dek."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43194034/"
+    },
+    "mentions": [],
+    "source": {
+      "id": "pubmed:43194034",
+      "source": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43194034/",
+      "title": "Beyond effectiveness: a systematic review of reach, implementation and other public health-relevant aspects of smartphone application-based interventions to prevent type 2 diabetes mellitus in individuals with prediabetes.",
+      "author_name": "Laura Suhlrie, Nancy Abdelmalak, Jacob Burns et al.",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "extra": {
+        "journal": "BMC public health",
+        "doi": "10.1186/s12889-026-30498-3",
+        "pub_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "first_author": "Laura Suhlrie"
+      }
+    },
+    "status": "held"
+  },
+  {
+    "slug": "2026-12-16-linx-15-day-cgm-shows-mean-absolute-relative-difference-of-13-2-in-adu",
+    "headline": "LinX 15-day CGM shows mean absolute relative difference of 13.2% in adults and children with type 1 diabetes in Thailand",
+    "seo_title": "LinX 15-day CGM accuracy in type 1 diabetes: real-world data",
+    "dek": "A retrospective review of 38 people with type 1 diabetes found the LinX sensor less accurate in the first two days than afterwards.",
+    "body": "A retrospective study has evaluated the real-world accuracy of LinX, a 15-day real-time continuous glucose monitoring (CGM) system available in Thailand, among people with type 1 diabetes. The findings were published in the Journal of Diabetes Science and Technology.\n\nThe researchers, Thanaporn Lhimsawat, Chanoknan Luksameejaroenchai and Lukana Preechasuk, reviewed data from 38 individuals with type 1 diabetes under free-living conditions. They analysed 1,453 paired sensor glucose and capillary blood glucose measurements.\n\nThe mean absolute relative difference (MARD) was 13.2 ± 12.0%. It was higher on days 1-2, at 17.5%, than on days 3-15, at 12.4%. Mean bias was -5.3 mg/dL.\n\nOn the Diabetes Technology Society error grid, 99.45% of paired readings fell within zones A and B, with 77.49% in zone A and 21.96% in zone B. Agreement rates within ±15%, ±20%, ±30% and ±40% were 67.2%, 77.8%, 89.9% and 96.9%, respectively.\n\nThe authors concluded that the system may be used in type 1 diabetes, with confirmation by capillary blood glucose when needed, particularly during the first 48 hours.",
+    "key_quote": "This CGM system may be used in T1D, with confirmation by CBG when needed, particularly during the first 48 hours.",
+    "tags": [
+      "type-1",
+      "diabetes",
+      "technology",
+      "digital-health",
+      "diagnostics"
+    ],
+    "people": [
+      "Thanaporn Lhimsawat",
+      "Chanoknan Luksameejaroenchai",
+      "Lukana Preechasuk"
+    ],
+    "for_patients": "A study of 38 people with type 1 diabetes in Thailand found the LinX glucose sensor was less accurate in its first two days than later. The authors said fingerprick checks may be useful when needed, especially in that period.",
+    "category": "research",
+    "score": 6.0,
+    "created_at": "2026-12-16T17:10:03+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The headline says \"adults and children\", but the source never gives the age of the participants. It only says 38 individuals with type 1 diabetes.",
+        "The headline and for_patients say the study was in Thailand. The source says only that LinX is available in Thailand and does not say where the 38 people were studied.",
+        "for_patients: it repeats the unsupported claim that the 38 people were studied in Thailand."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43196477/"
+    },
+    "mentions": [],
+    "source": {
+      "id": "pubmed:43196477",
+      "source": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43196477/",
+      "title": "Real-World Accuracy Evaluation of a Novel Continuous Glucose Monitor Marketed in Asia Among People With Type 1 Diabetes.",
+      "author_name": "Thanaporn Lhimsawat, Chanoknan Luksameejaroenchai, Lukana Preechasuk",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "extra": {
+        "journal": "Journal of diabetes science and technology",
+        "doi": "10.1177/19322968261508504",
+        "pub_types": [
+          "Journal Article"
+        ],
+        "first_author": "Thanaporn Lhimsawat"
+      }
+    },
+    "status": "held"
   }
 ]

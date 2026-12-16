@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-16-glp-1-drugs-linked-to-lower-bowel-obstruction-risk-in-type-2-diabetes",
+  "headline": "GLP-1 drugs linked to lower bowel obstruction risk in type 2 diabetes after bariatric surgery",
+  "seo_title": "GLP-1 RAs and bowel obstruction risk after bariatric surgery",
+  "dek": "A retrospective TriNetX cohort study found GLP-1 receptor agonist use was associated with a lower risk of bowel obstruction than oral antidiabetic drugs in patients with type 2 diabetes after bariatric surgery.",
+  "body": "Glucagon-like peptide-1 receptor agonists (GLP-1 RAs) are increasingly used in patients with type 2 diabetes after bariatric surgery, but concerns remain about their gastrointestinal safety given the altered anatomy and motility that follow surgery. A study published in the International Journal of Obesity examined the question.\n\nThe researchers carried out a retrospective cohort study using the TriNetX database. They analysed patients with type 2 diabetes who had undergone bariatric surgery and were prescribed either GLP-1 RAs or non-GLP-1 oral antidiabetic medications. After propensity score matching, they compared the incidence and hazard ratios (HRs) of gastrointestinal adverse events at 6 months, 1 year and 5 years. Subgroup analyses assessed risk by surgical type and drug formulation.\n\nThe matched cohorts included 11,667, 13,501 and 12,633 patients per group for the 6-month, 1-year and 5-year analyses respectively. GLP-1 RA use was associated with a significantly lower risk of bowel obstruction at 6 months (HR 0.507; 95% CI 0.310–0.828; p = 0.006), at 1 year (HR 0.606; p = 0.003) and at 5 years (HR 0.737; p = 0.002). The hazard of ileus was also significantly lower at 1 and 5 years. No significant increases in other gastrointestinal complications were observed.\n\nThe authors concluded that GLP-1 RAs showed a favourable gastrointestinal safety profile compared with oral antidiabetic agents in this population. They said the findings support continued use of the drugs and warrant further investigation in prospective trials to guide therapeutic decisions.",
+  "key_quote": "GLP-1 RAs demonstrated a favorable gastrointestinal safety profile compared to oral antidiabetic agents in post-bariatric T2DM patients.",
+  "tags": [
+    "type-2",
+    "glp-1",
+    "obesity",
+    "therapeutics",
+    "trial"
+  ],
+  "people": [],
+  "for_patients": "A large records-based study of people with type 2 diabetes who had weight-loss surgery found that those taking GLP-1 medicines had a lower risk of bowel obstruction than those taking oral diabetes tablets. The authors say prospective trials are still needed.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-16T17:10:19+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.nature.com/articles/s41366-026-02283-0"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:f637730466d4e53d",
+    "source": "rss",
+    "url": "https://www.nature.com/articles/s41366-026-02283-0",
+    "title": "Gastrointestinal and hepatobiliary safety of glucagon-like peptide-1 receptor agonists in patients with type 2 diabetes after bariatric surgery",
+    "author_name": "International Journal of Obesity, Published online: 2026-12-16; | doi:10.1038/s41366-026-02283-0",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-16T00:00:00+00:00",
+    "extra": {
+      "feed": "International Journal of Obesity",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
