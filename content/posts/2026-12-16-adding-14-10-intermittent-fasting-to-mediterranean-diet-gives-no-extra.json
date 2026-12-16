@@ -1,5 +1,5 @@
 {
-  "slug": "2026-12-15-adding-14-10-intermittent-fasting-to-mediterranean-diet-gives-no-extra",
+  "slug": "2026-12-16-adding-14-10-intermittent-fasting-to-mediterranean-diet-gives-no-extra",
   "headline": "Adding 14/10 intermittent fasting to Mediterranean diet gives no extra VAT loss in MASLD pilot trial",
   "seo_title": "Mediterranean diet with fasting vs diet alone in MASLD",
   "dek": "A four-month randomised pilot trial found comparable visceral fat and liver improvements with or without a 14/10 fasting window; exploratory data linked higher vitamin D to lower visceral fat.",
@@ -50,5 +50,7 @@
       "first_author": "Ornella Rotolo"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-16T10:00:16+00:00",
+  "shared": {}
 }
