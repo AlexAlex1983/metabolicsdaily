@@ -1,5 +1,5 @@
 {
-  "slug": "2026-12-16-obesity-linked-to-both-cardia-and-non-cardia-stomach-cancer-in-pooled",
+  "slug": "2026-12-17-obesity-linked-to-both-cardia-and-non-cardia-stomach-cancer-in-pooled",
   "headline": "Obesity linked to both cardia and non-cardia stomach cancer in pooled analysis of 2 million adults",
   "seo_title": "Obesity linked to both main stomach cancer subtypes",
   "dek": "A pooled analysis of 21 cohorts in The Lancet Oncology found higher BMI and waist size were associated with greater risk of cardia and non-cardia stomach cancer.",
@@ -40,5 +40,10 @@
       "page_fetched": true
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-17T08:00:19+00:00",
+  "shared": {
+    "x": "2133472771589955671",
+    "x_at": "2026-12-17T08:02:01+00:00"
+  }
 }
