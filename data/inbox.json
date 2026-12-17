@@ -1,73 +1,5 @@
 [
   {
-    "id": "pubmed:43197196",
-    "source": "pubmed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43197196/",
-    "title": "MRI Detects Altered Pancreas Perfusion During Fasting and in Response to Glucose Ingestion in Type 1 Diabetes.",
-    "text": "UNLABELLED: Pancreatic imaging may aid in understanding type 1 diabetes (T1D) pathogenesis and provide novel biomarkers for disease prediction and prognosis. This study used intravoxel incoherent motion (IVIM) MRI to characterize pancreatic perfusion in individuals with and without T1D. Compared with participants without diabetes, participants with T1D demonstrated a reduced pancreas volume index (0.517 mL/kg vs. 1.17 mL/kg, P < 0.001) and an elevated mean pancreas perfusion fraction (0.25 vs. 0.22, P < 0.05) while fasted. MRI data were acquired repeatedly approximately every 4 min before and after glucose ingestion to evaluate pancreas perfusion dynamics over time. Following glucose ingestion, participants without diabetes exhibited a transient increase in mean pancreatic perfusion (max: +17% from baseline; 95% CI +6.2 to +27.8), whereas participants with T1D showed no significant increase in perfusion (max: +4.8% from baseline; 95% CI -10.6 to 20.1). No significant perfusion changes were observed in the liver or kidneys. High-resolution perfusion fraction maps were spatially coregistered to evaluate changes in perfusion at each location within the pancreas over time. Participants without diabetes exhibited increased pancreas perfusion in the pancreas tail and body after glucose stimulation, which was absent in participants with T1D. These findings suggest that after glucose ingestion, specific regions within the pancreas transiently increase in perfusion before returning to baseline; however, this response is impaired in the pancreas of individuals with T1D. IVIM MRI may provide a noninvasive imaging biomarker of pancreatic dysfunction and therapeutic monitoring. ARTICLE HIGHLIGHTS: This study performed MRI to assess altered pancreas perfusion in individuals with type 1 diabetes (T1D) in the fed and glucose-stimulated state. Histological studies have demonstrated impaired pancreas vasculature in T1D, but noninvasive tools for imaging changes in perfusion have not been well characterized. We found that pancreas perfusion during fasting is higher in individuals with T1D but does not increase after glucose ingestion as seen in participants without diabetes. This study demonstrates that coregistration of high-resolution intravoxel incoherent motion MRI can identify pancreas pathology in T1D and may be useful for monitoring disease progression or response to therapy.",
-    "author_name": "Tony Zhu, Chengyue Wu, Ingrid Harris et al.",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-16T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "journal": "Diabetes",
-      "doi": "10.2337/db26-0633",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "first_author": "Tony Zhu"
-    },
-    "collected_at": "2026-12-17T05:08:32+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "research",
-      "author_type": "person",
-      "duplicate": false,
-      "reason": "Mechanistic MRI study of pancreatic perfusion in type 1 diabetes",
-      "at": "2026-12-17T05:46:44+00:00"
-    }
-  },
-  {
-    "id": "pubmed:43197073",
-    "source": "pubmed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43197073/",
-    "title": "Family knowledge and education for islet autoimmunity screening and monitoring: perspectives and experiences of youth, caregivers and healthcare professionals.",
-    "text": "AIMS/HYPOTHESIS: Paediatric screening and monitoring programmes for islet autoimmunity can identify youth at increased risk of clinical type 1 diabetes, including those meeting criteria for early-stage type 1 diabetes. Understanding families' knowledge and educational preferences in relation to the detection and monitoring of islet autoimmunity is increasingly relevant to clinical practice. Youths' perspectives on this topic have not been explored, nor have they been triangulated with those of caregivers and healthcare professionals. METHODS: We interviewed 116 Australian participants, comprising 35 youth (aged 9-18 years) with islet autoantibodies, 49 caregivers of affected youth and 32 healthcare professionals caring for youth with islet autoantibodies and/or clinical type 1 diabetes. Youth had been monitored for a median of 109 months (~9 years). All except one family had a relative with clinical type 1 diabetes. Healthcare professionals had a median of 13 years of type 1 diabetes clinical experience. We employed reflexive thematic analysis to derive themes. RESULTS: We generated six themes: (1) youth possess incomplete knowledge of islet autoimmunity; (2) family history and proband experience influence knowledge; (3) addressing medical misunderstandings and informational needs is important; (4) monitoring enables preparation for clinical type 1 diabetes; (5) becoming knowledgeable on modifying the course of type 1 diabetes; and (6) preferred ways of receiving information. Participants highlighted specific knowledge gaps and educational needs regarding the risk of clinical type 1 diabetes, signs and symptoms, glucose monitoring, insulin initiation and diabetes management, dietary and lifestyle modifications, and intervention trials and treatments. They expressed that family experience of clinical type 1 diabetes and youths' ages affected knowledge needs, though youth generally reported limited knowledge of islet autoimmunity. CONCLUSIONS/INTERPRETATION: Our findings support a staged and psychologically informed education model following islet autoantibody detection that addresses key misconceptions and informational needs, particularly related to risk, the role of glucose monitoring, insulin initiation and future self-management requirements, and measures to delay disease progression. Education for youth should be developmentally tailored and revisited over time. A key new finding was that youth up to 18 years of age had substantial educational needs, requiring approaches that differ from those for caregivers.",
-    "author_name": "Mia Majstorovic, Kelly J McGorm, John M Wentworth et al.",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-16T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "journal": "Diabetologia",
-      "doi": "10.1007/s00125-026-06953-6",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "first_author": "Mia Majstorovic"
-    },
-    "collected_at": "2026-12-17T05:08:32+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "research",
-      "author_type": "person",
-      "duplicate": false,
-      "reason": "Qualitative study of family perspectives on islet autoimmunity screening",
-      "at": "2026-12-17T05:46:44+00:00"
-    }
-  },
-  {
     "id": "rss:67eb8d2c2b45fb7a",
     "source": "rss",
     "url": "https://www.pharmacytimes.com/view/glp-1-receptor-agonist-use-linked-to-lower-mortality-after-breast-cancer-diagnosis",
@@ -93,16 +25,16 @@
       "category": "research",
       "author_type": "media",
       "duplicate": false,
-      "reason": "SABCS pooled analysis: GLP-1 use linked to lower breast cancer mortality",
-      "at": "2026-12-17T05:46:44+00:00"
+      "reason": "SABCS pooled analysis of GLP-1 use and breast cancer mortality; conference data",
+      "at": "2026-12-17T08:08:52+00:00"
     }
   },
   {
     "id": "rss:7de4594b53ca41a8",
     "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRXZDb0dwNWRwSjI3TzFqQzRSX2pBN29lQnNJcVhXU05VaGNITEFROUx0SV9KWWFTRkVRUUlCQkZXaEltZjBmQkhCYlJyTUF6bUkzdl90dkJTdGpMWnZXVjBlcHpWa1hxT0dtWG5LcUFfdF96UEtJUndmVGFXbFFjMnU5akF6bG1B?oc=5",
+    "url": "https://www.medicaldaily.com/b-braun-dialysis-bloodline-recall-22-injuries-482454",
     "title": "B. Braun Recalls 11 Dialysis Bloodline Lots After Leaks at Tubing Joints Are Linked to 22 Serious Injuries",
-    "text": "B. Braun Recalls 11 Dialysis Bloodline Lots After Leaks at Tubing Joints Are Linked to 22 Serious Injuries Medical Daily",
+    "text": "B. Braun Recalls 11 Dialysis Bloodline Lots After Leaks at Tubing Joints Are Linked to 22 Serious Injuries Medical Daily\n\nARTICLE PAGE TEXT:\nCalcium Scans Missed Soft Heart Plaque in 12% of Symptom-Free Adults, but Neck and Leg Ultrasound Flagged Most A Spanish analysis found that about 12% of symptom-free middle-aged adults had non-calcified coronary plaque missed by calcium scans, while neck or leg ultrasound detected plaque in most cases. Adults Over 40 and GLP-1 Users May Need More Protein Than Old RDA, but Strength Training Matters Most Adults over 40 and people taking GLP-1 medications may benefit from higher protein intake, but experts say resistance training is the most important protection against muscle loss. Medicare Advantage Plans Would Have Three Days to Decide Prior Authorization Requests Under New Bipartisan Senate Bill A bipartisan Senate bill would require Medicare Advantage plans to decide prior authorization requests within three days, potentially shortening waits for imaging, rehabilitation and other care if enacted. Short Bursts of Stair Climbing and Brisk Walking Linked to Lower Dementia Risk in Adults Who Skip Exercise Among 31,733 adults who reported no formal exercise, brief daily bursts of vigorous movement were associated with lower dementia risk over roughly seven years, though the observational study cannot establish cause and effect. Mental Health Holiday Toast for the Kids? Supervised Sips at Ages 10 to 12 Tied to Rosier Views of Drinking A six-year study found supervised alcohol sipping among children ages 10 to 12 was associated with more positive drinking expectations and later unsupervised alcohol use, though it did not prove causation. Fond du Lac County Closed Its 16-Bed Psychiatric Unit Weeks Early, Leaving Patients to Travel for Care Fond du Lac County closed its 16-bed psychiatric unit on Dec. 5, citing declining use, rising costs and staffing challenges, leaving patients to travel for inpatient care. Illinois Youth Mental Health Hospital Visits Fell 13% in Eight Years, Dropping Faster for Boys Than Girls A Northwestern-led study found Illinois youth mental health hospital visits declined 13.4% from 2016 to 2024, though self-harm and suicidal-thought cases represented a growing share. California's Adam's Law Takes Effect January 1, but Chatbot Crisis Referral and Parent Alert Rules Start in July California's Adam's Law begins Jan. 1, 2027, but major protections for children using AI companion chatbots—including crisis referrals, parent alerts and default time limits—start July 1. Innovation Unrelated-Donor Transplant Beat Immune-Suppressing Drugs on Failure-Free Survival for Kids With Severe Aplastic Anemia in Phase 3 Trial A randomized phase 3 trial found that children and young adults with severe aplastic anemia had substantially higher one-year failure-free survival after transplantation from a well-matched unrelated donor than after immune-suppressing therapy, though overall survival was similar. Four-Month Zynlonta Course Cleared Visible Cancer in 74% of Relapsed Marginal Zone Lymphoma Patients in Small Trial A small phase 2 trial found that six doses of Zynlonta produced complete responses in 74.4% of evaluable relapsed marginal zone lymphoma patients, with durable two-year disease control. Pancreatic Cancer Blood Test Invented at OHSU Now Available to Doctors in Most States, Though Not FDA Cleared CancerDetect Pancreatic, developed from OHSU research, is now available by clinician order in most states, but it lacks FDA clearance and has limited real-world evidence. Khondaya Wins FDA Approval as First Targeted Treatment for Severe Sjögren's Disease, an Autoimmune Condition Mostly Affecting Women The FDA approved Novartis's monthly injection Khondaya for adults with severe Sjögren's disease, offering a targeted option while trials showed modest average benefits and infection-related risks. Healthy Living Raleigh Lab Owner Sentenced to Eight Years and Ordered to Pay $61.5 Million for Fake Respiratory Test Scheme James Shuford Price III was sentenced to eight years in prison and ordered to pay $61.5 million after",
     "author_name": "Medical Daily",
     "author_handle": "",
     "author_url": "",
@@ -114,16 +46,46 @@
       "comments": 0
     },
     "extra": {
-      "feed": "Google News — kidney disease"
+      "feed": "Google News — kidney disease",
+      "page_fetched": true
     },
     "collected_at": "2026-12-17T05:08:32+00:00",
     "triage": {
       "score": 6.0,
-      "category": "events",
+      "category": "policy",
       "author_type": "media",
       "duplicate": false,
-      "reason": "Dialysis bloodline recall with serious injuries, a patient-safety event",
-      "at": "2026-12-17T05:46:44+00:00"
+      "reason": "Dialysis bloodline recall with serious injuries; safety regulatory action, thin detail",
+      "at": "2026-12-17T08:08:52+00:00"
+    }
+  },
+  {
+    "id": "rss:a344729795bc3367",
+    "source": "rss",
+    "url": "https://www.kidney-international.org/article/S0085-2538(26)01062-8/fulltext?rss=yes",
+    "title": "Secondary hyperparathyroidism in advanced CKD: skeletal consequences and treatment targets",
+    "text": "Secondary hyperparathyroidism (SHPT) is a common complication of advanced chronic kidney disease, characterized by persistently elevated parathyroid hormone (PTH) levels. A hallmark skeletal manifestation of SHPT is high-turnover bone disease, traditionally defined by histomorphometric abnormalities in trabecular bone. However, accumulating evidence suggests that a more clinically relevant consequence of sustained PTH excess is cortical deterioration, characterized by cortical thinning and increased cortical porosity, which may substantially contribute to long-bone fractures.",
+    "author_name": "Kidney International (2026)",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-16T00:00:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Kidney International"
+    },
+    "collected_at": "2026-12-17T08:08:36+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "Kidney International review on secondary hyperparathyroidism skeletal consequences",
+      "at": "2026-12-17T08:08:52+00:00"
     }
   }
 ]

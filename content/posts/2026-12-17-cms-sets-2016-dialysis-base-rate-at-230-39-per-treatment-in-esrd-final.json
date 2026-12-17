@@ -1,0 +1,42 @@
+{
+  "slug": "2026-12-17-cms-sets-2016-dialysis-base-rate-at-230-39-per-treatment-in-esrd-final",
+  "headline": "CMS sets 2016 dialysis base rate at $230.39 per treatment in ESRD final rule",
+  "seo_title": "CMS final rule sets 2016 dialysis base rate at $230.39",
+  "dek": "The final ESRD payment rule lowers the per-treatment base rate by $9.04 from 2015 and codifies a delay in adding oral-only drugs to the bundle until 2025.",
+  "body": "The Centers for Medicare and Medicaid Services (CMS) published its final rule on the end-stage renal disease (ESRD) prospective payment system (PPS) on 6 November 2015, according to a Legal 500 summary. The rule covers renal dialysis services furnished to beneficiaries on or after 1 January 2016. It also modifies the ESRD quality incentive program (QIP). It appears at 80 Federal Register 68968 et seq.\n\nThe final rule sets a base reimbursement rate of $230.39 per dialysis treatment for renal dialysis services provided in calendar year (CY) 2016. That is $9.04 lower than the CY 2015 base rate of $239.43.\n\nThe rule also codifies a statutory provision that delays the incorporation of oral-only drugs into the ESRD PPS until 1 January 2025.",
+  "key_quote": "The final rule sets a base reimbursement rate of $230.39 per dialysis treatment for renal dialysis services provided in calendar year (CY) 2016",
+  "tags": [
+    "dialysis",
+    "kidney",
+    "policy"
+  ],
+  "people": [],
+  "for_patients": "",
+  "category": "policy",
+  "score": 8.0,
+  "created_at": "2026-12-17T08:09:09+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.legal500.com/intelligence/united-states/food-drugs-healthcare-life-sciences/cms-adopts-esrd-pps-and-qip-final-rule-for-dialysis-services"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:778470f27f9af903",
+    "source": "rss",
+    "url": "https://www.legal500.com/intelligence/united-states/food-drugs-healthcare-life-sciences/cms-adopts-esrd-pps-and-qip-final-rule-for-dialysis-services",
+    "title": "CMS Adopts ESRD PPS And QIP Final Rule For Dialysis Services",
+    "author_name": "Legal 500",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-16T00:15:15+00:00",
+    "extra": {
+      "feed": "Google News — kidney disease",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
