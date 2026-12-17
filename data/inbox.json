@@ -1,31 +1,61 @@
 [
   {
-    "id": "rss:fb37c840f91a14fc",
+    "id": "rss:055c23fee4057733",
     "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9VNTljbUlTNVN1Q2xZYl9HRXllZ21MTVlQX3FhSmlZdmtQb3c5X0RXLVJrYmZ4aTdqS1g1Z1VRT3ZfS0FBaUpNT3h6c1FoSXRRMDY3V1RNdkVnRTVXUC04?oc=5",
-    "title": "Clinical and demographic determinants of adherence to digital monitoring in cirrhosis: a prospective cohort analysis",
-    "text": "Clinical and demographic determinants of adherence to digital monitoring in cirrhosis: a prospective cohort analysis Nature",
-    "author_name": "Nature",
+    "url": "https://insights.citeline.com/pink-sheet/product-reviews/approvals/another-foundayo-national-priority-voucher-review-raises-questions-about-pilots-future-BMOEJVPWZFHW3PZS5ZINV23KEI/",
+    "title": "Another Foundayo National Priority Voucher Review Raises Questions About Pilot’s Future",
+    "text": "Another Foundayo National Priority Voucher Review Raises Questions About Pilot’s Future Pink Sheet\n\nARTICLE PAGE TEXT:\nLet Google know we are your trusted source\nThe FDA approved orforglipron six months after the supplemental application was received under the Commissioner’s National Priority Voucher program, four months faster than a standard review, but well short of the timeline the pilot originally envisioned.\nEli Lilly’s ability to leverage a Commissioner’s National Priority Voucher across Foundayo (orforglipron) indications appears to have resulted in a priority review timeline for the oral GLP-1’s supplemental approval in type 2 diabetes.\nHowever, the approval raises more questions about a CNPV pilot program that generally has been publicly dormant in recent months, including about the number of indications that can qualify for a single molecule and how long the FDA will continue recognizing CNPV awards.\nThe FDA approved Foundayo on Dec. 11 as an adjunct to diet and exercise to improve glycemic control in adults with type 2 diabetes. The sNDA was received June 11 and approved following a six-month review, which is the target for priority review efficacy supplements.\nThe FDA said the T2D application was reviewed under the CNPV program.\nWhile Lilly’s efficacy supplement did not come away with the one- to two-month approval timeline originally envisioned...\nDerrick Gingery and the team bring you a weekly \"Drug Fix\".\nThe EMA’s human medicines committee acknowledged many of the same trial-conduct problems as the US FDA in Zealand Pharma’s glepaglutide data in short bowel syndrome but judged the results robust enough, while allowing for the limits of studying a rare disease.\nIndia’s CDSCO has green lit a third CAR-T therapy and is willing to approve investigational new drugs without waiting for a US FDA nod, said joint drugs controller Annam Visala.\nFirst-in-class monoclonal antibody ianalumab by Novartis with a dual mechanism of action won its approval recommendation in Japan as the world’s first targeted treatment for Sjögren’s disease.\nDouble-digit increases in drug expenditures outpaced hospital and physician spending in original Medicare.\nFDA Center for Biologics Evaluation and Research Director Karim Mikhail said US-based facilities are becoming more important as individualized gene therapies advance.\nCDER’s Office of Compliance has begun including photographs of insanitary conditions in drug facility warning letters, a change meant to ensure firms’ assurances about corrective action are backed by evidence, Director Jill Furman said.",
+    "author_name": "Pink Sheet",
     "author_handle": "",
     "author_url": "",
     "author_headline": "",
-    "published_at": "2026-12-17T08:37:19+00:00",
+    "published_at": "2026-12-17T19:21:45+00:00",
     "metrics": {
       "likes": 0,
       "reposts": 0,
       "comments": 0
     },
     "extra": {
-      "feed": "Google News — liver disease"
+      "feed": "Google News — metabolic approvals",
+      "page_fetched": true
     },
-    "collected_at": "2026-12-17T17:09:54+00:00",
+    "collected_at": "2026-12-17T20:09:17+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "policy",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "Questions on Foundayo priority voucher pilot's future; drug-policy angle, thin detail",
+      "at": "2026-12-17T20:09:43+00:00"
+    }
+  },
+  {
+    "id": "rss:284ee87edb833135",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YNU9vUEdrMlh6QVlrcEljTXBsZTdRT29mZnF4cFZUN3J1QUE1M05lekgzSlVfNWxmNkpRdVpYSHRIN1VhTDhMcDhjTlJsNVRLbXMyNGdMaVRka0pNRnlHdVA0TWoxSFBUa1FiUA?oc=5",
+    "title": "Guide shows how to prescribe GLP-1 drugs safely",
+    "text": "Guide shows how to prescribe GLP-1 drugs safely Medical Xpress",
+    "author_name": "Medical Xpress",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-17T18:40:01+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — GLP-1"
+    },
+    "collected_at": "2026-12-17T20:09:17+00:00",
     "triage": {
       "score": 6.0,
       "category": "research",
-      "author_type": "organisation",
+      "author_type": "media",
       "duplicate": false,
-      "reason": "Prospective cohort on digital monitoring adherence in cirrhosis.",
-      "at": "2026-12-17T17:10:16+00:00"
+      "reason": "Prescribing guide for GLP-1 safety; practical but generic",
+      "at": "2026-12-17T20:09:38+00:00"
     }
   }
 ]

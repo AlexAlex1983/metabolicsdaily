@@ -1,0 +1,42 @@
+{
+  "slug": "2026-12-17-sixteen-people-hospitalised-in-australia-after-taking-products-sold-on",
+  "headline": "Sixteen people hospitalised in Australia after taking products sold online as retatrutide",
+  "seo_title": "16 hospitalised after online retatrutide products, report finds",
+  "dek": "A Clinical Toxicology report describes 16 Australian hospital cases linked to products sold online as retatrutide, an experimental weight-loss drug, most often involving dosing errors.",
+  "body": "Sixteen people in Australia were hospitalised after taking products sold online as retatrutide, an experimental weight-loss drug, according to a report published on 3 December in Clinical Toxicology.\n\nTwo Australian toxicology services recorded the cases between February 2026 and October 2026. Eleven involved overdoses caused by errors in administering the drug, most often at about 10 times the suggested dose.\n\nVomiting and abdominal pain were the most common symptoms, according to the report. One patient needed intensive care for a severe allergic reaction.\n\nIn the United States, the Food and Drug Administration (FDA) posted warning letters on 8 December to four telehealth providers over their online marketing of several drugs, including retatrutide, which has not yet received FDA approval.\n\nIn separate guidance, the FDA said it had received reports of deaths among people who used retatrutide products, including some labelled for research or as unsuitable for human use. Federal law prohibits the use of retatrutide in drug compounding.",
+  "key_quote": "Vomiting and abdominal pain were the most common symptoms",
+  "tags": [
+    "obesity",
+    "therapeutics",
+    "policy"
+  ],
+  "people": [],
+  "for_patients": "A report from Australia described 16 people hospitalised after using products sold online as retatrutide, a weight-loss drug that is still experimental. Most of the cases involved taking too much, often about 10 times the suggested dose.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-17T20:10:32+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.foxnews.com/health/16-people-hospitalized-experimental-weight-loss-drug-bought-online-study-finds"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:3df8af0a6c7cb73b",
+    "source": "rss",
+    "url": "https://www.foxnews.com/health/16-people-hospitalized-experimental-weight-loss-drug-bought-online-study-finds",
+    "title": "16 people hospitalized after taking experimental weight-loss drug bought online, study finds",
+    "author_name": "Fox News",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-17T19:14:20+00:00",
+    "extra": {
+      "feed": "Google News — obesity",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

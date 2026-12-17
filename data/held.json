@@ -1577,5 +1577,51 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-17-higher-admission-rdw-to-albumin-ratio-linked-to-greater-mortality-in-h",
+    "headline": "Higher admission RDW-to-albumin ratio linked to greater mortality in hospitalised diabetic foot ulcer patients",
+    "seo_title": "RDW-to-albumin ratio linked to mortality in foot ulcers",
+    "dek": "A single-centre retrospective study of 1,035 hospitalised patients found higher admission red blood cell distribution width to albumin ratio was associated with higher all-cause mortality.",
+    "body": "Higher admission red blood cell distribution width to albumin ratio (RAR) was associated with higher all-cause mortality in people hospitalised with diabetes-related foot ulcers, according to a single-centre retrospective study. The association remained after adjustment for clinical characteristics and routine inflammatory markers. Adding RAR to a model that already included these variables raised the concordance index slightly, from 0.732 to 0.738.\n\nThe analysis covered 1,035 patients with type 2 diabetes and Wagner grade 1–5 foot ulcers, admitted to one medical centre between January 2015 and December 2022. Median age was 62.52 years, and 754 participants (72.9%) were men. More than half had Wagner grade 4–5 ulcers. RAR was calculated by dividing RDW, expressed as a percentage, by albumin in grams per decilitre, using the first fasting blood sample at admission. The median RAR was 3.56.\n\nThe researchers split participants into four groups by RAR. Across these groups, white blood cell count, neutrophil count, C-reactive protein, erythrocyte sedimentation rate and RDW generally rose, while albumin and haemoglobin fell. The share of patients with Wagner grade 4–5 ulcers increased from 34.7% in the lowest group to 70.7% in the highest.\n\nFollow-up continued to March 2024, with a median of 5.68 years. The dataset recorded 342 all-cause deaths, 303 major adverse cardiovascular events and 228 cardiovascular deaths. Event-free curves differed between RAR quartiles for all three outcomes. However, the cardiovascular analyses were exploratory, because the records contained coding discrepancies and lacked separate event dates.\n\nThe authors stress that the findings describe an association in one hospital cohort and may not apply elsewhere.",
+    "key_quote": "it does not show that the ratio causes deaths or that using it improves patient care",
+    "tags": [
+      "diabetes",
+      "type-2",
+      "cardiometabolic",
+      "diagnostics"
+    ],
+    "people": [],
+    "for_patients": "A hospital study of people with type 2 diabetes and foot ulcers found that a higher ratio of two routine blood measures at admission was linked to a higher risk of death. It shows an association only, not a cause.",
+    "category": "research",
+    "score": 6.0,
+    "created_at": "2026-12-17T20:10:48+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "Misattribution: the body says \"The authors stress that the findings describe an association in one hospital cohort and may not apply elsewhere.\" In the source, these caveats are the news writer's own framing (\"The finding describes an association in this particular hospital cohort…\", \"may limit how well the results apply elsewhere\"). The source does not say the authors stressed them.",
+        "The key_quote (\"it does not show that the ratio causes deaths or that using it improves patient care\") is verbatim, but it is the news outlet's commentary, not a statement by the researchers. Without attribution, and next to the \"authors stress\" line, it reads as a researcher quote."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://bioengineer.org/admission-rar-linked-to-mortality-in-hospitalized-foot-ulcer-cohort/"
+    },
+    "mentions": [],
+    "source": {
+      "id": "rss:6de0820e7997ab89",
+      "source": "rss",
+      "url": "https://bioengineer.org/admission-rar-linked-to-mortality-in-hospitalized-foot-ulcer-cohort/",
+      "title": "Admission RAR Linked to Mortality in Hospitalized Foot Ulcer Cohort",
+      "author_name": "Bioengineer.org",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-17T12:12:15+00:00",
+      "extra": {
+        "feed": "Google News — cardiometabolic",
+        "page_fetched": true
+      }
+    },
+    "status": "held"
   }
 ]

@@ -1,0 +1,43 @@
+{
+  "slug": "2026-12-17-oura-ring-wearable-monitoring-feasible-in-cirrhosis-but-cognitive-impa",
+  "headline": "Oura ring wearable monitoring feasible in cirrhosis, but cognitive impairment and encephalopathy cut adherence",
+  "seo_title": "Wearable monitoring in cirrhosis: adherence study",
+  "dek": "In a prospective cohort of 111 patients with cirrhosis given an Oura 3.0 ring, adherence was achieved on 65.6% of eligible days, with lower rates in decompensated disease.",
+  "body": "Remote monitoring with a consumer wearable is feasible in people with cirrhosis, but adherence falls in those with more advanced disease, according to a prospective cohort analysis published in a Nature Portfolio journal.\n\nThe researchers enrolled patients from 2023 to 2025. Participants underwent baseline clinical, laboratory, survey and cognitive assessment and received an Oura 3.0 ring. Adherence was defined as the frequency of days with at least 80% wear time with data transmission. Mixed effects models assessed associations between clinical and sociodemographic variables and the likelihood of adherence and dropout.\n\nAmong 111 participants, adherence was achieved on 65.6% of eligible days, and collected days had high data completeness (above 95%). Sociodemographic factors were not associated with adherence. Patients with decompensated cirrhosis or Child-Turcotte-Pugh class B/C disease had lower adherence. In adjusted analysis, impaired cognition (OR 0.26, 95% CI 0.10 to 0.68) and hepatic encephalopathy (OR 0.30, 95% CI 0.13 to 0.71) were the strongest predictors of reduced adherence.\n\nThe authors concluded that wearable monitoring is feasible in cirrhosis. Subgroup analysis suggests wearables are likely to be readily feasible in compensated cirrhosis for detecting progression, while successful remote monitoring in high-risk patients will require strategies to facilitate engagement and retention.\n\nThe authors note that cirrhosis carries a high burden of care and frequent hospitalisations, and that the usability of remote monitoring with wearables had not been systematically assessed in the condition.",
+  "key_quote": "successful remote monitoring in high-risk patients will require strategies to facilitate engagement and retention",
+  "tags": [
+    "cirrhosis",
+    "liver",
+    "digital-health",
+    "technology"
+  ],
+  "people": [],
+  "for_patients": "In a study of 111 people with cirrhosis who were given a smart ring, it was worn and sent data on about two-thirds of eligible days. Wear was lower in people with more advanced disease, memory or thinking problems, or hepatic encephalopathy (confusion caused by liver disease).",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-17T20:10:04+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.nature.com/articles/s44355-026-00093-9"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:fb37c840f91a14fc",
+    "source": "rss",
+    "url": "https://www.nature.com/articles/s44355-026-00093-9",
+    "title": "Clinical and demographic determinants of adherence to digital monitoring in cirrhosis: a prospective cohort analysis",
+    "author_name": "Nature",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-17T08:37:19+00:00",
+    "extra": {
+      "feed": "Google News — liver disease",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
