@@ -48,5 +48,10 @@
       "first_author": "Kefang Sun"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-17T14:00:30+00:00",
+  "shared": {
+    "x": "2133563340274405774",
+    "x_at": "2026-12-17T14:01:54+00:00"
+  }
 }
