@@ -37,5 +37,10 @@
       "feed": "Kidney International"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-17T15:00:18+00:00",
+  "shared": {
+    "x": "2133578493493494135",
+    "x_at": "2026-12-17T15:02:07+00:00"
+  }
 }
