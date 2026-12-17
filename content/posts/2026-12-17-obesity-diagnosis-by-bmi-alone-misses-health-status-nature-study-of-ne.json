@@ -1,5 +1,5 @@
 {
-  "slug": "2026-12-16-obesity-diagnosis-by-bmi-alone-misses-health-status-nature-study-of-ne",
+  "slug": "2026-12-17-obesity-diagnosis-by-bmi-alone-misses-health-status-nature-study-of-ne",
   "headline": "Obesity diagnosis by BMI alone misses health status, Nature study of nearly 850,000 adults finds",
   "seo_title": "BMI alone misses true obesity health risks, Nature study",
   "dek": "A Nature study of almost 850,000 adults in four countries found that only 25–33% of people diagnosed with obesity had weight-related health problems.",
@@ -41,5 +41,10 @@
       "page_fetched": true
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-17T06:00:19+00:00",
+  "shared": {
+    "x": "2133442448282239093",
+    "x_at": "2026-12-17T06:01:31+00:00"
+  }
 }
