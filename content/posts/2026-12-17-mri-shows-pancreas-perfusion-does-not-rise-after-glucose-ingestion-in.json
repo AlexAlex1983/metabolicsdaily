@@ -47,5 +47,7 @@
       "first_author": "Tony Zhu"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-17T10:45:18+00:00",
+  "shared": {}
 }
