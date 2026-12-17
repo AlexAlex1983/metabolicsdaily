@@ -1421,5 +1421,59 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-17-automated-insulin-delivery-linked-to-higher-time-in-range-in-pregnant",
+    "headline": "Automated insulin delivery linked to higher time in range in pregnant women with type 1 diabetes",
+    "seo_title": "Automated insulin delivery in type 1 pregnancy: meta-analysis",
+    "dek": "A meta-analysis of 16 studies and 699 women found commercial automated insulin delivery systems were associated with better glycaemic measures than standard care, but maternal and neonatal outcomes remained uncertain.",
+    "body": "A meta-analysis published in JAMA Network Open has evaluated glycaemic control with commercially available automated insulin delivery systems in pregnant women with type 1 diabetes. The authors, led by Bruno Lins de Souza, Amy Shah and Naveen Gautam, searched PubMed, Embase and the Cochrane Library from inception to 5 May 2026.\n\nThe analysis included 16 randomised and observational studies covering 699 women who started a commercially available hybrid closed-loop system before or during pregnancy. Pooled gestational time in range (63-140 mg/dL) was 69.19% (95% CI, 66.18%-72.34%), and pooled time below range was 1.76% (95% CI, 1.40%-2.20%).\n\nCompared with standard care, automated insulin delivery was associated with 8.25 percentage points more time in range (95% CI, 1.90-14.61) and 1.45 percentage points less time below range (95% CI, -2.74 to -0.17). Time below 54 mg/dL was 0.27 percentage points lower, and overnight time in range was 14.98 percentage points higher. After initiation of automated insulin delivery, time in range rose by 12.52%, time above range fell by 10.69% and time below range fell by 1.64%.\n\nThe authors reported substantial between-study heterogeneity for most outcomes. Results were similar after excluding systems with pregnancy-specific algorithms. According to the abstract, the available evidence did not establish whether the glycaemic improvements translated into better maternal or neonatal outcomes, which remained uncertain.",
+    "key_quote": "available evidence did not establish whether these improvements translated into better maternal or neonatal outcomes",
+    "tags": [
+      "type-1",
+      "diabetes",
+      "pregnancy",
+      "technology",
+      "digital-health"
+    ],
+    "people": [
+      "Bruno Lins de Souza",
+      "Amy Shah",
+      "Naveen Gautam"
+    ],
+    "for_patients": "A review of 16 studies in 699 pregnant women with type 1 diabetes found that automated insulin delivery systems were linked to more time in the target glucose range than standard care. It remains unclear whether this improves outcomes for mothers or babies.",
+    "category": "research",
+    "score": 7.0,
+    "created_at": "2026-12-17T05:09:22+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The body says the analysis \"included 16 randomised and observational studies\". The source only says randomized and observational studies were eligible. It does not say that the 16 included studies covered both designs, or that any were randomized, so the study-design composition is unsupported."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43197440/"
+    },
+    "mentions": [],
+    "source": {
+      "id": "pubmed:43197440",
+      "source": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43197440/",
+      "title": "Automated Insulin Delivery Systems in Pregnant Women With Type 1 Diabetes: A Meta-Analysis.",
+      "author_name": "Bruno Lins de Souza, Amy Shah, Naveen Gautam et al.",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-01T00:00:00+00:00",
+      "extra": {
+        "journal": "JAMA network open",
+        "doi": "10.1001/jamanetworkopen.2026.49524",
+        "pub_types": [
+          "Journal Article"
+        ],
+        "first_author": "Bruno Lins de Souza"
+      }
+    },
+    "status": "held"
   }
 ]
