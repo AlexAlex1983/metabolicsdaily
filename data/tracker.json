@@ -454,5 +454,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-17T09:00:15+00:00"
+  },
+  "2026-12-17-kriya-doses-first-participant-in-trial-of-in-vivo-gene-therapy-kriya-2": {
+    "kind": "readout",
+    "body": "Kriya Therapeutics",
+    "subject": "KRIYA.288",
+    "condition": "type 1 diabetes",
+    "country": "",
+    "outcome": "trial started",
+    "date": "2026-12-17",
+    "date_basis": "event",
+    "v": 1,
+    "at": "2026-12-17T22:46:02+00:00"
   }
 }
