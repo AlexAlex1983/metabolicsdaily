@@ -1,5 +1,5 @@
 {
-  "slug": "2026-12-16-glp-1-drugs-linked-to-lower-bowel-obstruction-risk-in-type-2-diabetes",
+  "slug": "2026-12-17-glp-1-drugs-linked-to-lower-bowel-obstruction-risk-in-type-2-diabetes",
   "headline": "GLP-1 drugs linked to lower bowel obstruction risk in type 2 diabetes after bariatric surgery",
   "seo_title": "GLP-1 RAs and bowel obstruction risk after bariatric surgery",
   "dek": "A retrospective TriNetX cohort study found GLP-1 receptor agonist use was associated with a lower risk of bowel obstruction than oral antidiabetic drugs in patients with type 2 diabetes after bariatric surgery.",
@@ -40,5 +40,7 @@
       "page_fetched": true
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-17T10:30:13+00:00",
+  "shared": {}
 }
