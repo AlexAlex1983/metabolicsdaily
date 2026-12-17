@@ -966,5 +966,71 @@
     "title": "Finerenone in Persons with Chronic Kidney Disease without Diabetes",
     "url": "https://www.nejm.org/doi/full/10.1056/NEJMc2612076?af=R&rss=currentIssue",
     "why": "source too thin (15 words of text)"
+  },
+  {
+    "at": "2026-12-17T17:10:26+00:00",
+    "id": "rss:9539bb13c792bb46",
+    "kind": "thin",
+    "score": 7.0,
+    "source": "rss",
+    "author": "Technology Networks",
+    "title": "Largest Study Yet Weighs Up GLP-1s vs Bariatric Surgery for Obesity",
+    "url": "https://www.technologynetworks.com/tn/news/largest-study-yet-weighs-up-glp-1s-vs-bariatric-surgery-for-obesity-419147",
+    "why": "source too thin (14 words of text)"
+  },
+  {
+    "at": "2026-12-17T17:10:29+00:00",
+    "id": "rss:21846a4dfb909a13",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "조선일보",
+    "title": "Huons' Diakon P8 Smart Insulin Pen Qualifies for Health Insurance Coverage",
+    "url": "https://www.chosun.com/english/industry-en/2026/12/18/WNF5TSUU2BAYRDXPRKC4L43TC4/",
+    "why": "source too thin (12 words of text)"
+  },
+  {
+    "at": "2026-12-17T17:10:29+00:00",
+    "id": "rss:b0c1208d7a5967f0",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "Clinical Trials Arena",
+    "title": "Study identifies distinct subtypes of adult-onset type 1 diabetes",
+    "url": "https://www.clinicaltrialsarena.com/analyst-comment/study-distinct-subtypes-adult-onset-type-1-diabetes/",
+    "why": "source too thin (13 words of text)"
+  },
+  {
+    "at": "2026-12-17T17:10:29+00:00",
+    "id": "rss:e5f52c4d8478f631",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "Medscape",
+    "title": "High-Normal Albuminuria Can Predict Kidney Decline in T2D",
+    "url": "https://www.medscape.com/viewarticle/high-normal-albuminuria-can-predict-kidney-function-decline-2026a1001cpj",
+    "why": "source too thin (10 words of text)"
+  },
+  {
+    "at": "2026-12-17T17:10:30+00:00",
+    "id": "rss:c18ed737fda103bd",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "cbs19.tv",
+    "title": "Study finds gastric bypass surgery leads to greater weight loss than GLP-1 medication",
+    "url": "https://www.cbs19.tv/video/news/local/study-finds-gastric-bypass-surgery-leads-to-greater-weight-loss-than-glp-1-medication/501-41351efd-b5d7-4dce-91cb-f687ed295fce",
+    "why": "source too thin (16 words of text)"
+  },
+  {
+    "at": "2026-12-17T17:10:30+00:00",
+    "id": "rss:e6aea345f526c52a",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "The Times of India",
+    "title": "Why free dialysis is still out of reach for many Indians",
+    "url": "https://timesofindia.indiatimes.com/toi-plus/health/why-free-dialysis-is-still-out-of-reach-for-many-indians/articleshow/136824017.cms",
+    "why": "source too thin (15 words of text)"
   }
 ]

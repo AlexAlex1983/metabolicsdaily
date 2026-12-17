@@ -1529,5 +1529,53 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-17-glp-1-users-greenhouse-gas-footprint-could-rise-2-or-fall-17-depending",
+    "headline": "GLP-1 users' greenhouse gas footprint could rise 2% or fall 17% depending on diet, study finds",
+    "seo_title": "GLP-1 drugs and emissions: footprint depends on diet shifts",
+    "dek": "A scenario analysis for the UK and USA finds the emissions impact of GLP-1 receptor agonists depends on which foods people cut back on and how they handle food waste.",
+    "body": "The climate impact of GLP-1 receptor agonists and related therapies depends on how users' diets and food behaviours change, according to a study published on Nature's website.\n\nThe authors modelled greenhouse gas emissions in the UK and USA using five boundary scenarios that capture changes in dietary composition and food waste behaviours. They report very different environmental and economic outcomes depending on how medication use interacts with these scenarios.\n\nThe greenhouse gas footprint of GLP-1 receptor agonist users could increase by up to 2% if the reduction in energy intake is concentrated in snack products high in fat, salt or sugar. It could decrease by up to 17% if the reduction in energy intake corresponds with a shift of all users to recommended healthy diets.\n\nThe authors note that use of these medications is rising rapidly in advanced economies. They cite estimates that 12% of the adult population in the USA had used or was using GLP-1 receptor agonists in 2025, and that one in five adults in the UK would use them if provided by the NHS. They write that widespread use could lower population-level energy intake and reduce demand for food, with knock-on effects for the food system, the wider economy and the environment.\n\nThey add that detailed dietary data from clinical studies are limited. Some consumer studies have reported reduced preference for red meat, high-fat and starchy foods, sweets and dairy among users, though not all studies have found consistent results, and use may also increase food waste. The authors conclude that the implications of these therapies should be explored beyond individual health outcomes.",
+    "key_quote": "decrease by up to 17% if the reduction in energy intake corresponds with a shift of all users to recommended healthy diets",
+    "tags": [
+      "glp-1",
+      "obesity",
+      "nutrition",
+      "food-policy",
+      "policy"
+    ],
+    "people": [],
+    "for_patients": "A modelling study for the UK and USA looked at how the foods people eat while taking GLP-1 medicines could change greenhouse gas emissions. The effect depended on which foods people ate less of; it did not examine health outcomes.",
+    "category": "research",
+    "score": 7.0,
+    "created_at": "2026-12-17T17:11:09+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "Headline overstates the source: it says the footprint 'could rise 2% or fall 17%', but the source says 'up to 2%' and 'up to 17%' under boundary scenarios. Dropping 'up to' turns the extreme bounds into fixed figures.",
+        "for_patients: the claim that the study 'did not examine health outcomes' is not stated in the source. The source only says the findings highlight the need to look beyond individual health outcomes, so this is an unsupported added fact.",
+        "for_patients: it says the effect depended only on which foods people ate less of, and leaves out the food waste behaviours that the source includes in its scenarios."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://www.nature.com/articles/s43016-026-01466-2"
+    },
+    "mentions": [],
+    "source": {
+      "id": "rss:d0dbdf1092a7b146",
+      "source": "rss",
+      "url": "https://www.nature.com/articles/s43016-026-01466-2",
+      "title": "Climate change impact of GLP-1 medications depends on dietary changes and food system responses",
+      "author_name": "Nature",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-17T11:36:05+00:00",
+      "extra": {
+        "feed": "Google News — GLP-1",
+        "page_fetched": true
+      }
+    },
+    "status": "held"
   }
 ]

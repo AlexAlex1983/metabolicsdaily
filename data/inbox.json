@@ -1,1 +1,31 @@
-[]
+[
+  {
+    "id": "rss:fb37c840f91a14fc",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9VNTljbUlTNVN1Q2xZYl9HRXllZ21MTVlQX3FhSmlZdmtQb3c5X0RXLVJrYmZ4aTdqS1g1Z1VRT3ZfS0FBaUpNT3h6c1FoSXRRMDY3V1RNdkVnRTVXUC04?oc=5",
+    "title": "Clinical and demographic determinants of adherence to digital monitoring in cirrhosis: a prospective cohort analysis",
+    "text": "Clinical and demographic determinants of adherence to digital monitoring in cirrhosis: a prospective cohort analysis Nature",
+    "author_name": "Nature",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-17T08:37:19+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — liver disease"
+    },
+    "collected_at": "2026-12-17T17:09:54+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "Prospective cohort on digital monitoring adherence in cirrhosis.",
+      "at": "2026-12-17T17:10:16+00:00"
+    }
+  }
+]
