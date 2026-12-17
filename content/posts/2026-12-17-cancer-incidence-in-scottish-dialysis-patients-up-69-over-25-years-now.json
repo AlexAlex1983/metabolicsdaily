@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-17-cancer-incidence-in-scottish-dialysis-patients-up-69-over-25-years-now",
+  "headline": "Cancer incidence in Scottish dialysis patients up 69% over 25 years, now over three times general population",
+  "seo_title": "Cancer incidence rises among people on long-term dialysis",
+  "dek": "A nationwide Scottish registry study found cancer incidence in people on long-term dialysis rose from 17.3 to 29.3 per 1,000 person-years between 1997 and 2021.",
+  "body": "Cancer incidence among people receiving long-term dialysis in Scotland has risen substantially over the past 25 years and is more than three times that of the general population, according to a nationwide registry study published in Clinical Kidney Journal.\n\nThe retrospective cohort study examined adults who started long-term dialysis in Scotland between 1997 and 2021. Researchers analysed national renal and cancer registry data, together with hospitalisation and mortality records. People who received a kidney transplant at any point were excluded. Incidence was assessed across five-year intervals, with statistical modelling used to examine trends over time and comparisons made with the general population.\n\nCancer incidence rose by 69%, from 17.3 per 1,000 person-years in 1997–2001 to 29.3 per 1,000 person-years in 2017–2021. After age adjustment, incidence increased by 2.7% a year (p<0.001). Compared with the general population, the standardised incidence ratio was 3.32 (95% confidence interval 3.09–3.57), rising to 5.30 among those aged under 65.\n\nThe most frequently diagnosed cancers were lung (22.5%), colorectal (13.4%), breast (6.8%) and bladder (6.6%). Across the six most common solid tumours, 38.7% were diagnosed at an advanced stage and a further 34.9% had an unknown stage. One-year survival after a cancer diagnosis was 37.2%.\n\nThe researchers concluded that screening, diagnostic and treatment strategies tailored to people on dialysis are needed, potentially addressing the challenges of identifying and managing cancer in people with kidney failure.",
+  "key_quote": "Compared with the general population, people receiving dialysis had a 3.32-fold higher cancer incidence",
+  "tags": [
+    "dialysis",
+    "kidney",
+    "ckd",
+    "screening"
+  ],
+  "people": [
+    "Elyan BMP"
+  ],
+  "for_patients": "A Scottish study found that people on long-term dialysis are more than three times as likely to be diagnosed with cancer as the general population, and rates have risen over 25 years. The researchers say screening and treatment tailored to this group are needed.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-17T11:26:43+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.emjreviews.com/nephrology/news/cancer-risk-rises-among-people-receiving-long-term-dialysis/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:809301c2782aede6",
+    "source": "rss",
+    "url": "https://www.emjreviews.com/nephrology/news/cancer-risk-rises-among-people-receiving-long-term-dialysis/",
+    "title": "Cancer Risk Rises Among People Receiving Long-Term Dialysis",
+    "author_name": "EMJ",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-17T11:18:34+00:00",
+    "extra": {
+      "feed": "Google News — kidney disease",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
