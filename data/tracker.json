@@ -442,5 +442,17 @@
     "kind": "none",
     "v": 1,
     "at": "2026-12-16T18:24:41+00:00"
+  },
+  "2026-12-17-cms-sets-2016-dialysis-base-rate-at-230-39-per-treatment-in-esrd-final": {
+    "kind": "policy",
+    "body": "Centers for Medicare and Medicaid Services (CMS)",
+    "subject": "",
+    "condition": "end-stage renal disease",
+    "country": "",
+    "outcome": "adopted / enacted",
+    "date": "2026-12-17",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-17T09:00:15+00:00"
   }
 }
