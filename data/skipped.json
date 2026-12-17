@@ -911,5 +911,49 @@
     "title": "WHO Releases First Guidelines on Type 1 Diabetes in Adults",
     "url": "https://www.magzter.com/stories/health/Diabetes-Health/WHO-RELEASES-FIRST-GUIDELINES-ON-TYPE-1-DIABETES-IN-ADULTS",
     "why": "source too thin (11 words of text)"
+  },
+  {
+    "at": "2026-12-17T11:10:22+00:00",
+    "id": "rss:3e96289db602d0b3",
+    "kind": "thin",
+    "score": 9.0,
+    "source": "rss",
+    "author": "New England Journal of Medicine",
+    "title": "Weekly Survodutide Treatment of Adults with Obesity",
+    "url": "https://www.nejm.org/doi/full/10.1056/NEJMc2612296?af=R&rss=currentIssue",
+    "why": "source too thin (15 words of text)"
+  },
+  {
+    "at": "2026-12-17T11:10:22+00:00",
+    "id": "rss:11fc6fe6d17adc48",
+    "kind": "thin",
+    "score": 7.0,
+    "source": "rss",
+    "author": "Medscape",
+    "title": "New Guidance for Managing Esophageal and Gastric Varices in Cirrhosis",
+    "url": "https://www.medscape.com/viewarticle/new-guidance-managing-esophageal-and-gastric-varices-2026a1001d23",
+    "why": "source too thin (11 words of text)"
+  },
+  {
+    "at": "2026-12-17T11:10:22+00:00",
+    "id": "rss:9ec2544a587e9d5b",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "Wiley: Obesity: Table of Contents",
+    "title": "Treatment Response to NB‐ER in Menopausal Patients: A Post Hoc Analysis of the Phase 3 COR Trials",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1002/oby.70358?af=R",
+    "why": "source too thin (2 words of text)"
+  },
+  {
+    "at": "2026-12-17T11:10:51+00:00",
+    "id": "rss:7de4594b53ca41a8",
+    "kind": "writer",
+    "score": 6.0,
+    "source": "rss",
+    "author": "Medical Daily",
+    "title": "B. Braun Recalls 11 Dialysis Bloodline Lots After Leaks at Tubing Joints Are Linked to 22 Serious Injuries",
+    "url": "https://www.medicaldaily.com/b-braun-dialysis-bloodline-recall-22-injuries-482454",
+    "why": "writer: Only a headline; page text covers unrelated stories, no recall details"
   }
 ]

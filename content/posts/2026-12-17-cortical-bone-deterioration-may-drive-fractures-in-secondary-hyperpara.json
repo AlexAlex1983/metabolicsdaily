@@ -1,0 +1,41 @@
+{
+  "slug": "2026-12-17-cortical-bone-deterioration-may-drive-fractures-in-secondary-hyperpara",
+  "headline": "Cortical bone deterioration may drive fractures in secondary hyperparathyroidism in advanced CKD",
+  "seo_title": "Cortical bone loss and fracture risk in CKD hyperparathyroidism",
+  "dek": "An article in Kidney International says sustained parathyroid hormone excess in advanced CKD may cause cortical thinning and porosity that contribute to long-bone fractures.",
+  "body": "Secondary hyperparathyroidism (SHPT) is a common complication of advanced chronic kidney disease (CKD), characterised by persistently elevated parathyroid hormone (PTH) levels, according to an article in Kidney International.\n\nA hallmark skeletal manifestation of SHPT is high-turnover bone disease, which has traditionally been defined by histomorphometric abnormalities in trabecular bone.\n\nThe article states, however, that accumulating evidence suggests a more clinically relevant consequence of sustained PTH excess is cortical deterioration. This is characterised by cortical thinning and increased cortical porosity, which may substantially contribute to long-bone fractures.\n\nTitled \"Secondary hyperparathyroidism in advanced CKD: skeletal consequences and treatment targets\", the piece addresses both the skeletal consequences of SHPT and the targets for its treatment.",
+  "key_quote": "cortical deterioration, characterized by cortical thinning and increased cortical porosity, which may substantially contribute to long-bone fractures",
+  "tags": [
+    "kidney",
+    "ckd",
+    "therapeutics"
+  ],
+  "people": [],
+  "for_patients": "An article reports that in advanced chronic kidney disease, long-term high parathyroid hormone levels may thin and weaken the outer layer of bone, which may contribute to fractures in long bones.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-17T11:11:06+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.kidney-international.org/article/S0085-2538(26)01062-8/fulltext?rss=yes"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:a344729795bc3367",
+    "source": "rss",
+    "url": "https://www.kidney-international.org/article/S0085-2538(26)01062-8/fulltext?rss=yes",
+    "title": "Secondary hyperparathyroidism in advanced CKD: skeletal consequences and treatment targets",
+    "author_name": "Kidney International (2026)",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-16T00:00:00+00:00",
+    "extra": {
+      "feed": "Kidney International"
+    }
+  },
+  "status": "ready"
+}

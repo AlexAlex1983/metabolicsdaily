@@ -1,0 +1,47 @@
+{
+  "slug": "2026-12-17-glp-1-drug-use-linked-to-42-lower-hazard-of-death-after-breast-cancer",
+  "headline": "GLP-1 drug use linked to 42% lower hazard of death after breast cancer diagnosis",
+  "seo_title": "GLP-1 drugs linked to lower death risk in breast cancer",
+  "dek": "A pooled analysis of 180,419 patients found lower mortality with GLP-1 receptor agonist use, while randomised trials showed no significant difference in new breast cancer diagnoses.",
+  "body": "Patients with breast cancer who used GLP-1 receptor agonists had a lower risk of death in a pooled analysis of 180,419 patients, presented at the 2026 San Antonio Breast Cancer Symposium (SABCS), according to Pharmacy Times.\n\nIn abstract PS12-1, Prajapati and colleagues pooled 8 studies comparing GLP-1 receptor agonist users with non-users or with users of other glucose-lowering drugs. Use was associated with a 42% lower hazard of death (HR 0.58; 95% CI 0.47-0.71). Results varied substantially between studies (I² = 74.4%). The association was stronger in populations with multiple or unspecified subtypes (HR 0.52) than in hormone receptor-positive, HER2-negative disease (HR 0.74). Restricting the comparison to other glucose-lowering drugs gave an HR of 0.61 (95% CI 0.49-0.76). The report states that the analysis could not establish that these drugs prolonged survival.\n\nA separate analysis, abstract PS12-8 by Zuffo Yabrude and colleagues, examined breast cancer incidence. Across 14 randomised trials lasting at least 52 weeks, there were 69 breast cancer events among 24,177 participants receiving a GLP-1 receptor agonist and 59 among 21,179 controls (OR 1.04; 95% CI 0.73-1.48). Breast cancer was uncommon and was not a prespecified end point.\n\nIn observational studies, incidence was 21% lower among users than non-users (pooled relative effect 0.79; 95% CI 0.70-0.89). There was no significant difference against dipeptidyl peptidase-4 inhibitors (1.05) or metformin (1.17). The findings do not establish a preventive effect.\n\nA third abstract, PS12-5 by Shah and colleagues, used the TriNetX network to study 1,040 patients receiving capivasertib plus fulvestrant for metastatic disease, comparing 180 matched patients in each group by GLP-1 receptor agonist use.",
+  "key_quote": "The analysis could not establish that GLP-1 receptor agonists prolonged survival.",
+  "tags": [
+    "glp-1",
+    "trial",
+    "therapeutics",
+    "cardiometabolic"
+  ],
+  "people": [
+    "Prajapati",
+    "Zuffo Yabrude",
+    "Shah"
+  ],
+  "for_patients": "In a pooled analysis, people with breast cancer who took GLP-1 medicines had a lower risk of death, but this does not prove the drugs help people live longer. Trials found no clear difference in new breast cancer diagnoses.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-17T11:10:39+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.pharmacytimes.com/view/glp-1-receptor-agonist-use-linked-to-lower-mortality-after-breast-cancer-diagnosis"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:67eb8d2c2b45fb7a",
+    "source": "rss",
+    "url": "https://www.pharmacytimes.com/view/glp-1-receptor-agonist-use-linked-to-lower-mortality-after-breast-cancer-diagnosis",
+    "title": "GLP-1 Receptor Agonist Use Linked to Lower Mortality After Breast Cancer Diagnosis",
+    "author_name": "Pharmacy Times",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-16T18:50:36+00:00",
+    "extra": {
+      "feed": "Google News — GLP-1",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
