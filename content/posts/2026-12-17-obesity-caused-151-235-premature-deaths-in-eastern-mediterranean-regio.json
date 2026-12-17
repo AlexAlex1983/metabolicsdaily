@@ -1,5 +1,5 @@
 {
-  "slug": "2026-12-16-obesity-caused-151-235-premature-deaths-in-eastern-mediterranean-regio",
+  "slug": "2026-12-17-obesity-caused-151-235-premature-deaths-in-eastern-mediterranean-regio",
   "headline": "Obesity caused 151,235 premature deaths in Eastern Mediterranean Region in 2022, costing US$16.2bn",
   "seo_title": "Obesity linked to 151,235 premature deaths in EMR, 2022",
   "dek": "A study of 21 Eastern Mediterranean Region countries estimates obesity-attributable premature deaths led to 2.5 million potential life-years lost, equivalent to 0.4% of regional GDP.",
@@ -41,5 +41,10 @@
       "page_fetched": true
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-17T09:30:14+00:00",
+  "shared": {
+    "x": "2133495340468736237",
+    "x_at": "2026-12-17T09:31:42+00:00"
+  }
 }
