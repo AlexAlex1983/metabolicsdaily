@@ -1,39 +1,5 @@
 [
   {
-    "id": "pubmed:43197920",
-    "source": "pubmed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43197920/",
-    "title": "Proteomic Signatures of Incident Heart Failure in Type 2 Diabetes: A Transethnic Cohort Study.",
-    "text": "BACKGROUND AND AIM: The pathophysiology underlying pathogenesis of heart failure is multifaceted and incompletely understood in patients with type 2 diabetes. We sought to identify plasma proteomic signatures associated with incident heart failure independent of clinical risk factors in individuals with type 2 diabetes. METHODS: The discovery study included 1843 outpatients with type 2 diabetes from Southeast Asia. External validation was nested in 2844 UK Biobank participants with prevalent type 2 diabetes. A total of 1472 plasma proteins were semi-quantified using proximity extension assay. Multivariable Cox regression and enrichment analysis to identify protein signature of incident heart failure. RESULTS: In total, 204 and 408 incident heart failure events were registered over a median follow-up of 9.2 and 13.2 years in two cohorts, respectively. Of the 48 proteins associated with incident heart failure in multivariable analysis (p<3.43E-5) in the discovery cohort, 42 were validated in UK Biobank participants (p<1.04E-3), and 25 had not been previously reported. These 42 proteins were primarily involved in extracellular matrix remodelling, immune-inflammation, angiogenesis. Cis-pQTL two-sample mendelian Randomization analysis suggested that genetically predicted levels of CRIM1, ACVRL1, DLL1 and CD4 were nominally associated with the odds of heart failure. CONCLUSION: This transethnic study identifies 42 circulating proteins independently associated with incident heart failure and 25 have not been previously reported. Immune- inflammation activation, extracellular matrix remodelling and neo- angiogenesis may be pathophysiological domains orthogonal to traditional risk factors underlying the development of incident heart failure among individuals with type 2 diabetes.",
-    "author_name": "Weijia Dang, Huili Zheng, Yujie Zhang et al.",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-16T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "journal": "The Journal of clinical endocrinology and metabolism",
-      "doi": "10.1210/clinem/dgag495",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "first_author": "Weijia Dang"
-    },
-    "collected_at": "2026-12-17T05:08:32+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "research",
-      "author_type": "person",
-      "duplicate": false,
-      "reason": "Proteomic signatures of heart failure in type 2 diabetes cohorts",
-      "at": "2026-12-17T05:08:45+00:00"
-    }
-  },
-  {
     "id": "pubmed:43197196",
     "source": "pubmed",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43197196/",
@@ -63,8 +29,8 @@
       "category": "research",
       "author_type": "person",
       "duplicate": false,
-      "reason": "IVIM MRI shows altered pancreatic perfusion in type 1 diabetes",
-      "at": "2026-12-17T05:08:45+00:00"
+      "reason": "Mechanistic MRI study of pancreatic perfusion in type 1 diabetes",
+      "at": "2026-12-17T05:46:44+00:00"
     }
   },
   {
@@ -97,8 +63,8 @@
       "category": "research",
       "author_type": "person",
       "duplicate": false,
-      "reason": "Qualitative study of family knowledge on islet autoimmunity screening",
-      "at": "2026-12-17T05:08:45+00:00"
+      "reason": "Qualitative study of family perspectives on islet autoimmunity screening",
+      "at": "2026-12-17T05:46:44+00:00"
     }
   },
   {
@@ -127,37 +93,8 @@
       "category": "research",
       "author_type": "media",
       "duplicate": false,
-      "reason": "SABCS pooled analysis of GLP-1 use and breast cancer mortality",
-      "at": "2026-12-17T05:08:45+00:00"
-    }
-  },
-  {
-    "id": "rss:b50394bd83ba5e13",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTXQ0SzZoc1NpcjN1MWpuS1A5T09WSHg5aTRfMXNNd2NTYnFPalIyV19jaDE1SmZWbjhOUURWR0R5cnZGSDFDdjRQQndSWjltN1VSYlFQWGZPUV80YWlINjVDUFFDMlRhaUpEUUh4T3RPdEdGbE5nS3Z1V0ROWUJ3TEtpaVJ6dm9OV3cxaUFxcGJkTVE?oc=5",
-    "title": "Bariatric Surgery Tops Tirzepatide, Other GLP-1s for Weight Loss",
-    "text": "Bariatric Surgery Tops Tirzepatide, Other GLP-1s for Weight Loss The American Journal of Managed Care",
-    "author_name": "The American Journal of Managed Care",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-16T18:16:49+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — GLP-1"
-    },
-    "collected_at": "2026-12-17T05:08:32+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "research",
-      "author_type": "media",
-      "duplicate": false,
-      "reason": "Report comparing bariatric surgery with GLP-1 weight loss; no primary study detail",
-      "at": "2026-12-17T05:08:55+00:00"
+      "reason": "SABCS pooled analysis: GLP-1 use linked to lower breast cancer mortality",
+      "at": "2026-12-17T05:46:44+00:00"
     }
   },
   {
@@ -182,11 +119,11 @@
     "collected_at": "2026-12-17T05:08:32+00:00",
     "triage": {
       "score": 6.0,
-      "category": "policy",
+      "category": "events",
       "author_type": "media",
       "duplicate": false,
-      "reason": "Dialysis bloodline recall with 22 serious injuries; safety-relevant",
-      "at": "2026-12-17T05:08:55+00:00"
+      "reason": "Dialysis bloodline recall with serious injuries, a patient-safety event",
+      "at": "2026-12-17T05:46:44+00:00"
     }
   }
 ]

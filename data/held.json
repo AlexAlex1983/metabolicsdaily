@@ -1475,5 +1475,59 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-17-study-finds-42-plasma-proteins-linked-to-incident-heart-failure-in-peo",
+    "headline": "Study finds 42 plasma proteins linked to incident heart failure in people with type 2 diabetes",
+    "seo_title": "42 plasma proteins linked to heart failure in type 2 diabetes",
+    "dek": "A transethnic cohort study identified 42 circulating proteins independently associated with incident heart failure in type 2 diabetes, 25 of them not previously reported.",
+    "body": "A study in The Journal of Clinical Endocrinology and Metabolism has identified plasma protein signatures associated with new-onset heart failure in people with type 2 diabetes, independent of clinical risk factors. The authors, led by Weijia Dang, Huili Zheng and Yujie Zhang, noted that the pathophysiology of heart failure in type 2 diabetes is multifaceted and incompletely understood.\n\nThe discovery cohort comprised 1,843 outpatients with type 2 diabetes from Southeast Asia. External validation was carried out in 2,844 UK Biobank participants with prevalent type 2 diabetes. The researchers semi-quantified 1,472 plasma proteins using a proximity extension assay and applied multivariable Cox regression and enrichment analysis. Over median follow-up of 9.2 and 13.2 years, 204 and 408 incident heart failure events were recorded in the two cohorts respectively.\n\nIn the discovery cohort, 48 proteins were associated with incident heart failure in multivariable analysis. Of these, 42 were validated in UK Biobank participants, and 25 had not been previously reported. According to the study, the 42 proteins were primarily involved in extracellular matrix remodelling, immune-inflammation and angiogenesis.\n\nA cis-pQTL two-sample Mendelian randomisation analysis suggested that genetically predicted levels of CRIM1, ACVRL1, DLL1 and CD4 were nominally associated with the odds of heart failure.\n\nThe authors concluded that immune-inflammation activation, extracellular matrix remodelling and neo-angiogenesis may be pathophysiological domains orthogonal to traditional risk factors in the development of heart failure among people with type 2 diabetes.",
+    "key_quote": "Immune- inflammation activation, extracellular matrix remodelling and neo- angiogenesis may be pathophysiological domains orthogonal to traditional risk factors",
+    "tags": [
+      "type-2",
+      "diabetes",
+      "cardiometabolic",
+      "diagnostics"
+    ],
+    "people": [
+      "Weijia Dang",
+      "Huili Zheng",
+      "Yujie Zhang"
+    ],
+    "for_patients": "Researchers found 42 blood proteins linked to a higher chance of developing heart failure in people with type 2 diabetes. The findings may help explain how heart failure develops, but this study did not test any treatment.",
+    "category": "research",
+    "score": 7.0,
+    "created_at": "2026-12-17T05:46:56+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "for_patients: it says the 42 proteins are linked to a \"higher chance\" of developing heart failure. The source only says the proteins were associated with incident heart failure. It gives no direction of effect, so some proteins could be linked to lower risk. The box adds a fact the source lacks.",
+        "Minor: the body says the study was \"led by\" Dang, Zheng and Zhang. The source lists them only as the first three authors, followed by \"et al.\", and does not say who led the work."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43197920/"
+    },
+    "mentions": [],
+    "source": {
+      "id": "pubmed:43197920",
+      "source": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43197920/",
+      "title": "Proteomic Signatures of Incident Heart Failure in Type 2 Diabetes: A Transethnic Cohort Study.",
+      "author_name": "Weijia Dang, Huili Zheng, Yujie Zhang et al.",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "extra": {
+        "journal": "The Journal of clinical endocrinology and metabolism",
+        "doi": "10.1210/clinem/dgag495",
+        "pub_types": [
+          "Journal Article"
+        ],
+        "first_author": "Weijia Dang"
+      }
+    },
+    "status": "held"
   }
 ]
