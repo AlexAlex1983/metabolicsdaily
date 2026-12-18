@@ -1,0 +1,50 @@
+{
+  "slug": "2026-12-18-lower-beta-cell-function-linked-to-cardiovascular-disease-in-chinese-p",
+  "headline": "Lower beta-cell function linked to cardiovascular disease in Chinese patients with type 2 diabetes",
+  "seo_title": "Lower beta-cell function tied to CVD in type 2 diabetes",
+  "dek": "A 13-year cohort study of 3,677 Chinese patients found that lower estimated beta-cell function was independently associated with cardiovascular disease, and with death in young-onset diabetes.",
+  "body": "Lower estimated beta-cell function is independently associated with cardiovascular disease (CVD) in Chinese patients with type 2 diabetes, according to a prospective cohort study published in Diabetes, Obesity & Metabolism. The authors, led by Baoqi Fan, Chun-Kwan O and Eric S H Lau, also report an association with all-cause death in patients with young-onset diabetes.\n\nThe researchers analysed 3,677 patients recruited between 1996 and 2012 and followed until 2019. They used C-peptide-derived HOMA2-%B and HOMA2-IR, and examined how each related to outcomes and interacted with other factors. HOMA2-%B below the median defined predominant insulin insufficiency, and HOMA2-IR above the median defined predominant insulin resistance. Mean age was 58.3 years, and 48.3% of participants were men.\n\nPatients with predominant insulin insufficiency were diagnosed at a younger age and had higher HbA1c and glycaemic burden. They had fewer cardiovascular-kidney-metabolic risk factors, and lower prevalent or incident CVD than patients with preserved insulin secretion and sensitivity.\n\nIn Cox regression adjusted for measured covariates including HbA1c, log2(HOMA2-%B) was negatively and linearly associated with incident CVD. Each 1-unit decrease was associated with a hazard ratio of 1.14 (95% CI 1.01-1.29).\n\nAmong patients with young-onset diabetes, diagnosed before age 40, a 1-unit decrease in HOMA2-%B was associated with an adjusted hazard ratio of 1.82 (1.30-2.54) for all-cause death. No such association was seen in later-onset diabetes (HR 0.99 [0.90-1.09], p for interaction <0.001).",
+  "key_quote": "Lower estimated beta-cell function is independently associated with CVD in Chinese patients with T2D and all-cause death in patients with YOD.",
+  "tags": [
+    "type-2",
+    "diabetes",
+    "cardiometabolic"
+  ],
+  "people": [
+    "Baoqi Fan",
+    "Chun-Kwan O",
+    "Eric S H Lau"
+  ],
+  "for_patients": "A long-term study of Chinese adults with type 2 diabetes found that weaker insulin-producing cell function was linked to a higher risk of cardiovascular disease. In people diagnosed before 40, it was also linked to a higher risk of death.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-18T11:10:20+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43206296/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43206296",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43206296/",
+    "title": "Predominant Insulin Insufficiency Estimated by HOMA2-%B Is Independently Associated With Cardiovascular Disease in Chinese Patients With Type 2 Diabetes-A 13-Year Prospective Analysis.",
+    "author_name": "Baoqi Fan, Chun-Kwan O, Eric S H Lau et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-17T00:00:00+00:00",
+    "extra": {
+      "journal": "Diabetes, obesity & metabolism",
+      "doi": "10.1111/dom.71667",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Baoqi Fan"
+    }
+  },
+  "status": "ready"
+}

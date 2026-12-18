@@ -1,0 +1,53 @@
+{
+  "slug": "2026-12-18-meta-analysis-links-rotating-shift-work-but-not-sedentary-jobs-to-over",
+  "headline": "Meta-analysis links rotating shift work, but not sedentary jobs, to overweight and obesity in workers",
+  "seo_title": "Shift work linked to obesity in workers: meta-analysis",
+  "dek": "A systematic review of 36 observational studies found rotating shift work and older age were associated with overweight and obesity, while sedentary occupations were not significantly linked.",
+  "body": "A systematic review and meta-analysis has identified rotating shift work as the main occupational factor associated with overweight and obesity among adult workers, according to a paper in Clinical Obesity.\n\nThe authors, led by Paula López-Porras, searched PubMed, Embase, Web of Science, Scopus, CINAHL and the Cochrane Library, following PRISMA recommendations. They included observational studies of workers aged 18 to 65 years. Sedentary behaviour, rotating shift work and type of occupation were analysed as independent variables, with age and sex treated as demographic factors. Thirty-six studies were included.\n\nAge showed a consistent upward relationship with overweight and obesity. Findings for sex and type of profession varied across settings. Rotating shift work was associated with increased risk. Sedentary occupations and low levels of physical activity did not show statistically significant associations in the pooled analyses, although individual studies indicated relevant trends.\n\nThe authors concluded that overweight and obesity in workers are primarily associated with shift work, with no significant associations found for sedentary behaviour or low occupational physical activity. They suggested that occupational conditions have measurable health impacts, while other exposures may require more refined measurement and better-quality evidence to clarify their true effect.",
+  "key_quote": "overweight and obesity in workers are primarily associated with shift work, while no significant associations were found with sedentary behaviour or low occupational physical activity levels.",
+  "tags": [
+    "obesity",
+    "cardiometabolic",
+    "policy"
+  ],
+  "people": [
+    "Paula López-Porras",
+    "Guillermo Moreno",
+    "L Iván Mayor-Silva"
+  ],
+  "for_patients": "A review of 36 studies found that people working rotating shifts were more likely to have overweight or obesity. Sedentary jobs and low physical activity were not significantly linked when the studies were combined.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-18T11:10:41+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43193110/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43193110",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43193110/",
+    "title": "Social and Occupational Risk Factors for Overweight and Obesity in Workers: Systematic Review and Meta-Analysis.",
+    "author_name": "Paula López-Porras, Guillermo Moreno, L Iván Mayor-Silva et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2027-02-01T00:00:00+00:00",
+    "extra": {
+      "journal": "Clinical obesity",
+      "doi": "10.1111/cob.70135",
+      "pub_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis",
+        "Review"
+      ],
+      "first_author": "Paula López-Porras"
+    }
+  },
+  "status": "ready"
+}

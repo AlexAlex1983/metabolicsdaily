@@ -1623,5 +1623,60 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-18-cgm-based-integral-method-estimates-renal-glucose-threshold-in-7-993-p",
+    "headline": "CGM-based integral method estimates renal glucose threshold in 7,993 people with type 2 diabetes",
+    "seo_title": "CGM integral method estimates renal glucose threshold",
+    "dek": "Researchers developed a method using continuous glucose monitoring data and kidney function to estimate the renal threshold for glucose, which relates to SGLT2 inhibitor effects.",
+    "body": "Researchers have described an integral-based method that estimates the renal threshold for glucose (RTG) from continuous glucose monitoring (CGM) time-series data. The study was published in Diabetes, Obesity & Metabolism, with Hang Su, Jiaying Ni and Jinghao Cai among the authors.\n\nAccording to the abstract, RTG is closely related to the glucose-lowering effects of sodium-glucose cotransporter 2 (SGLT2) inhibitors and may be useful for predicting treatment response. The team included 7,993 patients with type 2 diabetes who were not receiving SGLT2 inhibitors. All had 24-hour urinary glucose excretion measurements, 24-hour CGM profiles and measured glomerular filtration rate (mGFR) from radionuclide renal dynamic imaging.\n\nThe 24-hour CGM profile was divided into 288 five-minute intervals. For each candidate RTG, glucose exposure above the threshold was integrated across all intervals using mGFR. The threshold that minimised the difference between predicted and observed 24-hour urinary glucose excretion was selected. A machine learning model was also developed for simplified clinical assessment.\n\nThe median HbA1c was 8.3% (interquartile range 7.1%-9.9%), and the median RTG was 219.2 mg/dL (190.0-251.0). RTG calculated using estimated GFR showed strong correlation and agreement with the mGFR-based estimate. Among the glycaemic metrics examined, time above range above 13.9 mmol/L (250 mg/dL) performed best in relation to the integral-derived RTG.\n\nThe authors concluded that the CGM-based integral method and its simplified applications may offer practical approaches to RTG assessment, with potential relevance to future studies of SGLT2 inhibitor response.",
+    "key_quote": "The CGM time-series-based integral method and its simplified applications may provide practical approaches to RTG assessment",
+    "tags": [
+      "type-2",
+      "diabetes",
+      "technology",
+      "kidney",
+      "digital-health"
+    ],
+    "people": [
+      "Hang Su",
+      "Jiaying Ni",
+      "Jinghao Cai"
+    ],
+    "for_patients": "Researchers developed a way to estimate how much glucose a person's kidneys let into the urine, using data from glucose sensors. It may help future research on how people with type 2 diabetes respond to SGLT2 inhibitor medicines.",
+    "category": "research",
+    "score": 6.0,
+    "created_at": "2026-12-18T11:10:31+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "for_patients: it describes the renal threshold for glucose as 'how much glucose a person's kidneys let into the urine'. The threshold is the blood glucose level above which glucose is excreted in urine, not an amount. The source does not describe it as an amount, so this misleads. The plain-language box also leaves out that kidney function (GFR) is part of the estimate, not only sensor data.",
+        "The body labels 7.1%-9.9% and 190.0-251.0 as an 'interquartile range'. The source gives only a median with a bracketed range and never says IQR, so this is a minor unsupported detail."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43206171/"
+    },
+    "mentions": [],
+    "source": {
+      "id": "pubmed:43206171",
+      "source": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43206171/",
+      "title": "A Novel Continuous Glucose Monitoring-Based Integral Method for Estimating the Renal Threshold for Glucose.",
+      "author_name": "Hang Su, Jiaying Ni, Jinghao Cai et al.",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "extra": {
+        "journal": "Diabetes, obesity & metabolism",
+        "doi": "10.1111/dom.71686",
+        "pub_types": [
+          "Journal Article"
+        ],
+        "first_author": "Hang Su"
+      }
+    },
+    "status": "held"
   }
 ]

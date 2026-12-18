@@ -1,140 +1,5 @@
 [
   {
-    "id": "pubmed:43206296",
-    "source": "pubmed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43206296/",
-    "title": "Predominant Insulin Insufficiency Estimated by HOMA2-%B Is Independently Associated With Cardiovascular Disease in Chinese Patients With Type 2 Diabetes-A 13-Year Prospective Analysis.",
-    "text": "AIMS: Type 2 diabetes is characterized by heterogeneity in insulin insufficiency and insulin resistance, although their prognostic significance for clinical outcomes remains uncertain. MATERIALS AND METHODS: In a 13-year prospective cohort of Chinese patients with T2D recruited in 1996-2012 and censored in 2019, we analysed the independent associations of C-peptide derived HOMA2-%B and HOMA2-IR (insulin resistance) as well as their interactions with other factors on outcomes. HOMA2-%B below median was considered predominant insulin insufficiency while HOMA2-IR above median, predominant insulin resistance. RESULTS: In 3677 patients (48.3% men, mean age 58.3 [SD: 13.1] years, median diabetes duration 5 [IQR 1.11] years, HOMA2-%B 50.9 [31.9, 76.7], HOMA2-IR 1.5 [1.0, 2.2]), patients with predominant insulin insufficiency had younger age-at-diagnosis, higher HbA1c and glycaemic burden, fewer cardiovascular-kidney-metabolic risk factors but lower prevalent or incident cardiovascular disease (CVD) than patients with preserved insulin secretion and sensitivity. In Cox regression adjusted for measured covariates including HbA1c, log2(HOMA2-%B) was negatively and linearly associated with risk of incident CVD where per 1-unit decrease in log2(HOMA2-%B) was associated with a hazard ratio (HR) of 1.14 (95% CI: 1.01-1.29) for CVD. Per 1-unit decrease in HOMA2-%B was associated with an adjusted HR of 1.82 (1.30-2.54) for all-cause death in patients with young-onset diabetes (YOD, diagnosed before age of 40) but not in patients with later-onset diabetes (HR: 0.99 [0.90-1.09], pinteraction < 0.001). CONCLUSIONS: Lower estimated beta-cell function is independently associated with CVD in Chinese patients with T2D and all-cause death in patients with YOD.",
-    "author_name": "Baoqi Fan, Chun-Kwan O, Eric S H Lau et al.",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-17T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "journal": "Diabetes, obesity & metabolism",
-      "doi": "10.1111/dom.71667",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "first_author": "Baoqi Fan"
-    },
-    "collected_at": "2026-12-18T05:08:31+00:00",
-    "triage": {
-      "score": 7.0,
-      "category": "research",
-      "author_type": "person",
-      "duplicate": false,
-      "reason": "13-year cohort links insulin insufficiency to cardiovascular disease in type 2 diabetes",
-      "at": "2026-12-18T08:09:04+00:00"
-    }
-  },
-  {
-    "id": "pubmed:43206171",
-    "source": "pubmed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43206171/",
-    "title": "A Novel Continuous Glucose Monitoring-Based Integral Method for Estimating the Renal Threshold for Glucose.",
-    "text": "AIMS: The renal threshold for glucose (RTG) is closely related to the glucose-lowering effects of sodium-glucose cotransporter 2 (SGLT2) inhibitors and may be useful for treatment response prediction. We aimed to establish an integral-based method for estimating RTG based on continuous glucose monitoring (CGM) time-series data and evaluate its feasibility for simplified clinical application. METHODS: We included 7993 patients with Type 2 diabetes not receiving SGLT2 inhibitors who had concurrent 24-hour urinary glucose excretion (UGE) measurements, 24-hour CGM profiles and measured glomerular filtration rate (mGFR) determined by radionuclide renal dynamic imaging. The 24-hour CGM profile was divided into 288 5-minute intervals. For each candidate RTG, glucose exposure above the threshold was integrated across all intervals using mGFR and the threshold that minimized the difference between predicted and observed 24-hour UGE was selected. High RTG was defined as values in the highest quartile. A machine learning model was further developed for simplified clinical assessment of RTG. RESULTS: The median glycated haemoglobin A1c (HbA1c) level was 8.3% (7.1%-9.9%), and the median RTG was 219.2 (190.0-251.0) mg/dL. For clinical simplification, RTG calculated using estimated GFR (eGFR) showed strong correlation and agreement with the mGFR-based estimation. Among the glycemic metrics examined, time above range (TAR) > 13.9 mmol/L (250 mg/dL) showed the best performance in relation to integral-derived RTG. CONCLUSIONS: The CGM time-series-based integral method and its simplified applications may provide practical approaches to RTG assessment, with potential relevance to future studies of SGLT2 inhibitor response.",
-    "author_name": "Hang Su, Jiaying Ni, Jinghao Cai et al.",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-17T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "journal": "Diabetes, obesity & metabolism",
-      "doi": "10.1111/dom.71686",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "first_author": "Hang Su"
-    },
-    "collected_at": "2026-12-18T05:08:31+00:00",
-    "triage": {
-      "score": 7.0,
-      "category": "research",
-      "author_type": "person",
-      "duplicate": false,
-      "reason": "CGM-based method for renal glucose threshold in 7,993 type 2 diabetes patients",
-      "at": "2026-12-18T08:09:04+00:00"
-    }
-  },
-  {
-    "id": "rss:12bb59aa8c4a38ec",
-    "source": "rss",
-    "url": "https://www.medicaldaily.com/medicare-cgm-insulin-pump-competitive-bidding-2028-suppliers-482527",
-    "title": "Medicare Could Narrow CGM and Insulin Pump Suppliers From Hundreds to About 10 Under a 2028 Bidding Plan",
-    "text": "Medicare Could Narrow CGM and Insulin Pump Suppliers From Hundreds to About 10 Under a 2028 Bidding Plan Medical Daily\n\nARTICLE PAGE TEXT:\nCalcium Scans Missed Soft Heart Plaque in 12% of Symptom-Free Adults, but Neck and Leg Ultrasound Flagged Most A Spanish analysis found that about 12% of symptom-free middle-aged adults had non-calcified coronary plaque missed by calcium scans, while neck or leg ultrasound detected plaque in most cases. Adults Over 40 and GLP-1 Users May Need More Protein Than Old RDA, but Strength Training Matters Most Adults over 40 and people taking GLP-1 medications may benefit from higher protein intake, but experts say resistance training is the most important protection against muscle loss. Medicare Advantage Plans Would Have Three Days to Decide Prior Authorization Requests Under New Bipartisan Senate Bill A bipartisan Senate bill would require Medicare Advantage plans to decide prior authorization requests within three days, potentially shortening waits for imaging, rehabilitation and other care if enacted. Short Bursts of Stair Climbing and Brisk Walking Linked to Lower Dementia Risk in Adults Who Skip Exercise Among 31,733 adults who reported no formal exercise, brief daily bursts of vigorous movement were associated with lower dementia risk over roughly seven years, though the observational study cannot establish cause and effect. Mental Health Holiday Toast for the Kids? Supervised Sips at Ages 10 to 12 Tied to Rosier Views of Drinking A six-year study found supervised alcohol sipping among children ages 10 to 12 was associated with more positive drinking expectations and later unsupervised alcohol use, though it did not prove causation. Fond du Lac County Closed Its 16-Bed Psychiatric Unit Weeks Early, Leaving Patients to Travel for Care Fond du Lac County closed its 16-bed psychiatric unit on Dec. 5, citing declining use, rising costs and staffing challenges, leaving patients to travel for inpatient care. Illinois Youth Mental Health Hospital Visits Fell 13% in Eight Years, Dropping Faster for Boys Than Girls A Northwestern-led study found Illinois youth mental health hospital visits declined 13.4% from 2016 to 2024, though self-harm and suicidal-thought cases represented a growing share. California's Adam's Law Takes Effect January 1, but Chatbot Crisis Referral and Parent Alert Rules Start in July California's Adam's Law begins Jan. 1, 2027, but major protections for children using AI companion chatbots—including crisis referrals, parent alerts and default time limits—start July 1. Innovation Unrelated-Donor Transplant Beat Immune-Suppressing Drugs on Failure-Free Survival for Kids With Severe Aplastic Anemia in Phase 3 Trial A randomized phase 3 trial found that children and young adults with severe aplastic anemia had substantially higher one-year failure-free survival after transplantation from a well-matched unrelated donor than after immune-suppressing therapy, though overall survival was similar. Four-Month Zynlonta Course Cleared Visible Cancer in 74% of Relapsed Marginal Zone Lymphoma Patients in Small Trial A small phase 2 trial found that six doses of Zynlonta produced complete responses in 74.4% of evaluable relapsed marginal zone lymphoma patients, with durable two-year disease control. Pancreatic Cancer Blood Test Invented at OHSU Now Available to Doctors in Most States, Though Not FDA Cleared CancerDetect Pancreatic, developed from OHSU research, is now available by clinician order in most states, but it lacks FDA clearance and has limited real-world evidence. Khondaya Wins FDA Approval as First Targeted Treatment for Severe Sjögren's Disease, an Autoimmune Condition Mostly Affecting Women The FDA approved Novartis's monthly injection Khondaya for adults with severe Sjögren's disease, offering a targeted option while trials showed modest average benefits and infection-related risks. Healthy Living FDA Keeps Testing Cucumbers for Salmonella Through September 2027 After Outbreaks Sickened More Than 1,600 Americans The FDA extended its whole-cucumber Salmonella sampling program through September 2027 after four",
-    "author_name": "Medical Daily",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-18T05:24:59+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — diabetes devices",
-      "page_fetched": true
-    },
-    "collected_at": "2026-12-18T08:08:50+00:00",
-    "triage": {
-      "score": 8.0,
-      "category": "policy",
-      "author_type": "media",
-      "duplicate": false,
-      "reason": "Proposed Medicare CGM and pump supplier bidding changes affecting access",
-      "at": "2026-12-18T08:09:14+00:00"
-    }
-  },
-  {
-    "id": "pubmed:43193110",
-    "source": "pubmed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43193110/",
-    "title": "Social and Occupational Risk Factors for Overweight and Obesity in Workers: Systematic Review and Meta-Analysis.",
-    "text": "Overweight and obesity represent one of the main public health challenges among workers. Workplace can act as a risk factor, particularly in relation to sedentary behaviour, low physical activity and shift work. Defining their impact is crucial for developing effective prevention strategies. The aim of this study is to identify and analyse social and occupational risk factors associated with overweight and obesity in the adult working population. A systematic review and meta-analysis were conducted in accordance with PRISMA recommendations. Relevant studies were identified through searches of PubMed, Embase, Web of Science, Scopus, CINAHL and the Cochrane Library. Observational studies in workers aged 18-65 years were eligible for inclusion. Sedentary behaviour, rotating shift work and type of occupation were analysed as independent variables, while age and sex were considered demographic factors. Meta-analyses were performed applying appropriate effect models based on heterogeneity. Thirty-six studies were included. Age showed a consistent upward relationship with overweight and obesity. Findings for sex and type of profession varied across settings. Rotating shift work demonstrated an association with increased risk, whereas sedentary occupations and low levels of physical activity did not show statistically significant associations in pooled analyses, despite individual studies indicating relevant trends. These findings suggest that occupational conditions exert measurable health impacts, while other exposures may require more refined measurement and better-quality evidence to clarify their true effect. In conclusion, overweight and obesity in workers are primarily associated with shift work, while no significant associations were found with sedentary behaviour or low occupational physical activity levels.",
-    "author_name": "Paula López-Porras, Guillermo Moreno, L Iván Mayor-Silva et al.",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2027-02-01T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "journal": "Clinical obesity",
-      "doi": "10.1111/cob.70135",
-      "pub_types": [
-        "Journal Article",
-        "Systematic Review",
-        "Meta-Analysis",
-        "Review"
-      ],
-      "first_author": "Paula López-Porras"
-    },
-    "collected_at": "2026-12-18T05:08:31+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "research",
-      "author_type": "person",
-      "duplicate": false,
-      "reason": "Meta-analysis of occupational risk factors for overweight in workers",
-      "at": "2026-12-18T08:09:04+00:00"
-    }
-  },
-  {
     "id": "pubmed:43206169",
     "source": "pubmed",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43206169/",
@@ -164,8 +29,8 @@
       "category": "research",
       "author_type": "person",
       "duplicate": false,
-      "reason": "Content analysis of misleading GLP-1 information on TikTok",
-      "at": "2026-12-18T08:09:04+00:00"
+      "reason": "Content analysis of misleading GLP-1 TikTok videos; useful but narrow",
+      "at": "2026-12-18T11:09:28+00:00"
     }
   },
   {
@@ -191,39 +56,10 @@
     "triage": {
       "score": 7.0,
       "category": "policy",
-      "author_type": "media",
+      "author_type": "organisation",
       "duplicate": false,
-      "reason": "Joint HF society position on obesity and heart failure; organisational guidance",
-      "at": "2026-12-18T08:09:14+00:00"
-    }
-  },
-  {
-    "id": "rss:279b0b188696c50c",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0eVRUdFBucHFuLXBvQmoxT2xVY1RxUnVXSFI3aU9xWmZsMkRSWEdXY08xTTJFSlJpeTgxZVUwWjNGYTZ6MTZjZkZGeFVTWjBDSzJxQXNtbWdfT3VSdklJ?oc=5",
-    "title": "Prenatal exposures shape the cord blood epigenetic landscape long before type 1 diabetes diagnosis",
-    "text": "Prenatal exposures shape the cord blood epigenetic landscape long before type 1 diabetes diagnosis Nature",
-    "author_name": "Nature",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-18T01:18:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — diabetes"
-    },
-    "collected_at": "2026-12-18T05:08:31+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "research",
-      "author_type": "media",
-      "duplicate": false,
-      "reason": "Cord blood epigenetics and prenatal exposures before type 1 diabetes; title only",
-      "at": "2026-12-18T08:09:04+00:00"
+      "reason": "Joint US, European and Japanese heart failure society statement on obesity",
+      "at": "2026-12-18T11:09:28+00:00"
     }
   },
   {
@@ -249,10 +85,111 @@
     "triage": {
       "score": 6.0,
       "category": "research",
+      "author_type": "person",
+      "duplicate": false,
+      "reason": "Nationwide cohort of SGLT2i after MI in type 2 diabetes",
+      "at": "2026-12-18T11:09:28+00:00"
+    }
+  },
+  {
+    "id": "rss:6d4ed8bb40e571b1",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVODh0YkM1RnBfbEN2YnB6X3RfbDVUNHNZLVNPaVlQY2JJZFNWaVRtU2tmYzNrbU1qSm9JQTM2b2h5X3pXYnVSUHUzVVhuRFFTSExFaUp5elVxYWhlRjZ6alBnNG9WV0lybFdZR1lB0gFyQVVfeXFMTzJJVllGQW81M0VMZENYaGpuZkxpSFc5VUttWFBnc2FyM3Nka0FLR1V0RlplTFlIcXA1RHE5T09IQjJHUkdVMmhQYWFrSldfZ0ZYQnBUeklZczBTTzV4TUt1MGloa1dIb3dvZVY4QTdjYzVn?oc=5",
+    "title": "Korean bill seeks national kidney disease management system as annual dialysis costs hit $1.9 billion",
+    "text": "Korean bill seeks national kidney disease management system as annual dialysis costs hit $1.9 billion Korea Biomedical Review",
+    "author_name": "Korea Biomedical Review",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-18T04:40:21+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — kidney disease"
+    },
+    "collected_at": "2026-12-18T08:08:50+00:00",
+    "triage": {
+      "score": 7.0,
+      "category": "policy",
       "author_type": "media",
       "duplicate": false,
-      "reason": "Nationwide cohort on SGLT2 inhibitors after MI in type 2 diabetes; title only",
-      "at": "2026-12-18T08:09:04+00:00"
+      "reason": "Korean bill proposing national kidney disease management system and dialysis costs",
+      "at": "2026-12-18T11:09:28+00:00"
+    }
+  },
+  {
+    "id": "pubmed:43207566",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43207566/",
+    "title": "Long-Term Outcomes of Metabolic Bariatric Surgery in Adults with Type 1 Diabetes: A Real-World Cohort Study.",
+    "text": "CONTEXT: Obesity is increasingly prevalent among adults with type 1 diabetes (T1D). However, long-term data on the metabolic and cardiovascular effects of Metabolic bariatric surgery (MBS) in patients with T1D remain limited. OBJECTIVE: To evaluate the short- and long-term metabolic and cardiovascular effects of MBS in patients with T1D. METHODS: This retrospective cohort study included 134 adults with T1D and obesity: 68 underwent sleeve gastrectomy (SG) or Roux-en-Y gastric bypass (RYGB) and were compared with 66 non-surgical controls with obesity and T1D. Metabolic outcomes were assessed over up to 10 years using adjusted linear mixed-effects models. Medication purchases, diabetes-related complications, and mortality were also evaluated. RESULTS: MBS was associated with sustained BMI reduction, with significantly greater reductions compared with controls at all follow-up time points (p<0.001). Early reductions in HbA1c and Systolic blood pressure (SBP) were observed in the surgical group, although the group-by-time interaction for HbA1c was not significant. Significant differences in adjusted SBP trajectories were observed (p=0.004). Medication purchases decreased significantly during the first postoperative year (p<0.001). No significant between-group differences were observed in adjusted IRR or HR for DKA, microvascular, or macrovascular complications. In subgroup analyses, SG and RYGB showed broadly similar metabolic trajectories, except for LDL cholesterol (interaction p=0.010). CONCLUSIONS: In adults with T1D and obesity, MBS was associated with sustained weight reduction over up to 10 years, early reductions in HbA1c and SBP and decreased medication purchases. Although no statistically significant differences in diabetes-related complications were demonstrated, the limited number of events warrants cautious interpretation.",
+    "author_name": "Almog Eliyahu Dahan, Lital Michaeli, Victoria Roul et al.",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-17T00:00:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "journal": "The Journal of clinical endocrinology and metabolism",
+      "doi": "10.1210/clinem/dgag499",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Almog Eliyahu Dahan"
+    },
+    "collected_at": "2026-12-18T11:09:17+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "person",
+      "duplicate": false,
+      "reason": "10-year real-world bariatric surgery outcomes in adults with T1D",
+      "at": "2026-12-18T11:09:28+00:00"
+    }
+  },
+  {
+    "id": "pubmed:43204863",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43204863/",
+    "title": "Comparing the Effects on Glycemic Control of mHealth Interventions Incorporating Human-Delivered or Automated Personalized Physical Activity Guidance Among Adults With Type 2 Diabetes: Systematic Review and Meta-Analysis.",
+    "text": "BACKGROUND: Mobile health (mHealth) interventions are increasingly used to support personalized self-management in type 2 diabetes (T2D), particularly for promoting physical activity. Mobile apps enable self-monitoring of various indicators (eg, blood glucose, physical activity, and so on), supporting the delivery of personalized feedback and guidance. Such guidance may be provided either by health professionals (human-delivered personalized guidance [HPG]) or automatically generated by algorithms (automated personalized guidance [APG]). While both approaches are promising, evidence on the effectiveness of interventions using human-delivered vs automated guidance remains limited. Addressing this gap is important for understanding how different approaches to personalized guidance may influence intervention effectiveness, as digital health technologies are increasingly integrated into T2D care. OBJECTIVE: This review aims to examine the effects on glycemic control of HPG and APG in mHealth interventions incorporating physical activity personalized guidance for adults with T2D, and to synthesize physical activity outcomes, intervention engagement, and intervention characteristics secondarily. METHODS: We conducted a systematic review in accordance with PRISMA guidelines. A total of 4 databases (MEDLINE, PsycINFO, CENTRAL, and Scopus) and 2 trial registries (ClinicalTrials.gov and World Health Organization [WHO] International Clinical Trials Registry Platform [ICTRP]) were searched up to April 2026. We included randomized controlled trials (RCTs) evaluating smartphone-accessible interventions incorporating physical activity personalized guidance for adults with T2D that used either HPG or APG. Hemoglobin A1c (HbA1c), the primary outcome, was pooled using random-effects meta-analysis with the generic inverse-variance method. Physical activity outcomes and intervention engagement were narratively synthesized because meta-analysis was not deemed feasible. RESULTS: A total of 22 RCTs (HPG: 10 studies, n=1369; APG: 12 studies, n=3135) were included. Compared with their respective control conditions, HPG and APG interventions showed a modest, pooled reduction in HbA1c (HPG: 8 studies, mean difference -0.145%, 95% CI -0.287 to -0.003, I2=23%; APG: 12 studies, mean difference -0.31%, 95% CI -0.48 to -0.13, I2=79%). In the risk-of-bias sensitivity analysis, the HPG estimate was attenuated and no longer statistically significant, whereas the APG estimate remained statistically significant. There was no evidence that the pooled HbA1c effects differed between HPG and APG interventions (χ21=2.02; P=.16). The certainty of evidence was moderate and low for HPG and APG interventions, respectively. Evidence for physical activity outcomes remained inconclusive, with mixed findings across studies. CONCLUSIONS: Automated guidance showed modest but relatively robust improvements in HbA1c, while evidence for benefits from human-delivered guidance was less robust. Although the findings do not establish the comparative effectiveness of these approaches, they highlight the potential of automated personalized guidance to support glycemic control in adults with T2D. Guidance source should therefore be considered alongside delivery strategy and broader intervention content.",
+    "author_name": "Ping Liao, Kristin Daniel, Marco Bardus",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-17T00:00:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "journal": "Journal of medical Internet research",
+      "doi": "10.2196/110768",
+      "pub_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis",
+        "Comparative Study",
+        "Review"
+      ],
+      "first_author": "Ping Liao"
+    },
+    "collected_at": "2026-12-18T11:09:17+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "person",
+      "duplicate": false,
+      "reason": "Systematic review of mHealth physical activity guidance in type 2 diabetes",
+      "at": "2026-12-18T11:09:39+00:00"
     }
   },
   {
@@ -280,66 +217,8 @@
       "category": "research",
       "author_type": "media",
       "duplicate": false,
-      "reason": "Prescribing trends in CKD: RASi falling, SGLT2i and GLP-1 RA starts rising",
-      "at": "2026-12-18T08:09:04+00:00"
-    }
-  },
-  {
-    "id": "rss:610ab16e77377347",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQk9RSTFGcVpncGxxcThyWjRNM3YxbzhWT01RLW1xdHpWOHRLSFNMRGcwOFdKZnZTLUVPSk5LMk55ZFJlbGVSQmNIS1Z3UkZUUGR6V2F3SmxkZ09Ybll0S1VBd3hIbHczZHhYTWNka1BpZlpkRXZ3SmhDdnZZaTJXWlVZTk92ZHc?oc=5",
-    "title": "Sugar.fit Raises $17 Million to Scale AI Diabetes Clinics",
-    "text": "Sugar.fit Raises $17 Million to Scale AI Diabetes Clinics eHealth Magazine",
-    "author_name": "eHealth Magazine",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-16T08:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — metabolic appointments"
-    },
-    "collected_at": "2026-12-18T05:08:31+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "events",
-      "author_type": "media",
-      "duplicate": false,
-      "reason": "Digital diabetes clinic funding; modest sum, AI angle, no clinical data",
-      "at": "2026-12-18T08:09:14+00:00"
-    }
-  },
-  {
-    "id": "rss:6d4ed8bb40e571b1",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVODh0YkM1RnBfbEN2YnB6X3RfbDVUNHNZLVNPaVlQY2JJZFNWaVRtU2tmYzNrbU1qSm9JQTM2b2h5X3pXYnVSUHUzVVhuRFFTSExFaUp5elVxYWhlRjZ6alBnNG9WV0lybFdZR1lB0gFyQVVfeXFMTzJJVllGQW81M0VMZENYaGpuZkxpSFc5VUttWFBnc2FyM3Nka0FLR1V0RlplTFlIcXA1RHE5T09IQjJHUkdVMmhQYWFrSldfZ0ZYQnBUeklZczBTTzV4TUt1MGloa1dIb3dvZVY4QTdjYzVn?oc=5",
-    "title": "Korean bill seeks national kidney disease management system as annual dialysis costs hit $1.9 billion",
-    "text": "Korean bill seeks national kidney disease management system as annual dialysis costs hit $1.9 billion Korea Biomedical Review",
-    "author_name": "Korea Biomedical Review",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-18T04:40:21+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — kidney disease"
-    },
-    "collected_at": "2026-12-18T08:08:50+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "policy",
-      "author_type": "media",
-      "duplicate": false,
-      "reason": "Korean national kidney management bill; policy with cost figures",
-      "at": "2026-12-18T08:09:14+00:00"
+      "reason": "Prescribing trends in CKD: RASi falling, SGLT2i and GLP-1 RA rising",
+      "at": "2026-12-18T11:09:28+00:00"
     }
   },
   {
@@ -367,8 +246,95 @@
       "category": "policy",
       "author_type": "media",
       "duplicate": false,
-      "reason": "FDA Class I recall of dialysis console; safety relevance to kidney care",
-      "at": "2026-12-18T08:09:14+00:00"
+      "reason": "FDA Class I recall of Tablo dialysis consoles; safety regulatory notice",
+      "at": "2026-12-18T11:09:28+00:00"
+    }
+  },
+  {
+    "id": "rss:4aa5cc8f8bf4f552",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaGx4bkpSQXZqTWVRNVgwU2gtTzVMREkyN1lKel9aeFgzYW5uQjhlY0Jab2xJY1F0QnVLSDNfcVhGYTAwZ2VUNVdBRXA4TGhSQWhnVmllM2hZWlBGeTRGZjMtNnVWYldpeU5Ra2k4ZkdYOTJMNk1RTnBXYzRMWUk5WmwwNEJLZ3ktMlF0Z0VXbmRSRmE1MHhrYmI3TGdqbGw3RnhHR2txVlh4TU5KWUVJR1d3NUZFSVNtX0tuZ1lGVUswMl8zeGkzSDNn?oc=5",
+    "title": "Rare genetic variants may help improve prediction of obesity risk, UAB-led study finds",
+    "text": "Rare genetic variants may help improve prediction of obesity risk, UAB-led study finds The University of Alabama at Birmingham",
+    "author_name": "The University of Alabama at Birmingham",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-18T10:32:47+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — obesity"
+    },
+    "collected_at": "2026-12-18T11:09:17+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "Rare variants and obesity risk prediction study; modest notability",
+      "at": "2026-12-18T11:09:39+00:00"
+    }
+  },
+  {
+    "id": "rss:021d01bdd5c410c9",
+    "source": "rss",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1002/oby.70337?af=R",
+    "title": "Text Messages Alone or With Financial Incentives for Men With Obesity: Two‐Year Follow‐Up of the Game of Stones Trial",
+    "text": "Obesity, EarlyView.",
+    "author_name": "Wiley: Obesity: Table of Contents",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-18T06:23:08+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Obesity"
+    },
+    "collected_at": "2026-12-18T11:09:17+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "Two-year follow-up of a behavioural obesity trial in men; title only.",
+      "at": "2026-12-18T11:09:47+00:00"
+    }
+  },
+  {
+    "id": "rss:75b78e23cca92475",
+    "source": "rss",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1002/oby.70363?af=R",
+    "title": "Who Shapes the GLP‐1 Narrative on TikTok? A Cross‐Sectional Content Analysis",
+    "text": "Obesity, EarlyView.",
+    "author_name": "Wiley: Obesity: Table of Contents",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-18T02:51:41+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Obesity"
+    },
+    "collected_at": "2026-12-18T11:09:17+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "Content analysis of GLP-1 narratives on TikTok; obesity-relevant study.",
+      "at": "2026-12-18T11:09:47+00:00"
     }
   }
 ]

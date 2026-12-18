@@ -1098,5 +1098,38 @@
     "title": "Novo Nordisk wins FDA approval for next-generation obesity shot Glemway",
     "url": "https://www.investing.com/news/stock-market-news/novo-nordisk-wins-fda-approval-for-nextgeneration-obesity-shot-glemway-5093835",
     "why": "source too thin (13 words of text)"
+  },
+  {
+    "at": "2026-12-18T11:09:55+00:00",
+    "id": "rss:9725d927296d8123",
+    "kind": "thin",
+    "score": 7.0,
+    "source": "rss",
+    "author": "Fierce Biotech",
+    "title": "Zealand pauses phase 1 trial of GIP obesity drug after viewing animal data",
+    "url": "https://www.fiercebiotech.com/biotech/zealand-halts-early-stage-gip-obesity-trial",
+    "why": "source too thin (15 words of text)"
+  },
+  {
+    "at": "2026-12-18T11:09:58+00:00",
+    "id": "rss:aa82e37072481d3a",
+    "kind": "thin",
+    "score": 7.0,
+    "source": "rss",
+    "author": "scanx.trade",
+    "title": "Novo Nordisk CagriSema beats tirzepatide in phase 3 weight loss trials",
+    "url": "https://scanx.trade/stock-market-news/companies/novo-cagrisema-achieves-12-4-weight-loss-vs-9-1-tirzepatide/51532385",
+    "why": "source too thin (13 words of text)"
+  },
+  {
+    "at": "2026-12-18T11:10:33+00:00",
+    "id": "rss:12bb59aa8c4a38ec",
+    "kind": "writer",
+    "score": 7.0,
+    "source": "rss",
+    "author": "Medical Daily",
+    "title": "Medicare Could Narrow CGM and Insulin Pump Suppliers From Hundreds to About 10 Under a 2028 Bidding Plan",
+    "url": "https://www.medicaldaily.com/medicare-cgm-insulin-pump-competitive-bidding-2028-suppliers-482527",
+    "why": "writer: Only a headline; page text covers unrelated stories, no facts on the bidding plan."
   }
 ]

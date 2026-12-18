@@ -1,0 +1,51 @@
+{
+  "slug": "2026-12-18-starting-automated-insulin-delivery-at-type-1-diabetes-onset-linked-to",
+  "headline": "Starting automated insulin delivery at type 1 diabetes onset linked to better parental sleep, not lower fear of hypoglycaemia",
+  "seo_title": "Early automated insulin delivery linked to better parental sleep",
+  "dek": "A multicentre cross-sectional study of 345 youth with type 1 diabetes found early automated insulin delivery was associated with better parental sleep quality but not lower fear of hypoglycaemia.",
+  "body": "Starting automated insulin delivery (AID) within 30 days of a type 1 diabetes diagnosis was associated with better sleep quality in parents, but not with lower fear of hypoglycaemia, according to a study in Diabetes Technology & Therapeutics.\n\nThe multicentre cross-sectional study included 345 young people with type 1 diabetes (280 adolescents aged 12-18 years and 65 children under 8) and one parent each. Participants completed validated questionnaires on fear of hypoglycaemia (FoH) and sleep quality, using the Pittsburgh Sleep Quality Index (PSQI). They were grouped as early AID (started within 30 days of diagnosis), AID started after previous multiple daily injections (MDI) or sensor-augmented pump (SAP) therapy, or current MDI/SAP therapy. Ninety participants (26.1%) started AID early.\n\nIn adjusted analyses, early AID was not associated with lower FoH scores in parents or adolescents. Compared with early AID, parents of participants on current MDI/SAP therapy, or who started AID after previous MDI/SAP, reported higher (poorer) PSQI scores. The adjusted differences were 1.30 (95% CI 0.14-2.46) and 1.12 (0.03-2.22), respectively. Current MDI/SAP therapy was also associated with lower time in range and higher glycated haemoglobin than early AID.\n\nSociodemographic factors were also linked to outcomes. Higher parental education was independently associated with lower parental FoH, while having at least one foreign-born parent was associated with higher adolescent FoH and poorer adolescent-reported sleep quality.\n\nThe authors concluded that, given the cross-sectional design, early use of diabetes technology may ease specific components of family burden, whereas FoH may be shaped more by sociodemographic factors than by insulin delivery method alone.",
+  "key_quote": "Initiating AID within 30 days of T1D diagnosis was associated with better parental sleep quality but not with lower FoH.",
+  "tags": [
+    "type-1",
+    "technology",
+    "digital-health",
+    "paediatrics"
+  ],
+  "people": [
+    "Ivana Rabbone",
+    "Andrea Enzo Scaramuzza",
+    "Luigi Martinelli"
+  ],
+  "for_patients": "In this study of young people with type 1 diabetes, parents whose child started an automated insulin delivery system soon after diagnosis reported better sleep. Fear of low blood sugar was not lower in this group.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-18T11:10:07+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43207248/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43207248",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43207248/",
+    "title": "Starting Automated Insulin Delivery at Type 1 Diabetes Onset: Associations with Fear of Hypoglycemia and Sleep in Youth and Parents.",
+    "author_name": "Ivana Rabbone, Andrea Enzo Scaramuzza, Luigi Martinelli et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-17T00:00:00+00:00",
+    "extra": {
+      "journal": "Diabetes technology & therapeutics",
+      "doi": "10.1177/15209156261516627",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Ivana Rabbone"
+    }
+  },
+  "status": "ready"
+}
