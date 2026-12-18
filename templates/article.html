@@ -35,13 +35,13 @@
 <div class="story cat-{{ post.category }} area-{{ post.area }}" style="--a:{{ post.area_info.colour }};--ai:{{ post.area_info.ink }};--at:{{ post.area_info.tint }}">
 <article class="article">
   <header class="story-head">
-    <p class="chips-k"><a class="achip" href="{{ root }}{{ post.area }}/"><span class="dot" aria-hidden="true"></span>{{ post.area_info.long or post.area_info.name }}</a><a class="kicker" href="{{ root }}{{ post.category }}/">{{ post.category_label }}</a></p>
+    <p class="chips-k"><a class="achip" href="{{ root }}{{ post.area }}/"><span class="dot" aria-hidden="true"></span>{{ post.area_info.long or post.area_info.name }}</a>{% if post.kind == "review" %}<span class="kicker">{{ post.review.period }}</span>{% else %}<a class="kicker" href="{{ root }}{{ post.category }}/">{{ post.category_label }}</a>{% endif %}</p>
     <h1>{{ post.headline }}</h1>
     <p class="dek">{{ post.dek }}</p>
     <div class="byline">
       <p class="meta"><span class="by">By {{ site.name }}</span> · <time datetime="{{ post.date|isodate }}">{{ post.date|datefmt }}</time> · {{ post.read_min }} min read<br>
-        Source: <a href="{{ post.source.url }}" rel="noopener" target="_blank">{{ post.source_name or post.source.author_name or "original" }}</a>{% if post.source_type %} · <span class="stype stype-{{ post.source_type.key }}" title="What this article is based on">{{ post.source_type.label }}</span>{% endif %}
-        {% if post.kind not in ("qa", "story") %}<br><a class="ai-flag" href="{{ root }}how-we-make-this-digest/" title="How we make this digest">AI-assisted · fact-checked against the source</a>{% endif %}</p>
+        {% if post.kind == "review" %}Our editor's take on {{ post.review["items"]|length }} stories from {{ post.review.period }}{% else %}Source: <a href="{{ post.source.url }}" rel="noopener" target="_blank">{{ post.source_name or post.source.author_name or "original" }}</a>{% endif %}{% if post.source_type %} · <span class="stype stype-{{ post.source_type.key }}" title="What this article is based on">{{ post.source_type.label }}</span>{% endif %}
+        {% if post.kind == "review" %}<br><a class="ai-flag" href="{{ root }}how-we-make-this-digest/" title="How we make this digest">AI-assisted · every figure checked against our articles</a>{% elif post.kind not in ("qa", "story") %}<br><a class="ai-flag" href="{{ root }}how-we-make-this-digest/" title="How we make this digest">AI-assisted · fact-checked against the source</a>{% endif %}</p>
       <p class="share" aria-label="Share">
         <a href="https://x.com/intent/post?text={{ post.headline|urlencode }}&url={{ url|urlencode }}{% if site.x_handle %}&via={{ site.x_handle }}{% endif %}" target="_blank" rel="noopener">Share on X</a>
         <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ url|urlencode }}" target="_blank" rel="noopener">LinkedIn</a>
@@ -76,11 +76,13 @@
   </figure>
   {% endif %}
 
+  {% set t10_from = "article" %}{% include "_top10_banner.html" %}
+
   {% set nl_id = "nl-a" %}{% set nl_compact = true %}
   {% include "_newsletter.html" %}
 
   <section class="source">
-    <h2>{% if post.kind == "qa" %}About the interviewee{% elif post.kind == "story" %}About this story{% else %}Original source{% endif %}</h2>
+    <h2>{% if post.kind == "qa" %}About the interviewee{% elif post.kind == "story" %}About this story{% elif post.kind == "review" %}The stories in this review{% else %}Original source{% endif %}</h2>
     {% if post.kind == "story" %}<p>This is one person's experience, published in their own words with their written permission. It is not medical advice. <a href="{{ root }}share-your-story/">Share your story</a> · <a href="{{ root }}living-with/">Support communities</a></p>{% endif %}
     {% if x_embed %}
       <div class="xpost">
@@ -92,6 +94,14 @@
       <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
     {% elif post.embed.type == "linkedin" and post.embed.embed_url %}
       <iframe src="{{ post.embed.embed_url }}" height="560" width="100%" frameborder="0" allowfullscreen title="LinkedIn post"></iframe>
+    {% elif post.kind == "review" %}
+      <ol class="review-sources">
+      {% for it in post.review["items"] %}
+        <li style="--a:{{ it.colour }}"><a href="{{ root }}news/{{ it.slug }}/">{{ it.headline }}</a>
+          <span class="small">{{ it.area_name }}{% if it.via %} · original source: {% if it.source_url %}<a href="{{ it.source_url }}" rel="noopener" target="_blank">{{ it.via }}</a>{% else %}{{ it.via }}{% endif %}{% endif %}</span></li>
+      {% endfor %}
+      </ol>
+      <p class="small"><a href="{{ root }}week-in-review/">All past reviews</a> · a new one every Wednesday</p>
     {% elif post.kind != "story" %}
       <a class="sourcecard" href="{{ post.source.url }}" rel="noopener" target="_blank">
         <strong>{{ post.source.title or post.source.author_name or post.source.url }}</strong>

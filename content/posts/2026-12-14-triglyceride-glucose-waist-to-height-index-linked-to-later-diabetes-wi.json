@@ -1,0 +1,49 @@
+{
+  "slug": "2026-12-14-triglyceride-glucose-waist-to-height-index-linked-to-later-diabetes-wi",
+  "headline": "Triglyceride-glucose waist-to-height index linked to later diabetes with fatty liver in Beijing adults",
+  "seo_title": "TyG-WHtR linked to diabetes plus MASLD in Beijing cohort",
+  "dek": "In a four-year Beijing cohort, higher baseline TyG-WHtR was associated with developing type 2 diabetes and MASLD together, though discrimination was modest and cases were few.",
+  "body": "A four-year study of adults in Beijing found that higher baseline levels of several triglyceride-glucose measures were associated with later development of type 2 diabetes together with metabolic dysfunction-associated steatotic liver disease (MASLD). Of the measures examined, the triglyceride-glucose waist-to-height ratio (TyG-WHtR) had the largest reported hazard ratio per standard-deviation increase and the highest area under the curve.\n\nThe researchers describe its ability to discriminate as modest and stress that the result does not show the index causes either condition. Only 62 of 6,717 participants developed both conditions during follow-up, so the authors characterise the findings as exploratory and hypothesis-generating.\n\nThe TyG index is calculated from fasting triglyceride and glucose concentrations. The team also examined TyG-BMI, TyG-WC and TyG-WHtR, which multiply TyG by body mass index, waist circumference or waist-to-height ratio. These are screening indices derived from routine measurements, not direct measures of insulin resistance or liver fat.\n\nThe analysis used data from the REACTION prospective cohort, recruited by cluster sampling in three Beijing communities. The baseline survey ran from November 2011 to August 2012, with a follow-up examination in November 2015. The 6,717 participants (1,782 men and 4,935 women) were aged at least 40. Liver ultrasound identified hepatic steatosis, and the authors note that it may miss mild disease.\n\nThe researchers used Cox proportional hazards models adjusted for demographic, clinical and laboratory measures, compared index quartiles, and assessed discrimination with ROC curves and DeLong's test. The combined onset of diabetes and MASLD was the primary endpoint.",
+  "key_quote": "Only 62 of 6,717 participants developed both during follow-up",
+  "tags": [
+    "type-2",
+    "masld",
+    "diabetes",
+    "liver",
+    "screening"
+  ],
+  "people": [],
+  "for_patients": "In a Beijing study of adults aged 40 and over, a measure combining blood fats, blood sugar and body shape was linked to later developing both type 2 diabetes and fatty liver disease. It predicted only modestly and does not show cause.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-14T08:09:26+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://bioengineer.org/tyg-whtr-linked-to-diabetes-and-fatty-liver-risk-in-beijing-cohort/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:c561db3bc4678f8a",
+    "source": "rss",
+    "url": "https://bioengineer.org/tyg-whtr-linked-to-diabetes-and-fatty-liver-risk-in-beijing-cohort/",
+    "title": "TyG-WHtR Linked to Diabetes and Fatty Liver Risk in Beijing Cohort",
+    "author_name": "Bioengineer.org",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-14T07:49:01+00:00",
+    "extra": {
+      "feed": "Google News — liver disease",
+      "page_fetched": true
+    }
+  },
+  "status": "published",
+  "published_at": "2026-12-14T10:45:14+00:00",
+  "shared": {
+    "linkedin": "make",
+    "linkedin_at": "2026-12-14T10:47:26+00:00"
+  }
+}

@@ -612,3 +612,50 @@ body{font-size:16.5px}
 .archive-page{font-size:.6em;color:var(--muted);font-weight:500}
 .pager{display:flex;gap:1.5rem;align-items:center;margin:1rem 0 2rem;font-weight:600}
 .archive-link{margin:1.5rem 0}
+
+/* Monthly Top 10 lead magnet (banner + /top10/ page) */
+.t10-banner{display:flex;gap:18px;align-items:center;flex-wrap:wrap;border:1px solid var(--line-2);border-left:4px solid var(--accent);background:#fff;padding:16px 18px;margin:28px 0;border-radius:4px}
+.t10-badge{flex:0 0 auto;width:62px;height:62px;border-radius:50%;background:var(--brand);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1}
+.t10-badge span{font:600 .62rem var(--sans);letter-spacing:.12em}
+.t10-badge b{font:800 1.6rem var(--sans);color:#fff}
+.t10-text{flex:1 1 280px}
+.t10-text p{margin:0}
+.t10-kicker{font:600 .75rem var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin:0 0 2px}
+.t10-title{font:700 1.2rem/1.25 var(--serif)}
+.t10-sub{color:var(--muted);font-size:.92rem;margin-top:3px!important}
+.t10-cta{flex:0 0 auto;font:600 .95rem var(--sans);padding:10px 18px;border-radius:4px;background:var(--accent);color:#fff!important;text-decoration:none}
+.t10-cta:hover{filter:brightness(.92)}
+.t10-head{--c:var(--accent)}
+.t10-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+@media (max-width:760px){.t10-grid{grid-template-columns:1fr}}
+.t10-signup{background:var(--tint);border-top:3px solid var(--brand);padding:22px 24px}
+.t10-signup h2,.t10-preview h2{font:700 1.3rem/1.2 var(--serif);margin:0 0 8px}
+.t10-signup p{color:var(--ink-2);margin:0 0 14px}
+.t10-form button{background:var(--accent)}
+.t10-points{color:var(--muted);font-size:.9rem;margin:16px 0 0;padding-left:18px}
+.t10-preview ol{margin:0;padding-left:22px}
+.t10-preview li{margin:0 0 9px;line-height:1.35}
+.t10-preview li::marker{font-weight:700;color:var(--accent)}
+.t10-preview small{display:block;color:var(--muted)}
+.t10-preview li.t10-more span{filter:blur(3.5px);user-select:none}
+.t10-note{color:var(--muted);font-size:.85rem;margin-top:22px}
+/* The Week in Review (every Wednesday, 16 Dec 2026) */
+.review-band{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:1.5rem 2.5rem;margin:2rem 0;padding:1.6rem 1.8rem;background:#FCEDE7;border-left:6px solid var(--accent,#E4572E);border-radius:4px}
+.review-band .band-eyebrow{margin:0 0 4px;font:700 .72rem var(--sans);letter-spacing:.14em;text-transform:uppercase;color:#A63A18}
+.review-band h2{margin:0 0 .4rem;font:700 1.7rem/1.15 var(--serif)}
+.review-band h2 a{color:#10242B;text-decoration:none}
+.review-band h2 a:hover{text-decoration:underline}
+.review-band .dek{margin:0 0 .8rem;color:#3c4a50}
+.review-band .more{font-weight:600;color:#A63A18}
+.review-list{list-style:none;margin:0;padding:0}
+.review-list li{display:flex;gap:.8rem;padding:.55rem 0;border-bottom:1px solid #f1d3c7}
+.review-list li:last-child{border-bottom:0}
+.review-list .n{flex:none;width:1.9rem;height:1.9rem;border-radius:50%;background:var(--a,#5B2A5E);color:#fff;font:700 .95rem/1.9rem var(--sans);text-align:center}
+.review-list .lab{display:block;font:700 .72rem var(--sans);letter-spacing:.08em;text-transform:uppercase;color:#6b5a60}
+.review-list .hl{color:#10242B;font-weight:600;text-decoration:none}
+.review-list .hl:hover{text-decoration:underline}
+.review-sources{margin:0 0 .8rem;padding-left:1.3rem}
+.review-sources li{margin:.45rem 0;padding-left:.2rem}
+.review-sources li::marker{color:var(--a,#5B2A5E);font-weight:700}
+.review-sources .small{display:block}
+@media (max-width:760px){.review-band{grid-template-columns:1fr;padding:1.2rem}}

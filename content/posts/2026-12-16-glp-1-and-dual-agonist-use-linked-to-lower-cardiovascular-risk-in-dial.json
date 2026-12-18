@@ -1,0 +1,57 @@
+{
+  "slug": "2026-12-16-glp-1-and-dual-agonist-use-linked-to-lower-cardiovascular-risk-in-dial",
+  "headline": "GLP-1 and dual agonist use linked to lower cardiovascular risk in dialysis patients, TriNetX study finds",
+  "seo_title": "GLP-1 agonists linked to fewer CV events on dialysis",
+  "dek": "A retrospective TriNetX analysis found GLP-1 and GLP-1/GIP agonist use was associated with fewer deaths, heart attacks and strokes in adults with chronic kidney disease on dialysis.",
+  "body": "Use of GLP-1 receptor agonists and the dual GLP-1/GIP agonist tirzepatide was associated with a lower risk of major adverse cardiovascular events (MACE) and death in people with chronic kidney disease (CKD) on dialysis, according to a retrospective cohort study in Diabetes, Obesity & Metabolism.\n\nThe authors, led by Beatriz Santana Prado, Luciano F Drager and Roberta Saretta, noted that incretin-based therapies reduce cardiovascular risk but that their efficacy and safety in dialysis patients remain uncertain. They analysed anonymised electronic records from the TriNetX Global Health Research Network. The study included adults with diabetes mellitus and/or obesity and CKD on dialysis, comparing those who used GLP-1 agonists or tirzepatide with those who did not. People who had undergone bariatric surgery or kidney transplantation were excluded. The cohorts were matched 1:1 by propensity score, and follow-up lasted up to four years.\n\nThe primary outcome was a composite of death, myocardial infarction (MI) or stroke. After matching, GLP-1 and dual agonist use was associated with a lower risk of this composite (HR 0.71; 95% CI 0.699-0.734; p < 0.001). Lower risks were also seen for death and for MI (HR 0.82; 95% CI 0.797-0.863; p < 0.001), and for stroke (HR 0.94; 95% CI 0.902-0.993; p = 0.0235).\n\nThe results were consistent across subgroups defined by diabetes status, body mass index and prior history of atherosclerotic cardiovascular disease. The authors concluded that in patients on dialysis, the use of these agents was associated with a reduction in MACE and death. As an observational analysis, the study reports associations rather than demonstrating causation.",
+  "key_quote": "In patients on dialysis, the use of GLP-1 agonists and tirzepatide was associated with a reduction in MACE and death.",
+  "tags": [
+    "glp-1",
+    "ckd",
+    "dialysis",
+    "cardiometabolic",
+    "obesity"
+  ],
+  "people": [
+    "Beatriz Santana Prado",
+    "Luciano F Drager",
+    "Roberta Saretta"
+  ],
+  "for_patients": "In a large records-based study of adults with kidney disease on dialysis, those taking GLP-1 medicines or tirzepatide had fewer deaths, heart attacks and strokes than those who did not. The study shows a link, not proof of cause.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-16T17:09:45+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43193820/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43193820",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43193820/",
+    "title": "Cardiovascular Outcomes of GLP-1 Receptor Agonists or Dual Agonists in Patients With Chronic Kidney Disease on Dialysis: A TriNetX Cohort Study.",
+    "author_name": "Beatriz Santana Prado, Luciano F Drager, Roberta Saretta et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-15T00:00:00+00:00",
+    "extra": {
+      "journal": "Diabetes, obesity & metabolism",
+      "doi": "10.1111/dom.71666",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Beatriz Santana Prado"
+    }
+  },
+  "status": "published",
+  "published_at": "2026-12-16T20:00:20+00:00",
+  "shared": {
+    "linkedin": "make",
+    "linkedin_at": "2026-12-17T10:03:07+00:00"
+  }
+}

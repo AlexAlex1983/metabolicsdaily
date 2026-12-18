@@ -1,0 +1,56 @@
+{
+  "slug": "2026-12-17-mri-shows-pancreas-perfusion-does-not-rise-after-glucose-ingestion-in",
+  "headline": "MRI shows pancreas perfusion does not rise after glucose ingestion in type 1 diabetes",
+  "seo_title": "MRI shows impaired pancreas perfusion in type 1 diabetes",
+  "dek": "An intravoxel incoherent motion MRI study found higher fasting pancreas perfusion in people with type 1 diabetes, but no significant rise after glucose ingestion, unlike in those without diabetes.",
+  "body": "A study published in Diabetes used intravoxel incoherent motion (IVIM) MRI to characterise pancreatic perfusion in people with and without type 1 diabetes (T1D). The authors, led by Tony Zhu, Chengyue Wu and Ingrid Harris, said pancreatic imaging may help clarify how T1D develops and could provide new biomarkers for prediction and prognosis.\n\nIn the fasted state, participants with T1D had a lower pancreas volume index than those without diabetes (0.517 mL/kg versus 1.17 mL/kg, P < 0.001). Their mean pancreas perfusion fraction was higher (0.25 versus 0.22, P < 0.05).\n\nMRI data were acquired roughly every four minutes before and after glucose ingestion to track perfusion over time. Participants without diabetes showed a transient increase in mean pancreatic perfusion, peaking at 17% above baseline (95% CI +6.2 to +27.8). In participants with T1D, the maximum increase was 4.8% (95% CI -10.6 to 20.1), which was not significant. No significant perfusion changes were seen in the liver or kidneys.\n\nUsing spatially coregistered, high-resolution perfusion fraction maps, the researchers found that perfusion rose in the pancreas tail and body after glucose stimulation in participants without diabetes. This response was absent in those with T1D. The authors said the findings suggest specific pancreatic regions transiently increase in perfusion before returning to baseline, and that this response is impaired in T1D.\n\nThe authors noted that histological studies have shown impaired pancreatic vasculature in T1D, but non-invasive tools for imaging perfusion changes have not been well characterised. They concluded that IVIM MRI may offer a non-invasive imaging biomarker of pancreatic dysfunction and could be useful for monitoring disease progression or response to therapy.",
+  "key_quote": "pancreas perfusion during fasting is higher in individuals with T1D but does not increase after glucose ingestion as seen in participants without diabetes",
+  "tags": [
+    "type-1",
+    "diabetes",
+    "diagnostics",
+    "technology"
+  ],
+  "people": [
+    "Tony Zhu",
+    "Chengyue Wu",
+    "Ingrid Harris"
+  ],
+  "for_patients": "A scan study found that blood flow in the pancreas did not rise after a glucose drink in people with type 1 diabetes, as it did in people without diabetes. The MRI method may one day help track the condition.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-17T08:09:21+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43197196/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43197196",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43197196/",
+    "title": "MRI Detects Altered Pancreas Perfusion During Fasting and in Response to Glucose Ingestion in Type 1 Diabetes.",
+    "author_name": "Tony Zhu, Chengyue Wu, Ingrid Harris et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-16T00:00:00+00:00",
+    "extra": {
+      "journal": "Diabetes",
+      "doi": "10.2337/db26-0633",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Tony Zhu"
+    }
+  },
+  "status": "published",
+  "published_at": "2026-12-17T10:45:18+00:00",
+  "shared": {
+    "linkedin": "make",
+    "linkedin_at": "2026-12-17T14:33:30+00:00"
+  }
+}

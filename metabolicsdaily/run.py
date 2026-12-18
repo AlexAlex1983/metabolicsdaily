@@ -23,6 +23,9 @@
   python -m metabolicsdaily.run reshares         check X for shares of Metabolics Daily now and print the sharing-loop report
   python -m metabolicsdaily.run tracker [N]      read up to N published Approvals/Policy articles into the open-data tracker
   python -m metabolicsdaily.run qa-invite [force]  email this week's Q&A invitation drafts to the editor
+  python -m metabolicsdaily.run week-review [force|draft]  The Week in Review (Wednesdays; force = now, published at once;
+                                               draft = now, on the site but X/LinkedIn held)
+  python -m metabolicsdaily.run week-review-share <slug>  release a held Review to X and LinkedIn
   python -m metabolicsdaily.run release <slug> publish a held article
   python -m metabolicsdaily.run discard <slug> drop a held article
 """
@@ -125,6 +128,21 @@ def main(argv: list[str]) -> int:
     elif cmd == "linkedin-digest":
         from . import linkedin_digest
         linkedin_digest.run(force=len(argv) > 1 and argv[1] == "force")
+    elif cmd == "top10":
+        # top10 create [YYYY-MM] [force] · top10 approve [YYYY-MM] (reviewer in env TOP10_REVIEWER)
+        # · top10 preview [YYYY-MM] (PDFs marked FOR REVIEW into ./top10-preview)
+        from pathlib import Path
+        from . import top10
+        sub = argv[1] if len(argv) > 1 else "create"
+        month = next((a for a in argv[2:] if len(a) == 7 and a[4] == "-"), None)
+        if sub == "create":
+            top10.create(month, force="force" in argv[2:])
+        elif sub == "approve":
+            if not top10.approve(month, os.environ.get("TOP10_REVIEWER", "").strip()):
+                return 2
+        if sub in ("create", "preview"):
+            for p in top10.preview(month, Path("top10-preview")):
+                log.info("Top 10 preview PDF: %s", p)
     elif cmd == "newsletter":
         from . import newsletter
         newsletter.run(force=len(argv) > 1 and argv[1] == "force")
@@ -139,6 +157,24 @@ def main(argv: list[str]) -> int:
         from . import tracker_data
         tracker_data.update(int(argv[1]) if len(argv) > 1 else None)
         build.build()
+    elif cmd == "week-review":
+        from . import week_review
+        mode = argv[1] if len(argv) > 1 else ""
+        slug = week_review.make(force=mode in ("force", "draft"))
+        if slug and mode == "draft":       # on the site now, X / LinkedIn wait for week-review-share
+            week_review.publish_draft(slug)
+        elif slug and mode == "force":     # manual run: publish straight away
+            rec = process.read_json(process.POSTS / f"{slug}.json", None)
+            if rec:
+                process.publish_record(rec)
+        build.build()
+        amplify.run()
+        return 0 if slug else 2
+    elif cmd == "week-review-share" and len(argv) > 1:
+        from . import week_review
+        ok = week_review.share(argv[1])
+        amplify.run()
+        return 0 if ok else 2
     elif cmd == "qa-invite":
         from . import qa_invite
         qa_invite.run(force=len(argv) > 1 and argv[1] == "force")
@@ -150,6 +186,8 @@ def main(argv: list[str]) -> int:
         build.build()
         amplify.run(stats)
     elif cmd == "write":
+        from . import week_review
+        week_review.maybe_make()      # Wednesdays: The Week in Review, out at the next slot
         collect.run()
         stats = process.run()
         _tracker()

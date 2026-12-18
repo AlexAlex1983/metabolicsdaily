@@ -1,0 +1,49 @@
+{
+  "slug": "2026-12-15-cgm-coverage-lags-ada-guidance-for-adults-with-type-2-diabetes-not-on",
+  "headline": "CGM coverage lags ADA guidance for adults with type 2 diabetes not on insulin",
+  "seo_title": "CGM coverage gap for type 2 diabetes without insulin",
+  "dek": "Beyond Type 1 reports that US insurance rules have not kept pace with new ADA recommendations on continuous glucose monitors for adults with type 2 diabetes not using insulin.",
+  "body": "Beyond Type 1 reports that access to continuous glucose monitors (CGMs) for adults with type 2 diabetes who do not take insulin still depends largely on insurance, despite updated clinical guidance.\n\nAccording to the article, the American Diabetes Association (ADA) added CGMs for this group to its Standards of Care in January 2026. Recommendation 7.15 now supports CGM for adults on insulin, on noninsulin therapies that can cause low blood sugar, and on any diabetes treatment where CGM helps in management. The guidelines also dropped the earlier prerequisite of multiple daily insulin injections or a pump.\n\nBeyond Type 1 cites a trial in the New England Journal of Medicine involving 283 adults with type 2 diabetes not on insulin. Over 26 weeks, CGM users spent five more hours per day in their target glucose range than those receiving routine care, and their A1C fell 0.9 points more. The article says 82% of CGM users improved their glucose levels.\n\nThe article says Medicare coverage still requires insulin use or a history of hypoglycaemia, and that Dexcom has submitted trial data to support a coverage decision for noninsulin users, which has not yet come. Commercial insurers are described as inconsistent, and most state Medicaid programmes still require insulin use or documented hypoglycaemia. Over-the-counter CGMs such as Dexcom Stelo and Abbott's Lingo cost between $89 and $99 a month, and lack features such as alarms, it adds.",
+  "key_quote": "The coverage cliff doesn’t just continue the existing disparities, it deepens them.",
+  "tags": [
+    "type-2",
+    "diabetes",
+    "technology",
+    "access",
+    "guidelines"
+  ],
+  "people": [],
+  "for_patients": "According to Beyond Type 1, updated US guidance now supports glucose sensors for adults with type 2 diabetes who don't use insulin, but insurance coverage in the US still varies by insurer and state.",
+  "category": "voices",
+  "score": 6.0,
+  "created_at": "2026-12-15T11:09:32+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://beyondtype1.org/cgm-coverage-type-2-diabetes/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:3b9647c92de811ba",
+    "source": "rss",
+    "url": "https://beyondtype1.org/cgm-coverage-type-2-diabetes/",
+    "title": "The CGM Coverage Cliff: Why People With Type 2 Diabetes Still Can’t Get One",
+    "author_name": "Beyond Type 1",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-15T02:22:56+00:00",
+    "extra": {
+      "feed": "Google News — diabetes",
+      "page_fetched": true
+    }
+  },
+  "status": "published",
+  "published_at": "2026-12-15T15:30:16+00:00",
+  "shared": {
+    "linkedin": "make",
+    "linkedin_at": "2026-12-15T15:32:41+00:00"
+  }
+}

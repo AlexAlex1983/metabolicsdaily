@@ -1,0 +1,101 @@
+{
+  "slug": "2026-12-16-the-week-in-review-foundayo-in-type-2-diabetes-gazyvaro-in-n",
+  "headline": "The Week in Review: Foundayo in type 2 diabetes, Gazyvaro in nephropathy and Medicare's GLP-1 pilot",
+  "seo_title": "The Week in Review, 9–16 December 2026",
+  "dek": "Regulators and payers moved on several fronts this week, and the evidence behind each decision ranges from randomised trials to observational records.",
+  "body": "Two regulatory steps for GLP-1 and kidney therapies sit alongside new data on how many older Americans are using Medicare's obesity-drug pilot. An observational heart-and-blood-pressure comparison and a conditional European recommendation for a rare liver disease complete the week.\n\n**1. Foundayo approval**\n\nEli Lilly announced on 11 December 2026 that the FDA has approved Foundayo (orforglipron), a once-daily GLP-1 pill, to improve blood sugar in adults with type 2 diabetes. According to Lilly, the ACHIEVE programme studied more than 6,000 adults, and in ACHIEVE-3 the 9 mg and 17.2 mg doses gave superior A1C reduction and greater weight loss than oral semaglutide 7 mg and 14 mg. This gives clinicians another oral GLP-1 option backed by head-to-head data, which matters for people choosing between pills. The efficacy figures come from the company, and the 25 mg dose of oral semaglutide was not studied in ACHIEVE-3.\n\n[Read the full story](https://metabolicsdaily.com/news/2026-12-12-fda-approves-lilly-s-once-daily-glp-1-pill-foundayo-for-adults-with-ty/) · via PR Newswire\n\n**2. Gazyvaro in pMN**\n\nRoche announced that the CHMP has recommended Gazyvaro (obinutuzumab) for adults with primary membranous nephropathy at moderate to high risk of progressive kidney function loss. In the MAJESTY study, 37% of patients on the drug reached complete remission of proteinuria at two years, against 6% on tacrolimus. The result comes from a head-to-head comparison in a rare autoimmune kidney disease. The report says it would be the first available therapy for pMN in the EU if approved, but the European Commission's decision is still awaited.\n\n[Read the full story](https://metabolicsdaily.com/news/2026-12-16-chmp-recommends-roche-s-gazyvaro-for-adults-with-primary-membranous-ne/) · via Yahoo Finance\n\n**3. Medicare GLP-1 Bridge**\n\nGovernment data reported by STAT show that 1.1 million seniors filled 3.6 million prescriptions for GLP-1 weight-loss drugs under Medicare's $50-a-month pilot between July and the end of November. STAT put the cost at almost $900 million over the five months. The figures show how much demand exists once price barriers fall, which matters to policy makers deciding on wider coverage. The report notes that low-income beneficiaries appear to struggle with the price, and estimates of eligible people range from 3.8 million to about 11 million.\n\n[Read the full story](https://metabolicsdaily.com/news/2026-12-15-medicare-s-50-obesity-drug-pilot-reaches-1-1-million-seniors-costing-a/) · via STAT\n\n**4. GLP-1 versus MRA**\n\nResearchers at Hannover Medical School, writing in eClinicalMedicine, matched 4,153 adults starting a GLP-1 drug with 4,153 starting an MRA for resistant hypertension with overweight or obesity. Systolic pressure fell by 5.7 mmHg with GLP-1 drugs and 6.3 mmHg with MRAs, a difference that was not significant, and major cardiovascular events occurred in 3.5% versus 5.9% (hazard ratio 0.63). The findings suggest GLP-1 drugs may be an alternative or complementary option for people with excess weight whose blood pressure stays high on three drugs. The study is retrospective and observational, adherence and doses were unknown, and the authors call for randomised trials.\n\n[Read the full story](https://metabolicsdaily.com/news/2026-12-10-glp-1-therapies-linked-to-fewer-cardiovascular-events-than-mras-in-obe/) · via eClinicalMedicine\n\n**5. Yorlivi for PSC**\n\nThe EMA has recommended a conditional marketing authorisation for Yorlivi (norucholic acid) in adults with large-duct primary sclerosing cholangitis when existing treatments are inadequate, unsuitable or poorly tolerated. In a placebo-controlled study of 301 patients, 15.1% on Yorlivi met the combined primary measure against 4.2% on placebo. PSC is a rare disease for which EMA describes liver transplant as the only treatment known to extend life, so any new option is notable for hepatologists. The authorisation is conditional, and longer-term efficacy and safety studies are required.\n\n[Read the full story](https://metabolicsdaily.com/news/2026-12-11-ema-recommends-conditional-authorisation-of-yorlivi-for-large-duct-pri/) · via EMA news\n\n**The bigger picture**\n\nSeveral of this week's items now depend on the next step: a European Commission decision for two of the European recommendations and a post-pilot plan for Medicare's obesity-drug coverage. The observational GLP-1 and hypertension findings, meanwhile, await the randomised trials their authors call for.\n\n*Every story of the week is in [All stories](https://metabolicsdaily.com/news/). For the top story in each area, get [our free newsletter](https://metabolicsdaily.com/newsletter/) on Fridays.*",
+  "key_quote": "",
+  "tags": [
+    "type-2",
+    "glp-1",
+    "therapeutics",
+    "trial",
+    "access"
+  ],
+  "people": [],
+  "category": "week-in-review",
+  "kind": "review",
+  "score": 9.9,
+  "created_at": "2026-12-16T11:56:21+00:00",
+  "checker": {
+    "pass": true,
+    "issues": [],
+    "note": "Week in Review: every figure checked against our articles"
+  },
+  "embed": {},
+  "mentions": [],
+  "review": {
+    "period": "9–16 December 2026",
+    "items": [
+      {
+        "slug": "2026-12-12-fda-approves-lilly-s-once-daily-glp-1-pill-foundayo-for-adults-with-ty",
+        "label": "Foundayo approval",
+        "headline": "FDA approves Lilly's once-daily GLP-1 pill Foundayo for adults with type 2 diabetes",
+        "area": "diabetes",
+        "area_name": "Diabetes",
+        "colour": "#0B6E73",
+        "via": "PR Newswire",
+        "source_url": "https://www.prnewswire.com/news-releases/fda-approves-lillys-foundayo-orforglipron-a-once-daily-glp-1-pill-for-adults-with-type-2-diabetes-302964861.html"
+      },
+      {
+        "slug": "2026-12-16-chmp-recommends-roche-s-gazyvaro-for-adults-with-primary-membranous-ne",
+        "label": "Gazyvaro in pMN",
+        "headline": "CHMP recommends Roche's Gazyvaro for adults with primary membranous nephropathy in the EU",
+        "area": "kidney",
+        "area_name": "Kidney",
+        "colour": "#3FA3A6",
+        "via": "Yahoo Finance",
+        "source_url": "https://finance.yahoo.com/healthcare/articles/roches-gazyva-gazyvaro-wins-chmp-152100457.html"
+      },
+      {
+        "slug": "2026-12-15-medicare-s-50-obesity-drug-pilot-reaches-1-1-million-seniors-costing-a",
+        "label": "Medicare GLP-1 Bridge",
+        "headline": "Medicare's $50 obesity drug pilot reaches 1.1 million seniors, costing almost $900 million in five months",
+        "area": "obesity",
+        "area_name": "Obesity",
+        "colour": "#5B2A5E",
+        "via": "STAT",
+        "source_url": "https://www.statnews.com/2026/12/15/medicare-50-dollar-weight-loss-drug-program-tops-1-million-enrollees/"
+      },
+      {
+        "slug": "2026-12-10-glp-1-therapies-linked-to-fewer-cardiovascular-events-than-mras-in-obe",
+        "label": "GLP-1 versus MRA",
+        "headline": "GLP-1 drugs matched MRAs on blood pressure and were linked to fewer heart events in obesity with resistant hypertension",
+        "area": "obesity",
+        "area_name": "Obesity",
+        "colour": "#5B2A5E",
+        "via": "eClinicalMedicine",
+        "source_url": "https://doi.org/10.1016/j.eclinm.2026.104176"
+      },
+      {
+        "slug": "2026-12-11-ema-recommends-conditional-authorisation-of-yorlivi-for-large-duct-pri",
+        "label": "Yorlivi for PSC",
+        "headline": "EMA recommends conditional authorisation of Yorlivi for large-duct primary sclerosing cholangitis",
+        "area": "liver",
+        "area_name": "Liver",
+        "colour": "#9A5A9E",
+        "via": "EMA news",
+        "source_url": "https://www.ema.europa.eu/en/news/new-medicine-rare-progressive-bile-duct-disease-recommended-authorisation"
+      }
+    ]
+  },
+  "source": {
+    "id": "review:2026-12-16",
+    "source": "review",
+    "url": "https://metabolicsdaily.com/week-in-review/",
+    "title": "The Week in Review, 9–16 December 2026",
+    "author_name": "",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-16T11:56:21+00:00",
+    "extra": {
+      "feed": "Week in Review"
+    }
+  },
+  "status": "published",
+  "published_at": "2026-12-16T11:56:21+00:00",
+  "shared": {
+    "linkedin": "make",
+    "linkedin_at": "2026-12-16T13:02:31+00:00"
+  }
+}

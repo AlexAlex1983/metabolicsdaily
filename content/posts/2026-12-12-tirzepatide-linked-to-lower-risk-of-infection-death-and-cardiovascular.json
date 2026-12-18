@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-12-tirzepatide-linked-to-lower-risk-of-infection-death-and-cardiovascular",
+  "headline": "Tirzepatide linked to lower risk of infection death and cardiovascular events versus sitagliptin",
+  "seo_title": "Tirzepatide linked to fewer severe infections and deaths",
+  "dek": "A BMJ study of US insurance records found people with type 2 diabetes and obesity on tirzepatide had lower risks of cardiovascular events and serious infections than those on sitagliptin.",
+  "body": "Researchers from the Technical University of Munich (TUM) and Harvard Medical School report that tirzepatide, sold as Mounjaro, was associated with lower risks of major cardiovascular events and severe infections in people with type 2 diabetes and obesity. The study was published in The BMJ.\n\nThe team analysed a large collection of health insurance records from the United States. They compared patients receiving tirzepatide with those taking sitagliptin, an established diabetes medication considered to have a neutral effect on cardiovascular outcomes.\n\nWithin one year, 4.4 percent of patients taking sitagliptin had experienced a heart attack or stroke or had died, compared with 2.9 percent of those receiving tirzepatide. This represents a relative risk reduction of about one-third.\n\nPatients on tirzepatide also had a 36 percent lower risk of developing an infection severe enough to require hospitalisation. Their risk of dying from an infection was lower by as much as 60 percent.\n\n\"The data on infections surprised us because the findings were so striking,\" said Dr Nils Krüger, first author and a resident physician in the Department of Cardiovascular Diseases at TUM University Hospital. He noted that earlier studies had suggested people treated with GLP-1 agonists are less likely to be hospitalised for infections and less likely to die from them.\n\nThe reasons are not yet established. One possible explanation involves the relationship between excess body fat, chronic inflammation and the body's immune defences. The researchers said the exact mechanisms, and whether the apparent benefit would also occur without weight loss, now need to be investigated.\n\nKrüger said database studies benchmarked against traditional clinical trials can help show how newer drugs perform against established treatments, without withholding potentially beneficial therapies from participants.",
+  "key_quote": "The data on infections surprised us because the findings were so striking",
+  "tags": [
+    "type-2",
+    "obesity",
+    "glp-1",
+    "cardiometabolic",
+    "therapeutics"
+  ],
+  "people": [
+    "Nils Krüger"
+  ],
+  "for_patients": "",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-12T14:29:15+00:00",
+  "checker": {
+    "pass": true,
+    "issues": [],
+    "note": "patient box removed by fact-check"
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261210215149.htm"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:9729d32617001397",
+    "source": "rss",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261210215149.htm",
+    "title": "Popular weight-loss drug Mounjaro linked to a stunning 60% lower risk of death from infections",
+    "author_name": "Science Daily",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-12T13:52:42+00:00",
+    "extra": {
+      "feed": "Google News — obesity",
+      "page_fetched": true
+    }
+  },
+  "status": "published",
+  "published_at": "2026-12-12T15:00:14+00:00",
+  "shared": {
+    "linkedin": "make",
+    "linkedin_at": "2026-12-12T15:02:29+00:00"
+  }
+}

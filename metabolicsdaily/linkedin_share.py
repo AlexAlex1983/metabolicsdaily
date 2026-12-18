@@ -183,10 +183,19 @@ def make_webhook() -> str:
     return _env("MAKE_LINKEDIN_WEBHOOK")
 
 
+def _review_lines(rec: dict) -> list[str]:
+    """The Week in Review: one "🔹 label: headline" line per story (empty for other articles)."""
+    if rec.get("kind") != "review":
+        return []
+    from .week_review import linkedin_lines
+    return ["\n\n".join(linkedin_lines(rec))] if linkedin_lines(rec) else []
+
+
 def plain_text(rec: dict, url: str, hashtags: list[str]) -> str:
     parts = [rec["headline"]]
     if rec.get("dek"):
         parts.append(rec["dek"])
+    parts += _review_lines(rec)
     author = (rec.get("source") or {}).get("author_name")
     if author:
         parts.append(f"Source: {author}")
@@ -247,6 +256,7 @@ def little_text(rec: dict, url: str, hashtags: list[str], mentions: list[tuple[s
     parts = [escape(rec["headline"])]
     if rec.get("dek"):
         parts.append(escape(rec["dek"]))
+    parts += [escape(t) for t in _review_lines(rec)]
     src = rec.get("source") or {}
     author = src.get("author_name")
     tag = lambda m: f"@[{escape(m[0])}]({escape(m[1])})"   # LinkedIn escapes reserved chars (e.g. _) in URNs too
@@ -256,10 +266,6 @@ def little_text(rec: dict, url: str, hashtags: list[str], mentions: list[tuple[s
     others = [m for m in mentions if not m[2]]
     if others:
         parts.append("Featuring: " + " ".join(tag(m) for m in others))
-    from .source_pics import picture
-    sp = picture(rec.get("slug") or "")
-    if sp and sp.get("credit"):   # the post image is the publisher's own picture: say whose
-        parts.append(escape(f"Picture: {sp['credit']}"))
     parts.append(escape("Read more: ") + url)
     from .util import signup_line
     su = signup_line("linkedin")
@@ -322,6 +328,8 @@ def run_pending() -> int:
         """LinkedIn first: focus voices, then people stories, then articles that tag an organisation
         (it gets notified and can repost), then the rest; best score first within each group."""
         r = pr[1]
+        if r.get("kind") == "review":   # The Week in Review goes first, at the next LinkedIn slot
+            return (False, False, False, -99.0, "")
         tagged = bool(linkedin_mentions(r, 1))
         person = r.get("category") == "people" or (r.get("source") or {}).get("source") == "linkedin"
         return (not is_focus(r.get("source") or {}, fk), not person, not tagged,

@@ -1,0 +1,59 @@
+{
+  "slug": "2026-12-16-time-restricted-eating-cuts-weight-less-than-energy-restriction-in-wom",
+  "headline": "Time-restricted eating cuts weight less than energy restriction in women with dyslipidaemia, trial finds",
+  "seo_title": "Time-restricted eating vs calorie cutting in dyslipidaemic women",
+  "dek": "In an eight-week randomised trial, time-restricted eating produced smaller reductions in weight, fat mass and waist circumference than energy restriction, and none of the approaches improved lipids.",
+  "body": "Time-restricted eating (TRE) produced smaller reductions in weight, fat mass and waist circumference than a calorie-restricted diet in women with overweight or obesity and untreated dyslipidaemia, according to an eight-week randomised controlled trial published in Nutrients.\n\nThe study enrolled 85 sedentary women aged 19-65 years. They were allocated to TRE (a 16:8 pattern, eating between 12:00 and 20:00 with unrestricted intake), energy restriction (ER; about 500 kcal a day below energy expenditure), or both combined. Fifty-six women completed the trial, with 20, 18 and 18 in the respective groups.\n\nWeight, body mass index, waist and hip circumferences, and fat mass fell in all three groups. Body fat percentage fell in the ER and combined groups. Compared with ER, TRE led to smaller reductions in weight (median difference +1.60 kg; 95% CI +0.50 to +3.90; p = 0.010), fat mass (+1.80 kg; +0.30 to +3.20; p = 0.017) and waist circumference (+2.00 cm; 0.00 to +4.00; p = 0.024). The combined approach produced greater reductions than TRE alone, including in weight (-2.00 kg; -3.70 to -0.90; p = 0.004), but no additional benefit over ER alone. Changes in fat-free mass did not differ between groups (p = 0.561).\n\nNo lipid or other biochemical parameter changed significantly within or between groups, and no correlation between dietary and biochemical measures survived correction for multiple testing (all q ≥ 0.14). The authors, İrem Özkan, Gözde Arıtıcı Çolak and Murat Baş, concluded that TRE showed no superior preservation of fat-free mass and that neither strategy improved lipids. They said the findings should be interpreted cautiously given attrition and the short intervention.",
+  "key_quote": "Over eight weeks, ad libitum TRE produced less weight, fat mass, and waist circumference reduction than ER.",
+  "tags": [
+    "obesity",
+    "nutrition",
+    "trial",
+    "cardiometabolic"
+  ],
+  "people": [
+    "İrem Özkan",
+    "Gözde Arıtıcı Çolak",
+    "Murat Baş"
+  ],
+  "for_patients": "In an eight-week trial of women with overweight or obesity and high blood fats, eating within an eight-hour window led to less weight loss than cutting calories. Neither approach improved blood fat levels in this short study.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-15T17:09:48+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43175009/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43175009",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43175009/",
+    "title": "Time-Restricted Eating With or Without Energy Restriction in Dyslipidemic Females with Overweight or Obesity: An Eight-Week Three-Arm Randomized Controlled Trial.",
+    "author_name": "İrem Özkan, Gözde Arıtıcı Çolak, Murat Baş",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-11-30T00:00:00+00:00",
+    "extra": {
+      "journal": "Nutrients",
+      "doi": "10.3390/nu18234044",
+      "pub_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "first_author": "İrem Özkan"
+    }
+  },
+  "status": "published",
+  "published_at": "2026-12-16T08:00:17+00:00",
+  "shared": {
+    "x": "2133110323808960522",
+    "x_at": "2026-12-16T08:01:47+00:00",
+    "linkedin": "make",
+    "linkedin_at": "2026-12-16T08:03:49+00:00"
+  }
+}

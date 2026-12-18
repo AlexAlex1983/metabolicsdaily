@@ -489,6 +489,57 @@ _llm.ask_json = _orig
 _o.environ["METABOLICSDAILY_NOW"] = "2026-11-10T07:00:00+00:00"            # a Tuesday
 assert _ld.run() is False and not (DATA / "linkedin_digest.json").exists()   # no SMTP: composed only, state untouched
 _o.environ["METABOLICSDAILY_NOW"] = "2026-11-07T10:00:00+00:00"
+# The Week in Review (Wednesdays): picks, figure check, article record, site pages, X + LinkedIn text
+from metabolicsdaily import week_review as _wr
+assert _wr.is_due(_dt.datetime(2026, 12, 16, 6, 7), {}, {"day": "wed", "after": "06:00"})
+assert not _wr.is_due(_dt.datetime(2026, 12, 16, 5, 59), {}, {"day": "wed", "after": "06:00"})
+assert not _wr.is_due(_dt.datetime(2026, 12, 16, 9, 7), {"last_date": "2026-12-16"}, {"day": "wed"})
+assert not _wr.is_due(_dt.datetime(2026, 12, 17, 9, 7), {}, {"day": "wed"})
+_c2 = _y0.safe_load(open("config/settings.yaml")); _c2["week_review"] = {"enabled": True, "days": 30, "min_score": 0}
+_y0.safe_dump(_c2, open("config/settings.yaml", "w"))
+_wc = _wr.candidates(_now() - _dt.timedelta(days=30))
+assert len(_wc) >= 3 and all(r.get("kind") != "review" for r in _wc)
+_bad = {"teaser": "x", "stories": [{"slug": _wc[0]["slug"], "label": "A", "what": "Cuts deaths by 97.3%.", "why": "y"},
+                                   {"slug": "nope", "label": "B", "what": "w", "why": "y"}]}
+assert _wr.check(_bad, _wc)[0] is None                                   # invented figure + unknown slug -> no review
+_ok = {"teaser": "t", "intro": "i", "dek": "A week of 4242 trials.", "closing": "c",
+       "stories": [{"slug": r["slug"], "label": "L", "what": "w.", "why": "y."} for r in _wc[:3]]}
+_cl, _nt = _wr.check(_ok, _wc)
+assert _cl and len(_cl["stories"]) == 3 and "4242" not in _cl["dek"], _cl   # figure not in any article -> default dek
+_ws = _wr.make(force=True)
+assert _ws, "week review not made"
+_wrec = json.loads((POSTS / f"{_ws}.json").read_text())
+assert _wrec["status"] == "ready" and _wrec["kind"] == "review" and _wrec["category"] == "week-in-review"
+assert _wrec["headline"].startswith("The Week in Review: ") and 3 <= len(_wrec["review"]["items"]) <= 5
+assert "/news/" + _wrec["review"]["items"][0]["slug"] + "/" in _wrec["body"] and "newsletter" in _wrec["body"]
+assert _wr.make() is None or _wr.make() == None                            # once per day
+process.publish_record(_wrec)
+build.build()
+_wp = (site / "news" / _ws / "index.html").read_text()
+assert "The stories in this review" in _wp and "every figure checked against our articles" in _wp
+assert (site / "cards" / f"{_ws}.png").exists() and (site / "thumbs" / f"{_ws}.png").exists()
+assert _ws in (site / "week-in-review" / "index.html").read_text()
+assert "review-band" in (site / "index.html").read_text() and "Week in Review" in (site / "index.html").read_text()
+from metabolicsdaily import newsletter as _nl2, linkedin_share as _ls2
+assert all(r.get("kind") != "review" for r in _nl2._recent(60))           # Friday newsletter: news only
+_wrec = json.loads((POSTS / f"{_ws}.json").read_text())
+_xt = amplify.x_text(_wrec, "https://metabolicsdaily.com/news/x/", {"x_links": False}, {})
+assert _xt.startswith("The Week in Review") and "1. " in _xt and "http" not in _xt and len(_xt) <= 280, _xt
+_lt = _ls2.plain_text(_wrec, "https://metabolicsdaily.com/news/x/", ["Diabetes"])
+assert _lt.count("🔹") == len(_wrec["review"]["items"]) and "Read more: https://metabolicsdaily.com/news/x/" in _lt, _lt
+(POSTS / f"{_ws}.json").unlink()   # later checks count articles
+# draft mode: on the site, X/LinkedIn held until week-review-share
+(DATA / "week_review.json").unlink()
+_wd = _wr.make(force=True); _wdr = _wr.publish_draft(_wd)
+assert _wdr["status"] == "published" and _wdr["shared"]["linkedin"] == _wr.HELD
+assert _ls2.run_pending() == 0 or "linkedin" in json.loads((POSTS / f"{_wd}.json").read_text())["shared"]
+assert _wr.share(_wd) and "linkedin" not in json.loads((POSTS / f"{_wd}.json").read_text())["shared"]
+assert _wd in read_json(DATA / "amplify_queue.json", [])
+(POSTS / f"{_wd}.json").unlink()
+from metabolicsdaily.process import AMPLIFY_QUEUE as _aq
+from metabolicsdaily.util import write_json as _wj
+_wj(_aq, [s for s in read_json(_aq, []) if s != _wd])
+print("OK week in review")
 # monthly report (needs >= 10 articles in a finished month)
 from metabolicsdaily.reports import build_reports as _br
 import datetime as _dt
@@ -721,6 +772,45 @@ assert Path("site/events.ics").read_text().startswith("BEGIN:VCALENDAR")
 assert Path("site/how-we-make-this-digest/index.html").exists()
 assert "how-we-make-this-digest/" in next(Path("site/news").glob("*/index.html")).read_text()
 print("OK source pictures, events, how-we-make page")
+# monthly Top 10 PDF (lead magnet): pick, numbers check, review -> approve, PDF, page, social line
+import json as _j
+from metabolicsdaily import top10 as _t10
+from metabolicsdaily.util import POSTS as _P
+_base = _j.loads(sorted(_P.glob("*.json"))[0].read_text())
+_filler = " ".join(["The trial enrolled adults with moderate disease across several centres."] * 20)
+for _i in range(12):
+    _P.joinpath(f"t10-{_i}.json").write_text(_j.dumps({**_base,
+        "slug": f"t10-{_i}", "status": "published", "category": "research" if _i % 3 else "approvals",
+        "published_at": f"2026-10-{_i + 3:02d}T09:00:00+00:00", "score": 9 - _i * 0.1,
+        "headline": ("Same story: inhaler cuts flare-ups by 31%" if _i in (0, 1) else ["Biologic", "Inhaler", "Rehab", "Vaccine", "Screening", "Oxygen", "Antifibrotic", "Smoking", "Pollution", "Sleep", "Cough", "Asthma"][_i] + f" finding {_i}"),
+        "dek": f"Dek {_i}: 120 patients, 31% fewer flare-ups.", "body": f"In 120 patients flare-ups fell 31%. {_filler}",
+        "tags": ["copd" if _i < 6 else f"t{_i}"], "source": {"source": "pubmed", "url": f"https://pubmed.example/{_i}",
+        "author_name": f"Team {_i}", "extra": {"journal": "European respiratory journal"}}}))
+_P.joinpath("t10-thin.json").write_text(_j.dumps({**_base, "slug": "t10-thin", "status": "published", "category": "research",
+    "published_at": "2026-10-20T09:00:00+00:00", "score": 10, "headline": "Thin post", "dek": "d", "body": "Too short.",
+    "tags": [], "source": {"source": "rss", "url": "https://example.org/thin", "author_name": "X"}}))
+_picks = _t10.pick("2026-10")
+assert len(_picks) == 10 and "t10-thin" not in [r["slug"] for r in _picks], "thin article picked"
+assert sum(1 for r in _picks if r["headline"].startswith("Same story")) == 1, "same story picked twice"
+assert _t10.source_label(_picks[0]) == "European Respiratory Journal"
+assert _t10._numbers_ok("fell 31% in 120 patients", "In 120 patients flare-ups fell 31%.")
+assert not _t10._numbers_ok("fell 45%", "In 120 patients flare-ups fell 31%.")
+_ed = _t10.create("2026-10")
+assert _ed["status"] == "review" and len(_ed["items"]) == 10 and _t10.latest() is None
+from metabolicsdaily.util import signup_line as _sl
+assert _sl("linkedin").startswith("Free weekly digest"), "Top 10 social line before approval"
+_pv = _t10.preview("2026-10", Path("top10-preview"))
+assert _pv and _pv[0].stat().st_size > 5000
+_ed = _t10.approve(None, "Dr Test Reviewer")
+assert _ed["status"] == "published" and _ed["reviewed_by"] == "Dr Test Reviewer" and _t10.latest()["month"] == "2026-10"
+assert "Free monthly Top 10" in _sl("linkedin") and "/top10/?utm_source=linkedin" in _sl("linkedin")
+build.build()
+assert (site / "top10" / "latest.pdf").read_bytes()[:4] == b"%PDF" and (site / "top10" / "2026-10.pdf").exists()
+_pg = (site / "top10" / "index.html").read_text()
+assert "In the October 2026 edition" in _pg and _pg.count("Get it in your inbox") == 1
+assert "t10-banner" in (site / "index.html").read_text() and "t10-banner" in (site / "news" / "t10-3" / "index.html").read_text()
+assert "/top10/" in (site / "sitemap.xml").read_text()
+print("OK monthly Top 10")
 print("OK — articles built:", n, "| example:", slug)
 '''
 
@@ -729,7 +819,7 @@ def main() -> int:
     tmp = Path(tempfile.mkdtemp(prefix="metabolicsdaily-test-"))
     dst = tmp / "proj"
     shutil.copytree(PROJECT, dst, ignore=shutil.ignore_patterns("site", "__pycache__", ".git"))
-    for d in ("data", "content/posts"):
+    for d in ("data", "content/posts", "content/top10"):
         shutil.rmtree(dst / d, ignore_errors=True)
         (dst / d).mkdir(parents=True)
     # The engine is shared with LungDaily: these end-to-end checks run on LungDaily's own configuration

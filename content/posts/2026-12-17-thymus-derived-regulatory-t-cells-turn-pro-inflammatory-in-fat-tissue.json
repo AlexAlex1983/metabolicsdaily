@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-17-thymus-derived-regulatory-t-cells-turn-pro-inflammatory-in-fat-tissue",
+  "headline": "Thymus-derived regulatory T cells turn pro-inflammatory in fat tissue of obese mice, study finds",
+  "seo_title": "Regulatory T cells turn pro-inflammatory in obese mice",
+  "dek": "Researchers in Dresden report that regulatory T cells trained in the thymus do not die in obesity but change identity and produce an inflammatory signal.",
+  "body": "Regulatory T cells (Tregs) in visceral fat do not simply vanish in obesity. According to a study in Nature Communications from the Center for Regenerative Therapies Dresden at TUD Dresden University of Technology, a subset of them changes identity and starts driving inflammation.\n\nTregs act as brakes on inflammation in fat tissue and help regulate how new fat cells are made. In obesity they disappear from the tissue, which paves the way for ongoing inflammation and a disrupted response to insulin. Using a genetic marker that labels Tregs regardless of their identity, the team showed that the missing cells had stayed in the tissue. They had turned into pro-inflammatory cells that produce interferon gamma.\n\nNot all Tregs behaved alike. Using genetically engineered mice with fluorescent markers, the group could distinguish Tregs formed in the thymus from those converted from ordinary immune cells in tissues outside it. Only the thymus-trained cells switched sides, said Dr Acelya Yilmazer, who was responsible for the experimental part of the study. The other Tregs continued their duties.\n\nThe researchers then removed each population separately. In obese mice, removing thymus-derived cells led to less weight gain, less inflammation in fat tissue and better insulin handling. Removing the peripherally induced cells instead promoted obesity and impaired insulin sensitivity. The two types therefore appear to play opposite roles, according to the team.\n\n\"The very cells that were supposed to stop inflammation became inflammation,\" said Professor Karsten Kretschmer, the research group leader.",
+  "key_quote": "What we have seen as disappearance was in fact switching sides.",
+  "tags": [
+    "obesity",
+    "type-2",
+    "diabetes"
+  ],
+  "people": [
+    "Karsten Kretschmer",
+    "Acelya Yilmazer"
+  ],
+  "for_patients": "In obese mice, immune cells that normally calm inflammation in belly fat instead turned inflammatory, and this was linked to poorer insulin response. The findings come from animal experiments.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-17T20:10:21+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://medicalxpress.com/news/2026-12-sides-immune-cells-drivers-inflammation.html"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:923f3ec9ac8716f0",
+    "source": "rss",
+    "url": "https://medicalxpress.com/news/2026-12-sides-immune-cells-drivers-inflammation.html",
+    "title": "Switching sides: How immune cells turn into drivers of inflammation in obesity",
+    "author_name": "Medical Xpress",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-17T17:40:11+00:00",
+    "extra": {
+      "feed": "Google News — obesity",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

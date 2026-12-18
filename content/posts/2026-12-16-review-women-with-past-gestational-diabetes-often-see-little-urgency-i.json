@@ -1,0 +1,59 @@
+{
+  "slug": "2026-12-16-review-women-with-past-gestational-diabetes-often-see-little-urgency-i",
+  "headline": "Review: women with past gestational diabetes often see little urgency in type 2 diabetes screening",
+  "seo_title": "Beliefs shaping type 2 diabetes screening after GDM",
+  "dek": "A systematic review of 48 qualitative studies finds that beliefs about symptoms, family duties and food shape diet, activity and screening after gestational diabetes.",
+  "body": "A systematic review published in Nutrients has summarised the beliefs and values that shape diet, physical activity and type 2 diabetes screening among Chinese, South Asian and European women who had gestational diabetes mellitus (GDM). The authors, led by Yuqi Dou, noted that diet and activity after GDM reduce type 2 diabetes risk and that glucose screening allows early detection, but engagement remains low.\n\nThe team searched six databases up to February 2026 for qualitative studies of women with current or previous GDM. They included 48 articles covering 963 participants, some of whom were outside the three ethnic and cultural groups of interest. Study quality was assessed with the Joanna Briggs Institute checklist, and confidence in each finding with GRADE-CERQual.\n\nAcross all groups, women treated the absence of symptoms, a healthy baby or normal postpartum glucose as signs that GDM had resolved. They perceived little urgency about type 2 diabetes screening and risk reduction, and put childcare and family before their own health. The authors rated confidence in these findings as high or moderate.\n\nAmong Chinese and South Asian women, confinement practices, shared family meals and deference to elders' advice competed with clinical dietary and activity guidance (moderate confidence). The authors noted that findings for women living in South Asian countries relied on studies in which ethnicity was inferred from the study setting.\n\nReported motivators were a perceived high risk of diabetes, weight loss, family wellbeing including role-modelling for children, and preparing for future pregnancies (moderate confidence).\n\nThe authors concluded that behaviour change interventions may be more acceptable if built on culturally integrated foods and practices, involve family where appropriate, and are co-designed with communities.",
+  "key_quote": "Beliefs about diabetes risk, food and family shape postpartum health behaviour.",
+  "tags": [
+    "type-2",
+    "diabetes",
+    "pregnancy",
+    "screening",
+    "nutrition"
+  ],
+  "people": [
+    "Yuqi Dou",
+    "Jacqueline A Boyle",
+    "Elizabeth Holmes-Truscott"
+  ],
+  "for_patients": "A review of 48 studies found that many women who had diabetes in pregnancy felt little urgency about later type 2 diabetes screening, often putting family first. The authors suggest support that fits cultural foods and involves family may be more acceptable.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-15T17:10:05+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43174905/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43174905",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43174905/",
+    "title": "Cultural Beliefs and Values Related to Diet, Physical Activity and Type 2 Diabetes Screening After Gestational Diabetes Mellitus: A Systematic Review of Qualitative Studies on European, South Asian, and Chinese Postpartum Women.",
+    "author_name": "Yuqi Dou, Jacqueline A Boyle, Elizabeth Holmes-Truscott et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-11-25T00:00:00+00:00",
+    "extra": {
+      "journal": "Nutrients",
+      "doi": "10.3390/nu18233940",
+      "pub_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Review"
+      ],
+      "first_author": "Yuqi Dou"
+    }
+  },
+  "status": "published",
+  "published_at": "2026-12-16T10:30:20+00:00",
+  "shared": {
+    "linkedin": "make",
+    "linkedin_at": "2026-12-16T10:32:52+00:00"
+  }
+}

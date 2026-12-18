@@ -121,6 +121,16 @@ def is_focus(src: dict, keys: set[str] | None = None, flag: str = "focus") -> bo
     return any(v and v.lower().lstrip("@") in keys for v in vals)
 
 
+def top10_live(cfg: dict | None = None) -> bool:
+    """True when social posts should invite to the free monthly Top 10 PDF (settings top10.social_cta)
+    and at least one edition is out."""
+    t = (cfg or settings()).get("top10") or {}
+    if not (t.get("enabled") and t.get("social_cta")):
+        return False
+    from .top10 import latest
+    return latest() is not None
+
+
 def signup_line(source: str) -> str:
     """"Free weekly digest: <link>" for social posts (settings newsletter.social_signup), tagged with
     utm_source so the monthly dashboard can count sign-ups by source. "" while beehiiv isn't set up."""
@@ -129,4 +139,6 @@ def signup_line(source: str) -> str:
     if not (n.get("enabled") and n.get("social_signup") and (n.get("beehiiv_url") or n.get("beehiiv_embed"))):
         return ""
     base = cfg["site"]["base_url"].rstrip("/")
+    if top10_live(cfg):   # once a Top 10 edition is out: invite to the free PDF instead
+        return f"Free monthly Top 10 studies (PDF): {base}/top10/?utm_source={source}&utm_medium=social"
     return f"Free weekly digest: {base}/newsletter/?utm_source={source}&utm_medium=social"

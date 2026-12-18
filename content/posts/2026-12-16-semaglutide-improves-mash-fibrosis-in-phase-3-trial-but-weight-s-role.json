@@ -1,0 +1,55 @@
+{
+  "slug": "2026-12-16-semaglutide-improves-mash-fibrosis-in-phase-3-trial-but-weight-s-role",
+  "headline": "Semaglutide improves MASH fibrosis in phase 3 trial, but weight's role is debated",
+  "seo_title": "Semaglutide and MASH fibrosis: phase 3 data, weight debate",
+  "dek": "A panel discussion reviews phase 3 ESSENCE fibrosis results for semaglutide in MASH and debates how much of the benefit depends on weight loss.",
+  "body": "A panel discussion published by HCPLive examined phase 3 data on semaglutide in metabolic dysfunction-associated steatohepatitis (MASH), and whether its effect on fibrosis depends on weight loss. The episode centres on the second approved therapy for the condition.\n\nDr. Allen reviewed ESSENCE, the trial that led to conditional approval of semaglutide 2.4 mg weekly for MASH, the same dose approved for weight management. The trial enrolled more than 1100 participants and is planned to run for 240 weeks to capture outcomes. Conditional approval rested on the first 72-week histology phase, in which fibrosis improved by at least one stage in about 37% of patients on semaglutide versus about 22% on placebo. Dr. Allen noted that the placebo-adjusted difference of roughly 15% resembles that seen with resmetirom. Gastrointestinal adverse events affected up to a third of patients and were usually mild and manageable with symptomatic care.\n\nOn mechanism, Dr. Allen said semaglutide has no receptors in the liver, unlike resmetirom, which acts on hepatic thyroid hormone receptor beta. Patients lost about 10.5% of body weight in ESSENCE, whereas resmetirom is weight neutral. Mediation analyses attribute part of the fibrosis benefit to weight loss but leave some unexplained. Dr. Allen believes improvements in insulin resistance, glycaemia, adipocyte biology and inflammation also contribute.\n\nDr. Bril said mediation models will always find weight-independent effects, because patients eat less and secrete less insulin long before weight falls, and liver improvement is not linear with weight loss. He said animal data suggest endothelial GLP-1 receptors may contribute, but rodent models differ substantially from human MASH. In his view, these remain good drugs even if the benefit is purely weight mediated.",
+  "key_quote": "Mediation analyses attribute part of the fibrosis benefit to weight loss but leave some unexplained.",
+  "tags": [
+    "glp-1",
+    "masld",
+    "liver",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [
+    "Dr. Allen",
+    "Dr. Bril",
+    "Dr. Samala"
+  ],
+  "for_patients": "Semaglutide 2.4 mg weekly has conditional approval for MASH, a type of fatty liver disease with inflammation. In the phase 3 trial, liver scarring improved in more patients on semaglutide than on placebo, though experts disagree on how much weight loss explains this.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-15T20:09:47+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.hcplive.com/view/semaglutide-in-mash-phase-3-fibrosis-data-and-weight-independent-effects"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:694c007d3240863e",
+    "source": "rss",
+    "url": "https://www.hcplive.com/view/semaglutide-in-mash-phase-3-fibrosis-data-and-weight-independent-effects",
+    "title": "Semaglutide in MASH: Phase 3 Fibrosis Data and Weight-Independent Effects",
+    "author_name": "HCPLive",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-15T13:09:55+00:00",
+    "extra": {
+      "feed": "Google News — GLP-1",
+      "page_fetched": true
+    }
+  },
+  "status": "published",
+  "published_at": "2026-12-16T14:00:17+00:00",
+  "shared": {
+    "x": "2133200947157295450",
+    "x_at": "2026-12-16T14:01:53+00:00",
+    "linkedin": "make",
+    "linkedin_at": "2026-12-16T14:33:09+00:00"
+  }
+}

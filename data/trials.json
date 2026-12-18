@@ -1,10 +1,52 @@
 {
-  "fetched_at": "2026-12-11T02:20:44+00:00",
+  "fetched_at": "2026-12-18T04:28:06+00:00",
   "groups": [
     {
       "slug": "diabetes",
       "label": "Diabetes",
       "rows": [
+        {
+          "nct": "NCT07999355",
+          "title": "Oral Verapamil is Stage 2 T1D",
+          "phase": "Phase 2 / Phase 3",
+          "sponsor": "Ain Shams University",
+          "countries": [
+            "Egypt"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-17",
+          "status": "RECRUITING",
+          "enrollment": 70,
+          "url": "https://clinicaltrials.gov/study/NCT07999355"
+        },
+        {
+          "nct": "NCT07995845",
+          "title": "A Real-World Study of GLP-1 RA Treatment Persistence in Patients With Non-insulin Treated T2Ds Using Biolinq Shine™",
+          "phase": "—",
+          "sponsor": "Biolinq Inc.",
+          "countries": [
+            "United States"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-15",
+          "status": "RECRUITING",
+          "enrollment": 300,
+          "url": "https://clinicaltrials.gov/study/NCT07995845"
+        },
+        {
+          "nct": "NCT07990086",
+          "title": "Implementation and Outcome Evaluation of Population Health Rural-Focused Care Model for Type 2 Diabetes",
+          "phase": "N/A",
+          "sponsor": "University of Kansas Medical Center",
+          "countries": [
+            "United States"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-11",
+          "status": "RECRUITING",
+          "enrollment": 20,
+          "url": "https://clinicaltrials.gov/study/NCT07990086"
+        },
         {
           "nct": "NCT07985913",
           "title": "Rise and Dine Study: Impact of a Low-carb, High-protein Breakfast on Type 2 Diabetes",
@@ -32,6 +74,25 @@
           "status": "RECRUITING",
           "enrollment": 23,
           "url": "https://clinicaltrials.gov/study/NCT07983313"
+        },
+        {
+          "nct": "NCT07981987",
+          "title": "A Study to Test Whether BI 3034701 Helps Control Blood Sugar in Adults With Type 2 Diabetes",
+          "phase": "Phase 2",
+          "sponsor": "Boehringer Ingelheim",
+          "countries": [
+            "China",
+            "Hungary",
+            "Japan",
+            "Poland",
+            "Puerto Rico",
+            "Spain"
+          ],
+          "n_countries": 8,
+          "first_posted": "2026-12-09",
+          "status": "RECRUITING",
+          "enrollment": 240,
+          "url": "https://clinicaltrials.gov/study/NCT07981987"
         },
         {
           "nct": "NCT07979803",
@@ -116,62 +177,6 @@
           "status": "RECRUITING",
           "enrollment": 25,
           "url": "https://clinicaltrials.gov/study/NCT07953296"
-        },
-        {
-          "nct": "NCT07951658",
-          "title": "Study to Evaluate the Dose-Dependent Effect of Tirzepatide on Gastric Emptying in Adult Patients With Type 1 Diabetes",
-          "phase": "Phase 1",
-          "sponsor": "Fundacion para la Investigacion Biomedica del Hospital Universitario Ramon y Cajal",
-          "countries": [
-            "Spain"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-11-20",
-          "status": "RECRUITING",
-          "enrollment": 12,
-          "url": "https://clinicaltrials.gov/study/NCT07951658"
-        },
-        {
-          "nct": "NCT07948928",
-          "title": "EHR Alerts to Improve GLP-1 Medication and Continuous Glucose Monitor Prescribing in Primary Care",
-          "phase": "N/A",
-          "sponsor": "Montefiore Medical Center",
-          "countries": [
-            "United States"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-11-19",
-          "status": "RECRUITING",
-          "enrollment": 2989,
-          "url": "https://clinicaltrials.gov/study/NCT07948928"
-        },
-        {
-          "nct": "NCT07949292",
-          "title": "Home Visits and Telephone-Supported Education for Adults With Type 2 Diabetes",
-          "phase": "N/A",
-          "sponsor": "Saglik Bilimleri Universitesi",
-          "countries": [
-            "Turkey (Türkiye)"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-11-19",
-          "status": "RECRUITING",
-          "enrollment": 90,
-          "url": "https://clinicaltrials.gov/study/NCT07949292"
-        },
-        {
-          "nct": "NCT07946770",
-          "title": "AI-Assisted Diabetes Education for Children With Type 1 Diabetes",
-          "phase": "N/A",
-          "sponsor": "Yuzuncu Yil University",
-          "countries": [
-            "Turkey (Türkiye)"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-11-18",
-          "status": "RECRUITING",
-          "enrollment": 60,
-          "url": "https://clinicaltrials.gov/study/NCT07946770"
         }
       ]
     },
@@ -179,6 +184,104 @@
       "slug": "obesity",
       "label": "Obesity",
       "rows": [
+        {
+          "nct": "NCT08000395",
+          "title": "Embryologic and MetaBolic Optimization for Assisted Reproduction Using Continuous Glucose Monitoring",
+          "phase": "N/A",
+          "sponsor": "Reproductive Medicine Associates of New Jersey",
+          "countries": [
+            "United States"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-17",
+          "status": "RECRUITING",
+          "enrollment": 126,
+          "url": "https://clinicaltrials.gov/study/NCT08000395"
+        },
+        {
+          "nct": "NCT07994337",
+          "title": "Clinical Study of Gut Microbiota-Regulated Comprehensive Intervention for Severe Obesity in Adolescents",
+          "phase": "N/A",
+          "sponsor": "Second Affiliated Hospital, Zhejiang University, School of Medicine",
+          "countries": [
+            "China"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-15",
+          "status": "RECRUITING",
+          "enrollment": 80,
+          "url": "https://clinicaltrials.gov/study/NCT07994337"
+        },
+        {
+          "nct": "NCT07995858",
+          "title": "A Real-World Study of GLP-1 RA Treatment Persistence in Patients Using Semagultide Tablets for Weight Management With Biolinq Shine™",
+          "phase": "—",
+          "sponsor": "Biolinq Inc.",
+          "countries": [
+            "United States"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-15",
+          "status": "RECRUITING",
+          "enrollment": 300,
+          "url": "https://clinicaltrials.gov/study/NCT07995858"
+        },
+        {
+          "nct": "NCT07993648",
+          "title": "Effects of Semaglutide and Tirzepatide on Antropyloroduodenal Motility and Gastric Emptying of Solids in Obesity",
+          "phase": "Phase 4",
+          "sponsor": "Mayo Clinic",
+          "countries": [
+            "United States"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-15",
+          "status": "RECRUITING",
+          "enrollment": 12,
+          "url": "https://clinicaltrials.gov/study/NCT07993648"
+        },
+        {
+          "nct": "NCT07990710",
+          "title": "The Influence of Genetic Background, Dietary Habits, and Selected Environmental and Family Factors on Body Weight and Intellectual Development in Children Aged 2-18 Years-Medical University of Bialystok, Poland.",
+          "phase": "—",
+          "sponsor": "Medical University of Bialystok",
+          "countries": [
+            "Poland"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-14",
+          "status": "RECRUITING",
+          "enrollment": 3000,
+          "url": "https://clinicaltrials.gov/study/NCT07990710"
+        },
+        {
+          "nct": "NCT07988838",
+          "title": "Muscle, Soft Tissue, and Functional Changes Under GLP-1 and GIP/GLP-1 Agonist Therapy",
+          "phase": "—",
+          "sponsor": "Hacettepe University",
+          "countries": [
+            "Turkey (Türkiye)"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-11",
+          "status": "RECRUITING",
+          "enrollment": 30,
+          "url": "https://clinicaltrials.gov/study/NCT07988838"
+        },
+        {
+          "nct": "NCT07989553",
+          "title": "Diet Versus GLP-1 Receptor Agonists in Women With Obesity in Qatar",
+          "phase": "—",
+          "sponsor": "Sidra Medicine",
+          "countries": [
+            "Qatar"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-11",
+          "status": "RECRUITING",
+          "enrollment": 200,
+          "url": "https://clinicaltrials.gov/study/NCT07989553"
+        },
         {
           "nct": "NCT07987304",
           "title": "Fresh Watermelon Consumption and Cardiovascular Health: A 12-week Dose-Response Randomized Controlled Parallel-Arm Trial",
@@ -248,104 +351,6 @@
           "status": "RECRUITING",
           "enrollment": 74,
           "url": "https://clinicaltrials.gov/study/NCT07976852"
-        },
-        {
-          "nct": "NCT07977073",
-          "title": "Two-Year Outcomes After Endoscopic Bariatric Therapy: Weight, Nutrition, and Body Composition",
-          "phase": "—",
-          "sponsor": "Chung Shan Medical University",
-          "countries": [
-            "Taiwan"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-12-04",
-          "status": "RECRUITING",
-          "enrollment": 200,
-          "url": "https://clinicaltrials.gov/study/NCT07977073"
-        },
-        {
-          "nct": "NCT07975890",
-          "title": "Meal-provoked Intestinal Permeability in Obesity and Metabolic Complications",
-          "phase": "N/A",
-          "sponsor": "Laval University",
-          "countries": [
-            "Canada"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-12-04",
-          "status": "RECRUITING",
-          "enrollment": 30,
-          "url": "https://clinicaltrials.gov/study/NCT07975890"
-        },
-        {
-          "nct": "NCT07969390",
-          "title": "Prader-Willi Syndrome -Clinical Investigation Collaborative (PWS-CLIC) Studytrax Clinical Database",
-          "phase": "—",
-          "sponsor": "Foundation for Prader-Willi Research",
-          "countries": [
-            "United States"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-12-02",
-          "status": "RECRUITING",
-          "enrollment": 500,
-          "url": "https://clinicaltrials.gov/study/NCT07969390"
-        },
-        {
-          "nct": "NCT07968896",
-          "title": "A Pilot Trial of Individualized PEEP to Prevent Alveolar Damage During Robotic Assisted Laparoscopic Surgery",
-          "phase": "N/A",
-          "sponsor": "University of Vermont Medical Center",
-          "countries": [
-            "United States"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-12-02",
-          "status": "RECRUITING",
-          "enrollment": 24,
-          "url": "https://clinicaltrials.gov/study/NCT07968896"
-        },
-        {
-          "nct": "NCT07967479",
-          "title": "Housebound Obesity Pathways and Engagement Study",
-          "phase": "—",
-          "sponsor": "NHS Lothian",
-          "countries": [
-            "United Kingdom"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-12-01",
-          "status": "RECRUITING",
-          "enrollment": 30,
-          "url": "https://clinicaltrials.gov/study/NCT07967479"
-        },
-        {
-          "nct": "NCT07964073",
-          "title": "The Impact of Diglyceride-based Edible Oils on Weight Management in People Who Are Overweight or Obese - a Randomized Controlled Trial",
-          "phase": "N/A",
-          "sponsor": "Sun Yat-sen University",
-          "countries": [
-            "China"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-11-30",
-          "status": "RECRUITING",
-          "enrollment": 129,
-          "url": "https://clinicaltrials.gov/study/NCT07964073"
-        },
-        {
-          "nct": "NCT07961564",
-          "title": "Changes in Heart Structure and Function After Sleeve Gastrectomy in Adults With Obesity",
-          "phase": "—",
-          "sponsor": "Van Training and Research Hospital",
-          "countries": [
-            "Turkey (Türkiye)"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-11-27",
-          "status": "RECRUITING",
-          "enrollment": 55,
-          "url": "https://clinicaltrials.gov/study/NCT07961564"
         }
       ]
     },
@@ -353,6 +358,50 @@
       "slug": "kidney",
       "label": "Kidney disease",
       "rows": [
+        {
+          "nct": "NCT07997080",
+          "title": "Multi-centRE Clinical Investigation With the NEokidney System With Closed-loop Dialysate Regeneration to Evaluate the Performance and Safety of Short Frequent HemoDialysis.",
+          "phase": "N/A",
+          "sponsor": "Nextkidney S.A.",
+          "countries": [
+            "Belgium",
+            "France",
+            "Netherlands"
+          ],
+          "n_countries": 3,
+          "first_posted": "2026-12-16",
+          "status": "RECRUITING",
+          "enrollment": 49,
+          "url": "https://clinicaltrials.gov/study/NCT07997080"
+        },
+        {
+          "nct": "NCT07997847",
+          "title": "Timing of Oral Iron Dosing in Adults Receiving Hemodialysis",
+          "phase": "N/A",
+          "sponsor": "Nicole Stoffel",
+          "countries": [
+            "South Africa"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-16",
+          "status": "RECRUITING",
+          "enrollment": 24,
+          "url": "https://clinicaltrials.gov/study/NCT07997847"
+        },
+        {
+          "nct": "NCT07993362",
+          "title": "Evaluation of Different Bedside Ultrasound Methods in the Assessment of Congestion During Continuous Renal Replacement Therapy",
+          "phase": "—",
+          "sponsor": "University Hospital of Limerick",
+          "countries": [
+            "Ireland"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-14",
+          "status": "RECRUITING",
+          "enrollment": 40,
+          "url": "https://clinicaltrials.gov/study/NCT07993362"
+        },
         {
           "nct": "NCT07983950",
           "title": "Preoperative Anemia and Iron Deficiency Subtypes in Major Abdominal Surgery",
@@ -366,6 +415,20 @@
           "status": "RECRUITING",
           "enrollment": 8000,
           "url": "https://clinicaltrials.gov/study/NCT07983950"
+        },
+        {
+          "nct": "NCT07984483",
+          "title": "Cardiovascular Comorbidities and Long-term Outcomes in Chronic Kidney Disease",
+          "phase": "—",
+          "sponsor": "First Affiliated Hospital Xi'an Jiaotong University",
+          "countries": [
+            "China"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-09",
+          "status": "RECRUITING",
+          "enrollment": 20000,
+          "url": "https://clinicaltrials.gov/study/NCT07984483"
         },
         {
           "nct": "NCT07977996",
@@ -410,20 +473,6 @@
           "url": "https://clinicaltrials.gov/study/NCT07954817"
         },
         {
-          "nct": "NCT07954297",
-          "title": "Using Virtual Reality Based Mindfulness and Self-Compassion to Improve Mental Health in Hemodialysis",
-          "phase": "N/A",
-          "sponsor": "McGill University Health Centre/Research Institute of the McGill University Health Centre",
-          "countries": [
-            "Canada"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-11-23",
-          "status": "RECRUITING",
-          "enrollment": 25,
-          "url": "https://clinicaltrials.gov/study/NCT07954297"
-        },
-        {
           "nct": "NCT07952711",
           "title": "ItaliVas: Long-Term Outcomes in ANCA-Associated Vasculitis",
           "phase": "—",
@@ -436,6 +485,20 @@
           "status": "RECRUITING",
           "enrollment": 900,
           "url": "https://clinicaltrials.gov/study/NCT07952711"
+        },
+        {
+          "nct": "NCT07954297",
+          "title": "Using Virtual Reality Based Mindfulness and Self-Compassion to Improve Mental Health in Hemodialysis",
+          "phase": "N/A",
+          "sponsor": "McGill University Health Centre/Research Institute of the McGill University Health Centre",
+          "countries": [
+            "Canada"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-11-23",
+          "status": "RECRUITING",
+          "enrollment": 25,
+          "url": "https://clinicaltrials.gov/study/NCT07954297"
         },
         {
           "nct": "NCT07947485",
@@ -464,62 +527,6 @@
           "status": "RECRUITING",
           "enrollment": 248,
           "url": "https://clinicaltrials.gov/study/NCT07945795"
-        },
-        {
-          "nct": "NCT07946068",
-          "title": "Aleniglipron Renal Impairment Study",
-          "phase": "Phase 1",
-          "sponsor": "Gasherbrum Bio, Inc., a wholly owned subsidiary of Structure Therapeutics",
-          "countries": [
-            "United States"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-11-18",
-          "status": "RECRUITING",
-          "enrollment": 16,
-          "url": "https://clinicaltrials.gov/study/NCT07946068"
-        },
-        {
-          "nct": "NCT07938034",
-          "title": "A Study of SYH2053 Injection in Participants With Renal Impairment Compared to Participants With Normal Renal Function",
-          "phase": "Phase 1",
-          "sponsor": "CSPC Zhongnuo Pharmaceutical (Shijiazhuang) Co., Ltd.",
-          "countries": [
-            "China"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-11-16",
-          "status": "RECRUITING",
-          "enrollment": 24,
-          "url": "https://clinicaltrials.gov/study/NCT07938034"
-        },
-        {
-          "nct": "NCT07935915",
-          "title": "Bone Deterioration After Kidney Transplantation Assessed by DXA and HR-pQCT",
-          "phase": "—",
-          "sponsor": "Medical University Innsbruck",
-          "countries": [
-            "Austria"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-11-13",
-          "status": "RECRUITING",
-          "enrollment": 100,
-          "url": "https://clinicaltrials.gov/study/NCT07935915"
-        },
-        {
-          "nct": "NCT07935980",
-          "title": "Intradialytic Benson's Relaxation Technique in Patients With Chronic Kidney Disease",
-          "phase": "N/A",
-          "sponsor": "Cairo University",
-          "countries": [
-            "Egypt"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-11-13",
-          "status": "RECRUITING",
-          "enrollment": 60,
-          "url": "https://clinicaltrials.gov/study/NCT07935980"
         }
       ]
     },
@@ -528,18 +535,46 @@
       "label": "Liver disease",
       "rows": [
         {
-          "nct": "NCT07983053",
-          "title": "Safety, Tolerability, Pharmacokinetics, and Preliminary Efficacy of SG12 in Healthy Adult Participants and HBeAg-Negative Patients With Chronic Hepatitis B",
-          "phase": "Phase 1",
-          "sponsor": "SicaGene BioScience Co., Ltd.",
+          "nct": "NCT07996690",
+          "title": "Bemnifosbuvir/Ruzasvir in Pediatric Participants With Hepatitis C Virus",
+          "phase": "Phase 2 / Phase 3",
+          "sponsor": "Atea Pharmaceuticals, Inc.",
           "countries": [
-            "China"
+            "United States"
           ],
           "n_countries": 1,
-          "first_posted": "2026-12-09",
+          "first_posted": "2026-12-16",
           "status": "RECRUITING",
-          "enrollment": 64,
-          "url": "https://clinicaltrials.gov/study/NCT07983053"
+          "enrollment": 50,
+          "url": "https://clinicaltrials.gov/study/NCT07996690"
+        },
+        {
+          "nct": "NCT07997158",
+          "title": "Association Between Intraoperative Hemodynamic Parameters and Myocardial Injury After Living Donor Liver Transplantation",
+          "phase": "—",
+          "sponsor": "Seoul National University Hospital",
+          "countries": [
+            "South Korea"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-16",
+          "status": "RECRUITING",
+          "enrollment": 1312,
+          "url": "https://clinicaltrials.gov/study/NCT07997158"
+        },
+        {
+          "nct": "NCT07993050",
+          "title": "Learning Curves for EUS-Guided Liver Biopsy and Portal Pressure Gradient Measurement",
+          "phase": "—",
+          "sponsor": "University Hospital Muenster",
+          "countries": [
+            "Germany"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-14",
+          "status": "RECRUITING",
+          "enrollment": 25,
+          "url": "https://clinicaltrials.gov/study/NCT07993050"
         },
         {
           "nct": "NCT07984470",
@@ -568,6 +603,20 @@
           "status": "RECRUITING",
           "enrollment": 23,
           "url": "https://clinicaltrials.gov/study/NCT07983313"
+        },
+        {
+          "nct": "NCT07983053",
+          "title": "Safety, Tolerability, Pharmacokinetics, and Preliminary Efficacy of SG12 in Healthy Adult Participants and HBeAg-Negative Patients With Chronic Hepatitis B",
+          "phase": "Phase 1",
+          "sponsor": "SicaGene BioScience Co., Ltd.",
+          "countries": [
+            "China"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-09",
+          "status": "RECRUITING",
+          "enrollment": 64,
+          "url": "https://clinicaltrials.gov/study/NCT07983053"
         },
         {
           "nct": "NCT07979738",
@@ -657,48 +706,6 @@
           "status": "RECRUITING",
           "enrollment": 30,
           "url": "https://clinicaltrials.gov/study/NCT07963332"
-        },
-        {
-          "nct": "NCT07946341",
-          "title": "A Study in Healthy Participants With Elevated LDL-C to Evaluate the Safety, Tolerability, Pharmacokinetics and Pharmacodynamics of CS060380",
-          "phase": "Phase 1",
-          "sponsor": "Cascade Pharmaceuticals, Inc",
-          "countries": [
-            "United States"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-11-18",
-          "status": "RECRUITING",
-          "enrollment": 30,
-          "url": "https://clinicaltrials.gov/study/NCT07946341"
-        },
-        {
-          "nct": "NCT07944482",
-          "title": "A Study on the Pharmacokinetics and Safety of GST-HG141 Tablets in Participants With Hepatic Impairment and Normal Liver Function",
-          "phase": "Phase 1",
-          "sponsor": "Fujian Akeylink Biotechnology Co., Ltd.",
-          "countries": [
-            "China"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-11-18",
-          "status": "RECRUITING",
-          "enrollment": 24,
-          "url": "https://clinicaltrials.gov/study/NCT07944482"
-        },
-        {
-          "nct": "NCT07929805",
-          "title": "ACT201 Injection in Participants With Chronic Hepatitis B on Nucleos(t)Ide Analog Therapy - Phase Ib",
-          "phase": "Phase 1",
-          "sponsor": "Xiamen Amoytop Biotech Co., Ltd.",
-          "countries": [
-            "China"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-11-10",
-          "status": "RECRUITING",
-          "enrollment": 40,
-          "url": "https://clinicaltrials.gov/study/NCT07929805"
         }
       ]
     }

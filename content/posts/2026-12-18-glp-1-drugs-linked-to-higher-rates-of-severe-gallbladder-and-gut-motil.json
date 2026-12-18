@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-18-glp-1-drugs-linked-to-higher-rates-of-severe-gallbladder-and-gut-motil",
+  "headline": "GLP-1 drugs linked to higher rates of severe gallbladder and gut motility events in US claims study",
+  "seo_title": "GLP-1RAs and severe gallbladder, GI motility events",
+  "dek": "A target trial emulation of US commercial claims found higher rates of severe gallbladder events with GLP-1 receptor agonists than with several comparator drugs, but no increase in pancreatitis hospitalisations.",
+  "body": "Adults starting glucagon-like peptide-1 receptor agonists (GLP-1RAs) had higher rates of severe gallbladder and gastrointestinal (GI) motility events than those starting some alternative therapies, according to a study in Diabetes, Obesity & Metabolism.\n\nThe researchers used US commercial claims data from 2017 to 2022 to emulate two indication-specific target trials in new users aged 18 to 65. For type 2 diabetes, GLP-1RAs were compared with sodium-glucose cotransporter 2 inhibitors (SGLT2i) and dipeptidyl peptidase-4 inhibitors (DPP4i). For weight management, they were compared with bupropion-naltrexone and phentermine-topiramate. Adjusted hazard ratios (aHRs) were estimated using inverse probability of treatment weighting. Pancreatitis hospitalisations were a secondary endpoint.\n\nIn type 2 diabetes, severe gallbladder events occurred at 6.1 per 1,000 person-years with GLP-1RAs versus 4.7 with SGLT2i (aHR 1.20, 95% CI 1.08-1.34). The estimate versus DPP4i was closer to the null (6.3 vs 5.4; aHR 1.06, 0.94-1.19). Severe GI motility events were more frequent with GLP-1RAs than with SGLT2i (aHR 1.24, 1.07-1.42) and DPP4i (aHR 1.24, 1.07-1.45).\n\nIn obesity, gallbladder event rates were 10.6 per 1,000 person-years with GLP-1RAs versus 6.1 with bupropion-naltrexone (aHR 1.67, 1.19-2.35), and 10.8 versus 3.7 with phentermine-topiramate (aHR 2.48, 1.28-4.82). Motility estimates in obesity were imprecise. No increased risk of pancreatitis hospitalisations was observed.\n\nThe authors concluded that gallbladder associations were most consistent for cholelithiasis and varied by comparator, and that severe GI motility events were higher in type 2 diabetes during observed treatment.",
+  "key_quote": "No increased risk of pancreatitis hospitalizations was observed.",
+  "tags": [
+    "glp-1",
+    "type-2",
+    "obesity",
+    "diabetes",
+    "therapeutics"
+  ],
+  "people": [
+    "Alin Kalayjian",
+    "Gregory L Peck",
+    "Kamika R Reynolds"
+  ],
+  "for_patients": "A study of US insurance claims found that people starting GLP-1 medicines had higher rates of severe gallbladder and gut movement problems than those starting some other drugs. It found no increased risk of hospital stays for pancreatitis.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-18T05:10:00+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43206163/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43206163",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43206163/",
+    "title": "Risk of Severe Gastrointestinal Events in Commercially Insured Patients Initiating GLP-1RAs for Diabetes Mellitus and Obesity: A Target Trial Emulation Study.",
+    "author_name": "Alin Kalayjian, Gregory L Peck, Kamika R Reynolds et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-17T00:00:00+00:00",
+    "extra": {
+      "journal": "Diabetes, obesity & metabolism",
+      "doi": "10.1111/dom.71703",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Alin Kalayjian"
+    }
+  },
+  "status": "ready"
+}

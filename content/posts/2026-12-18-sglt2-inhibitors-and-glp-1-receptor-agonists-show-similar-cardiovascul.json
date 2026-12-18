@@ -1,0 +1,51 @@
+{
+  "slug": "2026-12-18-sglt2-inhibitors-and-glp-1-receptor-agonists-show-similar-cardiovascul",
+  "headline": "SGLT2 inhibitors and GLP-1 receptor agonists show similar cardiovascular outcomes added to metformin in Chinese study",
+  "seo_title": "SGLT2i vs GLP-1RA added to metformin: similar CV outcomes",
+  "dek": "A target trial emulation in Beijing found no between-class difference in cardiovascular or mortality outcomes once background therapy was aligned in metformin-treated adults with type 2 diabetes.",
+  "body": "Adding an SGLT2 inhibitor or a GLP-1 receptor agonist to metformin produced similar cardiovascular and mortality outcomes in adults with type 2 diabetes, according to a study in Diabetes, Obesity & Metabolism. The authors, led by Suijun Tong, Yuchang Zhou and Qi Pan, noted that no randomised trial has compared the two classes directly.\n\nThe researchers emulated a two-arm target trial using linked Beijing electronic medical records and the National Mortality Surveillance System, covering 2016 to 2024. Eligible patients were adults with type 2 diabetes on metformin who received a first SGLT2 inhibitor or GLP-1 receptor agonist prescription between 2020 and 2023. Measured covariates were balanced by overlap weighting. Because background use of the comparator class differed between arms, the primary comparison was restricted to patients receiving metformin plus exactly one newer class.\n\nIn that restricted cohort of 84,480 patients, the 3-year risk of the expanded cardiovascular composite was 7.78% with an SGLT2 inhibitor and 7.83% with a GLP-1 receptor agonist (hazard ratio 1.00; 95% CI 0.92-1.08). Three-point MACE (HR 0.95; 95% CI 0.84-1.07), cardiovascular death (HR 1.01; 95% CI 0.81-1.27), kidney disease death (HR 0.71; 95% CI 0.37-1.37) and all-cause death (HR 0.91; 95% CI 0.77-1.07) did not differ between classes.\n\nIn the full cohort, estimates appeared to differ: the composite HR was 1.07 (95% CI 1.02-1.13) and the mortality HR was 0.85 (95% CI 0.75-0.96). The authors attributed this to confounding from asymmetric background use of the comparator class (46.7% versus 10.1%; interaction p < 0.001). They concluded that once background therapy was aligned, no clinically meaningful between-class difference remained, and that apparent separation in routine practice reflects background treatment composition rather than intrinsic class effects.",
+  "key_quote": "apparent separation in routine practice reflects background treatment composition, not intrinsic class effects",
+  "tags": [
+    "type-2",
+    "glp-1",
+    "cardiometabolic",
+    "therapeutics"
+  ],
+  "people": [
+    "Suijun Tong",
+    "Yuchang Zhou",
+    "Qi Pan"
+  ],
+  "for_patients": "A large study of adults with type 2 diabetes on metformin in Beijing found similar heart-related and death outcomes whether an SGLT2 inhibitor or a GLP-1 receptor agonist was added. It was an analysis of health records, not a randomised trial.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-18T05:09:49+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43206297/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43206297",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43206297/",
+    "title": "Cardiovascular and Mortality Outcomes After Adding an SGLT2 Inhibitor Versus a GLP-1 Receptor Agonist in Metformin-Treated Type 2 Diabetes: A Target Trial Emulation in China.",
+    "author_name": "Suijun Tong, Yuchang Zhou, Qi Pan et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-17T00:00:00+00:00",
+    "extra": {
+      "journal": "Diabetes, obesity & metabolism",
+      "doi": "10.1111/dom.71692",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Suijun Tong"
+    }
+  },
+  "status": "ready"
+}

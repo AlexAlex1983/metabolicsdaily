@@ -1,0 +1,53 @@
+{
+  "slug": "2026-12-14-cgm-lowers-hba1c-in-primary-care-patients-with-insulin-treated-type-2",
+  "headline": "CGM lowers HbA1c in primary care patients with insulin-treated type 2 diabetes, GluCoCare trial finds",
+  "seo_title": "CGM lowers HbA1c in primary care type 2 diabetes trial",
+  "dek": "The GluCoCare randomised trial of 360 patients found continuous glucose monitoring improved glycaemia in routine primary care, with the greatest benefit among basal-bolus insulin users.",
+  "body": "Continuous glucose monitoring (CGM) produced sustained glycaemic benefits in routine primary care management of type 2 diabetes, according to the GluCoCare trial published in the Annals of Internal Medicine. The greatest improvements were seen in patients using basal-bolus insulin.\n\nThe trial randomised 360 patients across 50 US primary care clinics to CGM or conventional fingerstick blood glucose monitoring. Participants were aged 18-75 years, had an HbA1c of 7.5-12% and were using insulin but not CGM at enrolment. Mean baseline HbA1c was 8.8%, and about two-thirds used basal insulin alone.\n\nClinicians received one hour of training in their allocated monitoring strategy. Patients stayed with their usual care teams, and researchers gave no additional support with insulin dose adjustment. Lead author Dr Thomas Martens, medical director of the International Diabetes Center at HealthPartners Institute, and colleagues said the overall HbA1c improvement was similar to that seen in efficacy studies in research settings.\n\nSensor-related adverse events, including rash, discomfort and bleeding, affected 11% of CGM users. All but one managed these without medical evaluation or prescription medication. Average daily insulin doses changed little in either group over 12 months, and glucose levels stayed above target.\n\nAlmost one-third of fingerstick participants with available adherence data crossed over to CGM, which the researchers said may have diluted the treatment effect. When the analysis was limited to patients who adhered to their assigned strategy, the additional HbA1c reduction with CGM rose from 0.33 to 0.46 percentage points.\n\nThe researchers called for research into clinical decision-support tools to help primary care clinicians improve insulin titration and reduce clinical inertia.",
+  "key_quote": "significant opportunity to further improve glucose levels with optimised training and implementation of technology in primary care settings",
+  "tags": [
+    "type-2",
+    "diabetes",
+    "trial",
+    "primary-care",
+    "digital-health"
+  ],
+  "people": [
+    "Thomas Martens"
+  ],
+  "for_patients": "A US trial of 360 people with type 2 diabetes using insulin found that continuous glucose monitoring lowered HbA1c more than fingerstick testing in routine primary care. The biggest gains were in people on basal-bolus insulin.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-14T08:09:09+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://thelimbic.com/endocrinology/cgm-cuts-hba1c-in-primary-care-t2d-trial/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:bf946c92bd8af9f4",
+    "source": "rss",
+    "url": "https://thelimbic.com/endocrinology/cgm-cuts-hba1c-in-primary-care-t2d-trial/",
+    "title": "CGM cuts HbA1c in primary care T2D trial",
+    "author_name": "the limbic",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-14T04:18:20+00:00",
+    "extra": {
+      "feed": "Google News — diabetes devices",
+      "page_fetched": true
+    }
+  },
+  "status": "published",
+  "published_at": "2026-12-14T09:00:17+00:00",
+  "shared": {
+    "x": "2132400517234217086",
+    "x_at": "2026-12-14T09:01:16+00:00",
+    "linkedin": "make",
+    "linkedin_at": "2026-12-14T09:02:28+00:00"
+  }
+}

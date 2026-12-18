@@ -7,7 +7,8 @@ story (og:image / twitter:image) shown as a small, credited thumbnail that links
   copyright/credit fields inside the image file. Agencies license their photos and do pursue claims.
 - Saved at full card size (cover-cropped to 1200x630, JPEG) in content/source-pics/<slug>.jpg with a credit line
   naming the publisher. The share card (og:image of our page, LinkedIn/X posts) uses the same picture
-  as it is, exactly as on the article page; LinkedIn posts add "Picture: <publisher>" (Alex, 9 Dec 2026).
+  as it is, exactly as on the article page; the credit line stays on the article page only;
+  LinkedIn posts carry no "Picture:" line (Alex, 11 Dec 2026).
 - Skipped for PubMed, X and LinkedIn sources, generic logos, tiny pictures and any domain in
   settings source_pictures.never_domains (publishers who ask us not to use their pictures).
 - No picture -> the plain branded card, as before.
@@ -35,7 +36,7 @@ STATE = ROOT / "data" / "source_pics.json"
 SIZE = (1200, 630)           # same size as our cards (Alex, 9 Dec 2026: not small)
 MIN_W, MIN_H = 400, 200
 VERSION = 2                  # bump to re-check every article (2: agency check + card size, 9 Dec 2026)
-SKIP_SOURCES = {"pubmed", "x", "linkedin", "qa", "story"}
+SKIP_SOURCES = {"pubmed", "x", "linkedin", "qa", "story", "review"}
 SKIP_HOSTS = ("pubmed.ncbi.nlm.nih.gov", "ncbi.nlm.nih.gov", "news.google.com", "doi.org", "x.com",
               "twitter.com", "linkedin.com", "youtube.com", "youtu.be")
 GENERIC = re.compile(r"(?i)(logo|favicon|default[-_]?(share|og|image)|placeholder|site[-_]?image|"

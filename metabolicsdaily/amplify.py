@@ -100,6 +100,9 @@ def x_text(rec: dict, url: str, cfg: dict, site: dict | None = None) -> str:
         if t in HASHTAGS and HASHTAGS[t] not in hashtags:
             hashtags.append(HASHTAGS[t])
     hashtags = hashtags[: int(cfg.get("x_hashtags", 2))]
+    if rec.get("kind") == "review" and not with_links:   # The Week in Review: numbered story list
+        from .week_review import x_text as review_x_text
+        return review_x_text(rec, [tags] + hashtags if tags else hashtags)
 
     from .util import signup_line
     signup = signup_line("x") if with_links else ""   # "Free weekly digest: <link>"; the article link stays last (it makes the card)

@@ -1,0 +1,55 @@
+{
+  "slug": "2026-12-15-shbg-linked-to-prevalent-and-incident-masld-in-men-testosterone-associ",
+  "headline": "SHBG linked to prevalent and incident MASLD in men; testosterone association holds only for prevalent disease",
+  "seo_title": "SHBG and testosterone linked to MASLD in men",
+  "dek": "A multi-cohort study found sex hormone-binding globulin was independently associated with prevalent and incident MASLD in men, while testosterone's inverse link persisted only for prevalent disease.",
+  "body": "Researchers have examined how sex hormones and sex hormone-binding globulin (SHBG) relate to metabolic dysfunction-associated steatotic liver disease (MASLD) in men. The multi-cohort study, by Wenfei Duan, Linshan Zhang, Xiaopeng Zhu and colleagues, was published in Diabetes, Obesity & Metabolism.\n\nThe analysis drew on three male cohorts: the UK Biobank (209,386 men for prevalent MASLD analyses and 3,411 baseline MASLD-free men for incident MASLD analyses), a FibroScan cohort of 1,585 men, and a biopsy-based MASLD cohort of 214 men. Prevalent MASLD was defined as a fatty liver index of 60 or above. Incident MASLD was defined as a baseline index below 30 with a follow-up proton density fat fraction of 5.2% or higher. Severe steatosis was defined as controlled attenuation parameter S3 or histologic Grade 3.\n\nAccording to the study, testosterone was inversely associated with prevalent MASLD, and the association persisted after mutual adjustment for SHBG. The inverse association with incident MASLD, however, was attenuated to non-significance after adjusting for SHBG. SHBG was inversely linked to both prevalent and incident MASLD.\n\nIn the single-centre cohorts, testosterone was inversely associated with severe steatosis, while the estradiol-to-testosterone (E2/T) ratio was positively associated with it. Estradiol alone showed no association.\n\nIn exploratory analyses of liver stiffness measurement (LSM)-defined fibrosis, testosterone showed no significant association after adjustment for CAP. The E2/T ratio was associated with continuous LSM and with LSM of 9.0 kPa or higher, but not with LSM of 8.0 kPa or higher. The authors concluded that E2/T showed heterogeneous fibrosis associations.",
+  "key_quote": "SHBG was independently associated with prevalent and incident MASLD in men, while testosterone's inverse association persisted only for prevalent MASLD after adjustment for SHBG.",
+  "tags": [
+    "masld",
+    "liver",
+    "cardiometabolic"
+  ],
+  "people": [
+    "Wenfei Duan",
+    "Linshan Zhang",
+    "Xiaopeng Zhu"
+  ],
+  "for_patients": "A study of men in several groups found that lower levels of a blood protein called SHBG were linked to fatty liver disease (MASLD). Lower testosterone was also linked to existing fatty liver disease. The study shows association, not cause.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-15T05:10:28+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43187426/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43187426",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43187426/",
+    "title": "Association of Sex Hormones and Sex Hormone-Binding Globulin With Metabolic Dysfunction-Associated Steatotic Liver Disease in Men: A Multi-Cohort Study.",
+    "author_name": "Wenfei Duan, Linshan Zhang, Xiaopeng Zhu et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-14T00:00:00+00:00",
+    "extra": {
+      "journal": "Diabetes, obesity & metabolism",
+      "doi": "10.1111/dom.71678",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Wenfei Duan"
+    }
+  },
+  "status": "published",
+  "published_at": "2026-12-15T14:00:24+00:00",
+  "shared": {
+    "linkedin": "make",
+    "linkedin_at": "2026-12-15T14:02:40+00:00"
+  }
+}

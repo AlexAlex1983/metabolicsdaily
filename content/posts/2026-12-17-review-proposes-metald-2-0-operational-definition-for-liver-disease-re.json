@@ -1,0 +1,57 @@
+{
+  "slug": "2026-12-17-review-proposes-metald-2-0-operational-definition-for-liver-disease-re",
+  "headline": "Review proposes 'MetALD 2.0' operational definition for liver disease research and trials",
+  "seo_title": "MetALD 2.0: proposed definition for liver disease trials",
+  "dek": "Authors writing in Hepatology propose defining MetALD by two measured axes, alcohol and metabolic risk, to guide clinical enrolment, stratification and trial design.",
+  "body": "A review published in Hepatology proposes an operational definition called MetALD 2.0 for use in the clinic, research and clinical trials. The authors, including Brian P Lee, Juan Pablo Arab and Aleksander Krag, say MetALD should be treated as a position on the steatotic liver disease (SLD) continuum defined by two measured axes, and not necessarily as a separate disease.\n\nMetALD was introduced in the 2023 SLD nomenclature for patients in whom both cardiometabolic risk factors and alcohol contribute to liver disease. According to the review, the category has been widely adopted, but the nomenclature sets average intake thresholds without guidance on how alcohol should be measured, over what period, or how drinking patterns, duration of heavy use and objective biomarkers should be incorporated. The authors note that since 2023 MetALD has been excluded from MASH trials by alcohol thresholds and, increasingly, from ALD trials because sponsors are asked to study the two populations separately.\n\nUnder the proposed definition, the alcohol axis is quantified over the preceding 90 days using timeline follow-back. Binge episodes and duration of heavy drinking are recorded separately, and phosphatidylethanol (PEth) is used for corroboration. The metabolic axis is weighted toward diabetes and obesity. The authors state that current evidence has not established that MetALD and ALD differ biologically, and that the definition is meant to describe a patient for enrolment and stratification rather than necessarily create a third trial population.\n\nThree trial designs follow from the recommendations. The authors recommend that MASH trials and ALD trials each expand eligibility to include patients with MetALD. Because MetALD is more common than first recognised, they also propose MetALD-only trials with a clinical outcome endpoint as an option. The review closes by outlining the research needed to validate the components of the definition.",
+  "key_quote": "MetALD is a position on the SLD continuum defined by two measured axes and not necessarily a separate disease.",
+  "tags": [
+    "masld",
+    "liver",
+    "trial",
+    "guidelines",
+    "diagnostics"
+  ],
+  "people": [
+    "Brian P Lee",
+    "Juan Pablo Arab",
+    "Aleksander Krag"
+  ],
+  "for_patients": "Researchers have proposed a clearer way to describe people whose liver disease is linked to both alcohol and metabolic problems such as diabetes and obesity. The aim is to help include these patients in clinical trials.",
+  "category": "research",
+  "score": 8.0,
+  "created_at": "2026-12-17T17:10:39+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43202878/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43202878",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43202878/",
+    "title": "Refining the definition of MetALD 2.0 for the clinic, research, and clinical trials.",
+    "author_name": "Brian P Lee, Juan Pablo Arab, Aleksander Krag et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-17T00:00:00+00:00",
+    "extra": {
+      "journal": "Hepatology (Baltimore, Md.)",
+      "doi": "10.1097/HEP.0000000000001939",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Brian P Lee"
+    }
+  },
+  "status": "published",
+  "published_at": "2026-12-17T20:00:19+00:00",
+  "shared": {
+    "linkedin": "make",
+    "linkedin_at": "2026-12-17T20:03:23+00:00"
+  }
+}

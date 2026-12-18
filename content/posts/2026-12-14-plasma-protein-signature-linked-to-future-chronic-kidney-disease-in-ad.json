@@ -1,0 +1,57 @@
+{
+  "slug": "2026-12-14-plasma-protein-signature-linked-to-future-chronic-kidney-disease-in-ad",
+  "headline": "Plasma protein signature linked to future chronic kidney disease in adults with type 2 diabetes",
+  "seo_title": "Plasma proteins linked to future CKD in type 2 diabetes",
+  "dek": "A UK Biobank analysis of 1,715 adults found 449 baseline plasma proteins associated with incident chronic kidney disease, though added predictive value was statistically uncertain.",
+  "body": "Researchers have identified a baseline plasma protein signature associated with later chronic kidney disease (CKD) in adults with type 2 diabetes, according to a study in Cardiovascular Diabetology.\n\nThe team, led by Wenhong Liu, Yuxin Hong and Hao Yan, analysed 1,715 adults with type 2 diabetes who were free of CKD at baseline and had plasma proteomic profiling in the UK Biobank Pharma Proteomics Project. Cox models assessed 2,920 baseline plasma proteins against incident CKD over a median follow-up of 14.6 years.\n\nDuring follow-up, 262 participants developed CKD. After false discovery rate correction, 449 proteins were associated with CKD risk. Their baseline abundance showed graded patterns according to the timing of future CKD. The proteins were enriched in immune activation, receptor signalling, cytokine-related and extracellular matrix pathways, with network hubs including TNF, EGFR and IL10.\n\nThe authors also tested whether proteins improved prediction beyond clinical variables. The C-index was 0.715 for the clinical model, rising to 0.732 with selected proteins and 0.741 with a protein risk score. The authors noted that these differences were numerically higher but statistically uncertain.\n\nExploratory Mendelian randomisation, colocalisation and translational annotation were used to prioritise candidate proteins for further investigation. The authors concluded that the findings support continued investigation of plasma proteomics as a complementary source of information for earlier CKD risk assessment.",
+  "key_quote": "Adding selected proteins or a protein risk score to clinical variables yielded numerically higher C-index from 0.715 to 0.732 and 0.741, respectively",
+  "tags": [
+    "type-2",
+    "ckd",
+    "kidney",
+    "diagnostics",
+    "diabetes"
+  ],
+  "people": [
+    "Wenhong Liu",
+    "Yuxin Hong",
+    "Hao Yan"
+  ],
+  "for_patients": "Researchers found blood protein patterns in adults with type 2 diabetes that were linked to developing kidney disease years later. The proteins did not clearly improve risk prediction, and more research is needed.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-14T05:10:38+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43173479/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43173479",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43173479/",
+    "title": "Prediagnostic plasma proteomic signatures associated with incident chronic kidney disease in type 2 diabetes.",
+    "author_name": "Wenhong Liu, Yuxin Hong, Hao Yan et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-09-28T00:00:00+00:00",
+    "extra": {
+      "journal": "Cardiovascular diabetology",
+      "doi": "10.1186/s12933-026-03379-7",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Wenhong Liu"
+    }
+  },
+  "status": "published",
+  "published_at": "2026-12-14T10:00:26+00:00",
+  "shared": {
+    "linkedin": "make",
+    "linkedin_at": "2026-12-14T10:02:32+00:00"
+  }
+}

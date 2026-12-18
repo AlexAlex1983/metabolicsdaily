@@ -1,0 +1,56 @@
+{
+  "slug": "2026-12-16-semaglutide-or-tirzepatide-linked-to-33-lower-risk-of-new-obstructive",
+  "headline": "Semaglutide or tirzepatide linked to 33% lower risk of new obstructive sleep apnoea in older adults with obesity",
+  "seo_title": "Semaglutide, tirzepatide linked to lower sleep apnoea risk",
+  "dek": "A retrospective Medicare cohort study found adults aged 65 and over who started semaglutide or tirzepatide had a lower hazard of incident obstructive sleep apnoea than those on no anti-obesity medication.",
+  "body": "Older adults with obesity who started semaglutide or tirzepatide had a lower risk of being diagnosed with obstructive sleep apnoea (OSA) than those who started no anti-obesity medication, according to a study published in Obesity.\n\nThe retrospective cohort study used linked Medicare claims and electronic medical records from 2022 to 2024. It included adults aged 65 years or older with obesity: 23,796 who initiated semaglutide, a GLP-1 receptor agonist, or tirzepatide, a dual GLP-1/GIP receptor agonist, and 153,380 who initiated no anti-obesity medication (AOM). Incident OSA was identified using ICD-10-CM code G47.33. The cohorts were matched 1:1 by propensity score, and Cox proportional hazards models were used to estimate adjusted hazard ratios (HRs).\n\nStarting an AOM was associated with a 33% lower hazard of incident OSA compared with no AOM (HR, 0.67; 95% CI, 0.64-0.69). The authors found no significant difference between semaglutide and tirzepatide (HR, 1.07; 95% CI, 0.96-1.19). BMI class did not modify the association, either for AOM versus no AOM (p = 0.82) or for semaglutide versus tirzepatide (p = 0.55).\n\nThe authors, led by Marjan Zakeri, Samuel Wagner and Erdem Baser, concluded that initiation of semaglutide or tirzepatide was linked to a substantially lower OSA risk, with no evidence of differential effects by BMI or between the two agents. They wrote that the findings support further evaluation of AOMs in OSA prevention strategies for older adults with obesity.",
+  "key_quote": "Initiation of semaglutide or tirzepatide was linked to a substantially lower OSA risk, with no evidence of differential effects by BMI or between agents.",
+  "tags": [
+    "obesity",
+    "glp-1",
+    "therapeutics",
+    "cardiometabolic"
+  ],
+  "people": [
+    "Marjan Zakeri",
+    "Samuel Wagner",
+    "Erdem Baser"
+  ],
+  "for_patients": "A large study of older adults with obesity found that those who started semaglutide or tirzepatide were less likely to be diagnosed with obstructive sleep apnoea than those who started no weight-loss medication. The study was observational, so it cannot prove cause.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-16T11:10:41+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43191494/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43191494",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43191494/",
+    "title": "Beyond Weight Loss: Initiation of Semaglutide or Tirzepatide and the Risk of Incident Obstructive Sleep Apnea in Older Adults.",
+    "author_name": "Marjan Zakeri, Samuel Wagner, Erdem Baser et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-15T00:00:00+00:00",
+    "extra": {
+      "journal": "Obesity (Silver Spring, Md.)",
+      "doi": "10.1002/oby.70335",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Marjan Zakeri"
+    }
+  },
+  "status": "published",
+  "published_at": "2026-12-16T16:30:22+00:00",
+  "shared": {
+    "linkedin": "make",
+    "linkedin_at": "2026-12-16T17:02:55+00:00"
+  }
+}

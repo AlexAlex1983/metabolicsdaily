@@ -1,0 +1,59 @@
+{
+  "slug": "2026-12-15-lay-diabetes-navigator-did-not-significantly-improve-advanced-technolo",
+  "headline": "Lay diabetes navigator did not significantly improve advanced technology use in type 1 diabetes, trial finds",
+  "seo_title": "Diabetes navigator does not improve technology use in T1D",
+  "dek": "In the IMPACT randomised trial of 148 children and adults, 64.4% of the navigator group and 53.3% of the usual care group progressed in technology use, a non-significant difference.",
+  "body": "A lay diabetes navigator did not significantly increase the use of advanced diabetes technologies (ADTs) among people with type 1 diabetes, according to the IMPACT randomised clinical trial published in JAMA Network Open.\n\nThe study enrolled 74 children aged 5-20 years and 74 adults aged 21-75 years between 13 February and 4 December 2024. Participants had a Diabetes Technology Utilization Score (DTUS) of 3 or less on a 0-4 scale, where higher scores indicate better ADT use, and a plan to optimise their use. They were randomised to a navigator, described as a technology liaison offering personalised guidance, troubleshooting and education for six months after ADT initiation, or to usual care. The primary outcome was an increase in DTUS at three months.\n\nOverall, 58.8% of patients (87 of 148) progressed in ADT use. In the navigator group, 47 of 73 (64.4%) progressed, compared with 40 of 75 (53.3%) in the usual care group; in adjusted analysis the difference was not significant (P = .14).\n\nPatients new to ADTs had higher odds of a DTUS increase (odds ratio 2.23, 1.01-4.92; P = .048), while those with higher baseline HbA1c had lower odds (OR 0.77, 0.61-0.96; P = .02). The authors concluded that the findings highlight the importance of early technology discussions between patients and clinicians. The trial is registered at ClinicalTrials.gov (NCT06229236).",
+  "key_quote": "most participants progressed in ADT use, but a lay diabetes navigator did not improve ADT use",
+  "tags": [
+    "type-1",
+    "diabetes",
+    "technology",
+    "trial",
+    "digital-health"
+  ],
+  "people": [
+    "Neha Parimi",
+    "Daniel Zade",
+    "Lee Bromberger"
+  ],
+  "for_patients": "In a trial of children and adults with type 1 diabetes, extra support from a non-clinical diabetes navigator did not significantly increase use of diabetes technology such as glucose monitors and insulin pumps. People new to these devices were more likely to progress in using them.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-15T05:10:18+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43185229/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43185229",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43185229/",
+    "title": "A Diabetes Navigator and Use of Advanced Diabetes Technologies in Type 1 Diabetes: The IMPACT Randomized Clinical Trial.",
+    "author_name": "Neha Parimi, Daniel Zade, Lee Bromberger et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "extra": {
+      "journal": "JAMA network open",
+      "doi": "10.1001/jamanetworkopen.2026.48988",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Neha Parimi"
+    }
+  },
+  "status": "published",
+  "published_at": "2026-12-15T08:00:16+00:00",
+  "shared": {
+    "x": "2132747874874069308",
+    "x_at": "2026-12-15T08:01:32+00:00",
+    "linkedin": "make",
+    "linkedin_at": "2026-12-15T08:02:46+00:00"
+  }
+}

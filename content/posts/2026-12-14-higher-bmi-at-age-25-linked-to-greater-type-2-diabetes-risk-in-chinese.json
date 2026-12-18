@@ -1,0 +1,58 @@
+{
+  "slug": "2026-12-14-higher-bmi-at-age-25-linked-to-greater-type-2-diabetes-risk-in-chinese",
+  "headline": "Higher BMI at age 25 linked to greater type 2 diabetes risk in Chinese adults, cohort study finds",
+  "seo_title": "Early adulthood BMI and type 2 diabetes risk in China",
+  "dek": "A cohort study of 13,285 adults in Sichuan found each 1 kg/m2 higher BMI at age 25 was associated with a 5% higher risk of type 2 diabetes.",
+  "body": "Higher body mass index (BMI) in early adulthood is associated with an increased risk of type 2 diabetes later in life among Chinese adults, according to a prospective cohort study published in Diabetes, Obesity & Metabolism.\n\nThe researchers, led by Yajie Li, Xun He and Shiyi Li, used data from the Sichuan site of the China Multi-Ethnic Cohort, which included participants aged 35 to 70 years. Early adulthood BMI was based on recalled weight at age 25. Incident type 2 diabetes was identified through health databases and active follow-up. The team used Fine-Gray competing risk models, with death as the competing event, to estimate subdistribution hazard ratios (SHR).\n\nAmong 13,285 participants, 489 incident cases of type 2 diabetes occurred over 6.1 years. Each 1 kg/m2 higher early adulthood BMI was associated with a 5% higher risk (SHR 1.05, 95% CI 1.01-1.09), and the association was non-linear (p < 0.001). Early adulthood obesity was associated with an SHR of 1.77 (95% CI 1.11-2.81) compared with underweight or normal weight. In trajectory analyses, sustained obesity from early adulthood carried the highest risk.\n\nThe authors also examined whether a healthy lifestyle score modified the association. They detected no multiplicative interaction (p for interaction = 0.413), but did observe a positive additive interaction (RERI = 0.017, 95% CI 0.002-0.039). They concluded that higher BMI and an unhealthy lifestyle may synergistically amplify absolute risk, and that prioritising weight management in young adulthood is essential for prevention.",
+  "key_quote": "Higher early adulthood BMI is associated with increased T2DM risk in Chinese adults, highest among those who remain obese.",
+  "tags": [
+    "type-2",
+    "diabetes",
+    "obesity",
+    "nutrition"
+  ],
+  "people": [
+    "Yajie Li",
+    "Xun He",
+    "Shiyi Li"
+  ],
+  "for_patients": "A study of more than 13,000 Chinese adults found that those with a higher body weight at age 25 were more likely to develop type 2 diabetes later, especially if they stayed obese. The study shows an association, not proof of cause.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-14T05:10:21+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43181452/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43181452",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43181452/",
+    "title": "Early Adulthood BMI and Risk of Type 2 Diabetes in Chinese Adults: A Prospective Cohort Study.",
+    "author_name": "Yajie Li, Xun He, Shiyi Li et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-13T00:00:00+00:00",
+    "extra": {
+      "journal": "Diabetes, obesity & metabolism",
+      "doi": "10.1111/dom.71676",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Yajie Li"
+    }
+  },
+  "status": "published",
+  "published_at": "2026-12-14T08:00:13+00:00",
+  "shared": {
+    "x": "2132385348533543099",
+    "x_at": "2026-12-14T08:00:59+00:00",
+    "linkedin": "make",
+    "linkedin_at": "2026-12-14T08:02:13+00:00"
+  }
+}

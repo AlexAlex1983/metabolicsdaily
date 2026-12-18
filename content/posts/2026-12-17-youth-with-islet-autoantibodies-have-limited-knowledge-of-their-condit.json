@@ -1,0 +1,56 @@
+{
+  "slug": "2026-12-17-youth-with-islet-autoantibodies-have-limited-knowledge-of-their-condit",
+  "headline": "Youth with islet autoantibodies have limited knowledge of their condition, Australian interview study finds",
+  "seo_title": "Islet autoimmunity: youth education gaps in type 1 diabetes",
+  "dek": "Interviews with 116 Australian youth, caregivers and clinicians point to a staged, developmentally tailored education model after islet autoantibody detection.",
+  "body": "Young people monitored for islet autoimmunity generally have limited knowledge of it, according to a qualitative study published in Diabetologia. The authors say youths' perspectives on screening and monitoring had not previously been explored or compared with those of caregivers and healthcare professionals.\n\nThe researchers interviewed 116 Australian participants: 35 youth aged 9-18 years with islet autoantibodies, 49 caregivers of affected youth and 32 healthcare professionals. Youth had been monitored for a median of 109 months, about nine years. All but one family had a relative with clinical type 1 diabetes. Healthcare professionals had a median of 13 years of type 1 diabetes clinical experience. Reflexive thematic analysis was used.\n\nSix themes emerged: incomplete youth knowledge of islet autoimmunity; the influence of family history and proband experience on knowledge; the importance of addressing misunderstandings and informational needs; monitoring as preparation for clinical type 1 diabetes; becoming knowledgeable about modifying the course of the disease; and preferred ways of receiving information.\n\nParticipants identified gaps around the risk of clinical type 1 diabetes, signs and symptoms, glucose monitoring, insulin initiation and diabetes management, dietary and lifestyle changes, and intervention trials and treatments. They said family experience of type 1 diabetes and the youth's age affected what people needed to know.\n\nThe authors conclude that the findings support a staged, psychologically informed education model after autoantibody detection. It should address misconceptions, particularly about risk, glucose monitoring, insulin initiation, future self-management and measures to delay progression. Education for youth should be developmentally tailored and revisited over time. They describe as a key new finding that youth up to 18 years have substantial educational needs, requiring approaches that differ from those for caregivers.",
+  "key_quote": "youth up to 18 years of age had substantial educational needs, requiring approaches that differ from those for caregivers",
+  "tags": [
+    "type-1",
+    "paediatrics",
+    "screening",
+    "diabetes"
+  ],
+  "people": [
+    "Mia Majstorovic",
+    "Kelly J McGorm",
+    "John M Wentworth"
+  ],
+  "for_patients": "In an Australian interview study, young people with islet autoantibodies, which signal a higher chance of type 1 diabetes, often knew little about them. The researchers say education should be tailored to age and repeated over time.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-17T08:09:31+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43197073/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43197073",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43197073/",
+    "title": "Family knowledge and education for islet autoimmunity screening and monitoring: perspectives and experiences of youth, caregivers and healthcare professionals.",
+    "author_name": "Mia Majstorovic, Kelly J McGorm, John M Wentworth et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-16T00:00:00+00:00",
+    "extra": {
+      "journal": "Diabetologia",
+      "doi": "10.1007/s00125-026-06953-6",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Mia Majstorovic"
+    }
+  },
+  "status": "published",
+  "published_at": "2026-12-17T14:33:54+00:00",
+  "shared": {
+    "linkedin": "make",
+    "linkedin_at": "2026-12-17T15:03:26+00:00"
+  }
+}

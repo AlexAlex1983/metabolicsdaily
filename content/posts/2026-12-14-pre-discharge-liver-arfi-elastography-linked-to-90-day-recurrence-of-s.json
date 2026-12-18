@@ -1,0 +1,56 @@
+{
+  "slug": "2026-12-14-pre-discharge-liver-arfi-elastography-linked-to-90-day-recurrence-of-s",
+  "headline": "Pre-discharge liver ARFI elastography linked to 90-day recurrence of spontaneous bacterial peritonitis in cirrhosis",
+  "seo_title": "Liver ARFI elastography and SBP recurrence in cirrhosis",
+  "dek": "A prospective cohort study found higher liver stiffness on ARFI elastography before discharge in cirrhosis patients whose spontaneous bacterial peritonitis recurred within 90 days.",
+  "body": "Liver acoustic radiation force impulse (ARFI) elastography performed shortly before hospital discharge was associated with recurrence of spontaneous bacterial peritonitis (SBP) within 90 days in people with cirrhosis, according to a study in Clinical and Experimental Hepatology. The authors are from The Fifth People's Hospital of Suzhou, Suzhou Medical College of Soochow University, China.\n\nThe prospective prognostic cohort study included 114 patients in a derivation cohort and 32 subsequent patients in a preliminary temporal validation cohort. Clinical, laboratory and ultrasound variables were assessed 2-3 days before discharge. The primary outcome was SBP recurrence within 90 days.\n\nIn the derivation cohort, SBP recurred in 42 of 114 patients (36.8%). Liver ARFI values were higher in patients with recurrence than in those without (median 3.20 vs 2.38 m/s; p < 0.001), with an area under the curve (AUC) of 0.902. The authors reported that liver ARFI discriminated recurrence better than spleen ARFI, serum sodium, procalcitonin, Child-Pugh score and MELD 3.0 (all paired DeLong p ≤ 0.004). Adding liver ARFI to a model containing sodium, procalcitonin and ascites grade raised the AUC from 0.827 to 0.953 (p < 0.001).\n\nIn the temporal validation cohort, liver ARFI was again higher in patients with recurrence (3.00 vs 2.55 m/s; p = 0.017; AUC 0.750). However, the 2.90 m/s cutoff derived in the first cohort performed less well.\n\nThe authors concluded that pre-discharge liver ARFI may provide an adjunctive non-invasive signal of short-term recurrence risk, and that fixed thresholds and ARFI-based decision rules require external validation.",
+  "key_quote": "Pre-discharge liver ARFI may provide an adjunctive non-invasive signal for short-term recurrence risk.",
+  "tags": [
+    "cirrhosis",
+    "liver",
+    "diagnostics",
+    "screening"
+  ],
+  "people": [
+    "Minjia Zhu",
+    "Haiqun Shi",
+    "Dan Xiao",
+    "Wenyong Zhang",
+    "Luxuan Yang"
+  ],
+  "for_patients": "A study of people with cirrhosis found that a liver stiffness ultrasound scan done before leaving hospital was linked to whether a serious abdominal infection (spontaneous bacterial peritonitis) returned within 90 days. The findings still need confirming in other groups of patients.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-14T11:09:22+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.termedia.pl/Pre-discharge-liver-acoustic-radiation-force-impulse-elastography-and-90-day-recurrence-of-spontaneous-bacterial-peritonitis-in-cirrhosis,80,58933,0,1.html"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:0d0d1cb9b12c1d10",
+    "source": "rss",
+    "url": "https://www.termedia.pl/Pre-discharge-liver-acoustic-radiation-force-impulse-elastography-and-90-day-recurrence-of-spontaneous-bacterial-peritonitis-in-cirrhosis,80,58933,0,1.html",
+    "title": "Pre-discharge liver acoustic radiation force impulse elastography and 90-day recurrence of spontaneous bacterial peritonitis in cirrhosis, Minjia Zhu - Clinical and Experimental Hepatology 1/2026",
+    "author_name": "Termedia",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-14T08:17:19+00:00",
+    "extra": {
+      "feed": "Google News — liver disease",
+      "page_fetched": true
+    }
+  },
+  "status": "published",
+  "published_at": "2026-12-14T14:32:24+00:00",
+  "shared": {
+    "x": "2132484113504559321",
+    "x_at": "2026-12-14T14:33:27+00:00",
+    "linkedin": "make",
+    "linkedin_at": "2026-12-14T14:34:39+00:00"
+  }
+}

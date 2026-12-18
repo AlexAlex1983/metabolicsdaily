@@ -32,6 +32,8 @@ models:
   scout_max_tokens: 6000
   max_tokens: 3000
   triage_max_tokens: 8000         # triage scores a whole batch in one reply; too low = cut-off JSON
+  review: "claude-sonnet-5-5"     # The Week in Review (Wednesdays)
+  review_max_tokens: 8000         # one long JSON reply; 3000 cut it off (16 Dec 2026)
 
 sources:
   x: true
@@ -223,6 +225,40 @@ dashboard:
   area_field: "Areas"
   role_field: "Role and specialty"
   to: "editor@metabolicsdaily.com"
+
+# Monthly "Top 10" lead magnet: a free two-page PDF of the month's ten most important studies
+# (metabolicsdaily/top10.py, .github/workflows/top10.yml on the 1st of each month). Sign-up page /top10/;
+# beehiiv's welcome email links to <base_url>/top10/latest.pdf (always the newest edition).
+top10:
+  enabled: true
+  title: "Top 10 in Metabolic Health"
+  categories: [research, approvals]  # sections the ten come from (editor pins: "top10_include": true on a post)
+  n: 10
+  min_items: 6                    # fewer eligible articles in the month = no edition
+  max_per_source: 2               # same journal / publisher at most twice
+  max_per_tag: 3                  # same main topic (obesity, type-2, glp-1, masld...) at most three times
+  min_body_words: 170             # skip thin articles (e.g. a post that gave no study details)
+  require_review: true            # new edition waits as "review" until approved (workflow: Top 10 -> approve)
+  reviewer: ""                    # e.g. "Dr Jane Doe, endocrinologist" — printed on the PDF once approved
+  email_draft: true               # on approval: newsletter text emailed to the editor inbox to paste into beehiiv
+  social_cta: true                # social posts invite to the free Top 10 instead of the weekly digest (once an edition is out)
+  banner: true                    # "Free PDF" box on the home page and under articles
+  brand_color: "#5b2a5e"
+  accent_color: "#e4572e"
+  tint_color: "#f7f3f7"
+
+# The Week in Review (Alex, 16 Dec 2026): every Wednesday, an editor's take on the 3 to 5 biggest stories of
+# the past 7 days, published on the site (/week-in-review/) at the next slot and shared on X and LinkedIn.
+# Kept different from the Friday newsletter (best story per area). Made by the first write run after `after`.
+week_review:
+  enabled: true
+  day: wed                        # Europe/Berlin
+  after: "06:00"                  # the 06:07 write run makes it; it goes out at the 07:00 slot
+  days: 7                         # stories published in the last 7 days
+  candidates: 15                  # best-scored articles Claude chooses from (one per story)
+  min_score: 6.5                  # falls back to lower scores if fewer than 5 qualify
+  min_stories: 3
+  max_stories: 5
 
 # Twice-weekly LinkedIn round-up ("The Week So Far" Tue / "The Week in Review" Fri), EMAILED as a draft
 # to the editor inbox; you tag the pages and post it yourself (.github/workflows/linkedin-digest.yml)

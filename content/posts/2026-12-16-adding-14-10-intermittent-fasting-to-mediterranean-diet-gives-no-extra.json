@@ -1,0 +1,59 @@
+{
+  "slug": "2026-12-16-adding-14-10-intermittent-fasting-to-mediterranean-diet-gives-no-extra",
+  "headline": "Adding 14/10 intermittent fasting to Mediterranean diet gives no extra VAT loss in MASLD pilot trial",
+  "seo_title": "Mediterranean diet with fasting vs diet alone in MASLD",
+  "dek": "A four-month randomised pilot trial found comparable visceral fat and liver improvements with or without a 14/10 fasting window; exploratory data linked higher vitamin D to lower visceral fat.",
+  "body": "Adding a 14/10 intermittent fasting protocol to a low-glycaemic-index Mediterranean diet did not produce additional reductions in visceral adipose tissue (VAT) in people with metabolic dysfunction-associated steatotic liver disease (MASLD), according to a randomised controlled pilot trial published in Nutrients.\n\nThe four-month, two-arm parallel trial allocated 66 participants: 33 to the Mediterranean diet (MD) and 33 to the same diet combined with intermittent fasting (MDIF). Seven participants (10.61%) withdrew, leaving 59 for analysis, 31 in the MD group and 28 in the MDIF group. The primary aim was to compare the effects of the two approaches on VAT.\n\nBoth interventions significantly improved most anthropometric and hepatic steatosis measures, with a reported VAT change of β: -158.08 (95% CI: -208.15 to -108.01; p < 0.001). The authors concluded that MD and MDIF produced comparable reductions in VAT and improvements in hepatic steatosis, liver enzymes and lipid profiles, with no significant differences between groups.\n\nIn an exploratory analysis, higher serum 25-hydroxyvitamin D levels were associated with lower VAT during the intervention, particularly in the MDIF group (β: -19.64; 95% CI: -25.52 to -13.75; p < 0.001). In the MD group the association was not significant (β: -3.22; 95% CI: -7.12 to 0.67; p = 0.105).\n\nThe authors described these as hypothesis-generating findings that warrant confirmation in adequately powered randomised trials. The study was registered on 18 September 2024 (NCT06615817). The authors are Ornella Rotolo, Caterina Bonfiglio, Rosa Reddavide and colleagues.",
+  "key_quote": "These hypothesis-generating findings warrant confirmation in adequately powered randomized trials.",
+  "tags": [
+    "masld",
+    "liver",
+    "nutrition",
+    "trial",
+    "obesity"
+  ],
+  "people": [
+    "Ornella Rotolo",
+    "Caterina Bonfiglio",
+    "Rosa Reddavide"
+  ],
+  "for_patients": "In a small four-month trial in people with fatty liver disease (MASLD), a Mediterranean diet reduced belly fat and liver fat, with or without a daily fasting window. Adding fasting made no significant extra difference.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-15T17:09:57+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43174936/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43174936",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43174936/",
+    "title": "Mediterranean Diet vs. Mediterranean Diet Combined with Intermittent Fasting in MASLD: Vitamin D Status as a Probable Predictor of Visceral Adipose Tissue Reduction: A Randomized Controlled Pilot Trial.",
+    "author_name": "Ornella Rotolo, Caterina Bonfiglio, Rosa Reddavide et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-11-26T00:00:00+00:00",
+    "extra": {
+      "journal": "Nutrients",
+      "doi": "10.3390/nu18233970",
+      "pub_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Comparative Study"
+      ],
+      "first_author": "Ornella Rotolo"
+    }
+  },
+  "status": "published",
+  "published_at": "2026-12-16T10:00:16+00:00",
+  "shared": {
+    "linkedin": "make",
+    "linkedin_at": "2026-12-16T10:03:13+00:00"
+  }
+}

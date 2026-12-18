@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-16-real-world-tirzepatide-users-lost-less-weight-than-in-trials-ucla-stud",
+  "headline": "Real-world tirzepatide users lost less weight than in trials, UCLA study finds",
+  "seo_title": "Tirzepatide weight loss lower in practice than in trials",
+  "dek": "A UCLA Health analysis of more than 135,000 adults found that only 31% remained on tirzepatide at one year, with average weight loss below that reported in obesity trials.",
+  "body": "Adults who took tirzepatide (marketed as Mounjaro and Zepbound) in routine care lost substantially less weight than participants in randomised clinical trials, according to a UCLA Health study published in eClinicalMedicine. The researchers said a major reason was that most patients did not stay on treatment long enough to realise its full potential.\n\nThe study used de-identified electronic health records from the University of California Data Discovery Platform, which combines clinical data from six UC health systems. It included 135,072 adults who started tirzepatide between May 2022 and March 2026, and followed their treatment for up to two years.\n\nOnly 31% of patients remained on tirzepatide after one year and about 10% after two years. Just 14% reached the highest approved maintenance dose of 15 mg. Among those who stayed on the drug, average total body weight loss was 8% at one year and 9.8% at two years, compared with at least 15% reported in obesity trials. According to the study summary, patients with type 2 diabetes were more likely to continue treatment but lost less weight.\n\nLead author Dr Edward H. Livingston, a health sciences clinical professor at the David Geffen School of Medicine at UCLA, said the lower doses and short duration might reflect side effects at higher doses, or medication costs, insurance coverage, prior-authorisation requirements or shortages.\n\nLivingston said the large population and long follow-up allowed the team to assess treatment under conditions closer to routine practice than those of randomised trials. He added that trials are conducted under optimal conditions with substantial resources, which do not exist in routine clinical practice.",
+  "key_quote": "Most patients don't take the medication for very long, and they rarely get to the higher doses tested in the clinical trials",
+  "tags": [
+    "glp-1",
+    "obesity",
+    "type-2",
+    "therapeutics"
+  ],
+  "people": [
+    "Edward H. Livingston"
+  ],
+  "for_patients": "A large study of people prescribed tirzepatide in routine care found that many stopped within a year and average weight loss was lower than in clinical trials. People with type 2 diabetes were more likely to keep taking it but lost less weight.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-16T14:29:43+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://medicalxpress.com/news/2026-12-glp-drug-shown-effective-real.html"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:ce7187653c9289e2",
+    "source": "rss",
+    "url": "https://medicalxpress.com/news/2026-12-glp-drug-shown-effective-real.html",
+    "title": "GLP-1 drug shown to be less effective in the 'real world' than in clinical trials",
+    "author_name": "Medical Xpress",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-15T17:40:03+00:00",
+    "extra": {
+      "feed": "Google News — GLP-1",
+      "page_fetched": true
+    }
+  },
+  "status": "published",
+  "published_at": "2026-12-16T15:00:15+00:00",
+  "shared": {
+    "x": "2133216038854578475",
+    "x_at": "2026-12-16T15:01:51+00:00",
+    "linkedin": "make",
+    "linkedin_at": "2026-12-16T15:33:56+00:00"
+  }
+}
