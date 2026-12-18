@@ -1,10 +1,24 @@
 {
-  "fetched_at": "2026-12-17T05:11:01+00:00",
+  "fetched_at": "2026-12-18T04:28:06+00:00",
   "groups": [
     {
       "slug": "diabetes",
       "label": "Diabetes",
       "rows": [
+        {
+          "nct": "NCT07999355",
+          "title": "Oral Verapamil is Stage 2 T1D",
+          "phase": "Phase 2 / Phase 3",
+          "sponsor": "Ain Shams University",
+          "countries": [
+            "Egypt"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-17",
+          "status": "RECRUITING",
+          "enrollment": 70,
+          "url": "https://clinicaltrials.gov/study/NCT07999355"
+        },
         {
           "nct": "NCT07995845",
           "title": "A Real-World Study of GLP-1 RA Treatment Persistence in Patients With Non-insulin Treated T2Ds Using Biolinq Shine™",
@@ -163,20 +177,6 @@
           "status": "RECRUITING",
           "enrollment": 25,
           "url": "https://clinicaltrials.gov/study/NCT07953296"
-        },
-        {
-          "nct": "NCT07951658",
-          "title": "Study to Evaluate the Dose-Dependent Effect of Tirzepatide on Gastric Emptying in Adult Patients With Type 1 Diabetes",
-          "phase": "Phase 1",
-          "sponsor": "Fundacion para la Investigacion Biomedica del Hospital Universitario Ramon y Cajal",
-          "countries": [
-            "Spain"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-11-20",
-          "status": "RECRUITING",
-          "enrollment": 12,
-          "url": "https://clinicaltrials.gov/study/NCT07951658"
         }
       ]
     },
@@ -184,6 +184,20 @@
       "slug": "obesity",
       "label": "Obesity",
       "rows": [
+        {
+          "nct": "NCT08000395",
+          "title": "Embryologic and MetaBolic Optimization for Assisted Reproduction Using Continuous Glucose Monitoring",
+          "phase": "N/A",
+          "sponsor": "Reproductive Medicine Associates of New Jersey",
+          "countries": [
+            "United States"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-17",
+          "status": "RECRUITING",
+          "enrollment": 126,
+          "url": "https://clinicaltrials.gov/study/NCT08000395"
+        },
         {
           "nct": "NCT07994337",
           "title": "Clinical Study of Gut Microbiota-Regulated Comprehensive Intervention for Severe Obesity in Adolescents",
@@ -199,20 +213,6 @@
           "url": "https://clinicaltrials.gov/study/NCT07994337"
         },
         {
-          "nct": "NCT07993648",
-          "title": "Effects of Semaglutide and Tirzepatide on Antropyloroduodenal Motility and Gastric Emptying of Solids in Obesity",
-          "phase": "Phase 4",
-          "sponsor": "Mayo Clinic",
-          "countries": [
-            "United States"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-12-15",
-          "status": "RECRUITING",
-          "enrollment": 12,
-          "url": "https://clinicaltrials.gov/study/NCT07993648"
-        },
-        {
           "nct": "NCT07995858",
           "title": "A Real-World Study of GLP-1 RA Treatment Persistence in Patients Using Semagultide Tablets for Weight Management With Biolinq Shine™",
           "phase": "—",
@@ -225,6 +225,20 @@
           "status": "RECRUITING",
           "enrollment": 300,
           "url": "https://clinicaltrials.gov/study/NCT07995858"
+        },
+        {
+          "nct": "NCT07993648",
+          "title": "Effects of Semaglutide and Tirzepatide on Antropyloroduodenal Motility and Gastric Emptying of Solids in Obesity",
+          "phase": "Phase 4",
+          "sponsor": "Mayo Clinic",
+          "countries": [
+            "United States"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-15",
+          "status": "RECRUITING",
+          "enrollment": 12,
+          "url": "https://clinicaltrials.gov/study/NCT07993648"
         },
         {
           "nct": "NCT07990710",
@@ -283,20 +297,6 @@
           "url": "https://clinicaltrials.gov/study/NCT07987304"
         },
         {
-          "nct": "NCT07983313",
-          "title": "Study on the Effects of Miglitol on Body Weight and Intrahepatic Fat in Patients With Type 2 Diabetes Mellitus Complicated by Overweight or Obesity",
-          "phase": "Phase 4",
-          "sponsor": "Peking Union Medical College Hospital",
-          "countries": [
-            "China"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-12-09",
-          "status": "RECRUITING",
-          "enrollment": 23,
-          "url": "https://clinicaltrials.gov/study/NCT07983313"
-        },
-        {
           "nct": "NCT07984600",
           "title": "Impact of GLP-1 Receptor Agonists on Ocular and Systemic Microvascular Blood Flow",
           "phase": "—",
@@ -309,6 +309,20 @@
           "status": "RECRUITING",
           "enrollment": 50,
           "url": "https://clinicaltrials.gov/study/NCT07984600"
+        },
+        {
+          "nct": "NCT07983313",
+          "title": "Study on the Effects of Miglitol on Body Weight and Intrahepatic Fat in Patients With Type 2 Diabetes Mellitus Complicated by Overweight or Obesity",
+          "phase": "Phase 4",
+          "sponsor": "Peking Union Medical College Hospital",
+          "countries": [
+            "China"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-09",
+          "status": "RECRUITING",
+          "enrollment": 23,
+          "url": "https://clinicaltrials.gov/study/NCT07983313"
         },
         {
           "nct": "NCT07980180",
@@ -325,32 +339,18 @@
           "url": "https://clinicaltrials.gov/study/NCT07980180"
         },
         {
-          "nct": "NCT07975890",
-          "title": "Meal-provoked Intestinal Permeability in Obesity and Metabolic Complications",
-          "phase": "N/A",
-          "sponsor": "Laval University",
-          "countries": [
-            "Canada"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-12-04",
-          "status": "RECRUITING",
-          "enrollment": 30,
-          "url": "https://clinicaltrials.gov/study/NCT07975890"
-        },
-        {
-          "nct": "NCT07977073",
-          "title": "Two-Year Outcomes After Endoscopic Bariatric Therapy: Weight, Nutrition, and Body Composition",
+          "nct": "NCT07976852",
+          "title": "Endoscopic Suture Gastroplasty (ESG) for Treatment of Obese Patients With Type I Endometrial Cancer",
           "phase": "—",
-          "sponsor": "Chung Shan Medical University",
+          "sponsor": "Centro di Riferimento Oncologico - Aviano",
           "countries": [
-            "Taiwan"
+            "Italy"
           ],
           "n_countries": 1,
           "first_posted": "2026-12-04",
           "status": "RECRUITING",
-          "enrollment": 200,
-          "url": "https://clinicaltrials.gov/study/NCT07977073"
+          "enrollment": 74,
+          "url": "https://clinicaltrials.gov/study/NCT07976852"
         }
       ]
     },
@@ -415,6 +415,20 @@
           "status": "RECRUITING",
           "enrollment": 8000,
           "url": "https://clinicaltrials.gov/study/NCT07983950"
+        },
+        {
+          "nct": "NCT07984483",
+          "title": "Cardiovascular Comorbidities and Long-term Outcomes in Chronic Kidney Disease",
+          "phase": "—",
+          "sponsor": "First Affiliated Hospital Xi'an Jiaotong University",
+          "countries": [
+            "China"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-09",
+          "status": "RECRUITING",
+          "enrollment": 20000,
+          "url": "https://clinicaltrials.gov/study/NCT07984483"
         },
         {
           "nct": "NCT07977996",
@@ -513,20 +527,6 @@
           "status": "RECRUITING",
           "enrollment": 248,
           "url": "https://clinicaltrials.gov/study/NCT07945795"
-        },
-        {
-          "nct": "NCT07946068",
-          "title": "Aleniglipron Renal Impairment Study",
-          "phase": "Phase 1",
-          "sponsor": "Gasherbrum Bio, Inc., a wholly owned subsidiary of Structure Therapeutics",
-          "countries": [
-            "United States"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-11-18",
-          "status": "RECRUITING",
-          "enrollment": 16,
-          "url": "https://clinicaltrials.gov/study/NCT07946068"
         }
       ]
     },
@@ -577,6 +577,20 @@
           "url": "https://clinicaltrials.gov/study/NCT07993050"
         },
         {
+          "nct": "NCT07984470",
+          "title": "PRISM: Predicting Outcomes After Surgery for Bile Duct Cancer in the Liver",
+          "phase": "—",
+          "sponsor": "The First Affiliated Hospital with Nanjing Medical University",
+          "countries": [
+            "China"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-09",
+          "status": "RECRUITING",
+          "enrollment": 4000,
+          "url": "https://clinicaltrials.gov/study/NCT07984470"
+        },
+        {
           "nct": "NCT07983313",
           "title": "Study on the Effects of Miglitol on Body Weight and Intrahepatic Fat in Patients With Type 2 Diabetes Mellitus Complicated by Overweight or Obesity",
           "phase": "Phase 4",
@@ -605,18 +619,18 @@
           "url": "https://clinicaltrials.gov/study/NCT07983053"
         },
         {
-          "nct": "NCT07984470",
-          "title": "PRISM: Predicting Outcomes After Surgery for Bile Duct Cancer in the Liver",
+          "nct": "NCT07979738",
+          "title": "Myocardial Injury After Liver Transplantation: Association With Long-term All-cause Mortality and Risk Factors",
           "phase": "—",
-          "sponsor": "The First Affiliated Hospital with Nanjing Medical University",
+          "sponsor": "Seoul National University Hospital",
           "countries": [
-            "China"
+            "South Korea"
           ],
           "n_countries": 1,
-          "first_posted": "2026-12-09",
+          "first_posted": "2026-12-08",
           "status": "RECRUITING",
-          "enrollment": 4000,
-          "url": "https://clinicaltrials.gov/study/NCT07984470"
+          "enrollment": 1541,
+          "url": "https://clinicaltrials.gov/study/NCT07979738"
         },
         {
           "nct": "NCT07980518",
@@ -631,20 +645,6 @@
           "status": "RECRUITING",
           "enrollment": 448,
           "url": "https://clinicaltrials.gov/study/NCT07980518"
-        },
-        {
-          "nct": "NCT07979738",
-          "title": "Myocardial Injury After Liver Transplantation: Association With Long-term All-cause Mortality and Risk Factors",
-          "phase": "—",
-          "sponsor": "Seoul National University Hospital",
-          "countries": [
-            "South Korea"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-12-08",
-          "status": "RECRUITING",
-          "enrollment": 1541,
-          "url": "https://clinicaltrials.gov/study/NCT07979738"
         },
         {
           "nct": "NCT07969559",
