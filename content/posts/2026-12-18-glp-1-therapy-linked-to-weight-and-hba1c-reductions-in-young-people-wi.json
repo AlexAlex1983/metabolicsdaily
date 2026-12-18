@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-18-glp-1-therapy-linked-to-weight-and-hba1c-reductions-in-young-people-wi",
+  "headline": "GLP-1 therapy linked to weight and HbA1c reductions in young people with type 1 diabetes",
+  "seo_title": "GLP-1 therapy in young people with type 1 diabetes",
+  "dek": "A chart review of 84 adolescents and young adults found greater weight, BMI and short-term HbA1c reductions with GLP-1RA therapy than in matched controls.",
+  "body": "Adolescents and young adults with type 1 diabetes who took glucagon-like peptide-1 receptor agonists (GLP-1RA) had larger reductions in weight, BMI and HbA1c than matched controls, according to a chart review published in Diabetes Technology & Therapeutics.\n\nThe researchers, led by Lauren A Waterman, Erin C Cobry and Halis K Akturk, noted that data on these drugs in this age group are limited, although early results in middle-aged and older adults appear promising. They reviewed records of 42 young people with type 1 diabetes who took a GLP-1RA and 42 controls matched on age, sex, baseline HbA1c and BMI. Data on anthropometrics, glycaemia, insulin dosing and continuous glucose monitoring were extracted from the first prescription through 12 months of follow-up.\n\nCompared with controls, cases had significant decreases in absolute and percentile weight and BMI at 6 and 12 months (all P < 0.001), and in HbA1c at 6 months (P = 0.023).\n\nThe team also examined when overweight or obesity developed, defined as the age at which BMI rose above the 85th percentile on growth charts. Among cases, those who developed overweight or obesity during or after puberty saw greater improvements in weight, BMI, CGM time in range and time above range than those who developed it before puberty (P < 0.05). No significant differences emerged between those younger than 18 and those aged 18 or older.\n\nThe authors concluded that GLP-1RAs were effective in this population and warrant prospective trials. They said early-onset obesity may predict lower effectiveness, though further research is required.",
+  "key_quote": "GLP-1RA's were effective in AYA with type 1 diabetes and warrant prospective trials.",
+  "tags": [
+    "type-1",
+    "glp-1",
+    "obesity",
+    "paediatrics",
+    "therapeutics"
+  ],
+  "people": [
+    "Lauren A Waterman",
+    "Erin C Cobry",
+    "Halis K Akturk"
+  ],
+  "for_patients": "In a review of records from 84 young people with type 1 diabetes, those taking GLP-1 medicines lost more weight and had lower HbA1c at 6 months than similar peers not taking them. The authors say prospective trials are still needed.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-18T20:09:37+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43208908/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43208908",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43208908/",
+    "title": "Effectiveness of Glucagon-Like Peptide-1 Receptor Agonist Therapy in Adolescents and Young Adults with Type 1 Diabetes and the Impact of the Timing of Overweight or Obesity Development.",
+    "author_name": "Lauren A Waterman, Erin C Cobry, Halis K Akturk et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-18T00:00:00+00:00",
+    "extra": {
+      "journal": "Diabetes technology & therapeutics",
+      "doi": "10.1177/15209156261516622",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Lauren A Waterman"
+    }
+  },
+  "status": "ready"
+}
