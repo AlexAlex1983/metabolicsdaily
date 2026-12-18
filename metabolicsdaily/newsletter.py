@@ -140,7 +140,7 @@ def compose_weekly(recs: list[dict], site: dict, base: str, campaign: str, intro
 
 def compose_area(area: dict, recs: list[dict], site: dict, base: str, campaign: str) -> tuple[str, str]:
     name = area.get("long") or area["name"]
-    subject = f"{area['name']} this week: {recs[0]['headline']}"
+    subject = f"{area.get('newsletter') or area['name']} this week: {recs[0]['headline']}"
     lines = [f"*{name} · {_date_range()}*", "",
              f"The {len(recs)} {name.lower()} stories worth your time this week.", ""]
     for i, r in enumerate(recs):
