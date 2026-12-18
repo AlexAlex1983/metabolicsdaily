@@ -48,5 +48,10 @@
       "first_author": "Alin Kalayjian"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-18T09:00:20+00:00",
+  "shared": {
+    "x": "2133850225492303993",
+    "x_at": "2026-12-18T09:01:53+00:00"
+  }
 }
