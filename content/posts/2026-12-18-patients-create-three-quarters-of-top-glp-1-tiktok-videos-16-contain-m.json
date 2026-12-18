@@ -47,5 +47,10 @@
       "first_author": "Danna Kashlan"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-18T14:33:20+00:00",
+  "shared": {
+    "x": "2133933963139817775",
+    "x_at": "2026-12-18T14:34:38+00:00"
+  }
 }
