@@ -483,5 +483,17 @@
     "kind": "none",
     "v": 1,
     "at": "2026-12-18T15:45:21+00:00"
+  },
+  "2026-12-18-korean-bill-proposes-national-kidney-disease-management-system-as-dial": {
+    "kind": "policy",
+    "body": "Rep. Lee Man-hee",
+    "subject": "Act on the Prevention and Management of Kidney Disease",
+    "condition": "kidney disease",
+    "country": "Korea",
+    "outcome": "proposed / consultation",
+    "date": "2026-12-18",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-18T20:00:25+00:00"
   }
 }
