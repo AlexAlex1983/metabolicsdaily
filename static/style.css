@@ -396,7 +396,7 @@ body{font-size:16.5px}
   box-shadow:0 0 0 14px #fff;transition:transform .25s}
 .sun:hover{transform:scale(1.04)}
 .sun-label{font:700 .72rem var(--sans);letter-spacing:.14em;text-transform:uppercase;opacity:.9}
-.sun-n{font:500 3rem/1 var(--serif)}
+.sun-n{font:500 3rem/1 var(--serif);margin:4px 0;position:relative;top:6px}
 .sun-sub{font:600 .8rem var(--sans)}
 @media (prefers-reduced-motion:reduce){.sun{transition:none}}
 @media (max-width:860px){
@@ -404,7 +404,7 @@ body{font-size:16.5px}
   .quad{min-height:0;padding:22px 22px 24px!important;align-items:flex-start!important;text-align:left!important;justify-content:flex-start!important;border-radius:10px!important}
   .quad1{border-top-left-radius:60px 50px!important}.quad4{border-bottom-right-radius:60px 50px!important}
   .sun{position:static;margin:0 auto 4px;width:auto;height:auto;border-radius:999px;flex-direction:row;gap:8px;padding:10px 20px;box-shadow:none;order:-1}
-  .sun-n{font-size:1.4rem}
+  .sun-n{font-size:1.4rem;margin:0;top:2px}
 }
 
 /* ---------- latest stream + top 5 ---------- */
