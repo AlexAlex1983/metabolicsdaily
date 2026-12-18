@@ -1,5 +1,5 @@
 {
-  "slug": "2026-12-17-sixteen-people-hospitalised-in-australia-after-taking-products-sold-on",
+  "slug": "2026-12-18-sixteen-people-hospitalised-in-australia-after-taking-products-sold-on",
   "headline": "Sixteen people hospitalised in Australia after taking products sold online as retatrutide",
   "seo_title": "16 hospitalised after online retatrutide products, report finds",
   "dek": "A Clinical Toxicology report describes 16 Australian hospital cases linked to products sold online as retatrutide, an experimental weight-loss drug, most often involving dosing errors.",
@@ -38,5 +38,7 @@
       "page_fetched": true
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-18T14:00:21+00:00",
+  "shared": {}
 }
