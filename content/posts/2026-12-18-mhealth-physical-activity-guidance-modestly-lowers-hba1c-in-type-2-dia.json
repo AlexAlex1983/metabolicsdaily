@@ -51,5 +51,7 @@
       "first_author": "Ping Liao"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-18T15:30:12+00:00",
+  "shared": {}
 }
