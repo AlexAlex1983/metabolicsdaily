@@ -34,7 +34,7 @@ BEEHIIV = "https://api.beehiiv.com/v2"
 def _recent(days: int) -> list[dict]:
     from .build import load_posts   # published articles with their area (diabetes/obesity/kidney/liver/digital)
     since = now() - dt.timedelta(days=days)
-    return [r for r in load_posts() if r["date"] >= since and r.get("kind") != "review"]   # not the Week in Review
+    return [r for r in load_posts() if r["date"] >= since and r.get("kind") not in ("review", "roundup")]   # not the Week in Review / our own round-ups
 
 
 def _author(r: dict) -> str:
@@ -139,7 +139,7 @@ def compose_weekly(recs: list[dict], site: dict, base: str, campaign: str, intro
 
 
 def compose_area(area: dict, recs: list[dict], site: dict, base: str, campaign: str) -> tuple[str, str]:
-    name = area.get("long") or area["name"]
+    name = area.get("newsletter") or area.get("long") or area["name"]
     subject = f"{area.get('newsletter') or area['name']} this week: {recs[0]['headline']}"
     lines = [f"*{name} · {_date_range()}*", "",
              f"The {len(recs)} {name.lower()} stories worth your time this week.", ""]
@@ -238,7 +238,7 @@ def run(force: bool = False) -> bool:
     title = f"The Week in Metabolic Health, {_date_range()}"
     deliver(save_issue(wid, "weekly", ncfg.get("name") or "The Week in Metabolic Health", title, subject, body), ncfg)
     made = [wid]
-    if ncfg.get("area_posts", True):
+    if ncfg.get("area_posts", True) and not ncfg.get("area_days"):   # with area_days they go out Mon-Thu instead
         from . import portal
         for a in portal.areas()[0]:
             sel = pick(n=int(ncfg.get("area_top_n", 3)), min_score=float(ncfg.get("area_min_score", 7)),
@@ -253,6 +253,95 @@ def run(force: bool = False) -> bool:
     state.update({"last_week": week, "issues": made, "at": now().isoformat(timespec="seconds")})
     write_json(STATE, state)
     log.info("Newsletter %s: %s", week, ", ".join(made))
+    return True
+
+
+# ---------------------------------------------------------------- area newsletters, Monday to Thursday
+
+WEEKDAYS = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"]
+
+
+def _berlin():
+    import zoneinfo
+    return now().astimezone(zoneinfo.ZoneInfo("Europe/Berlin"))
+
+
+def roundup_article(area: dict, recs: list[dict], issue_id: str, base: str) -> dict:
+    """The area newsletter as a site article (kind "roundup"): it waits in the ready queue with a top
+    score, so it goes out at the next publishing slot and is shared on X and LinkedIn like any article."""
+    from . import images, process
+    from .util import slugify
+    label = area.get("newsletter") or area["name"]
+    made = now()
+    parts = [f"The {len(recs)} {label.lower()} stories worth your time this week, from our "
+             f"[{label} newsletter]({base}/newsletter/{issue_id}/)."]
+    tags: list[str] = []
+    for r in recs:
+        via = images.source_label(r)
+        parts.append(f"**[{r['headline']}]({base}/news/{r['slug']}/)**")
+        parts.append((r.get("dek") or "") + (f" · via {via}" if via else ""))
+        tags += [t for t in r.get("tags") or [] if t not in tags]
+    parts.append(f"*Get it by email: [subscribe free]({base}/newsletter/). {label} every week, plus "
+                 f"The Week in Metabolic Health on Fridays.*")
+    lead = recs[0]["headline"]
+    return {
+        "slug": process._unique_slug(f"{made.date().isoformat()}-{slugify(label + ' this week ' + lead, 60)}"),
+        "headline": f"{label} this week: {lead}",
+        "seo_title": f"{label} this week, {_date_range()}",
+        "dek": f"Our pick of the week's {label.lower()} news: " + "; ".join(r["headline"] for r in recs[1:3])
+               if len(recs) > 1 else recs[0].get("dek", ""),
+        "body": "\n\n".join(parts),
+        "key_quote": "", "tags": tags[:5], "people": [],
+        "category": "this-week", "kind": "roundup", "area_slug": area["slug"],
+        "score": 9.8,                        # goes out at the next publishing slot
+        "created_at": made.isoformat(timespec="seconds"),
+        "checker": {"pass": True, "issues": [], "note": "Round-up of our own published articles"},
+        "embed": {}, "mentions": [],
+        "source": {"id": f"roundup:{issue_id}", "source": "roundup", "url": f"{base}/newsletter/{issue_id}/",
+                   "title": f"{label} this week", "author_name": "", "author_handle": "", "author_url": "",
+                   "published_at": made.isoformat(timespec="seconds"), "extra": {"feed": "Newsletter"}},
+    }
+
+
+def area_daily(force: bool = False, area_slug: str | None = None) -> bool:
+    """Monday to Thursday (settings newsletter.area_days): today's area newsletter (best stories of the
+    last 7 days in that area), saved as an issue + editor copy, and as a round-up article on the site."""
+    cfg = settings()
+    ncfg, site = cfg.get("newsletter") or {}, cfg["site"]
+    days = ncfg.get("area_days") or {}
+    if not ncfg.get("enabled") or not days:
+        return False
+    today = WEEKDAYS[_berlin().weekday()]
+    slug = area_slug or next((a for a, d in days.items() if d == today), None)
+    if not slug:
+        log.info("Area newsletter: none due on %s", today)
+        return False
+    from . import portal, process
+    area = next((a for a in portal.areas()[0] if a["slug"] == slug), None)
+    if not area:
+        log.warning("Area newsletter: unknown area %s", slug)
+        return False
+    aid = f"{now().strftime('%G-W%V').lower()}-{slug}"
+    state = read_json(STATE, {})
+    if aid in (state.get("areas_done") or []) and not force:
+        log.info("Area newsletter %s: already made", aid)
+        return False
+    base = site["base_url"].rstrip("/")
+    sel = pick(n=int(ncfg.get("area_top_n", 3)), min_score=float(ncfg.get("area_min_score", 7)),
+               area=slug, recs=_recent(7))
+    if len(sel) < 2:
+        log.info("Area newsletter %s: only %d stories this week, skipped", slug, len(sel))
+        return False
+    label = area.get("newsletter") or area["name"]
+    s, b = compose_area(area, sel, site, base, aid)
+    deliver(save_issue(aid, slug, f"{label} this week", f"{label} this week, {_date_range()}", s, b), ncfg)
+    if ncfg.get("area_articles", True):
+        rec = roundup_article(area, sel, aid, base)
+        process.save_ready(rec)
+        log.info("Area round-up ready for the next slot: %s", rec["headline"])
+    state["areas_done"] = ((state.get("areas_done") or []) + [aid])[-20:]
+    write_json(STATE, state)
+    log.info("Area newsletter %s made (%d stories)", aid, len(sel))
     return True
 
 

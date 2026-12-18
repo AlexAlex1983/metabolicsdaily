@@ -25,6 +25,7 @@ areas:
   - slug: kidney
     name: "Kidney"
     long: "Chronic kidney disease"
+    newsletter: "Kidney health"    # newsletter label (Alex, 18 Dec)
     strap: "CKD, dialysis and transplantation: research, treatments and care"
     colour: "#3FA3A6"
     deep: "#237E81"

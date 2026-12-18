@@ -212,6 +212,9 @@ newsletter:
   top_n: 8                        # stories in the weekly digest
   min_score: 8                    # only stories scored 8+ (falls back if fewer than 5 qualify)
   area_posts: true                # short weekly post per area
+  # Alex 18 Dec: one area newsletter per working day, the weekly digest on Friday (Europe/Berlin)
+  area_days: {diabetes: mon, obesity: tue, liver: wed, kidney: thu}
+  area_articles: true             # each area newsletter also becomes a round-up article (site + X + LinkedIn)
   area_top_n: 3
   area_min_score: 7
   congress_daily: true            # during ADA/EASD/EASL/ASN (awareness.yaml congresses): a daily congress issue

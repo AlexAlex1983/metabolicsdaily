@@ -445,6 +445,19 @@ _o.environ["METABOLICSDAILY_NOW"] = "2026-11-07T10:00:00+00:00"
 _c1 = _y0.safe_load(open("config/settings.yaml")); _c1["newsletter"].update(enabled=True, top_n=8, min_score=0, area_min_score=0)
 _y0.safe_dump(_c1, open("config/settings.yaml", "w"))
 assert _nl.run(force=True) is True
+# area newsletter (Mon-Thu) + its round-up article in the ready queue
+_c2 = _y0.safe_load(open("config/settings.yaml")); _c2["newsletter"].update(area_min_score=0, area_days={"diabetes": "mon", "obesity": "tue", "liver": "wed", "kidney": "thu"})
+_y0.safe_dump(_c2, open("config/settings.yaml", "w"))
+_areas_with = [a for a in ("diabetes", "obesity", "kidney", "liver") if len(_nl.pick(n=3, area=a, recs=_nl._recent(7))) >= 2]
+if _areas_with:
+    assert _nl.area_daily(force=True, area_slug=_areas_with[0]) is True
+    from metabolicsdaily.util import POSTS as _P2
+    _rus = [json.load(open(f)) for f in _P2.glob("*.json") if json.load(open(f)).get("kind") == "roundup"]
+    assert _rus and _rus[0]["status"] == "ready" and "this week:" in _rus[0]["headline"], _rus
+    assert _nl.area_daily(area_slug=_areas_with[0]) is False      # once a week
+    for _f in _P2.glob("*.json"):
+        if json.load(open(_f)).get("kind") == "roundup":
+            _f.unlink()                                               # keep later tests' fixtures as they were
 _iss = {i["id"]: i for i in _nl.load_issues()}
 assert "2026-w45" in _iss and _iss["2026-w45"]["series"] == "weekly", sorted(_iss)
 assert _nl.run() is False                       # once a week

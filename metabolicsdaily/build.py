@@ -18,7 +18,7 @@ _BASE = {"url": ""}   # set by build(); used by _write to add a canonical link t
 CATEGORY_LABELS = {
     "voices": "Voices", "research": "New Paper Alert", "policy": "Policy & Prevention",
     "approvals": "Approvals & Trials", "people": "People", "events": "Events",
-    "week-in-review": "Week in Review",
+    "week-in-review": "Week in Review", "this-week": "This Week",
 }
 # The Week in Review (every Wednesday, week_review.py) is not news from one area: it gets its own
 # "area" so it stays off the area boards, topic hubs and trackers, and lives at /week-in-review/.
@@ -50,7 +50,7 @@ def load_posts() -> list[dict]:
         rec["category_label"] = CATEGORY_LABELS.get(rec["category"], rec["category"].title())
         rec["has_picture"] = images.custom_image(rec["slug"]) is not None
         rec["picture_credit"] = images.custom_credit(rec["slug"]) if rec["has_picture"] else ""
-        rec["source_name"] = images.source_label(rec) if rec.get("kind") not in ("qa", "story", "review") else ""
+        rec["source_name"] = images.source_label(rec) if rec.get("kind") not in ("qa", "story", "review", "roundup") else ""
         emb = rec.get("embed") or {}
         rec["x_embed_url"] = emb.get("url") if emb.get("type") == "x" else None
         rec["read_min"] = max(1, round(len(rec["body"].split()) / 200))

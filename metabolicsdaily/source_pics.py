@@ -36,7 +36,7 @@ STATE = ROOT / "data" / "source_pics.json"
 SIZE = (1200, 630)           # same size as our cards (Alex, 9 Dec 2026: not small)
 MIN_W, MIN_H = 400, 200
 VERSION = 2                  # bump to re-check every article (2: agency check + card size, 9 Dec 2026)
-SKIP_SOURCES = {"pubmed", "x", "linkedin", "qa", "story", "review"}
+SKIP_SOURCES = {"pubmed", "x", "linkedin", "qa", "story", "review", "roundup"}
 SKIP_HOSTS = ("pubmed.ncbi.nlm.nih.gov", "ncbi.nlm.nih.gov", "news.google.com", "doi.org", "x.com",
               "twitter.com", "linkedin.com", "youtube.com", "youtu.be")
 GENERIC = re.compile(r"(?i)(logo|favicon|default[-_]?(share|og|image)|placeholder|site[-_]?image|"
