@@ -1,0 +1,55 @@
+{
+  "slug": "2026-12-18-glp-1-drugs-cut-bmi-in-adolescents-with-obesity-but-meta-analysis-find",
+  "headline": "GLP-1 drugs cut BMI in adolescents with obesity, but meta-analysis finds high heterogeneity and limited long-term data",
+  "seo_title": "GLP-1 drugs in adolescents with obesity: meta-analysis",
+  "dek": "A systematic review of six studies found liraglutide and semaglutide reduced BMI in adolescents, with nausea the consistent side effect, but long-term developmental safety remains unestablished.",
+  "body": "A systematic review and meta-analysis published in the European Journal of Clinical Pharmacology has assessed the efficacy, safety and developmentally relevant outcomes of glucagon-like peptide-1 (GLP-1) receptor agonists in adolescents with overweight or obesity.\n\nThe authors searched PubMed, Embase, CENTRAL, Scopus, Web of Science and ClinicalTrials.gov up to 20 September 2026. They included six independent studies, reported in 10 publications, of which two trials contributed to the meta-analysis. Risk of bias and certainty of evidence were assessed with RoB 2, ROBINS-I and GRADE.\n\nPlacebo-adjusted BMI change was -4.64 percentage points (95% CI -7.14 to -2.14) with liraglutide and -16.70 (-20.30 to -13.20) with semaglutide. The pooled estimate was -10.60 (-22.42 to 1.22), with heterogeneity of I² = 96.6%. The pooled risk ratio for achieving a BMI reduction of at least 5% was 2.79 (1.99 to 3.91). BMI standard-deviation scores fell by 0.22 with liraglutide and 1.0 with semaglutide, and BMI partly returned after treatment was withdrawn.\n\nOn safety, the pooled risk ratio was 2.69 (1.88 to 3.85) for nausea and 1.02 (0.48 to 2.17) for serious adverse events. Descriptive assessments of height, Tanner stage and bone age showed no apparent differences between groups. Bone mineral density data were unavailable.\n\nThe authors concluded that substantial heterogeneity limits interpretation of the pooled efficacy estimates, and that nausea was the consistent adverse effect. They wrote that current evidence remains insufficient to establish long-term developmental safety or sustained benefits after treatment cessation.",
+  "key_quote": "Current evidence remains insufficient to establish long-term developmental safety or sustained benefits after treatment cessation.",
+  "tags": [
+    "glp-1",
+    "obesity",
+    "paediatrics",
+    "therapeutics",
+    "trial"
+  ],
+  "people": [
+    "Dhruv Gehlot",
+    "Kushal Gehlot",
+    "Vasunthra Sundaravadivelu"
+  ],
+  "for_patients": "A review of six studies found that the weight-loss drugs liraglutide and semaglutide lowered BMI in teenagers with obesity, with nausea the most consistent side effect. Researchers say long-term effects on growth and development are still unclear.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-18T08:09:28+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43190782/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43190782",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43190782/",
+    "title": "Efficacy, safety and developmentally relevant outcomes of glucagon-like peptide-1 receptor agonists in adolescents with overweight or obesity: a systematic review and meta-analysis.",
+    "author_name": "Dhruv Gehlot, Kushal Gehlot, Vasunthra Sundaravadivelu et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-15T00:00:00+00:00",
+    "extra": {
+      "journal": "European journal of clinical pharmacology",
+      "doi": "10.1007/s00228-026-04245-x",
+      "pub_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis",
+        "Review"
+      ],
+      "first_author": "Dhruv Gehlot"
+    }
+  },
+  "status": "ready"
+}
