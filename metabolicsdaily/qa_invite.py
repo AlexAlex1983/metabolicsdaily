@@ -61,7 +61,7 @@ def _published() -> list[dict]:
     out = []
     for f in POSTS.glob("*.json"):
         p = read_json(f, {})
-        if p.get("status") == "published" and p.get("kind") != "review":
+        if p.get("status") == "published" and p.get("kind") not in ("review", "roundup"):
             p["date"] = parse_date(p.get("published_at"))
             out.append(p)
     return out

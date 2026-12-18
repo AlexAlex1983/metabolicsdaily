@@ -79,7 +79,7 @@ def is_due(local: dt.datetime, state: dict, cfg: dict) -> bool:
 def candidates(since: dt.datetime, n: int = 15, min_score: float = 0) -> list[dict]:
     """The week's best published articles (no earlier Reviews), one per story, best first."""
     from .build import load_posts   # published, takedowns removed, with area
-    recs = [p for p in load_posts() if p.get("kind") != KIND and since <= p["date"] <= now()]
+    recs = [p for p in load_posts() if p.get("kind") not in (KIND, "roundup") and since <= p["date"] <= now()]
     good = [r for r in recs if float(r.get("score") or 0) >= min_score]
     if len(good) >= 5:
         recs = good
