@@ -47,5 +47,10 @@
       "first_author": "Almog Eliyahu Dahan"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-18T15:00:22+00:00",
+  "shared": {
+    "x": "2133940907816689906",
+    "x_at": "2026-12-18T15:02:13+00:00"
+  }
 }
