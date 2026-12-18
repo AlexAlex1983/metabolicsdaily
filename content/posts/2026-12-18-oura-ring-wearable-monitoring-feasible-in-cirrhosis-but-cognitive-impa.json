@@ -1,5 +1,5 @@
 {
-  "slug": "2026-12-17-oura-ring-wearable-monitoring-feasible-in-cirrhosis-but-cognitive-impa",
+  "slug": "2026-12-18-oura-ring-wearable-monitoring-feasible-in-cirrhosis-but-cognitive-impa",
   "headline": "Oura ring wearable monitoring feasible in cirrhosis, but cognitive impairment and encephalopathy cut adherence",
   "seo_title": "Wearable monitoring in cirrhosis: adherence study",
   "dek": "In a prospective cohort of 111 patients with cirrhosis given an Oura 3.0 ring, adherence was achieved on 65.6% of eligible days, with lower rates in decompensated disease.",
@@ -39,5 +39,7 @@
       "page_fetched": true
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-18T10:30:18+00:00",
+  "shared": {}
 }
