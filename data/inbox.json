@@ -1,45 +1,341 @@
 [
   {
-    "id": "rss:055c23fee4057733",
-    "source": "rss",
-    "url": "https://insights.citeline.com/pink-sheet/product-reviews/approvals/another-foundayo-national-priority-voucher-review-raises-questions-about-pilots-future-BMOEJVPWZFHW3PZS5ZINV23KEI/",
-    "title": "Another Foundayo National Priority Voucher Review Raises Questions About Pilot’s Future",
-    "text": "Another Foundayo National Priority Voucher Review Raises Questions About Pilot’s Future Pink Sheet\n\nARTICLE PAGE TEXT:\nLet Google know we are your trusted source\nThe FDA approved orforglipron six months after the supplemental application was received under the Commissioner’s National Priority Voucher program, four months faster than a standard review, but well short of the timeline the pilot originally envisioned.\nEli Lilly’s ability to leverage a Commissioner’s National Priority Voucher across Foundayo (orforglipron) indications appears to have resulted in a priority review timeline for the oral GLP-1’s supplemental approval in type 2 diabetes.\nHowever, the approval raises more questions about a CNPV pilot program that generally has been publicly dormant in recent months, including about the number of indications that can qualify for a single molecule and how long the FDA will continue recognizing CNPV awards.\nThe FDA approved Foundayo on Dec. 11 as an adjunct to diet and exercise to improve glycemic control in adults with type 2 diabetes. The sNDA was received June 11 and approved following a six-month review, which is the target for priority review efficacy supplements.\nThe FDA said the T2D application was reviewed under the CNPV program.\nWhile Lilly’s efficacy supplement did not come away with the one- to two-month approval timeline originally envisioned...\nDerrick Gingery and the team bring you a weekly \"Drug Fix\".\nThe EMA’s human medicines committee acknowledged many of the same trial-conduct problems as the US FDA in Zealand Pharma’s glepaglutide data in short bowel syndrome but judged the results robust enough, while allowing for the limits of studying a rare disease.\nIndia’s CDSCO has green lit a third CAR-T therapy and is willing to approve investigational new drugs without waiting for a US FDA nod, said joint drugs controller Annam Visala.\nFirst-in-class monoclonal antibody ianalumab by Novartis with a dual mechanism of action won its approval recommendation in Japan as the world’s first targeted treatment for Sjögren’s disease.\nDouble-digit increases in drug expenditures outpaced hospital and physician spending in original Medicare.\nFDA Center for Biologics Evaluation and Research Director Karim Mikhail said US-based facilities are becoming more important as individualized gene therapies advance.\nCDER’s Office of Compliance has begun including photographs of insanitary conditions in drug facility warning letters, a change meant to ensure firms’ assurances about corrective action are backed by evidence, Director Jill Furman said.",
-    "author_name": "Pink Sheet",
+    "id": "pubmed:43190782",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43190782/",
+    "title": "Efficacy, safety and developmentally relevant outcomes of glucagon-like peptide-1 receptor agonists in adolescents with overweight or obesity: a systematic review and meta-analysis.",
+    "text": "PURPOSE: To evaluate the efficacy, safety and developmentally relevant outcomes of glucagon-like peptide-1 (GLP-1) receptor agonists in adolescents with overweight or obesity. METHODS: PubMed, Embase, CENTRAL, Scopus, Web of Science and ClinicalTrials.gov were searched to 20 September 2026 (PROSPERO CRD420261519755). Comparable trial outcomes were pooled using restricted maximum likelihood random-effects models with Wald 95% confidence intervals (CIs). Other evidence was summarised narratively. Risk of bias and certainty of evidence were assessed using RoB 2, ROBINS-I and GRADE. RESULTS: Six independent studies (10 reports) were included; two trials contributed to meta-analysis. Placebo-adjusted BMI changes were - 4.64% points (95% CI - 7.14 to - 2.14) with liraglutide and - 16.70 (- 20.30 to - 13.20) with semaglutide; the pooled estimate was - 10.60 (- 22.42 to 1.22; I² = 96.6%). Pooled risk ratios were 2.79 (1.99 to 3.91) for ≥ 5% BMI reduction, 2.69 (1.88 to 3.85) for nausea and 1.02 (0.48 to 2.17) for serious adverse events. BMI standard-deviation scores decreased with liraglutide (- 0.22) and semaglutide (- 1.0), with partial BMI regain after treatment withdrawal. Descriptive height, Tanner-stage and bone-age assessments showed no apparent between-group differences. Bone mineral density data were unavailable. CONCLUSION: Liraglutide and semaglutide reduced BMI, but substantial heterogeneity limits interpretation of pooled efficacy estimates. Nausea was the consistent adverse effect. Current evidence remains insufficient to establish long-term developmental safety or sustained benefits after treatment cessation.",
+    "author_name": "Dhruv Gehlot, Kushal Gehlot, Vasunthra Sundaravadivelu et al.",
     "author_handle": "",
     "author_url": "",
     "author_headline": "",
-    "published_at": "2026-12-17T19:21:45+00:00",
+    "published_at": "2026-12-15T00:00:00+00:00",
     "metrics": {
       "likes": 0,
       "reposts": 0,
       "comments": 0
     },
     "extra": {
-      "feed": "Google News — metabolic approvals",
-      "page_fetched": true
+      "journal": "European journal of clinical pharmacology",
+      "doi": "10.1007/s00228-026-04245-x",
+      "pub_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis",
+        "Review"
+      ],
+      "first_author": "Dhruv Gehlot"
     },
-    "collected_at": "2026-12-17T20:09:17+00:00",
+    "collected_at": "2026-12-18T05:08:31+00:00",
     "triage": {
-      "score": 6.0,
-      "category": "policy",
-      "author_type": "media",
+      "score": 7.0,
+      "category": "research",
+      "author_type": "person",
       "duplicate": false,
-      "reason": "Questions on Foundayo priority voucher pilot's future; drug-policy angle, thin detail",
-      "at": "2026-12-17T20:09:43+00:00"
+      "reason": "Meta-analysis of GLP-1RAs in adolescents with obesity",
+      "at": "2026-12-18T05:08:44+00:00"
     }
   },
   {
-    "id": "rss:284ee87edb833135",
+    "id": "rss:d6d866ad8c60710a",
     "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YNU9vUEdrMlh6QVlrcEljTXBsZTdRT29mZnF4cFZUN3J1QUE1M05lekgzSlVfNWxmNkpRdVpYSHRIN1VhTDhMcDhjTlJsNVRLbXMyNGdMaVRka0pNRnlHdVA0TWoxSFBUa1FiUA?oc=5",
-    "title": "Guide shows how to prescribe GLP-1 drugs safely",
-    "text": "Guide shows how to prescribe GLP-1 drugs safely Medical Xpress",
-    "author_name": "Medical Xpress",
+    "url": "https://www.journal-of-hepatology.eu/article/S0168-8278(26)03070-9/fulltext?rss=yes",
+    "title": "In memoriam: Prof. Erik Schrumpf",
+    "text": "Few clinician-scientists in modern hepatology have been so inextricably linked with a single liver disease as Erik Schrumpf. From the trial lecture he delivered at the defense of his PhD thesis in 1974, entitled ‘Hepatobiliary lesions in ulcerative colitis’, through to the publication in 1980 of one of the three seminal articles from Oslo, Rochester and Oxford that defined primary sclerosing cholangitis (PSC) as a disease entity,1 to his involvement in PSC-related projects until the sad day of his sudden passing on November 2nd 2026, Erik Schrumpf remained dedicated to the advancement of our understanding and management of this enigmatic condition.",
+    "author_name": "Journal of Hepatology (2026)",
     "author_handle": "",
     "author_url": "",
     "author_headline": "",
-    "published_at": "2026-12-17T18:40:01+00:00",
+    "published_at": "2026-12-17T00:00:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Journal of Hepatology"
+    },
+    "collected_at": "2026-12-18T05:08:31+00:00",
+    "triage": {
+      "score": 7.0,
+      "category": "people",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "Obituary of prominent PSC hepatologist in Journal of Hepatology",
+      "at": "2026-12-18T05:09:10+00:00"
+    }
+  },
+  {
+    "id": "pubmed:43193110",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43193110/",
+    "title": "Social and Occupational Risk Factors for Overweight and Obesity in Workers: Systematic Review and Meta-Analysis.",
+    "text": "Overweight and obesity represent one of the main public health challenges among workers. Workplace can act as a risk factor, particularly in relation to sedentary behaviour, low physical activity and shift work. Defining their impact is crucial for developing effective prevention strategies. The aim of this study is to identify and analyse social and occupational risk factors associated with overweight and obesity in the adult working population. A systematic review and meta-analysis were conducted in accordance with PRISMA recommendations. Relevant studies were identified through searches of PubMed, Embase, Web of Science, Scopus, CINAHL and the Cochrane Library. Observational studies in workers aged 18-65 years were eligible for inclusion. Sedentary behaviour, rotating shift work and type of occupation were analysed as independent variables, while age and sex were considered demographic factors. Meta-analyses were performed applying appropriate effect models based on heterogeneity. Thirty-six studies were included. Age showed a consistent upward relationship with overweight and obesity. Findings for sex and type of profession varied across settings. Rotating shift work demonstrated an association with increased risk, whereas sedentary occupations and low levels of physical activity did not show statistically significant associations in pooled analyses, despite individual studies indicating relevant trends. These findings suggest that occupational conditions exert measurable health impacts, while other exposures may require more refined measurement and better-quality evidence to clarify their true effect. In conclusion, overweight and obesity in workers are primarily associated with shift work, while no significant associations were found with sedentary behaviour or low occupational physical activity levels.",
+    "author_name": "Paula López-Porras, Guillermo Moreno, L Iván Mayor-Silva et al.",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2027-02-01T00:00:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "journal": "Clinical obesity",
+      "doi": "10.1111/cob.70135",
+      "pub_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis",
+        "Review"
+      ],
+      "first_author": "Paula López-Porras"
+    },
+    "collected_at": "2026-12-18T05:08:31+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "person",
+      "duplicate": false,
+      "reason": "Systematic review of occupational risk factors for overweight and obesity",
+      "at": "2026-12-18T05:08:44+00:00"
+    }
+  },
+  {
+    "id": "pubmed:43206296",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43206296/",
+    "title": "Predominant Insulin Insufficiency Estimated by HOMA2-%B Is Independently Associated With Cardiovascular Disease in Chinese Patients With Type 2 Diabetes-A 13-Year Prospective Analysis.",
+    "text": "AIMS: Type 2 diabetes is characterized by heterogeneity in insulin insufficiency and insulin resistance, although their prognostic significance for clinical outcomes remains uncertain. MATERIALS AND METHODS: In a 13-year prospective cohort of Chinese patients with T2D recruited in 1996-2012 and censored in 2019, we analysed the independent associations of C-peptide derived HOMA2-%B and HOMA2-IR (insulin resistance) as well as their interactions with other factors on outcomes. HOMA2-%B below median was considered predominant insulin insufficiency while HOMA2-IR above median, predominant insulin resistance. RESULTS: In 3677 patients (48.3% men, mean age 58.3 [SD: 13.1] years, median diabetes duration 5 [IQR 1.11] years, HOMA2-%B 50.9 [31.9, 76.7], HOMA2-IR 1.5 [1.0, 2.2]), patients with predominant insulin insufficiency had younger age-at-diagnosis, higher HbA1c and glycaemic burden, fewer cardiovascular-kidney-metabolic risk factors but lower prevalent or incident cardiovascular disease (CVD) than patients with preserved insulin secretion and sensitivity. In Cox regression adjusted for measured covariates including HbA1c, log2(HOMA2-%B) was negatively and linearly associated with risk of incident CVD where per 1-unit decrease in log2(HOMA2-%B) was associated with a hazard ratio (HR) of 1.14 (95% CI: 1.01-1.29) for CVD. Per 1-unit decrease in HOMA2-%B was associated with an adjusted HR of 1.82 (1.30-2.54) for all-cause death in patients with young-onset diabetes (YOD, diagnosed before age of 40) but not in patients with later-onset diabetes (HR: 0.99 [0.90-1.09], pinteraction < 0.001). CONCLUSIONS: Lower estimated beta-cell function is independently associated with CVD in Chinese patients with T2D and all-cause death in patients with YOD.",
+    "author_name": "Baoqi Fan, Chun-Kwan O, Eric S H Lau et al.",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-17T00:00:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "journal": "Diabetes, obesity & metabolism",
+      "doi": "10.1111/dom.71667",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Baoqi Fan"
+    },
+    "collected_at": "2026-12-18T05:08:31+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "person",
+      "duplicate": false,
+      "reason": "13-year cohort linking insulin insufficiency to CVD in type 2 diabetes",
+      "at": "2026-12-18T05:08:44+00:00"
+    }
+  },
+  {
+    "id": "pubmed:43206171",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43206171/",
+    "title": "A Novel Continuous Glucose Monitoring-Based Integral Method for Estimating the Renal Threshold for Glucose.",
+    "text": "AIMS: The renal threshold for glucose (RTG) is closely related to the glucose-lowering effects of sodium-glucose cotransporter 2 (SGLT2) inhibitors and may be useful for treatment response prediction. We aimed to establish an integral-based method for estimating RTG based on continuous glucose monitoring (CGM) time-series data and evaluate its feasibility for simplified clinical application. METHODS: We included 7993 patients with Type 2 diabetes not receiving SGLT2 inhibitors who had concurrent 24-hour urinary glucose excretion (UGE) measurements, 24-hour CGM profiles and measured glomerular filtration rate (mGFR) determined by radionuclide renal dynamic imaging. The 24-hour CGM profile was divided into 288 5-minute intervals. For each candidate RTG, glucose exposure above the threshold was integrated across all intervals using mGFR and the threshold that minimized the difference between predicted and observed 24-hour UGE was selected. High RTG was defined as values in the highest quartile. A machine learning model was further developed for simplified clinical assessment of RTG. RESULTS: The median glycated haemoglobin A1c (HbA1c) level was 8.3% (7.1%-9.9%), and the median RTG was 219.2 (190.0-251.0) mg/dL. For clinical simplification, RTG calculated using estimated GFR (eGFR) showed strong correlation and agreement with the mGFR-based estimation. Among the glycemic metrics examined, time above range (TAR) > 13.9 mmol/L (250 mg/dL) showed the best performance in relation to integral-derived RTG. CONCLUSIONS: The CGM time-series-based integral method and its simplified applications may provide practical approaches to RTG assessment, with potential relevance to future studies of SGLT2 inhibitor response.",
+    "author_name": "Hang Su, Jiaying Ni, Jinghao Cai et al.",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-17T00:00:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "journal": "Diabetes, obesity & metabolism",
+      "doi": "10.1111/dom.71686",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Hang Su"
+    },
+    "collected_at": "2026-12-18T05:08:31+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "person",
+      "duplicate": false,
+      "reason": "CGM-based method for estimating renal glucose threshold; useful but technical",
+      "at": "2026-12-18T05:08:44+00:00"
+    }
+  },
+  {
+    "id": "pubmed:43206169",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43206169/",
+    "title": "Who Shapes the GLP-1 Narrative on TikTok? A Cross-Sectional Content Analysis.",
+    "text": "OBJECTIVE: This study aimed to characterize the content, sentiment, and prevalence of false or misleading information in TikTok search results for GLP-1 receptor agonists (GLP-1 RAs). METHODS: A cross-sectional analysis was conducted of 200 highly engaged TikTok videos (≥ 30,000 likes) retrieved via search across two sampling periods (December 2025, February 2026), coded for creator type, content type, visual format, sentiment, and misleading or harmful information. RESULTS: Most videos were created by patients (75.0%); healthcare professionals represented 6.5%. Common content types included transformation (32.5%), testimonial/journey (20.0%), and humor (18.0%); 67.5% conveyed positive sentiment, with transformation videos 98.5% positive. Misleading or harmful information appeared in 16.0% of videos, highest in cultural commentary (45.0%) and tips/advice (37.5%); healthcare professionals had the second-highest rate (38.5%), driven by promotion of unverified GLP-1 RA alternatives and prescription-acquisition coaching. Secondary observations identified disordered eating-adjacent content and compounded/direct-to-consumer GLP-1 promotion across categories. CONCLUSIONS: The TikTok search environment for GLP-1 RAs is dominated by patient-generated aspirational content that is overwhelmingly positive and largely absent of clinical context. Platform content moderation is inconsistent and may be counterproductive. Obesity medicine specialists should proactively prescribe reputable information sources to patients, given that clinical voices are largely absent from shaping this digital information environment.",
+    "author_name": "Danna Kashlan, Rohan Jaiswal, Nainika Vaidya et al.",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-17T00:00:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "journal": "Obesity (Silver Spring, Md.)",
+      "doi": "10.1002/oby.70363",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Danna Kashlan"
+    },
+    "collected_at": "2026-12-18T05:08:31+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "person",
+      "duplicate": false,
+      "reason": "Content analysis of GLP-1 TikTok videos; 16% misleading information",
+      "at": "2026-12-18T05:08:44+00:00"
+    }
+  },
+  {
+    "id": "pubmed:43205836",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43205836/",
+    "title": "Secondary hyperparathyroidism in advanced CKD: skeletal consequences and treatment targets.",
+    "text": "Secondary hyperparathyroidism (SHPT) is a common complication of advanced chronic kidney disease, characterized by persistently elevated parathyroid hormone (PTH) levels. A hallmark skeletal manifestation of SHPT is high-turnover bone disease, traditionally defined by histomorphometric abnormalities in trabecular bone. However, accumulating evidence suggests that a more clinically relevant consequence of sustained PTH excess is cortical deterioration, characterized by cortical thinning and increased cortical porosity, which may substantially contribute to long-bone fractures. The management of SHPT has advanced considerably with the introduction of calcimimetics, enabling more effective PTH control than was achievable with active vitamin D therapy alone. Nevertheless, the appropriate degree of PTH suppression remains uncertain. The current Kidney Disease: Improving Global Outcomes (KDIGO) guideline suggests maintaining PTH levels 2-9 times the upper limit of normal, but the optimal target range has yet to be established. Recent evidence also challenges the traditional concept that low PTH levels or low-turnover bone compromise clinically relevant bone strength or promote vascular calcification through impaired calcium buffering. Whether SHPT-associated cortical deterioration can be prevented or reversed with treatment is another important clinical question. This Review summarizes recent advances in the pathophysiology and treatment of SHPT, with particular emphasis on the differential effects of PTH excess on cortical and trabecular bone, and re-examines current PTH targets to explore whether earlier and more intensive PTH control could better preserve cortical bone and improve clinical outcomes.",
+    "author_name": "Hirotaka Komaba",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-17T00:00:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "journal": "Kidney international",
+      "doi": "10.1016/j.kint.2026.09.035",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Hirotaka Komaba"
+    },
+    "collected_at": "2026-12-18T05:08:31+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "person",
+      "duplicate": false,
+      "reason": "Review of cortical deterioration and treatment targets in SHPT",
+      "at": "2026-12-18T05:08:44+00:00"
+    }
+  },
+  {
+    "id": "rss:279b0b188696c50c",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0eVRUdFBucHFuLXBvQmoxT2xVY1RxUnVXSFI3aU9xWmZsMkRSWEdXY08xTTJFSlJpeTgxZVUwWjNGYTZ6MTZjZkZGeFVTWjBDSzJxQXNtbWdfT3VSdklJ?oc=5",
+    "title": "Prenatal exposures shape the cord blood epigenetic landscape long before type 1 diabetes diagnosis",
+    "text": "Prenatal exposures shape the cord blood epigenetic landscape long before type 1 diabetes diagnosis Nature",
+    "author_name": "Nature",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-18T01:18:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — diabetes"
+    },
+    "collected_at": "2026-12-18T05:08:31+00:00",
+    "triage": {
+      "score": 7.0,
+      "category": "research",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "Nature study on prenatal exposures and cord blood epigenetics in T1D",
+      "at": "2026-12-18T05:08:52+00:00"
+    }
+  },
+  {
+    "id": "rss:73d5ecdedf3fd12d",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0teFlUWm9UQWxqdU9UbVU5S01tY202dUNZSjJ1bnoxOTFkOGV2eFBhZnQyU0JaemhYVlhXYUJrQ2dMZnVrdWhqc19UWjNMVkVZRTF1cjR2TkNDZ1NRSDlJ?oc=5",
+    "title": "Clinical impact on sodium-glucose cotransporter-2 inhibitors after acute myocardial infarction in patients with type 2 diabetes: a nationwide cohort study",
+    "text": "Clinical impact on sodium-glucose cotransporter-2 inhibitors after acute myocardial infarction in patients with type 2 diabetes: a nationwide cohort study Nature",
+    "author_name": "Nature",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-17T03:54:41+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — cardiometabolic"
+    },
+    "collected_at": "2026-12-18T05:08:31+00:00",
+    "triage": {
+      "score": 7.0,
+      "category": "research",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "Nationwide cohort on SGLT2 inhibitors after MI in type 2 diabetes",
+      "at": "2026-12-18T05:09:10+00:00"
+    }
+  },
+  {
+    "id": "rss:60c6460ffc38cbaf",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUXA1Z21la3VkY1NlTktOM0hYQm1NLU1hbTA1Njh5a0JvM0E0MEtLb2hLeThyRU5lSkdZbVY0QmVtUHhmOFk3S3FjYm9KQ1VVRU12LVpSTkdYSlpORDBUQ1FPdnRNWnVIT0xEdExRU3FJYlRvR3FIZ0plTGw2RDByaDFmVHF5bkttX0NsZzBUVlFhZGFoNUhiTkpsM2pvSXZsVmhNNDJVTS0tZ0RYSlhiWDltT0tucWtxaEs5bDM3cw?oc=5",
+    "title": "Singal Appointed Division Chief of Digestive and Liver Diseases",
+    "text": "Singal Appointed Division Chief of Digestive and Liver Diseases www.utsouthwestern.edu",
+    "author_name": "www.utsouthwestern.edu",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-18T02:38:17+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — metabolic appointments"
+    },
+    "collected_at": "2026-12-18T05:08:31+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "people",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "Appointment of Singal as digestive and liver diseases division chief",
+      "at": "2026-12-18T05:09:27+00:00"
+    }
+  },
+  {
+    "id": "rss:9e98a4d8e7156a33",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSWQ3bHdhaVFaMnFYUnNTLVQ2SUlNd1dkcVB3Z0MxUmxWVUtCeUV4dEJGQV9QemtrRGpCNVhrMFprZFlWLWRweVJud2RkRGk5czl5WF9RemJQeHEzMV81cmpzNHFKbUhsbldjd2hNdlJiZmdZUzFrV0pUMThXTG1PQXBBaHZaOFZQdzRiN1pId2liTWo1?oc=5",
+    "title": "Safety Considerations for GLP-1 Receptor Agonists in Neurology",
+    "text": "Safety Considerations for GLP-1 Receptor Agonists in Neurology NeurologyLive",
+    "author_name": "NeurologyLive",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-17T22:07:30+00:00",
     "metrics": {
       "likes": 0,
       "reposts": 0,
@@ -48,14 +344,159 @@
     "extra": {
       "feed": "Google News — GLP-1"
     },
-    "collected_at": "2026-12-17T20:09:17+00:00",
+    "collected_at": "2026-12-18T05:08:31+00:00",
     "triage": {
       "score": 6.0,
       "category": "research",
       "author_type": "media",
       "duplicate": false,
-      "reason": "Prescribing guide for GLP-1 safety; practical but generic",
-      "at": "2026-12-17T20:09:38+00:00"
+      "reason": "GLP-1 safety review in neurology; relevant but a general overview",
+      "at": "2026-12-18T05:09:02+00:00"
+    }
+  },
+  {
+    "id": "rss:8b51d653e6e0a56f",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVkVyWGpDMUhGM0JyNHFwY2xKdlU4cDg1b0c0Y2lEenRNd0RxOUtxanFFZlEySmtJN2UzZUlRSnpIRFI2VWJPNTRKMkIwZ3c1RzFJWE5YcEg4aDhIMzkydjZlSTBzLXlpQzdiRWd1UXI4RkJ5a3dDQVA1QzFEdjVvSkVkWHEzWmhjUjBGdkxoYXlwaVc2WkgyRkF4UV91MlJJdHFMX3FhcDhLYUVUUkxxSzlucw?oc=5",
+    "title": "GLP-1 adoption might reshape diet quality and food waste patterns",
+    "text": "GLP-1 adoption might reshape diet quality and food waste patterns News-Medical",
+    "author_name": "News-Medical",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-18T05:03:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — GLP-1"
+    },
+    "collected_at": "2026-12-18T05:08:31+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "GLP-1 effects on diet quality and food waste; notable nutrition angle",
+      "at": "2026-12-18T05:09:02+00:00"
+    }
+  },
+  {
+    "id": "rss:54bdc39ec5d18a07",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSkRkTlJEcWhEV1RWdkRMWVBPbnMtNGROZGVIaW5Zc2JDNzhoWEN6S1NZZVZTU1kwd0lNVGZheDZSQl9LaHFlVjBxdUd3bjBSRnNyX3ctZ1MzanhkRmRyUkk3c0U2T0lPcGNnRzZPRG43T1BOVVVzdHNfNmM3eUNMc2pWdVRBQVFuOVNqazZEVkQ1TGhxWWdENkkxcw?oc=5",
+    "title": "Kidney disease worsens in 1 in 3 on hypoparathyroidism treatment",
+    "text": "Kidney disease worsens in 1 in 3 on hypoparathyroidism treatment Hypoparathyroidism News",
+    "author_name": "Hypoparathyroidism News",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-17T22:34:18+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — kidney disease"
+    },
+    "collected_at": "2026-12-18T05:08:31+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "Kidney function decline in hypoparathyroidism patients; kidney-related finding",
+      "at": "2026-12-18T05:09:02+00:00"
+    }
+  },
+  {
+    "id": "rss:6239e5c2a1fdd05c",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVHhvb0ZaRnJqYnpzS1VTQkNpQ3ctei1LMTJpTzY5MFJJTURQcFVhekFxZjJBYjNrVDc1NDlkSHAtWVpvckVoUXFudmtTSnVIblJWYTVmY0hBdWo0bkZ4YUdKZ1c5SzdqNmdMWU9PNmVONDNJbEVRWEJudlRhQ3pyWDJhNzc5NkNMVnc?oc=5",
+    "title": "New RASi Use in CKD Falls as SGLT2i, GLP-1 RA Starts Climb",
+    "text": "New RASi Use in CKD Falls as SGLT2i, GLP-1 RA Starts Climb The American Journal of Managed Care",
+    "author_name": "The American Journal of Managed Care",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-17T17:46:26+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — kidney disease"
+    },
+    "collected_at": "2026-12-18T05:08:31+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "Prescribing trends in CKD: RASi falling, SGLT2i and GLP-1 starts rising",
+      "at": "2026-12-18T05:09:02+00:00"
+    }
+  },
+  {
+    "id": "rss:9c8a0b90484ab65c",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSjd5eF9SazF4SHJIclVrOGR4QWl4SVk0QzZHbG1pdnBmUU9fSUxidWpJTUZadEllYWhjVVljeFZiUHZaRmtyQml1dVdlZ202R25qQWw4cVNpeTlVOGhZcDVhU29keHZ5dmVsTS1ZQjRvVm1JM0RpcC1lSEZqRGFkWUlKdDdnazZYUGVkZjVrVkg?oc=5",
+    "title": "Kidney patients skipping dialysis, food and medication to cover care costs: new report",
+    "text": "Kidney patients skipping dialysis, food and medication to cover care costs: new report Yahoo! Finance Canada",
+    "author_name": "Yahoo! Finance Canada",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-16T13:00:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — kidney disease"
+    },
+    "collected_at": "2026-12-18T05:08:31+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "Kidney patients rationing care due to costs; relevant but unclear source data",
+      "at": "2026-12-18T05:09:10+00:00"
+    }
+  },
+  {
+    "id": "rss:610ab16e77377347",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQk9RSTFGcVpncGxxcThyWjRNM3YxbzhWT01RLW1xdHpWOHRLSFNMRGcwOFdKZnZTLUVPSk5LMk55ZFJlbGVSQmNIS1Z3UkZUUGR6V2F3SmxkZ09Ybll0S1VBd3hIbHczZHhYTWNka1BpZlpkRXZ3SmhDdnZZaTJXWlVZTk92ZHc?oc=5",
+    "title": "Sugar.fit Raises $17 Million to Scale AI Diabetes Clinics",
+    "text": "Sugar.fit Raises $17 Million to Scale AI Diabetes Clinics eHealth Magazine",
+    "author_name": "eHealth Magazine",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-16T08:00:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — metabolic appointments"
+    },
+    "collected_at": "2026-12-18T05:08:31+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "events",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "Sugar.fit funding to scale AI diabetes clinics; modest funding",
+      "at": "2026-12-18T05:09:27+00:00"
     }
   }
 ]
