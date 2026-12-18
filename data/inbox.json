@@ -1,73 +1,10 @@
 [
   {
-    "id": "pubmed:43206169",
-    "source": "pubmed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43206169/",
-    "title": "Who Shapes the GLP-1 Narrative on TikTok? A Cross-Sectional Content Analysis.",
-    "text": "OBJECTIVE: This study aimed to characterize the content, sentiment, and prevalence of false or misleading information in TikTok search results for GLP-1 receptor agonists (GLP-1 RAs). METHODS: A cross-sectional analysis was conducted of 200 highly engaged TikTok videos (≥ 30,000 likes) retrieved via search across two sampling periods (December 2025, February 2026), coded for creator type, content type, visual format, sentiment, and misleading or harmful information. RESULTS: Most videos were created by patients (75.0%); healthcare professionals represented 6.5%. Common content types included transformation (32.5%), testimonial/journey (20.0%), and humor (18.0%); 67.5% conveyed positive sentiment, with transformation videos 98.5% positive. Misleading or harmful information appeared in 16.0% of videos, highest in cultural commentary (45.0%) and tips/advice (37.5%); healthcare professionals had the second-highest rate (38.5%), driven by promotion of unverified GLP-1 RA alternatives and prescription-acquisition coaching. Secondary observations identified disordered eating-adjacent content and compounded/direct-to-consumer GLP-1 promotion across categories. CONCLUSIONS: The TikTok search environment for GLP-1 RAs is dominated by patient-generated aspirational content that is overwhelmingly positive and largely absent of clinical context. Platform content moderation is inconsistent and may be counterproductive. Obesity medicine specialists should proactively prescribe reputable information sources to patients, given that clinical voices are largely absent from shaping this digital information environment.",
-    "author_name": "Danna Kashlan, Rohan Jaiswal, Nainika Vaidya et al.",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-17T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "journal": "Obesity (Silver Spring, Md.)",
-      "doi": "10.1002/oby.70363",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "first_author": "Danna Kashlan"
-    },
-    "collected_at": "2026-12-18T05:08:31+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "research",
-      "author_type": "person",
-      "duplicate": false,
-      "reason": "Content analysis of misleading GLP-1 TikTok videos; useful but narrow",
-      "at": "2026-12-18T11:09:28+00:00"
-    }
-  },
-  {
-    "id": "rss:3195638233f1685b",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxONUc1MWRtdER6ZEROM2xFV05aeTlwM3o5c00xZldRZkNLaXM5MnFtcDJBaFpub1diNEQ2dVEzQWs1MGU3R3QwSDBPYkFFdXpEVHd0UnhtdUxlOVBpQ1RqQ2YwYmVOTTI4LUVaM2p4X3NPbDFHN1ZnY3d3alVvS3NBT3ljcW8wWi1OV2pYMTNFYm1TajlZR3ZMMU8tSkl4UWRTaWxvdHpRZmxIcWcxUDhFcnRMZ29KVW5fdzZONjNvUTZLRHU4ME1KNTZtTGp4N3FLOXNRTFZCMTZibzVLdGRZWlBQYm9ISlFiVTZB?oc=5",
-    "title": "Heart Failure Societies from the U.S., Europe and Japan Release Joint Position Statement on Obesity and Heart Failure",
-    "text": "Heart Failure Societies from the U.S., Europe and Japan Release Joint Position Statement on Obesity and Heart Failure BioSpace",
-    "author_name": "BioSpace",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-18T06:09:31+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — cardiometabolic"
-    },
-    "collected_at": "2026-12-18T08:08:50+00:00",
-    "triage": {
-      "score": 7.0,
-      "category": "policy",
-      "author_type": "organisation",
-      "duplicate": false,
-      "reason": "Joint US, European and Japanese heart failure society statement on obesity",
-      "at": "2026-12-18T11:09:28+00:00"
-    }
-  },
-  {
     "id": "rss:73d5ecdedf3fd12d",
     "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0teFlUWm9UQWxqdU9UbVU5S01tY202dUNZSjJ1bnoxOTFkOGV2eFBhZnQyU0JaemhYVlhXYUJrQ2dMZnVrdWhqc19UWjNMVkVZRTF1cjR2TkNDZ1NRSDlJ?oc=5",
+    "url": "https://www.nature.com/articles/s41598-026-84612-x",
     "title": "Clinical impact on sodium-glucose cotransporter-2 inhibitors after acute myocardial infarction in patients with type 2 diabetes: a nationwide cohort study",
-    "text": "Clinical impact on sodium-glucose cotransporter-2 inhibitors after acute myocardial infarction in patients with type 2 diabetes: a nationwide cohort study Nature",
+    "text": "Clinical impact on sodium-glucose cotransporter-2 inhibitors after acute myocardial infarction in patients with type 2 diabetes: a nationwide cohort study Nature\n\nARTICLE PAGE TEXT:\nThank you for visiting nature.com. You are using a browser version with limited support for CSS. To obtain the best experience, we recommend you use a more up to date browser (or turn off compatibility mode in Internet Explorer). In the meantime, to ensure continued support, we are displaying the site without styles and JavaScript.\nSodium-glucose cotransporter-2 inhibitors (SGLT2i) reduce cardiovascular events in patients with type 2 diabetes mellitus (T2DM), but their efficacy after acute myocardial infarction (AMI) compared to that of dipeptidyl peptidase-4 inhibitors (DPP4i) is uncertain. Using the Korean National Health Insurance Service database from January 2014 to December 2022, we identified 5847 patients with T2DM who were newly initiated on SGLT2i (n = 2327) or DPP4i (n = 3520) after percutaneous coronary intervention (PCI) with stent implantation for AMI. The primary endpoint was major adverse cardiac and cerebrovascular events (MACCE), a composite of cardiovascular death, nonfatal myocardial infarction (MI), and nonfatal ischemic stroke at 1 year. In the crude analysis, SGLT2i users had a significantly lower risk of MACCE than that of DPP4i users (hazard ratio [HR] 0.72, 95% confidence interval [CI] 0.58–0.90, P = 0.004). After propensity-score matching, SGLT2i use remained associated with a lower risk of MACCE (HR 0.62, 95% CI 0.47–0.83, P = 0.001) than that with DPP4i. SGLT2i was associated with significant reductions in cardiovascular death (HR 0.40, 95% CI 0.22–0.71, P = 0.002), nonfatal MI (HR 0.61, 95% CI 0.44–0.86, P = 0.004), and hospitalization for heart failure (HR 0.73, 95% CI 0.54–0.97, P = 0.029) at 1 year. In patients with T2DM following AMI, SGLT2i was associated with a lower risk of MACCE, cardiovascular death, recurrent MI, and hospitalization for heart failure than that of DPP4i. These observational findings are hypothesis-generating and warrant confirmation in prospective studies or randomized controlled trials.\nAcute myocardial infarction (AMI) is a leading cause of cardiovascular death worldwide, and patients with type 2 diabetes mellitus (T2DM) are at a high risk of recurrent ischemic events, heart failure, and death following AMI 1 , 2 . Despite advances in coronary stents, plaque modification devices, and antiplatelet therapy, the residual cardiovascular risk after AMI remains substantial, highlighting the need for new therapeutic options, including glucose-lowering agents that impact cardiovascular protection beyond glycemic control 3 , 4 .\nSodium-glucose cotransporter-2 inhibitors (SGLT2i) are a new class of antihyperglycaemic agents, with landmark cardiovascular outcome trials demonstrating a consistent reduction in cardiovascular death and hospitalization for heart failure (HF) in patients with T2DM at high cardiovascular risk 5 , 6 . These benefits, which appear to be independent of glycemic effects, have led to major guidelines endorsing SGLT2i as the preferred therapy for patients with T2DM with established or at high risk for atherosclerotic cardiovascular disease 7 , 8 . Subsequent studies have extended these cardiovascular benefits to patients with HF, where SGLT2i therapy lowers the incidence of cardiovascular mortality and HF hospitalization, regardless of the left ventricular ejection fraction phenotype or concomitant diabetes 9 , 10 , 11 , 12 . More recently, two randomized controlled trials specifically evaluating SGLT2i initiation after AMI failed to demonstrate a reduction in cardiovascular events, indicating no clear improvement in clinical outcomes after AMI, irrespective of diabetic status 13 , 14 .\nDipeptidyl peptidase-4 inhibitors (DPP4i) are widely prescribed alternatives that achieve comparable glycemic control but have exhibited a neutral effect on cardiovascular outcomes in dedicated studies 15 , 16 , 17 , 18 . Comparative practical evidence directly comparing SGLT2i and DPP4i in the post-AMI setting, a period of heightened residual risk, is scarce, and existing",
     "author_name": "Nature",
     "author_handle": "",
     "author_url": "",
@@ -79,24 +16,25 @@
       "comments": 0
     },
     "extra": {
-      "feed": "Google News — cardiometabolic"
+      "feed": "Google News — cardiometabolic",
+      "page_fetched": true
     },
     "collected_at": "2026-12-18T05:08:31+00:00",
     "triage": {
-      "score": 6.0,
+      "score": 7.0,
       "category": "research",
-      "author_type": "person",
+      "author_type": "organisation",
       "duplicate": false,
-      "reason": "Nationwide cohort of SGLT2i after MI in type 2 diabetes",
-      "at": "2026-12-18T11:09:28+00:00"
+      "reason": "Nationwide cohort of SGLT2 inhibitors after MI in type 2 diabetes",
+      "at": "2026-12-18T14:29:25+00:00"
     }
   },
   {
     "id": "rss:6d4ed8bb40e571b1",
     "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVODh0YkM1RnBfbEN2YnB6X3RfbDVUNHNZLVNPaVlQY2JJZFNWaVRtU2tmYzNrbU1qSm9JQTM2b2h5X3pXYnVSUHUzVVhuRFFTSExFaUp5elVxYWhlRjZ6alBnNG9WV0lybFdZR1lB0gFyQVVfeXFMTzJJVllGQW81M0VMZENYaGpuZkxpSFc5VUttWFBnc2FyM3Nka0FLR1V0RlplTFlIcXA1RHE5T09IQjJHUkdVMmhQYWFrSldfZ0ZYQnBUeklZczBTTzV4TUt1MGloa1dIb3dvZVY4QTdjYzVn?oc=5",
+    "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34247",
     "title": "Korean bill seeks national kidney disease management system as annual dialysis costs hit $1.9 billion",
-    "text": "Korean bill seeks national kidney disease management system as annual dialysis costs hit $1.9 billion Korea Biomedical Review",
+    "text": "Korean bill seeks national kidney disease management system as annual dialysis costs hit $1.9 billion Korea Biomedical Review\n\nARTICLE PAGE TEXT:\n잠깐! 현재 Internet Explorer 8이하 버전을 이용중이십니다. 최신 브라우저(Browser) 사용을 권장드립니다!\nA bill has been introduced to establish a national kidney disease management system as Korea’s aging population drives up patient numbers and health insurance spending on dialysis.\nRep. Lee Man-hee of the main opposition People Power Party, who chairs the National Assembly’s Health and Welfare Committee, said Friday that he had introduced the Act on the Prevention and Management of Kidney Disease to promote prevention, early detection, treatment and long-term care.\nOne in four Koreans aged 70 or older has chronic kidney disease (CKD), according to the Korea Disease Control and Prevention Agency’s 2024 Korea National Health and Nutrition Examination Survey. Health insurance spending on dialysis alone reached about 2.6 trillion won ($1.9 billion) in 2023.\nThe bill would require the minister of health and welfare to develop and implement a comprehensive kidney disease management plan every five years and establish a committee to deliberate on major policies.\nIt would also introduce programs to support early detection and treatment among high-risk groups, including people with diabetes and hypertension, to slow CKD progression and manage complications.\nThe bill would help patients with end-stage kidney disease choose treatment options suited to their medical conditions and personal circumstances.\nIt would also establish a legal basis for subsidizing patients’ medical and transportation expenses to ease their financial burden and improve access to care.\nOther provisions include establishing an accreditation system for dialysis units, ensuring continuity of dialysis during disasters, creating kidney disease registries, supporting research and data collection, and recruiting specialized healthcare professionals in medically underserved areas.\n“As Korea has entered a super-aged society, the growing personal and social burden of kidney disease calls for a systematic response at the national level,” Lee said. “By establishing a comprehensive national kidney disease management system, we will work to ease patients’ financial burdens and narrow regional disparities in healthcare.”",
     "author_name": "Korea Biomedical Review",
     "author_handle": "",
     "author_url": "",
@@ -108,7 +46,8 @@
       "comments": 0
     },
     "extra": {
-      "feed": "Google News — kidney disease"
+      "feed": "Google News — kidney disease",
+      "page_fetched": true
     },
     "collected_at": "2026-12-18T08:08:50+00:00",
     "triage": {
@@ -117,79 +56,66 @@
       "author_type": "media",
       "duplicate": false,
       "reason": "Korean bill proposing national kidney disease management system and dialysis costs",
-      "at": "2026-12-18T11:09:28+00:00"
+      "at": "2026-12-18T14:29:25+00:00"
     }
   },
   {
-    "id": "pubmed:43207566",
-    "source": "pubmed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43207566/",
-    "title": "Long-Term Outcomes of Metabolic Bariatric Surgery in Adults with Type 1 Diabetes: A Real-World Cohort Study.",
-    "text": "CONTEXT: Obesity is increasingly prevalent among adults with type 1 diabetes (T1D). However, long-term data on the metabolic and cardiovascular effects of Metabolic bariatric surgery (MBS) in patients with T1D remain limited. OBJECTIVE: To evaluate the short- and long-term metabolic and cardiovascular effects of MBS in patients with T1D. METHODS: This retrospective cohort study included 134 adults with T1D and obesity: 68 underwent sleeve gastrectomy (SG) or Roux-en-Y gastric bypass (RYGB) and were compared with 66 non-surgical controls with obesity and T1D. Metabolic outcomes were assessed over up to 10 years using adjusted linear mixed-effects models. Medication purchases, diabetes-related complications, and mortality were also evaluated. RESULTS: MBS was associated with sustained BMI reduction, with significantly greater reductions compared with controls at all follow-up time points (p<0.001). Early reductions in HbA1c and Systolic blood pressure (SBP) were observed in the surgical group, although the group-by-time interaction for HbA1c was not significant. Significant differences in adjusted SBP trajectories were observed (p=0.004). Medication purchases decreased significantly during the first postoperative year (p<0.001). No significant between-group differences were observed in adjusted IRR or HR for DKA, microvascular, or macrovascular complications. In subgroup analyses, SG and RYGB showed broadly similar metabolic trajectories, except for LDL cholesterol (interaction p=0.010). CONCLUSIONS: In adults with T1D and obesity, MBS was associated with sustained weight reduction over up to 10 years, early reductions in HbA1c and SBP and decreased medication purchases. Although no statistically significant differences in diabetes-related complications were demonstrated, the limited number of events warrants cautious interpretation.",
-    "author_name": "Almog Eliyahu Dahan, Lital Michaeli, Victoria Roul et al.",
+    "id": "rss:dd8c35a6197f38d6",
+    "source": "rss",
+    "url": "https://www.medicaldaily.com/tablo-dialysis-class-i-recall-5412-consoles-482529",
+    "title": "FDA gives Tablo dialysis machine correction its most serious recall classification; 5,412 consoles affected",
+    "text": "FDA gives Tablo dialysis machine correction its most serious recall classification; 5,412 consoles affected Medical Daily\n\nARTICLE PAGE TEXT:\nPennington Researchers Propose FGF21-Brain Link to Protein Restriction and Animal Longevity Scientists propose that FGF21 coordinates the body's response to protein restriction and may influence longevity in animals, but the theory remains untested in humans and is not dietary advice. Christmas Day Brings More U.S. Cardiac Deaths Than Any Other Day as Doctors Warn Against Ignoring Symptoms Studies show U.S. cardiac deaths peak on Christmas Day, followed by Dec. 26 and Jan. 1. Doctors urge people to recognize symptoms and call 911 without delay. U.S. Life Expectancy Hit Record 79.3 Years in 2025, but Flu and Pneumonia Death Rate Rose Nearly 11% U.S. life expectancy rose to a record 79.3 years in 2025 as death rates declined for most leading causes, but flu and pneumonia deaths increased 10.7%. Calcium Scans Missed Soft Heart Plaque in 12% of Symptom-Free Adults, but Neck and Leg Ultrasound Flagged Most A Spanish analysis found that about 12% of symptom-free middle-aged adults had non-calcified coronary plaque missed by calcium scans, while neck or leg ultrasound detected plaque in most cases. Mental Health More Than 98% of Louisiana 988 Calls, Texts and Chats Were Resolved Without a Transfer A Louisiana study of 20,105 988 contacts found more than 98% were resolved by hotline counselors, while fewer than 2% required additional crisis services. Michigan State, Texas A&M Launch Twin Study of Psychosis During Perimenopause Researchers at Michigan State and Texas A&M universities are launching a $3.7 million study of why some women develop psychotic symptoms during perimenopause, building on early hormone-related findings. Depression Pill Azetukalner Beat Placebo Within a Week, but Nearly One in Five Users Quit Over Side Effects In a 357-person phase 3 trial, experimental drug azetukalner reduced depression symptoms more than placebo, but 19.8% of users stopped treatment because of side effects. Overdoses Killed 69,391 Americans in 2025, but Adults 35 to 54 Die at Nearly Twice the Overall Rate Final CDC data show 69,391 overdose deaths in 2025, down from 79,384 the year before, while middle-aged adults, men and Native communities remained at highest risk. Innovation Leukemia Cells Resist Experimental METTL3 Drugs Using Stiff Protein Clumps, and Adding Venetoclax Extended Survival in Mice Researchers found that leukemia cells resist experimental METTL3 inhibitors by forming protective YTHDC1 clumps. Venetoclax helped overcome resistance and extended survival in leukemia mice, but human testing is still needed. Heart Failure Drug Sotagliflozin Calmed Platelets and Cut Mouse Clots About 60% in Lab Tests, Unlike Jardiance University of Michigan research found sotagliflozin reduced platelet activity and clot formation in laboratory tests and mice, while empagliflozin showed little effect. The findings do not prove cardiovascular benefits in patients. UCLA Lab Builds Off-the-Shelf T Cells That Spot Solid Tumors Three Ways, Nearly Clearing Ovarian Tumors in Mice UCLA scientists created stem cell-derived T cells that recognize solid tumors through three pathways and nearly cleared some ovarian tumors in mice. The therapy has not been tested in people. McGill-Developed FTX-426 Images Tumors and Delivers Targeted Radiation in First Patient Researchers developed FTX-426, a theranostic molecule that images tumors and delivers targeted radiation. It reached metastatic prostate cancer in one patient, but effectiveness remains unproven. Healthy Living LiCB Coin Battery Recall on Amazon Grows to About 107,701 After CR1225 and CR1632 Packs Fail Child-Safety Rules LiCB's Amazon recall now covers about 107,701 coin batteries after CR1225 and CR1632 packs failed federal child-safety requirements. No injuries have been reported, and refunds are available. Medicaid Work Rules Let Enrollees Volunteer 80 Hours a Month, but Helping a Neighbor Will Not Count New Medicaid work rules taking effect in January 2027 will allow qualifying adults to use",
+    "author_name": "Medical Daily",
     "author_handle": "",
     "author_url": "",
     "author_headline": "",
-    "published_at": "2026-12-17T00:00:00+00:00",
+    "published_at": "2026-12-18T05:31:57+00:00",
     "metrics": {
       "likes": 0,
       "reposts": 0,
       "comments": 0
     },
     "extra": {
-      "journal": "The Journal of clinical endocrinology and metabolism",
-      "doi": "10.1210/clinem/dgag499",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "first_author": "Almog Eliyahu Dahan"
+      "feed": "Google News — kidney disease",
+      "page_fetched": true
     },
-    "collected_at": "2026-12-18T11:09:17+00:00",
+    "collected_at": "2026-12-18T08:08:50+00:00",
     "triage": {
       "score": 6.0,
-      "category": "research",
-      "author_type": "person",
+      "category": "approvals",
+      "author_type": "media",
       "duplicate": false,
-      "reason": "10-year real-world bariatric surgery outcomes in adults with T1D",
-      "at": "2026-12-18T11:09:28+00:00"
+      "reason": "FDA Class I recall of dialysis machine consoles; safety regulatory action",
+      "at": "2026-12-18T14:29:25+00:00"
     }
   },
   {
-    "id": "pubmed:43204863",
-    "source": "pubmed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43204863/",
-    "title": "Comparing the Effects on Glycemic Control of mHealth Interventions Incorporating Human-Delivered or Automated Personalized Physical Activity Guidance Among Adults With Type 2 Diabetes: Systematic Review and Meta-Analysis.",
-    "text": "BACKGROUND: Mobile health (mHealth) interventions are increasingly used to support personalized self-management in type 2 diabetes (T2D), particularly for promoting physical activity. Mobile apps enable self-monitoring of various indicators (eg, blood glucose, physical activity, and so on), supporting the delivery of personalized feedback and guidance. Such guidance may be provided either by health professionals (human-delivered personalized guidance [HPG]) or automatically generated by algorithms (automated personalized guidance [APG]). While both approaches are promising, evidence on the effectiveness of interventions using human-delivered vs automated guidance remains limited. Addressing this gap is important for understanding how different approaches to personalized guidance may influence intervention effectiveness, as digital health technologies are increasingly integrated into T2D care. OBJECTIVE: This review aims to examine the effects on glycemic control of HPG and APG in mHealth interventions incorporating physical activity personalized guidance for adults with T2D, and to synthesize physical activity outcomes, intervention engagement, and intervention characteristics secondarily. METHODS: We conducted a systematic review in accordance with PRISMA guidelines. A total of 4 databases (MEDLINE, PsycINFO, CENTRAL, and Scopus) and 2 trial registries (ClinicalTrials.gov and World Health Organization [WHO] International Clinical Trials Registry Platform [ICTRP]) were searched up to April 2026. We included randomized controlled trials (RCTs) evaluating smartphone-accessible interventions incorporating physical activity personalized guidance for adults with T2D that used either HPG or APG. Hemoglobin A1c (HbA1c), the primary outcome, was pooled using random-effects meta-analysis with the generic inverse-variance method. Physical activity outcomes and intervention engagement were narratively synthesized because meta-analysis was not deemed feasible. RESULTS: A total of 22 RCTs (HPG: 10 studies, n=1369; APG: 12 studies, n=3135) were included. Compared with their respective control conditions, HPG and APG interventions showed a modest, pooled reduction in HbA1c (HPG: 8 studies, mean difference -0.145%, 95% CI -0.287 to -0.003, I2=23%; APG: 12 studies, mean difference -0.31%, 95% CI -0.48 to -0.13, I2=79%). In the risk-of-bias sensitivity analysis, the HPG estimate was attenuated and no longer statistically significant, whereas the APG estimate remained statistically significant. There was no evidence that the pooled HbA1c effects differed between HPG and APG interventions (χ21=2.02; P=.16). The certainty of evidence was moderate and low for HPG and APG interventions, respectively. Evidence for physical activity outcomes remained inconclusive, with mixed findings across studies. CONCLUSIONS: Automated guidance showed modest but relatively robust improvements in HbA1c, while evidence for benefits from human-delivered guidance was less robust. Although the findings do not establish the comparative effectiveness of these approaches, they highlight the potential of automated personalized guidance to support glycemic control in adults with T2D. Guidance source should therefore be considered alongside delivery strategy and broader intervention content.",
-    "author_name": "Ping Liao, Kristin Daniel, Marco Bardus",
+    "id": "rss:021d01bdd5c410c9",
+    "source": "rss",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1002/oby.70337?af=R",
+    "title": "Text Messages Alone or With Financial Incentives for Men With Obesity: Two‐Year Follow‐Up of the Game of Stones Trial",
+    "text": "Obesity, EarlyView.",
+    "author_name": "Wiley: Obesity: Table of Contents",
     "author_handle": "",
     "author_url": "",
     "author_headline": "",
-    "published_at": "2026-12-17T00:00:00+00:00",
+    "published_at": "2026-12-18T06:23:08+00:00",
     "metrics": {
       "likes": 0,
       "reposts": 0,
       "comments": 0
     },
     "extra": {
-      "journal": "Journal of medical Internet research",
-      "doi": "10.2196/110768",
-      "pub_types": [
-        "Journal Article",
-        "Systematic Review",
-        "Meta-Analysis",
-        "Comparative Study",
-        "Review"
-      ],
-      "first_author": "Ping Liao"
+      "feed": "Obesity"
     },
     "collected_at": "2026-12-18T11:09:17+00:00",
     "triage": {
-      "score": 6.0,
+      "score": 7.0,
       "category": "research",
-      "author_type": "person",
+      "author_type": "organisation",
       "duplicate": false,
-      "reason": "Systematic review of mHealth physical activity guidance in type 2 diabetes",
-      "at": "2026-12-18T11:09:39+00:00"
+      "reason": "Two-year follow-up of randomised trial of text and incentives for obesity",
+      "at": "2026-12-18T14:29:25+00:00"
     }
   },
   {
@@ -217,37 +143,8 @@
       "category": "research",
       "author_type": "media",
       "duplicate": false,
-      "reason": "Prescribing trends in CKD: RASi falling, SGLT2i and GLP-1 RA rising",
-      "at": "2026-12-18T11:09:28+00:00"
-    }
-  },
-  {
-    "id": "rss:dd8c35a6197f38d6",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPemVlR0NkZFJZdVpiaUlGdVBzSFJPYlU5SDg3ajJWajdCTTkyNnhHU2hCQ0dnUkRsRmx6WGNUUllpc3hVbENZdGhacENDM3ZZWGE2T0NnMi1NUDg5UVgxTVVvVEJuOS1jSUFDWW44c2k4bTBreVZYdWRUZDUxMDV5ZGg5bFR4dw?oc=5",
-    "title": "FDA gives Tablo dialysis machine correction its most serious recall classification; 5,412 consoles affected",
-    "text": "FDA gives Tablo dialysis machine correction its most serious recall classification; 5,412 consoles affected Medical Daily",
-    "author_name": "Medical Daily",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-18T05:31:57+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — kidney disease"
-    },
-    "collected_at": "2026-12-18T08:08:50+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "policy",
-      "author_type": "media",
-      "duplicate": false,
-      "reason": "FDA Class I recall of Tablo dialysis consoles; safety regulatory notice",
-      "at": "2026-12-18T11:09:28+00:00"
+      "reason": "Prescribing trends in CKD showing RASi decline and SGLT2i/GLP-1 RA growth",
+      "at": "2026-12-18T14:29:25+00:00"
     }
   },
   {
@@ -275,66 +172,124 @@
       "category": "research",
       "author_type": "organisation",
       "duplicate": false,
-      "reason": "Rare variants and obesity risk prediction study; modest notability",
-      "at": "2026-12-18T11:09:39+00:00"
+      "reason": "Rare genetic variants may improve obesity risk prediction; university study",
+      "at": "2026-12-18T14:29:25+00:00"
     }
   },
   {
-    "id": "rss:021d01bdd5c410c9",
+    "id": "rss:87c596e8bca3d20a",
     "source": "rss",
-    "url": "https://onlinelibrary.wiley.com/doi/10.1002/oby.70337?af=R",
-    "title": "Text Messages Alone or With Financial Incentives for Men With Obesity: Two‐Year Follow‐Up of the Game of Stones Trial",
-    "text": "Obesity, EarlyView.",
-    "author_name": "Wiley: Obesity: Table of Contents",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZExNR0dXa2VvWHczX0M5Qm42OFNfbnlSUW1NR0FEVlVVeWxBSFJsUF9HMU9QLTNWZkc2Ym84ZHY5Y1pQeGJlWWE0Zl84OFhxMWNpeFFZOHVuSEtuQ2Q4bUhPYlBRTjdGWkQxYU1PSndzOThBbzhoU0x0WS1BT2FsU2xQVzJyYWFhRXlPeFpDdEU3eWd4UkNxMkNKam1fY2thUE1ZUEJFX1c5RTV1MDB6OXg1cGpjUU9ZTjhNektMNA?oc=5",
+    "title": "Robust Medicare GLP-1 Uptake For Obesity Via Bridge May Be Plateauing",
+    "text": "Robust Medicare GLP-1 Uptake For Obesity Via Bridge May Be Plateauing Forbes",
+    "author_name": "Forbes",
     "author_handle": "",
     "author_url": "",
     "author_headline": "",
-    "published_at": "2026-12-18T06:23:08+00:00",
+    "published_at": "2026-12-18T13:50:29+00:00",
     "metrics": {
       "likes": 0,
       "reposts": 0,
       "comments": 0
     },
     "extra": {
-      "feed": "Obesity"
+      "feed": "Google News — obesity"
     },
-    "collected_at": "2026-12-18T11:09:17+00:00",
+    "collected_at": "2026-12-18T14:29:15+00:00",
     "triage": {
       "score": 6.0,
-      "category": "research",
-      "author_type": "organisation",
+      "category": "policy",
+      "author_type": "media",
       "duplicate": false,
-      "reason": "Two-year follow-up of a behavioural obesity trial in men; title only.",
-      "at": "2026-12-18T11:09:47+00:00"
+      "reason": "Analysis of Medicare GLP-1 Bridge uptake possibly plateauing",
+      "at": "2026-12-18T14:29:25+00:00"
     }
   },
   {
-    "id": "rss:75b78e23cca92475",
+    "id": "rss:3af72fdedaa8cce8",
     "source": "rss",
-    "url": "https://onlinelibrary.wiley.com/doi/10.1002/oby.70363?af=R",
-    "title": "Who Shapes the GLP‐1 Narrative on TikTok? A Cross‐Sectional Content Analysis",
-    "text": "Obesity, EarlyView.",
-    "author_name": "Wiley: Obesity: Table of Contents",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJb1NHczM5ZFFnLUlUOW0zQTAwNHJFalNORFB3ZmJ1YUpRRVEzTnRIbUdCaXhYenFXX0l0eGFGMmlVRUVvTmtBYlJXczN3b3dIbkhoM0tGaURPbG1XNkdZ?oc=5",
+    "title": "Microbiome-derived succinate promotes GLP-1 secretion from colonic enteroendocrine cells through SUCNR1",
+    "text": "Microbiome-derived succinate promotes GLP-1 secretion from colonic enteroendocrine cells through SUCNR1 Nature",
+    "author_name": "Nature",
     "author_handle": "",
     "author_url": "",
     "author_headline": "",
-    "published_at": "2026-12-18T02:51:41+00:00",
+    "published_at": "2026-12-18T10:27:47+00:00",
     "metrics": {
       "likes": 0,
       "reposts": 0,
       "comments": 0
     },
     "extra": {
-      "feed": "Obesity"
+      "feed": "Google News — GLP-1"
     },
-    "collected_at": "2026-12-18T11:09:17+00:00",
+    "collected_at": "2026-12-18T14:29:15+00:00",
     "triage": {
       "score": 6.0,
       "category": "research",
       "author_type": "organisation",
       "duplicate": false,
-      "reason": "Content analysis of GLP-1 narratives on TikTok; obesity-relevant study.",
-      "at": "2026-12-18T11:09:47+00:00"
+      "reason": "Nature mechanistic study on microbial succinate driving GLP-1 secretion",
+      "at": "2026-12-18T14:29:35+00:00"
+    }
+  },
+  {
+    "id": "rss:99bc64982f3733d9",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9QRV9tWk9JbXNSbXU4OFVwVEJVSXEtUkExSHF6TDlNdm9KQVB5b3VOem5RQ2VobDFaSk5Ed3FKck5VYkdNLWJwaEZNaWxqaTBEM0hBNTljRld0M25MenNnakRCZ9IBXEFVX3lxTE94djEzSzlka3lMRzVyaDAyazJkdkR2dkdHVUN4Zldtdll5ZGdxdUpHTkNaSG9aVmhqMjNqREhOOHpCekdpck1ydm1laXUtemcyVEp3YnJkRlJ1ODlG?oc=5",
+    "title": "Korle Bu Dialysis Centre Overstretched as 120 Patients Wait for Treatment",
+    "text": "Korle Bu Dialysis Centre Overstretched as 120 Patients Wait for Treatment Modern Ghana",
+    "author_name": "Modern Ghana",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-18T12:40:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — kidney disease"
+    },
+    "collected_at": "2026-12-18T14:29:15+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "policy",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "Ghana dialysis capacity shortfall reported, access-focused local news",
+      "at": "2026-12-18T14:29:35+00:00"
+    }
+  },
+  {
+    "id": "rss:bfcb22bcd124bd2d",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPcGkzUHpmOFN0MC00UVdoVm9GUlNQODYzNkdQZUxwN0FNeDhlWXJvWmlNTEhWZ2tYaThPaUZpbkt0el9oNDEtZ25VU2tOMmdfb2dvODRxcnVxenZuS3Nvc0w2TXl5am16U1AtZkJIbXAzTll5OURGQVhzZllaMG1MYklOMktxaE5jUjRsSTZnSEFYNDFlVHJTTVZ0Y1VmVVV0VjBFNlR2WDBSaG9VV1dMLWNyaHpDMzFLTEJWeVB2aXlhVnBvTkY2aVFDQzFGMVFvWmVxTFJ6Y2NHUVJYTGU1aDVDdlBtTVNCZndRR2E1cnA0S3RXNERCakRBRUc2cUtEV2pwLXU3T3UxRUxWQ1k4dkViLVdUVUtDcTNrYU5QYjRaUDN6UzhFeDZvQQ?oc=5",
+    "title": "VCU Health Identifies Patients at High Risk for Kidney Failure and Connects Them to Preemptive Living Donor Transplantation Before Needing Dialysis",
+    "text": "VCU Health Identifies Patients at High Risk for Kidney Failure and Connects Them to Preemptive Living Donor Transplantation Before Needing Dialysis PR Newswire",
+    "author_name": "PR Newswire",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-18T13:05:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — kidney disease"
+    },
+    "collected_at": "2026-12-18T14:29:15+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "events",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "Hospital programme identifying kidney failure risk for preemptive transplant",
+      "at": "2026-12-18T14:29:35+00:00"
     }
   }
 ]

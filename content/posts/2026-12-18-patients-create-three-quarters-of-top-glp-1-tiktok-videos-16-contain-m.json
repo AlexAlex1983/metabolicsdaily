@@ -1,0 +1,51 @@
+{
+  "slug": "2026-12-18-patients-create-three-quarters-of-top-glp-1-tiktok-videos-16-contain-m",
+  "headline": "Patients create three-quarters of top GLP-1 TikTok videos; 16% contain misleading or harmful information",
+  "seo_title": "GLP-1 drugs on TikTok: 16% of top videos misleading",
+  "dek": "A content analysis of 200 highly engaged TikTok videos found patient-made, largely positive content dominating GLP-1 searches, with healthcare professionals rarely present.",
+  "body": "A cross-sectional study published in Obesity (Silver Spring) has characterised the content, sentiment and prevalence of false or misleading information in TikTok search results for GLP-1 receptor agonists. The authors, led by Danna Kashlan, Rohan Jaiswal and Nainika Vaidya, analysed 200 highly engaged videos, each with at least 30,000 likes, retrieved across two sampling periods: December 2025 and February 2026.\n\nPatients created 75.0% of the videos, while healthcare professionals accounted for 6.5%. The most common content types were transformation (32.5%), testimonial or journey (20.0%) and humour (18.0%). Overall, 67.5% of videos conveyed positive sentiment, rising to 98.5% among transformation videos.\n\nMisleading or harmful information appeared in 16.0% of videos. It was most frequent in cultural commentary (45.0%) and tips or advice (37.5%). Healthcare professionals had the second-highest rate, at 38.5%, which the authors attributed to promotion of unverified GLP-1 alternatives and coaching on acquiring prescriptions. The researchers also noted disordered eating-adjacent content and promotion of compounded or direct-to-consumer GLP-1 products across categories.\n\nThe authors concluded that the TikTok search environment for these drugs is dominated by aspirational, patient-generated content that is overwhelmingly positive and largely lacks clinical context. They wrote that platform content moderation is inconsistent and may be counterproductive. Because clinical voices are largely absent, they argued, obesity medicine specialists should proactively prescribe reputable information sources to patients.",
+  "key_quote": "dominated by patient-generated aspirational content that is overwhelmingly positive and largely absent of clinical context",
+  "tags": [
+    "glp-1",
+    "obesity",
+    "digital-health",
+    "therapeutics"
+  ],
+  "people": [
+    "Danna Kashlan",
+    "Rohan Jaiswal",
+    "Nainika Vaidya"
+  ],
+  "for_patients": "A study of 200 popular TikTok videos about GLP-1 medicines found most were made by patients and were positive, while 16% contained misleading or harmful information. Few videos came from healthcare professionals.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-18T14:30:00+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43206169/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43206169",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43206169/",
+    "title": "Who Shapes the GLP-1 Narrative on TikTok? A Cross-Sectional Content Analysis.",
+    "author_name": "Danna Kashlan, Rohan Jaiswal, Nainika Vaidya et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-17T00:00:00+00:00",
+    "extra": {
+      "journal": "Obesity (Silver Spring, Md.)",
+      "doi": "10.1002/oby.70363",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Danna Kashlan"
+    }
+  },
+  "status": "ready"
+}

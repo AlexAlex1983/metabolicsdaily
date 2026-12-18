@@ -1,0 +1,51 @@
+{
+  "slug": "2026-12-18-bariatric-surgery-linked-to-sustained-weight-loss-over-10-years-in-adu",
+  "headline": "Bariatric surgery linked to sustained weight loss over 10 years in adults with type 1 diabetes",
+  "seo_title": "Bariatric surgery in type 1 diabetes: 10-year outcomes",
+  "dek": "A retrospective cohort study of 134 adults with type 1 diabetes and obesity found sustained BMI reductions after surgery, but no significant differences in diabetes complications.",
+  "body": "Metabolic bariatric surgery was associated with sustained weight reduction over up to 10 years in adults with type 1 diabetes and obesity, according to a real-world cohort study published in The Journal of Clinical Endocrinology and Metabolism.\n\nThe retrospective study, led by Almog Eliyahu Dahan, Lital Michaeli, Victoria Roul and colleagues, included 134 adults. Of these, 68 underwent sleeve gastrectomy or Roux-en-Y gastric bypass and were compared with 66 non-surgical controls who also had obesity and type 1 diabetes. The researchers assessed metabolic outcomes using adjusted linear mixed-effects models. They also evaluated medication purchases, diabetes-related complications and mortality.\n\nSurgery was associated with significantly greater BMI reductions than in controls at every follow-up time point (p<0.001). The surgical group showed early reductions in HbA1c and systolic blood pressure, although the group-by-time interaction for HbA1c was not significant. Adjusted systolic blood pressure trajectories differed significantly between groups (p=0.004). Medication purchases fell significantly during the first postoperative year (p<0.001).\n\nThe analysis found no significant between-group differences in adjusted incidence rate ratios or hazard ratios for diabetic ketoacidosis, microvascular complications or macrovascular complications. In subgroup analyses, sleeve gastrectomy and gastric bypass showed broadly similar metabolic trajectories, except for LDL cholesterol (interaction p=0.010).\n\nThe authors wrote that the limited number of events warrants cautious interpretation of the complication findings. They noted that long-term data on the metabolic and cardiovascular effects of bariatric surgery in type 1 diabetes have been limited.",
+  "key_quote": "MBS was associated with sustained weight reduction over up to 10 years, early reductions in HbA1c and SBP and decreased medication purchases.",
+  "tags": [
+    "type-1",
+    "obesity",
+    "diabetes",
+    "cardiometabolic"
+  ],
+  "people": [
+    "Almog Eliyahu Dahan",
+    "Lital Michaeli",
+    "Victoria Roul"
+  ],
+  "for_patients": "In a study of adults with type 1 diabetes and obesity, those who had weight-loss surgery kept weight off for up to 10 years. Differences in diabetes complications were not statistically significant, though there were few events.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-18T14:30:10+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43207566/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43207566",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43207566/",
+    "title": "Long-Term Outcomes of Metabolic Bariatric Surgery in Adults with Type 1 Diabetes: A Real-World Cohort Study.",
+    "author_name": "Almog Eliyahu Dahan, Lital Michaeli, Victoria Roul et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-17T00:00:00+00:00",
+    "extra": {
+      "journal": "The Journal of clinical endocrinology and metabolism",
+      "doi": "10.1210/clinem/dgag499",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Almog Eliyahu Dahan"
+    }
+  },
+  "status": "ready"
+}

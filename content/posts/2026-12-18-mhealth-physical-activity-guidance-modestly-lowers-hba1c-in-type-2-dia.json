@@ -1,0 +1,55 @@
+{
+  "slug": "2026-12-18-mhealth-physical-activity-guidance-modestly-lowers-hba1c-in-type-2-dia",
+  "headline": "mHealth physical activity guidance modestly lowers HbA1c in type 2 diabetes, meta-analysis finds",
+  "seo_title": "mHealth activity guidance and HbA1c in type 2 diabetes",
+  "dek": "A systematic review of 22 randomised trials found modest HbA1c reductions with both human-delivered and automated personalised guidance, with no evidence of a difference between the two.",
+  "body": "A systematic review and meta-analysis published in the Journal of Medical Internet Research compared human-delivered and automated personalised physical activity guidance in smartphone-based interventions for adults with type 2 diabetes. The authors are Ping Liao, Kristin Daniel and Marco Bardus.\n\nThe review included 22 randomised controlled trials: 10 using human-delivered personalised guidance (1,369 participants) and 12 using automated personalised guidance (3,135 participants). Searches covered four databases and two trial registries. The primary outcome was haemoglobin A1c (HbA1c), pooled using random-effects meta-analysis.\n\nBoth approaches were associated with a modest reduction in HbA1c compared with control conditions. For human-delivered guidance (8 studies), the mean difference was -0.145% (95% CI -0.287 to -0.003; I2=23%). For automated guidance (12 studies), it was -0.31% (95% CI -0.48 to -0.13; I2=79%).\n\nIn a risk-of-bias sensitivity analysis, the human-delivered estimate was attenuated and no longer statistically significant, while the automated estimate remained significant. There was no evidence that pooled HbA1c effects differed between the two approaches (P=.16). The certainty of evidence was moderate for human-delivered guidance and low for automated guidance. Evidence on physical activity outcomes was inconclusive, with mixed findings across studies.\n\nThe authors concluded that the findings do not establish the comparative effectiveness of the approaches, but highlight the potential of automated personalised guidance to support glycaemic control. They added that guidance source should be considered alongside delivery strategy and broader intervention content.",
+  "key_quote": "Automated guidance showed modest but relatively robust improvements in HbA1c, while evidence for benefits from human-delivered guidance was less robust.",
+  "tags": [
+    "type-2",
+    "diabetes",
+    "digital-health",
+    "trial"
+  ],
+  "people": [
+    "Ping Liao",
+    "Kristin Daniel",
+    "Marco Bardus"
+  ],
+  "for_patients": "A review of 22 trials found that phone-based programmes giving personalised physical activity guidance, whether from health professionals or automatically, were linked to small reductions in HbA1c (a measure of average blood glucose) in adults with type 2 diabetes.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-18T14:30:26+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43204863/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43204863",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43204863/",
+    "title": "Comparing the Effects on Glycemic Control of mHealth Interventions Incorporating Human-Delivered or Automated Personalized Physical Activity Guidance Among Adults With Type 2 Diabetes: Systematic Review and Meta-Analysis.",
+    "author_name": "Ping Liao, Kristin Daniel, Marco Bardus",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-17T00:00:00+00:00",
+    "extra": {
+      "journal": "Journal of medical Internet research",
+      "doi": "10.2196/110768",
+      "pub_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis",
+        "Comparative Study",
+        "Review"
+      ],
+      "first_author": "Ping Liao"
+    }
+  },
+  "status": "ready"
+}
