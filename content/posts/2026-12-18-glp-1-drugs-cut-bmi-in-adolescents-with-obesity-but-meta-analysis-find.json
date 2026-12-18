@@ -51,5 +51,10 @@
       "first_author": "Dhruv Gehlot"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-18T09:30:23+00:00",
+  "shared": {
+    "x": "2133857860576805227",
+    "x_at": "2026-12-18T09:32:13+00:00"
+  }
 }
