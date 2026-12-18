@@ -46,5 +46,7 @@
       "first_author": "Baoqi Fan"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-18T16:31:45+00:00",
+  "shared": {}
 }
