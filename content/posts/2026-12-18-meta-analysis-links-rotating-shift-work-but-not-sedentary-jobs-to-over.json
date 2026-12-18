@@ -49,5 +49,7 @@
       "first_author": "Paula López-Porras"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-18T17:00:19+00:00",
+  "shared": {}
 }
