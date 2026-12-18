@@ -466,5 +466,17 @@
     "date_basis": "event",
     "v": 1,
     "at": "2026-12-17T22:46:02+00:00"
+  },
+  "2026-12-18-fda-approves-novo-nordisk-s-glemway-a-semaglutide-and-cagrilintide-com": {
+    "kind": "approval",
+    "body": "FDA",
+    "subject": "Glemway (semaglutide and cagrilintide) injection 2.4 mg/2.4 mg",
+    "condition": "obesity",
+    "country": "",
+    "outcome": "approved",
+    "date": "2026-12-17",
+    "date_basis": "event",
+    "v": 1,
+    "at": "2026-12-18T06:00:21+00:00"
   }
 }
