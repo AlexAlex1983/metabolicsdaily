@@ -131,7 +131,7 @@ def compose_weekly(recs: list[dict], site: dict, base: str, campaign: str, intro
     for a in area_list + [digital]:
         sel = [r for r in rest if r.get("area") == a["slug"]]
         if sel:
-            lines += [f"## {a.get('long') or a['name']}", ""]
+            lines += [f"## {a.get('newsletter') or a.get('long') or a['name']}", ""]
             for r in sel:
                 lines += _item(r, base, campaign)
     lines += _footer(site, base, campaign)

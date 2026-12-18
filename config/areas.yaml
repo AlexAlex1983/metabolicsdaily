@@ -33,7 +33,7 @@ areas:
   - slug: liver
     name: "Liver"
     long: "Liver disease"
-    newsletter: "Liver health"     # area email subject: "Liver health this week: ..."
+    newsletter: "Liver health"     # newsletter label: digest heading + "Liver health this week: ..."
     strap: "Fatty liver (MASLD/MASH), cirrhosis, viral hepatitis and liver cancer"
     colour: "#9A5A9E"
     deep: "#844A88"
