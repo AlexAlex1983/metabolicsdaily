@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-18-thirty-years-of-dpv-registry-data-show-lower-hba1c-and-fewer-acute-com",
+  "headline": "Thirty years of DPV registry data show lower HbA1c and fewer acute complications in children with type 1 diabetes",
+  "seo_title": "30 years of paediatric type 1 diabetes outcomes: DPV registry",
+  "dek": "Data on 107,721 under-18s from Germany, Switzerland, Austria and Luxembourg show falling HbA1c and acute complication rates alongside rapid growth in diabetes technology use.",
+  "body": "A study in Diabetes Technology & Therapeutics, marking the 30th anniversary of the DPV registry (Diabetes-Patienten-Verlaufsdokumentation), has described 30-year trends in metabolic outcomes, technology use and acute complications among children and adolescents with type 1 diabetes in Germany, Switzerland, Austria and Luxembourg.\n\nThe analysis, led by Nicolas Wilms, Beate Karges, Torben Biester and colleagues, included 107,721 individuals younger than 18 years with diabetes duration of more than three months, with data from 1995 to 2025. Regression models assessed trends in HbA1c, insulin pump use, continuous glucose monitoring, automated insulin delivery, severe hypoglycaemia and diabetic ketoacidosis. Age was grouped as under 6, 6 to 12, and 12 to 18 years.\n\nMean HbA1c fell from 7.8% to 7.3% (62.0 to 56.7 mmol/mol), and the proportion reaching an HbA1c below 53 mmol/mol (7.0%) rose from 30.8% to 50.7%. Severe hypoglycaemia decreased from 19.7 to 6.2 per 100 person-years, and diabetic ketoacidosis from 1.8 to 1.1 per 100 person-years.\n\nInsulin pump use rose from 2.6% in 2000 to 77.7%, reaching 93.0% among children under 6. Continuous glucose monitoring use increased from 25.1% in 2016 to 96.9%, and time in range from 50.4% to 64.3%. Automated insulin delivery use climbed from 4.6% in 2020 to 66.8%, with the highest rate, 84.8%, in the youngest age group.\n\nThe authors concluded that metabolic control improved and acute complications fell over three decades alongside growing use of diabetes technology, particularly automated insulin delivery. They said the results aim for equal accessibility to diabetes technology for all age groups.",
+  "key_quote": "Over the past 30 years, significant improvements in metabolic control and a reduction in acute complications have been achieved",
+  "tags": [
+    "type-1",
+    "paediatrics",
+    "diabetes",
+    "technology",
+    "digital-health"
+  ],
+  "people": [
+    "Nicolas Wilms",
+    "Beate Karges",
+    "Torben Biester"
+  ],
+  "for_patients": "A registry of more than 107,000 children and teenagers with type 1 diabetes in four European countries found that average blood sugar control improved over 30 years, and severe low blood sugar and ketoacidosis became less common, as use of pumps and glucose sensors grew.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-18T17:09:54+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43208914/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43208914",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43208914/",
+    "title": "Thirty Years of Metabolic Outcomes and Therapeutic Progress in Pediatric Type 1 Diabetes: Evidence from the Multinational DPV Registry.",
+    "author_name": "Nicolas Wilms, Beate Karges, Torben Biester et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-18T00:00:00+00:00",
+    "extra": {
+      "journal": "Diabetes technology & therapeutics",
+      "doi": "10.1177/15209156261514896",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Nicolas Wilms"
+    }
+  },
+  "status": "ready"
+}

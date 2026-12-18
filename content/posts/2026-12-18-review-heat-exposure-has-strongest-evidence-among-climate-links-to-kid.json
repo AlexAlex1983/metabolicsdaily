@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-18-review-heat-exposure-has-strongest-evidence-among-climate-links-to-kid",
+  "headline": "Review: heat exposure has strongest evidence among climate links to kidney disease, via acute kidney injury",
+  "seo_title": "Climate change and kidney disease: review of evidence",
+  "dek": "A review in Nephrology Dialysis Transplantation finds the strongest evidence links heat to acute kidney injury, while a role in chronic kidney disease remains less certain.",
+  "body": "A review published in Nephrology, Dialysis, Transplantation, the journal of the European Dialysis and Transplant Association and European Renal Association, examines how climate change may contribute to kidney disease through several interacting environmental exposures. The authors include Samar Abd ElHafeez, Peter Boor and Jose Manuel Valdivielso.\n\nAccording to the review, the strongest epidemiological evidence connects heat exposure with acute kidney injury. Evidence that recurrent heat-related kidney injury contributes to the development or progression of chronic kidney disease (CKD) remains limited. Chronic kidney disease of unknown aetiology has been reported in specific occupational and geographic settings, particularly in Mesoamerica, where heat stress may contribute alongside other exposures. Its causes and relationship to heat are not fully established.\n\nThe authors also note that climate change can worsen air pollution. Exposure to harmful pollutants is associated with incident CKD, faster decline in kidney function and acute kidney injury. Climate-sensitive infections, including dengue, leptospirosis, malaria, schistosomiasis and severe diarrhoeal disease, contribute substantially to acute kidney injury, especially in resource-limited settings.\n\nVulnerability is shaped by occupational exposure, socioeconomic deprivation, limited access to safe water and cooling, comorbid disease, age extremes, dialysis dependence and disruption of care during climate-related disasters. The review explains that the kidney is sensitive to heat and volume depletion because of its roles in filtration, urine concentration, solute balance and maintenance of renal perfusion. Heat can cause renal hypoperfusion and tubular stress, while environmental contaminants may injure the kidney through additional pathways.\n\nThe review draws out implications for prevention, clinical adaptation and health system resilience in nephrology practice.",
+  "key_quote": "The strongest epidemiological evidence links heat exposure to acute kidney injury, whereas evidence that recurrent heat-related kidney injury contributes to chronic kidney disease development or progression remains limited.",
+  "tags": [
+    "kidney",
+    "ckd",
+    "dialysis",
+    "global-health",
+    "policy"
+  ],
+  "people": [
+    "Samar Abd ElHafeez",
+    "Peter Boor",
+    "Jose Manuel Valdivielso"
+  ],
+  "for_patients": "A review of the evidence found that heat is most clearly linked to sudden kidney injury. Whether repeated heat-related injury leads to long-term kidney disease is less certain. People on dialysis and those with limited access to safe water or cooling were described as more vulnerable.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-18T17:09:34+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43210080/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43210080",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43210080/",
+    "title": "Climate change: an emerging major driver of kidney disease?",
+    "author_name": "Samar Abd ElHafeez, Peter Boor, Jose Manuel Valdivielso et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-18T00:00:00+00:00",
+    "extra": {
+      "journal": "Nephrology, dialysis, transplantation : official publication of the European Dialysis and Transplant Association - European Renal Association",
+      "doi": "10.1093/ndt/gfag282",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Samar Abd ElHafeez"
+    }
+  },
+  "status": "ready"
+}

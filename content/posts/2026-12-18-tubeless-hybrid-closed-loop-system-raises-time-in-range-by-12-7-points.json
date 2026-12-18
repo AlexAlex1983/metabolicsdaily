@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-18-tubeless-hybrid-closed-loop-system-raises-time-in-range-by-12-7-points",
+  "headline": "Tubeless hybrid closed-loop system raises time in range by 12.7 points in type 1 and type 2 diabetes",
+  "seo_title": "Tubeless closed-loop system improves time in range in diabetes",
+  "dek": "In a 90-day single-arm trial at 10 Chinese centres, the Medtrum TouchCare system raised time in range and lowered HbA1c without severe hypoglycaemia.",
+  "body": "A tubeless hybrid closed-loop (HCL) system with an automated meal bolus function improved glycaemic control in adolescents and adults with type 1 and insulin-treated type 2 diabetes, according to a study in Diabetes Technology & Therapeutics.\n\nThe multicentre, single-arm, self-controlled trial was conducted at 10 nationally accredited centres across China. Participants aged 14-75 years used the Medtrum TouchCare system, which combines a 300-unit patch pump with a simplified meal announcement mode, at home for 90 days after a 14-day open-loop run-in. The coprimary endpoints were change in time in range (3.9-10.0 mmol/L) and in HbA1c.\n\nBoth coprimary endpoints were met in the overall cohort. Time in range rose by 12.7% (from 62.6% to 75.3%; P < 0.001) and HbA1c fell by 1.4 percentage points (from 8.1% to 6.7%; P < 0.001). In type 1 diabetes, time in range increased by 12.0% and HbA1c fell by 1.3%; in type 2 diabetes the corresponding changes were 14.1% and 1.6%.\n\nTime below range stayed low and stable, at 2.4% to 2.1% in type 1 diabetes and 1.3% to 1.1% in type 2 diabetes (both P > 0.05). No severe hypoglycaemia, diabetic ketoacidosis or device-related serious adverse events occurred. The meal announcement command was used for 70.4% of meals in type 1 and 75.0% in type 2 diabetes, and time in auto mode exceeded 98%. Participants reported high satisfaction.\n\nThe authors concluded that simplified meal handling without carbohydrate counting is a practical strategy in closed-loop therapy.",
+  "key_quote": "The tubeless HCL system with automated meal bolus substantially improved glycemic control without increasing hypoglycemia in both T1DM and T2DM over 90 days of home use.",
+  "tags": [
+    "type-1",
+    "type-2",
+    "diabetes",
+    "technology",
+    "digital-health"
+  ],
+  "people": [
+    "Jing Lu",
+    "Shan Huang",
+    "Hong Zhu"
+  ],
+  "for_patients": "In a 90-day home trial in China, people aged 14-75 with type 1 or insulin-treated type 2 diabetes who used a tubeless automated insulin system spent more time in their target glucose range, with no severe low blood sugar events reported.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-18T17:10:04+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43208913/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43208913",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43208913/",
+    "title": "Efficacy and Safety of the Tubeless Automated Insulin Delivery System with Automated Meal Bolus in Adolescents and Adults with Type 1 and Type 2 Diabetes.",
+    "author_name": "Jing Lu, Shan Huang, Hong Zhu et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-18T00:00:00+00:00",
+    "extra": {
+      "journal": "Diabetes technology & therapeutics",
+      "doi": "10.1177/15209156261516617",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Jing Lu"
+    }
+  },
+  "status": "ready"
+}

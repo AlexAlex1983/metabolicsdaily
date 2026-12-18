@@ -1,0 +1,55 @@
+{
+  "slug": "2026-12-18-cochrane-review-finds-very-uncertain-evidence-on-universal-versus-risk",
+  "headline": "Cochrane review finds very uncertain evidence on universal versus risk factor-based screening for gestational diabetes",
+  "seo_title": "Universal vs risk-based gestational diabetes screening: review",
+  "dek": "A Cochrane review of two studies found universal screening may detect more gestational diabetes, but evidence on maternal and infant outcomes was of very low certainty.",
+  "body": "A Cochrane systematic review has found that evidence is too limited to show whether universal screening for hyperglycaemia in pregnancy improves maternal and infant outcomes compared with screening based on risk factors. The review, by Susan Banda, Giovanna E Reyes-Neyra, Barkha Sirwani and colleagues, was published in The Cochrane Database of Systematic Reviews.\n\nThe authors said guidelines disagree on the approach, and that earlier reviews predated the 2013 World Health Organization classification distinguishing gestational diabetes mellitus from diabetes in pregnancy. They searched databases up to 12 December 2025 and included two studies with 187,925 participants: a quasi-randomised trial published in 2000 in Ireland (3742 women) and a non-randomised study from 2014 using Swedish registry data (184,183 women).\n\nUniversal screening may increase detection of gestational diabetes, according to the authors (RR 1.85, 95% CI 1.12 to 3.04; one study, 3152 participants), but they rated the evidence as very uncertain. For outcomes including neonatal intensive care admission, large for gestational age, hyperbilirubinaemia and pre-eclampsia among women with gestational diabetes, estimates came from a single study of 62 participants and were of very low certainty. The Swedish study was at critical risk of bias because it made no attempt to control for confounding. It reported gestational diabetes in 2.2% of women screened universally, versus 0.8% to 2.9% under three risk factor-based regimens.\n\nNo study measured perinatal or maternal death, and none reported detection of previously undiagnosed diabetes in pregnancy separately from gestational diabetes. The authors concluded that they could not draw conclusions about the effects of universal compared with risk factor-based screening on maternal and child health outcomes. They called for adequately powered trials and rigorously analysed non-randomised studies using current diagnostic criteria.\n\nThe review was funded in part by the World Health Organization and the UNDP-UNFPA-UNICEF-WHO-World Bank Special Programme of Research, Development and Research Training in Human Reproduction (HRP), as part of developing guidelines for hyperglycaemia in pregnancy.",
+  "key_quote": "Universal screening may increase the detection of gestational diabetes compared with risk factor-based screening, but the evidence is very uncertain.",
+  "tags": [
+    "diabetes",
+    "pregnancy",
+    "screening",
+    "guidelines",
+    "who"
+  ],
+  "people": [
+    "Susan Banda",
+    "Giovanna E Reyes-Neyra",
+    "Barkha Sirwani"
+  ],
+  "for_patients": "A review of two older studies found that testing all pregnant women for diabetes may pick up more cases of gestational diabetes than testing only those with risk factors. It was not clear whether this improves health outcomes for mothers or babies.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-18T17:09:44+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43209158/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43209158",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43209158/",
+    "title": "Universal versus risk factor-based screening for the diagnosis of gestational diabetes or diabetes in pregnancy.",
+    "author_name": "Susan Banda, Giovanna E Reyes-Neyra, Barkha Sirwani et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-18T00:00:00+00:00",
+    "extra": {
+      "journal": "The Cochrane database of systematic reviews",
+      "doi": "10.1002/14651858.CD016294",
+      "pub_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis",
+        "Review"
+      ],
+      "first_author": "Susan Banda"
+    }
+  },
+  "status": "ready"
+}

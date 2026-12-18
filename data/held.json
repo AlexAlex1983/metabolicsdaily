@@ -1678,5 +1678,50 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-18-sglt2-inhibitors-linked-to-fewer-cardiovascular-events-than-dpp4-inhib",
+    "headline": "SGLT2 inhibitors linked to fewer cardiovascular events than DPP4 inhibitors after heart attack in type 2 diabetes",
+    "seo_title": "SGLT2 inhibitors vs DPP4 inhibitors after heart attack in T2D",
+    "dek": "A Korean nationwide cohort of 5,847 patients found lower one-year MACCE risk with SGLT2 inhibitors than DPP4 inhibitors after stent implantation for acute myocardial infarction.",
+    "body": "SGLT2 inhibitors were associated with a lower risk of major adverse cardiac and cerebrovascular events (MACCE) than DPP4 inhibitors in patients with type 2 diabetes after acute myocardial infarction (AMI), according to a nationwide cohort study.\n\nThe researchers used the Korean National Health Insurance Service database, covering January 2014 to December 2022. They identified 5,847 patients with type 2 diabetes who newly started an SGLT2 inhibitor (2,327 patients) or a DPP4 inhibitor (3,520 patients) after percutaneous coronary intervention with stent implantation for AMI. The primary endpoint was MACCE at one year, a composite of cardiovascular death, nonfatal myocardial infarction and nonfatal ischaemic stroke.\n\nIn the crude analysis, SGLT2 inhibitor users had a significantly lower MACCE risk (hazard ratio [HR] 0.72, 95% confidence interval [CI] 0.58–0.90). After propensity-score matching, the association remained (HR 0.62, 95% CI 0.47–0.83). SGLT2 inhibitor use was also associated with lower cardiovascular death (HR 0.40, 95% CI 0.22–0.71), nonfatal MI (HR 0.61, 95% CI 0.44–0.86) and hospitalisation for heart failure (HR 0.73, 95% CI 0.54–0.97) at one year.\n\nThe authors noted that two randomised controlled trials of SGLT2 inhibitor initiation after AMI did not show a reduction in cardiovascular events. They described the new observational findings as hypothesis-generating, warranting confirmation in prospective studies or randomised controlled trials. The study was published in Scientific Reports.",
+    "key_quote": "These observational findings are hypothesis-generating and warrant confirmation in prospective studies or randomized controlled trials.",
+    "tags": [
+      "type-2",
+      "diabetes",
+      "cardiometabolic",
+      "therapeutics"
+    ],
+    "people": [],
+    "for_patients": "In a large Korean study of people with type 2 diabetes who had a heart attack and a stent, those taking SGLT2 inhibitors had fewer cardiovascular events over one year than those taking DPP4 inhibitors. The study was observational, so it cannot prove cause.",
+    "category": "research",
+    "score": 6.0,
+    "created_at": "2026-12-18T17:10:14+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The article says the study was published in Scientific Reports. The source text and metadata never name the journal (the journal field is null, and the author is listed only as Nature). The name can only be inferred from the URL pattern, so it is not supported by the source."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://www.nature.com/articles/s41598-026-84612-x"
+    },
+    "mentions": [],
+    "source": {
+      "id": "rss:73d5ecdedf3fd12d",
+      "source": "rss",
+      "url": "https://www.nature.com/articles/s41598-026-84612-x",
+      "title": "Clinical impact on sodium-glucose cotransporter-2 inhibitors after acute myocardial infarction in patients with type 2 diabetes: a nationwide cohort study",
+      "author_name": "Nature",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-17T03:54:41+00:00",
+      "extra": {
+        "feed": "Google News — cardiometabolic",
+        "page_fetched": true
+      }
+    },
+    "status": "held"
   }
 ]

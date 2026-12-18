@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-18-korean-bill-proposes-national-kidney-disease-management-system-as-dial",
+  "headline": "Korean bill proposes national kidney disease management system as dialysis spending reaches $1.9bn",
+  "seo_title": "Korean bill proposes national kidney disease system",
+  "dek": "Rep. Lee Man-hee has introduced a bill covering prevention, early detection, treatment and long-term care of kidney disease, as dialysis spending in Korea reaches about 2.6 trillion won.",
+  "body": "A bill to establish a national kidney disease management system has been introduced in Korea, where an ageing population is driving up patient numbers and health insurance spending on dialysis.\n\nRep. Lee Man-hee of the main opposition People Power Party, who chairs the National Assembly's Health and Welfare Committee, said on Friday that he had introduced the Act on the Prevention and Management of Kidney Disease. It aims to promote prevention, early detection, treatment and long-term care.\n\nAccording to the Korea Disease Control and Prevention Agency's 2024 Korea National Health and Nutrition Examination Survey, one in four Koreans aged 70 or older has chronic kidney disease (CKD). Health insurance spending on dialysis alone reached about 2.6 trillion won ($1.9 billion) in 2023.\n\nUnder the bill, the minister of health and welfare would have to develop and implement a comprehensive kidney disease management plan every five years, and a committee would be set up to deliberate on major policies. Programmes would support early detection and treatment among high-risk groups, including people with diabetes and hypertension, to slow CKD progression and manage complications. The bill would also help patients with end-stage kidney disease choose treatment options suited to their medical conditions and personal circumstances.\n\nIt would create a legal basis for subsidising patients' medical and transportation costs. Other provisions include an accreditation system for dialysis units, continuity of dialysis during disasters, kidney disease registries, support for research and data collection, and recruitment of specialised healthcare professionals in medically underserved areas.\n\n\"As Korea has entered a super-aged society, the growing personal and social burden of kidney disease calls for a systematic response at the national level,\" Lee said.",
+  "key_quote": "By establishing a comprehensive national kidney disease management system, we will work to ease patients’ financial burdens and narrow regional disparities in healthcare.",
+  "tags": [
+    "kidney",
+    "ckd",
+    "dialysis",
+    "policy",
+    "diabetes"
+  ],
+  "people": [
+    "Lee Man-hee"
+  ],
+  "for_patients": "A bill in Korea proposes a national system for kidney disease, including early detection for people with diabetes or high blood pressure and support for medical and transport costs. It has been introduced but is not yet law.",
+  "category": "policy",
+  "score": 7.0,
+  "created_at": "2026-12-18T17:09:22+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34247"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:6d4ed8bb40e571b1",
+    "source": "rss",
+    "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34247",
+    "title": "Korean bill seeks national kidney disease management system as annual dialysis costs hit $1.9 billion",
+    "author_name": "Korea Biomedical Review",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-18T04:40:21+00:00",
+    "extra": {
+      "feed": "Google News — kidney disease",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
