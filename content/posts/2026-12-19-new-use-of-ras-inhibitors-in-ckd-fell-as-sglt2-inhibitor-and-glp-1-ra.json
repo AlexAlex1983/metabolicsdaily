@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-19-new-use-of-ras-inhibitors-in-ckd-fell-as-sglt2-inhibitor-and-glp-1-ra",
+  "headline": "New use of RAS inhibitors in CKD fell as SGLT2 inhibitor and GLP-1 RA starts rose, US cohort study finds",
+  "seo_title": "RAS inhibitor use in CKD falls as SGLT2i, GLP-1 RA rise",
+  "dek": "A study of 4.65 million US adults with chronic kidney disease found new RASi use fell to 6% by 2025, while new SGLT2i and GLP-1 RA use increased steadily.",
+  "body": "Fewer adults with chronic kidney disease (CKD) are starting renin-angiotensin system inhibitors (RASis), while new use of sodium-glucose cotransporter 2 inhibitors (SGLT2is) and glucagon-like peptide 1 receptor agonists (GLP-1 RAs) has climbed since 2020, according to a study published in JAMA Network Open.\n\nThe retrospective cohort study used claims and electronic health record data on commercial and Medicare Advantage enrollees in the Optum Labs Data Warehouse from 2010 to 2025. It included 4,653,123 adults with CKD stages 3 to 5. At cohort entry, 32% had diabetes, 14% had albuminuria and 25% had obesity.\n\nThe share of adults newly starting an RASi peaked at 14% in 2013 and fell steadily to 6% by 2025. The adjusted hazard ratio for new RASi use in 2025 versus 2020 was 0.86 (95% CI, 0.85-0.87), and the decline held among patients with albuminuria. New SGLT2i use rose from 0.9% in 2020 to 2.2% in 2025, and new GLP-1 RA use from 0.8% to 2.3%. Adjusted hazard ratios for 2025 versus 2020 were 4.21 for SGLT2is and 2.72 for GLP-1 RAs. Even so, prevalent use of each newer class reached only about 10% of patients with CKD in recent years.\n\nIn an exploratory analysis, seeing a nephrologist was associated with a higher likelihood of starting an RASi, a GLP-1 RA or an SGLT2i. The researchers said it is unclear whether clinicians are starting newer agents without RASis or whether patients are declining multiple drugs because of pill burden. Discomfort with combination therapy, including the added risk of acute kidney injury, may also contribute. The database did not capture contraindications, reasons for starting or stopping therapy, or adherence.\n\nThe authors noted that guidelines recommend using RASis alongside the newer agents, which were largely tested as add-on therapy to maximally tolerated RAS inhibition.",
+  "key_quote": "adults with new use of RASis decreased, whereas adults with new use of SGLT2is and GLP-1 RAs increased steadily, especially between 2020 and 2025",
+  "tags": [
+    "ckd",
+    "kidney",
+    "glp-1",
+    "therapeutics",
+    "guidelines"
+  ],
+  "people": [],
+  "for_patients": "A large US study found fewer people with chronic kidney disease are starting RAS inhibitor medicines, while more are starting SGLT2 inhibitors and GLP-1 drugs. Guidelines recommend using the older and newer drugs together.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-19T08:08:56+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.ajmc.com/view/new-rasi-use-in-ckd-fell-as-sglt2i-glp-1-ra-starts-climb"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:6239e5c2a1fdd05c",
+    "source": "rss",
+    "url": "https://www.ajmc.com/view/new-rasi-use-in-ckd-fell-as-sglt2i-glp-1-ra-starts-climb",
+    "title": "New RASi Use in CKD Falls as SGLT2i, GLP-1 RA Starts Climb",
+    "author_name": "The American Journal of Managed Care",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-17T17:46:26+00:00",
+    "extra": {
+      "feed": "Google News — kidney disease",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

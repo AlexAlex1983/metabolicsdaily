@@ -1723,5 +1723,56 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-19-rare-genetic-variants-improve-obesity-risk-prediction-beyond-common-va",
+    "headline": "Rare genetic variants improve obesity risk prediction beyond common-variant scores, UAB-led study finds",
+    "seo_title": "Rare genetic variants improve obesity risk prediction",
+    "dek": "A Genome Medicine study of nearly 558,000 people found that adding rare variants to polygenic risk scores improved prediction of obesity and severe obesity.",
+    "body": "A study led by researchers at the University of Alabama at Birmingham (UAB) found that rare genetic variants, many of which are not included in current genetic risk assessments, can improve prediction of obesity and severe obesity. The work was published in Genome Medicine.\n\nThe study was led by Zhe Wang, Ph.D., of UAB's School of Public Health, and Ruth J. F. Loos, Ph.D., of the University of Copenhagen. It analysed whole-genome sequencing data from nearly 558,000 participants in the U.K. Biobank and the National Heart, Lung and Blood Institute's Trans-Omics for Precision Medicine (TOPMed) program. The university described it as one of the largest investigations to date of how rare variants contribute to obesity risk prediction.\n\nThe researchers examined the effects of common, rare and ultra-rare variants, then tested how well different combinations predicted body mass index and obesity risk. Rare variants explained a relatively modest portion of obesity risk on their own, but provided information largely independent of traditional polygenic risk scores. The two types of score showed little overlap, suggesting they capture different aspects of obesity's genetic architecture.\n\nAdding rare-variant information to existing polygenic risk scores improved prediction accuracy across multiple measures of obesity risk. For severe obesity, people in the highest 10 per cent for both common-variant and rare-variant genetic risk often had nearly double the odds of those in the highest 10 per cent for common variants alone.\n\n\"Current PRSs for obesity are promising, but they capture only a small part of the heritability of obesity, so there is a lot of room to improve,\" Wang said. She added that rare variants can have stronger effects than common ones and are often specific to certain ancestral populations.\n\nThe researchers said the findings suggest that combining common and rare variant information could help create more informative tools for identifying people at elevated risk earlier in life.",
+    "key_quote": "Rare genetic variants can have stronger effects than common ones and are often specific to certain ancestral populations",
+    "tags": [
+      "obesity",
+      "trial",
+      "diagnostics",
+      "screening"
+    ],
+    "people": [
+      "Zhe Wang",
+      "Ruth J. F. Loos"
+    ],
+    "for_patients": "A large genetic study found that looking at rare gene changes as well as common ones may predict obesity risk, especially severe obesity, more accurately. It is research into risk prediction tools, not a test available now.",
+    "category": "research",
+    "score": 7.0,
+    "created_at": "2026-12-19T08:09:09+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The body says \"She added that rare variants can have stronger effects...\". The source never gives Zhe Wang's gender, so the pronoun is unsupported.",
+        "The tag \"trial\" is wrong. The source describes an analysis of whole-genome sequencing data from U.K. Biobank and TOPMed, not a clinical trial, so the tag misleads.",
+        "The final paragraph attributes the idea that combining common and rare variant information could help create more informative tools to \"the researchers\". In the source this is the university's own summary of the findings, not a statement attributed to the researchers.",
+        "for_patients: it says the work is \"not a test available now\". The source says nothing about whether such a test is available, so this adds a fact the source lacks."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://www.uab.edu/news/research-innovation/rare-genetic-variants-may-help-improve-prediction-of-obesity-risk-uab-led-study-finds"
+    },
+    "mentions": [],
+    "source": {
+      "id": "rss:4aa5cc8f8bf4f552",
+      "source": "rss",
+      "url": "https://www.uab.edu/news/research-innovation/rare-genetic-variants-may-help-improve-prediction-of-obesity-risk-uab-led-study-finds",
+      "title": "Rare genetic variants may help improve prediction of obesity risk, UAB-led study finds",
+      "author_name": "The University of Alabama at Birmingham",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-18T10:32:47+00:00",
+      "extra": {
+        "feed": "Google News — obesity",
+        "page_fetched": true
+      }
+    },
+    "status": "held"
   }
 ]

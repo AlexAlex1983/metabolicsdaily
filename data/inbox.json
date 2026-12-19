@@ -1,65 +1,5 @@
 [
   {
-    "id": "rss:6239e5c2a1fdd05c",
-    "source": "rss",
-    "url": "https://www.ajmc.com/view/new-rasi-use-in-ckd-fell-as-sglt2i-glp-1-ra-starts-climb",
-    "title": "New RASi Use in CKD Falls as SGLT2i, GLP-1 RA Starts Climb",
-    "text": "New RASi Use in CKD Falls as SGLT2i, GLP-1 RA Starts Climb The American Journal of Managed Care\n\nARTICLE PAGE TEXT:\nNew use of renin-angiotensin system inhibitors in chronic kidney disease declined while newer kidney-protective agents gained ground.\nFewer adults with chronic kidney disease (CKD) are starting renin-angiotensin system inhibitors (RASis), even as new use of sodium-glucose cotransporter 2 inhibitors (SGLT2is) and glucagon-like peptide 1 receptor agonists (GLP-1 RAs) has climbed since 2020, according to a study published in JAMA Network Open . 1\n\"In this cohort study of 4.65 million adults with CKD, adults with new use of RASis decreased, whereas adults with new use of SGLT2is and GLP-1 RAs increased steadily, especially between 2020 and 2025,” wrote the researchers of the study. “These findings are potentially concerning given that guidelines recommend concurrent use of RASis with newer agents to slow the progression of CKD.”\nAbout 14% of US adults, or roughly 37 million people, are estimated to have CKD, and nearly 9 in 10 adults with the condition do not know they have it, according to the CDC. 2 Guidelines recommend using RASis alongside the newer agents, which were largely tested as add-on therapy to maximally tolerated RAS inhibition. 1\nThe retrospective cohort study drew on claims and electronic health record data on commercial and Medicare Advantage enrollees in the Optum Labs Data Warehouse between January 1, 2010, and December 31, 2025. The researchers included 4,653,123 adults with CKD stages 3 to 5, defined as at least 2 estimated glomerular filtration rates below 60 mL/min/1.73 m² at least 90 days apart. At cohort entry, 32% had diabetes, 14% had albuminuria, and 25% had obesity.\nThe researchers used 2020 as the reference year because major trials supporting the kidney benefits of SGLT2s were published that year. The share of adults newly starting an RASi ranged from 11% to 13% between 2010 and 2012, peaked at 14% in 2013, and then fell steadily to 6% by 2025. In adjusted analyses, the HR for new RASi use was 0.86 (95% CI, 0.85-0.87) in 2025 vs 2020. The decline held even among patients with albuminuria, who may have stronger kidney indications for RASi therapy.\nPrevalent RASi use peaked at 41% from 2013 to 2015, and the adjusted risk ratio for prevalent use was 0.85 (95% CI, 0.84-0.85) in 2025 vs 2020. Although concerns early in the COVID-19 pandemic may have led some patients to stop RASis, the researchers noted that the downward trend began before the pandemic.\nThe observed share of patients newly starting an SGLT2i rose from 0.9% in 2020 to 2.2% in 2025, and for GLP-1 RAs from 0.8% to 2.3%. Compared with 2020, the adjusted HRs for new use in 2025 were 4.21 (95% CI, 4.12-4.31) for SGLT2is and 2.72 (95% CI, 2.65-2.78) for GLP-1 RAs. The adjusted risk ratios for prevalent use were 7.87 (95% CI, 7.80-7.94) and 2.77 (95% CI, 2.76-2.78), respectively. Even so, prevalent use of each class reached only about 10% of patients with CKD in recent years.\nThese patterns were similar across subgroups by diabetes, albuminuria, obesity, and CKD stage, although new use was generally lower in patients without these comorbidities and in those with CKD stages 4 to 5. In an exploratory analysis, seeing a nephrologist was associated with a higher likelihood of starting an RASi (HR, 1.11; 95% CI, 1.10-1.12), a GLP-1 RA (HR, 1.09; 95% CI, 1.08-1.10), or an SGLT2i (HR, 1.18; 95% CI, 1.17-1.19).\nThe researchers said it is unclear whether clinicians are starting the newer agents without RASis or whether patients are declining multiple drugs because of pill burden. Discomfort with combination therapy, including the added risk of acute kidney injury, may also contribute. The database did not capture contraindications, reasons for not starting or stopping therapy, or adherence.\n\"The trends observed in the decreasing use of RASis, which have been a cornerstone of therapy in slowing the progression of CKD, are potentially concerning,\" wrote the researchers. \"Additional implementation strategies are needed to enhance the uptake of these agents,",
-    "author_name": "The American Journal of Managed Care",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-17T17:46:26+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — kidney disease",
-      "page_fetched": true
-    },
-    "collected_at": "2026-12-18T05:08:31+00:00",
-    "triage": {
-      "score": 7.0,
-      "category": "research",
-      "author_type": "media",
-      "duplicate": false,
-      "reason": "Large JAMA Netw Open cohort on CKD RASi, SGLT2i and GLP-1 prescribing trends",
-      "at": "2026-12-19T05:09:30+00:00"
-    }
-  },
-  {
-    "id": "rss:4aa5cc8f8bf4f552",
-    "source": "rss",
-    "url": "https://www.uab.edu/news/research-innovation/rare-genetic-variants-may-help-improve-prediction-of-obesity-risk-uab-led-study-finds",
-    "title": "Rare genetic variants may help improve prediction of obesity risk, UAB-led study finds",
-    "text": "Rare genetic variants may help improve prediction of obesity risk, UAB-led study finds The University of Alabama at Birmingham\n\nARTICLE PAGE TEXT:\nZhe Wang, Ph.D. A new study led by researchers at the University of Alabama at Birmingham found that rare genetic variants, many of which are not included in current genetic risk assessments, can improve scientists’ ability to predict a person's risk of obesity and severe obesity. The findings suggest that combining information from both common and rare genetic variants could help create more informative tools for identifying people at elevated risk earlier in life.\nThe study published in Genome Medicine, led by Zhe Wang, Ph.D., of UAB’s School of Public Health , and Ruth J. F. Loos, Ph.D., of the University of Copenhagen, analyzed whole-genome sequencing data from nearly 558,000 participants in the U.K. Biobank and the National Heart, Lung and Blood Institute’s Trans-Omics for Precision Medicine, or TOPMed, program, making it one of the largest investigations to date of how rare genetic variants contribute to obesity risk prediction.\nWhile most existing polygenic risk scores rely primarily on common genetic variants, the new research found that rare variants provide additional, complementary information that can help identify individuals at greatest risk for obesity, particularly severe obesity.\n“Current PRSs for obesity are promising, but they capture only a small part of the heritability of obesity, so there is a lot of room to improve,” Wang said. “Rare genetic variants can have stronger effects than common ones and are often specific to certain ancestral populations, which is why scores based only on common variants miss part of the picture. In our study, people with high PRSs from both common and rare variants were much more likely to have severe obesity than those with a high PRS from common variants alone.”\nObesity affects more than 40 percent of United States adults and increases the risk of numerous health conditions, including Type 2 diabetes, heart disease and chronic kidney disease. Although lifestyle and environmental factors play critical roles, genetics are known to account for an estimated 40 percent to 70 percent of a person’s susceptibility to obesity.\nIn recent years, researchers have developed polygenic risk scores, which combine information from many genetic variants across the genome to estimate an individual’s inherited risk. These scores have shown promise as tools for identifying people who may benefit from earlier prevention efforts, but they typically focus on common genetic variants and may miss valuable information carried by rarer genetic variants.\nTo better understand that missing genetic contribution, researchers examined the effects of common, rare and ultra-rare variants using whole-genome sequencing data and then tested how well different combinations predicted body mass index and obesity risk.\nThe researchers found that rare variants explained a relatively modest portion of obesity risk on their own, but they consistently provided information that was largely independent of traditional polygenic risk scores. The two types of genetic scores showed little overlap, indicating they capture different aspects of obesity’s genetic architecture.\nWhen rare-variant information was added to existing polygenic risk scores, prediction accuracy improved across multiple measures of obesity risk. Researchers also found that people with high scores for both common and rare variants faced substantially greater risk than individuals with a high score for common variants alone.\nFor severe obesity, individuals who ranked in the highest 10 percent for both common-variant and rare-variant genetic risk often had nearly double the odds of severe obesity compared with those in the highest 10 percent for common variants alone.\nResearchers say the findings reinforce a growing understanding that both common and rare genetic variation contribute to complex conditions such as obesity.\nThe study demonstrated that incorporating rare variants can refine genetic risk estimates and improve the identification of individuals",
-    "author_name": "The University of Alabama at Birmingham",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-18T10:32:47+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — obesity",
-      "page_fetched": true
-    },
-    "collected_at": "2026-12-18T11:09:17+00:00",
-    "triage": {
-      "score": 7.0,
-      "category": "research",
-      "author_type": "organisation",
-      "duplicate": false,
-      "reason": "Genome Medicine study: rare variants improve obesity risk prediction in 558,000 people",
-      "at": "2026-12-19T05:09:30+00:00"
-    }
-  },
-  {
     "id": "pubmed:43204075",
     "source": "pubmed",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43204075/",
@@ -92,44 +32,8 @@
       "category": "research",
       "author_type": "person",
       "duplicate": false,
-      "reason": "Meta-analysis of ADA Diabetes Risk Test accuracy for prediabetes and undiagnosed T2D",
-      "at": "2026-12-19T05:09:30+00:00"
-    }
-  },
-  {
-    "id": "pubmed:43199717",
-    "source": "pubmed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43199717/",
-    "title": "Economic Evaluations of Vaccines Recommended in Adults With Diabetes: A Systematic Review.",
-    "text": "PURPOSE OF REVIEW: To systematically review and synthesize the available economic evaluations of vaccines in adults with diabetes. RECENT FINDINGS: Systematic reviews of economic evaluations of vaccines exist in the general population, evidence specific to adults with diabetes remains fragmented and has not been synthesized comprehensively. A search in Medline (PubMed), Scopus (Elsevier), and Cochrane Library (Wiley) from inception to 13 August 2025 and in Google Scholar and references of included studies, retrieved 1,185 unique records. Of these, 15 studies were included in the review. The evidence was critically appraised using Drummond's checklist for economic evaluations and narratively synthesized considering expected heterogeneity. The findings were stratified by vaccine type and economic evaluation approach. The cost was converted to USD 2025, and a 3% annual inflation rate was applied. Overall, Hepatitis B vaccination in adults with diabetes was consistently cost-effective, with newer two-dose vaccines and multi-antigen formulations offering better value than traditional three-dose regimens, mainly because they improve adherence and provide stronger immune protection. Pneumococcal vaccination also proved to be cost-effective or even cost-saving in high-income settings, especially when targeted at older or high-risk adults. Influenza vaccination showed similar economic benefits in low- and middle-income countries, although the supporting evidence was relatively weaker. Vaccination against Hepatitis B, pneumococcal, and influenza infections in adults with diabetes is consistently cost-effective, with two-dose Hepatitis B and PCV13 vaccines offering superior value. However, the evidence remains geographically limited, highlighting the need for broader evaluations. REGISTRATION: The review has been registered with PROSPERO (CRD420251174285).",
-    "author_name": "Pradeep A Praveen, Vamadevan S Ajay, Shradha S Parsekar",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-17T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "journal": "Current diabetes reports",
-      "doi": "10.1007/s11892-026-01651-4",
-      "pub_types": [
-        "Journal Article",
-        "Systematic Review",
-        "Review"
-      ],
-      "first_author": "Pradeep A Praveen"
-    },
-    "collected_at": "2026-12-19T05:09:17+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "research",
-      "author_type": "person",
-      "duplicate": false,
-      "reason": "Systematic review of economic evaluations of vaccines in adults with diabetes",
-      "at": "2026-12-19T05:09:30+00:00"
+      "reason": "Meta-analysis of ADA Diabetes Risk Test accuracy; useful but not top-journal",
+      "at": "2026-12-19T08:08:42+00:00"
     }
   },
   {
@@ -154,20 +58,20 @@
     },
     "collected_at": "2026-12-18T14:29:15+00:00",
     "triage": {
-      "score": 6.0,
+      "score": 7.0,
       "category": "research",
       "author_type": "organisation",
       "duplicate": false,
-      "reason": "Nature mechanistic mouse study on microbial succinate and GLP-1 secretion",
-      "at": "2026-12-19T05:09:30+00:00"
+      "reason": "Nature mechanistic study linking microbial succinate to GLP-1 secretion; mouse-based",
+      "at": "2026-12-19T08:08:42+00:00"
     }
   },
   {
     "id": "rss:840ae80514b1e8b2",
     "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPT1oxQmowS2FuRkRhNzZMSGV3MUZWcEtCWERVSzZubEhoak1WMEFULXlSU25LV2hyQVE0c0Rpa3dDbC1URUszRFQ4Z29MUzlkaEszZjFQbmstLXgwaGYxdl9mV2pENlN3YUl2OTA1ZkZaR1h6X1FGT2ludWJ2T3VfcjVrZHZScVRhZDc1dlphZkJaWEluVEJIU3pfeVRVdHQ2NWduOHBUT1h3eE5fVUsw?oc=5",
+    "url": "https://www.contemporarypediatrics.com/view/more-than-90-of-eligible-teens-miss-obesity-treatments-study-finds",
     "title": "More than 90% of eligible teens miss obesity treatments, study finds",
-    "text": "More than 90% of eligible teens miss obesity treatments, study finds Contemporary Pediatrics",
+    "text": "More than 90% of eligible teens miss obesity treatments, study finds Contemporary Pediatrics\n\nARTICLE PAGE TEXT:\nMore than 90% of eligible adolescents receive neither GLP-1 medications nor bariatric surgery, highlighting major gaps in pediatric obesity care.\nDespite the availability of effective pharmacologic and surgical treatments for adolescent obesity, more than 9 in 10 eligible adolescents receive neither option, according to research published in JAMA Pediatrics .¹\nThe study, conducted by investigators at Ann & Robert H. Lurie Children's Hospital of Chicago, examined glucagon-like peptide-1 receptor agonist (GLP-1 RA) prescribing and metabolic and bariatric surgery (MBS) utilization among more than 1.4 million US adolescents between 2017 and 2025.¹\nJustin R. Ryder, PhD, study coauthor and researcher at Lurie Children's Hospital, discussed the findings and their implications for pediatricians, emphasizing the need to expand access to evidence-based obesity treatment beyond specialty centers.\nResearchers conducted a retrospective, cross-sectional analysis using Epic Cosmos electronic health record data from January 2017 through December 2025.\nThe study included 1,428,086 adolescents aged 12 to 19 years who met MBS eligibility criteria, defined as a body mass index (BMI) of at least 40 or a BMI of 35 to less than 40 with at least 1 obesity-related comorbidity.¹\nDuring the study period, 65,859 adolescents (4.6%) received at least 1 prescription for semaglutide or liraglutide, while 5604 (0.39%) underwent MBS.¹\nBy the fourth quarter of 2025, 90.4% of eligible adolescents received neither a GLP-1 RA prescription nor MBS.\nGLP-1 prescribing rates increased 35.5-fold between the first quarter of 2017 and the fourth quarter of 2025. Meanwhile, MBS utilization peaked in the third quarter of 2022 before declining 28.5% by late 2025.¹\nRyder suggested that clinicians may be increasingly trying pharmacotherapy before considering surgical intervention.\n\"I wouldn't necessarily see it as a last resort, but I guess that's currently maybe how the field is viewing it,\" he said of bariatric surgery.\nHowever, the observational findings cannot establish whether increased GLP-1 prescribing caused the decline in surgery utilization.\nRyder identified limited access to specialized pediatric obesity programs as a major obstacle.\nHe noted that Lurie Children's Hospital has a waitlist exceeding 1000 children, with some patients potentially waiting approximately a year for an appointment.\nThe shortage of centers equipped to provide comprehensive adolescent obesity care, particularly bariatric surgery, can delay evaluation and treatment.\nRyder also highlighted differences between adult and pediatric prescribing patterns.\nAccording to Ryder, approximately 85% to 90% of adult obesity medication prescriptions originate in community settings, whereas only 10% to 15% of pediatric prescriptions are written by community-based primary care providers.\nMost pediatric prescribing remains concentrated in tertiary care centers.\nRyder argued that increasing pediatricians' familiarity with obesity pharmacotherapy could help expand treatment access.\nThis includes understanding prescribing criteria, providing longitudinal monitoring, navigating insurance requirements, and managing treatment over time.\nRyder emphasized that pediatricians should become more comfortable discussing pharmacologic and surgical treatment options with eligible adolescents and their families.\nHe referenced the American Academy of Pediatrics' 2023 clinical practice guideline, which supports offering weight-loss pharmacotherapy to adolescents aged 12 years and older with obesity, according to medication indications and as an adjunct to health behavior and lifestyle treatment.\nFor eligible patients, Ryder encouraged pediatricians to initiate conversations about available therapies rather than assuming specialty referral is the only pathway.\nHe also highlighted the importance of recognizing surgical eligibility and establishing referral relationships with qualified adolescent bariatric centers.\nThe AAP",
     "author_name": "Contemporary Pediatrics",
     "author_handle": "",
     "author_url": "",
@@ -179,7 +83,8 @@
       "comments": 0
     },
     "extra": {
-      "feed": "Google News — obesity"
+      "feed": "Google News — obesity",
+      "page_fetched": true
     },
     "collected_at": "2026-12-19T05:09:17+00:00",
     "triage": {
@@ -187,37 +92,8 @@
       "category": "research",
       "author_type": "media",
       "duplicate": false,
-      "reason": "Headline-only report of teen obesity treatment uptake study",
-      "at": "2026-12-19T05:09:41+00:00"
-    }
-  },
-  {
-    "id": "rss:1a031a17dbf2def3",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPc0xvc00xRG9zR1c5WHIyOXdpOHQtd3hfOXctZlNLZGRGb0xKR01jNE8ySy1TZGcwckxvSFQ2TS1DbHF3bFExcXJyNGlvTVJ3Ym00SlZJS3czUlF4R1ZMMDR2d3JHaW5ISTQzR2RFV3YyX3UzaHlKTFBoQzN5N1JWN2ZIVmpOcDNWNTlYZU0tNlFrQVIxMjVVdm9hZGVWd0M2WlZkb1B5cjgxX0QyZVRTZGgxZXFYSHg3RWctLUF3LXViRTFmYWx5YndxbDFkZ0xqUG5DTUlBclBrSnJtRjFV?oc=5",
-    "title": "Bariatric surgery produces greater weight loss than GLP-1 receptor agonists",
-    "text": "Bariatric surgery produces greater weight loss than GLP-1 receptor agonists springermedicine.com",
-    "author_name": "springermedicine.com",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-18T22:25:10+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — GLP-1"
-    },
-    "collected_at": "2026-12-19T05:09:17+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "research",
-      "author_type": "media",
-      "duplicate": false,
-      "reason": "Bariatric versus GLP-1 weight loss comparison, summary piece",
-      "at": "2026-12-19T05:09:41+00:00"
+      "reason": "Study on teens missing obesity treatment; headline only, limited detail",
+      "at": "2026-12-19T08:08:42+00:00"
     }
   },
   {
@@ -245,8 +121,8 @@
       "category": "policy",
       "author_type": "organisation",
       "duplicate": false,
-      "reason": "FDA action on compounded GLP-1 marketing, policy relevance",
-      "at": "2026-12-19T05:09:41+00:00"
+      "reason": "Law firm note on FDA action against compounded GLP-1 marketing; limited depth",
+      "at": "2026-12-19T08:08:42+00:00"
     }
   },
   {
@@ -271,11 +147,11 @@
     "collected_at": "2026-12-19T05:09:17+00:00",
     "triage": {
       "score": 6.0,
-      "category": "research",
+      "category": "voices",
       "author_type": "organisation",
       "duplicate": false,
-      "reason": "Journal comment on incretin pipeline including ribupatide; expert overview, not new data.",
-      "at": "2026-12-19T05:09:49+00:00"
+      "reason": "Lancet D&E comment on the incretin pipeline including ribupatide; opinion piece",
+      "at": "2026-12-19T08:08:42+00:00"
     }
   }
 ]
