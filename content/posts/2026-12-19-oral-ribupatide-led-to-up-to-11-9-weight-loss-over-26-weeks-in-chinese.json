@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-19-oral-ribupatide-led-to-up-to-11-9-weight-loss-over-26-weeks-in-chinese",
+  "headline": "Oral ribupatide led to up to 11.9% weight loss over 26 weeks in Chinese adults with obesity in phase 2 trial",
+  "seo_title": "Oral ribupatide cuts weight up to 11.9% in phase 2 trial",
+  "dek": "A 26-week phase 2 trial in 166 Chinese adults without diabetes found once-daily oral ribupatide produced significantly greater weight loss than placebo at all three doses tested.",
+  "body": "Once-daily oral ribupatide (HRS9531), a GLP-1/GIP receptor dual agonist, produced significant weight loss in Chinese adults with obesity, according to a phase 2 trial published in The Lancet Diabetes & Endocrinology. The injectable once-weekly formulation was previously associated with substantial weight loss in a phase 3 trial, the authors noted.\n\nThe multicentre, randomised, double-blind, placebo-controlled study ran at 16 sites in China. It enrolled 166 adults aged 18-65 years with a BMI of 28.0-40.0 kg/m2 and without diabetes. Participants were assigned 1:1:1:1 to placebo (n=40) or oral ribupatide at 10 mg (n=42), 25 mg (n=44) or 50 mg (n=40) for 26 weeks, with stepwise up-titration. Mean age was 33.8 years and mean baseline bodyweight was 92.6 kg. In total, 151 participants (91%) completed treatment.\n\nThe primary endpoint was percentage change in bodyweight at week 26. Using the treatment policy estimand, least-squares mean change was -6.7% with 10 mg, -11.9% with 25 mg and -11.4% with 50 mg, against -2.1% with placebo. Placebo-adjusted differences were -4.5% (p=0.0023), -9.7% (p<0.0001) and -9.2% (p<0.0001) respectively.\n\nTreatment-emergent adverse events were reported by 80% of participants on placebo and 80-84% across the ribupatide groups. Gastrointestinal events were mostly mild to moderate, with no discontinuations or dose reductions due to gastrointestinal intolerance. Four serious adverse events occurred, and only one, cholelithiasis with acute cholecystitis in the 25 mg group, was deemed possibly treatment-related. There were no deaths.\n\nThe authors concluded that the findings support advancing to phase 3 trials. The study was funded by Jiangsu Hengrui Pharmaceuticals and is registered as NCT06841445.",
+  "key_quote": "Oral ribupatide provided significant and sustained weight loss with a favourable safety profile in Chinese adults with obesity, supporting advancement to phase 3 trials.",
+  "tags": [
+    "obesity",
+    "glp-1",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [
+    "Yan Bi",
+    "Xiaoying Li",
+    "Dan Zhu"
+  ],
+  "for_patients": "",
+  "category": "approvals",
+  "score": 7.0,
+  "created_at": "2026-12-19T05:10:01+00:00",
+  "checker": {
+    "pass": true,
+    "issues": [],
+    "note": "patient box removed by fact-check"
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43211659/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43211659",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43211659/",
+    "title": "Efficacy and safety of oral ribupatide (HRS9531) in Chinese adults with obesity: a multicentre, randomised, double-blind, placebo-controlled, phase 2 trial.",
+    "author_name": "Yan Bi, Xiaoying Li, Dan Zhu et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-18T00:00:00+00:00",
+    "extra": {
+      "journal": "The lancet. Diabetes & endocrinology",
+      "doi": "10.1016/S2213-8587(26)00283-4",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Yan Bi"
+    }
+  },
+  "status": "ready"
+}

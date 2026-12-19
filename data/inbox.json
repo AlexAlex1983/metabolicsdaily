@@ -21,12 +21,12 @@
     },
     "collected_at": "2026-12-18T05:08:31+00:00",
     "triage": {
-      "score": 6.0,
+      "score": 7.0,
       "category": "research",
       "author_type": "media",
       "duplicate": false,
-      "reason": "Prescribing trend analysis in CKD; RASi falling, SGLT2i and GLP-1 rising",
-      "at": "2026-12-18T20:09:15+00:00"
+      "reason": "Large JAMA Netw Open cohort on CKD RASi, SGLT2i and GLP-1 prescribing trends",
+      "at": "2026-12-19T05:09:30+00:00"
     }
   },
   {
@@ -51,12 +51,85 @@
     },
     "collected_at": "2026-12-18T11:09:17+00:00",
     "triage": {
-      "score": 6.0,
+      "score": 7.0,
       "category": "research",
       "author_type": "organisation",
       "duplicate": false,
-      "reason": "Rare variants and obesity risk prediction study; modest genetic finding",
-      "at": "2026-12-18T20:09:15+00:00"
+      "reason": "Genome Medicine study: rare variants improve obesity risk prediction in 558,000 people",
+      "at": "2026-12-19T05:09:30+00:00"
+    }
+  },
+  {
+    "id": "pubmed:43204075",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43204075/",
+    "title": "Diagnostic Accuracy of the ADA Diabetes Risk Test for Prediabetes and Undiagnosed Type 2 Diabetes: A Systematic Review and Bivariate Meta-Analysis.",
+    "text": "INTRODUCTION: A brief risk questionnaire may help prioritize laboratory testing for adults with unrecognized dysglycemia. We estimated the diagnostic accuracy of the American Diabetes Association Diabetes Risk Test at a score cutoff of 5 or higher for prediabetes and undiagnosed type 2 diabetes. METHODS: We searched PubMed, Scopus, Embase, and Web of Science, including the Science Citation Index Expanded and SciELO Citation Index, from inception of each database through August 13, 2026. We used a reduced bivariate model with the correlation fixed at zero for prediabetes and an unrestricted Reitsma model for undiagnosed type 2 diabetes. We assessed risk of bias and certainty using the Quality Assessment of Diagnostic Accuracy Studies-2 and Grading of Recommendations Assessment, Development, and Evaluation for Diagnostic Test Accuracy frameworks. RESULTS: Twenty reports were eligible for the systematic review; an update in August 2026 yielded no additional full-text reports. For prediabetes (3 studies; n = 1,286), pooled sensitivity was 0.77 (95% CI, 0.73-0.81), and specificity was 0.59 (95% CI, 0.43-0.74). For undiagnosed type 2 diabetes (7 studies; n = 24,330), pooled sensitivity was 0.78 (95% CI, 0.63-0.89), and specificity was 0.64 (95% CI, 0.51-0.75). The unrestricted prediabetes model yielded similar estimates but reached a correlation boundary. Between-study heterogeneity in diagnostic accuracy was substantial, and certainty of evidence was very low. CONCLUSION: The findings suggest that the American Diabetes Association Diabetes Risk Test may help prioritize laboratory testing for prediabetes or undiagnosed type 2 diabetes. A score of 5 or higher indicates increased risk and requires biochemical testing to establish glycemic status.",
+    "author_name": "Víctor Juan Vera-Ponce, Jhosmer Ballena-Caicedo, Lupita Ana Maria Valladolid-Sandoval et al.",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-17T00:00:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "journal": "Preventing chronic disease",
+      "doi": "10.5888/pcd23.260398",
+      "pub_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis",
+        "Review"
+      ],
+      "first_author": "Víctor Juan Vera-Ponce"
+    },
+    "collected_at": "2026-12-19T05:09:17+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "person",
+      "duplicate": false,
+      "reason": "Meta-analysis of ADA Diabetes Risk Test accuracy for prediabetes and undiagnosed T2D",
+      "at": "2026-12-19T05:09:30+00:00"
+    }
+  },
+  {
+    "id": "pubmed:43199717",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43199717/",
+    "title": "Economic Evaluations of Vaccines Recommended in Adults With Diabetes: A Systematic Review.",
+    "text": "PURPOSE OF REVIEW: To systematically review and synthesize the available economic evaluations of vaccines in adults with diabetes. RECENT FINDINGS: Systematic reviews of economic evaluations of vaccines exist in the general population, evidence specific to adults with diabetes remains fragmented and has not been synthesized comprehensively. A search in Medline (PubMed), Scopus (Elsevier), and Cochrane Library (Wiley) from inception to 13 August 2025 and in Google Scholar and references of included studies, retrieved 1,185 unique records. Of these, 15 studies were included in the review. The evidence was critically appraised using Drummond's checklist for economic evaluations and narratively synthesized considering expected heterogeneity. The findings were stratified by vaccine type and economic evaluation approach. The cost was converted to USD 2025, and a 3% annual inflation rate was applied. Overall, Hepatitis B vaccination in adults with diabetes was consistently cost-effective, with newer two-dose vaccines and multi-antigen formulations offering better value than traditional three-dose regimens, mainly because they improve adherence and provide stronger immune protection. Pneumococcal vaccination also proved to be cost-effective or even cost-saving in high-income settings, especially when targeted at older or high-risk adults. Influenza vaccination showed similar economic benefits in low- and middle-income countries, although the supporting evidence was relatively weaker. Vaccination against Hepatitis B, pneumococcal, and influenza infections in adults with diabetes is consistently cost-effective, with two-dose Hepatitis B and PCV13 vaccines offering superior value. However, the evidence remains geographically limited, highlighting the need for broader evaluations. REGISTRATION: The review has been registered with PROSPERO (CRD420251174285).",
+    "author_name": "Pradeep A Praveen, Vamadevan S Ajay, Shradha S Parsekar",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-17T00:00:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "journal": "Current diabetes reports",
+      "doi": "10.1007/s11892-026-01651-4",
+      "pub_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Review"
+      ],
+      "first_author": "Pradeep A Praveen"
+    },
+    "collected_at": "2026-12-19T05:09:17+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "person",
+      "duplicate": false,
+      "reason": "Systematic review of economic evaluations of vaccines in adults with diabetes",
+      "at": "2026-12-19T05:09:30+00:00"
     }
   },
   {
@@ -85,66 +158,124 @@
       "category": "research",
       "author_type": "organisation",
       "duplicate": false,
-      "reason": "Basic mechanistic study of microbial succinate driving GLP-1 secretion",
-      "at": "2026-12-18T20:09:15+00:00"
+      "reason": "Nature mechanistic mouse study on microbial succinate and GLP-1 secretion",
+      "at": "2026-12-19T05:09:30+00:00"
     }
   },
   {
-    "id": "rss:7772cda9ab611557",
+    "id": "rss:840ae80514b1e8b2",
     "source": "rss",
-    "url": "https://www.journal-of-hepatology.eu/article/S0168-8278(26)02931-4/fulltext?rss=yes",
-    "title": "Assay-specific creatinine correction in MELD: Separating analytical effects from prognostic performance",
-    "text": "Kramer et al. developed and externally validated the cirrhosis risk identifier (CIRI), a prognostic model based on routine clinical and laboratory variables, benchmarking it against the model for end-stage liver disease (MELD) score.1 Their study highlights a prerequisite for laboratory-based prognostic modelling: analytical validity must be distinguished from prognostic calibration and discrimination. This is particularly relevant to MELD because serum creatinine is prognostically influential and method dependent.",
-    "author_name": "Journal of Hepatology (2026)",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPT1oxQmowS2FuRkRhNzZMSGV3MUZWcEtCWERVSzZubEhoak1WMEFULXlSU25LV2hyQVE0c0Rpa3dDbC1URUszRFQ4Z29MUzlkaEszZjFQbmstLXgwaGYxdl9mV2pENlN3YUl2OTA1ZkZaR1h6X1FGT2ludWJ2T3VfcjVrZHZScVRhZDc1dlphZkJaWEluVEJIU3pfeVRVdHQ2NWduOHBUT1h3eE5fVUsw?oc=5",
+    "title": "More than 90% of eligible teens miss obesity treatments, study finds",
+    "text": "More than 90% of eligible teens miss obesity treatments, study finds Contemporary Pediatrics",
+    "author_name": "Contemporary Pediatrics",
     "author_handle": "",
     "author_url": "",
     "author_headline": "",
-    "published_at": "2026-12-18T00:00:00+00:00",
+    "published_at": "2026-12-18T20:48:14+00:00",
     "metrics": {
       "likes": 0,
       "reposts": 0,
       "comments": 0
     },
     "extra": {
-      "feed": "Journal of Hepatology"
+      "feed": "Google News — obesity"
     },
-    "collected_at": "2026-12-18T20:09:03+00:00",
+    "collected_at": "2026-12-19T05:09:17+00:00",
     "triage": {
       "score": 6.0,
       "category": "research",
-      "author_type": "organisation",
+      "author_type": "media",
       "duplicate": false,
-      "reason": "Journal letter on creatinine assay effects in MELD scoring",
-      "at": "2026-12-18T20:09:23+00:00"
+      "reason": "Headline-only report of teen obesity treatment uptake study",
+      "at": "2026-12-19T05:09:41+00:00"
     }
   },
   {
-    "id": "rss:614ffed018322cfa",
+    "id": "rss:1a031a17dbf2def3",
     "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5CM0pDTnBCb1VKTENCNWwyUENScnRxWnE1SFZpZUY1cV92OXFSODZERzFWNkZqYnV3eFM3VDdVR3hua3d3WkJ1SHpMWlUxUlZjSk1fa19iV003OUFfdDRjZ3BMQXVLVWZ1YV9KMVY5Vmt3ckZwYmwwcVp3?oc=5",
-    "title": "Tree nuts linked to lower diabetes risk",
-    "text": "Tree nuts linked to lower diabetes risk Harvard T.H. Chan School of Public Health",
-    "author_name": "Harvard T.H. Chan School of Public Health",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPc0xvc00xRG9zR1c5WHIyOXdpOHQtd3hfOXctZlNLZGRGb0xKR01jNE8ySy1TZGcwckxvSFQ2TS1DbHF3bFExcXJyNGlvTVJ3Ym00SlZJS3czUlF4R1ZMMDR2d3JHaW5ISTQzR2RFV3YyX3UzaHlKTFBoQzN5N1JWN2ZIVmpOcDNWNTlYZU0tNlFrQVIxMjVVdm9hZGVWd0M2WlZkb1B5cjgxX0QyZVRTZGgxZXFYSHg3RWctLUF3LXViRTFmYWx5YndxbDFkZ0xqUG5DTUlBclBrSnJtRjFV?oc=5",
+    "title": "Bariatric surgery produces greater weight loss than GLP-1 receptor agonists",
+    "text": "Bariatric surgery produces greater weight loss than GLP-1 receptor agonists springermedicine.com",
+    "author_name": "springermedicine.com",
     "author_handle": "",
     "author_url": "",
     "author_headline": "",
-    "published_at": "2026-12-18T18:42:55+00:00",
+    "published_at": "2026-12-18T22:25:10+00:00",
     "metrics": {
       "likes": 0,
       "reposts": 0,
       "comments": 0
     },
     "extra": {
-      "feed": "Google News — cardiometabolic"
+      "feed": "Google News — GLP-1"
     },
-    "collected_at": "2026-12-18T20:09:03+00:00",
+    "collected_at": "2026-12-19T05:09:17+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "Bariatric versus GLP-1 weight loss comparison, summary piece",
+      "at": "2026-12-19T05:09:41+00:00"
+    }
+  },
+  {
+    "id": "rss:692185765ede47ee",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa3p6YmFoZGt6NDBUSnpnUGh0WjZlV1FERUhvU1dVWW5PUmNoQ3BXZTE2RVBwb2VVV0RaREZlS2diU2s2UFlVdnd3NXR6WTNadWdwSzFRMm9uSF85T2lGc1d3bF9nSnNhQ0hJOXhmcEs5YnN4SGVJVUt2V3FnRHQwVUlOdkxiU3NiTDNoLWl3V28zT3FiaWVKTzF4eUtockVCRzZGYU5INA?oc=5",
+    "title": "FDA targets compounded GLP-1 marketing amid leadership transition",
+    "text": "FDA targets compounded GLP-1 marketing amid leadership transition McDermott Will & Schulte",
+    "author_name": "McDermott Will & Schulte",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-18T22:33:14+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — GLP-1"
+    },
+    "collected_at": "2026-12-19T05:09:17+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "policy",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "FDA action on compounded GLP-1 marketing, policy relevance",
+      "at": "2026-12-19T05:09:41+00:00"
+    }
+  },
+  {
+    "id": "rss:972640eb96b231ac",
+    "source": "rss",
+    "url": "https://www.thelancet.com/journals/landia/article/PIIS2213-8587(26)00309-8/fulltext?rss=yes",
+    "title": "[Comment] Ribupatide joins the expanding number of incretin medicines in development",
+    "text": "It is now over 20 years since the first GLP-1 receptor agonist was licensed for the treatment of type 2 diabetes and innovation within the incretin class continues at a remarkable pace. Early injectable GLP-1 receptor agonists rapidly evolved from twice-daily administration to convenient weekly formulations. Most notable among these were semaglutide and dulaglutide, which both showed cardiovascular benefits versus placebo.1,2 Weight reduction was recognised early in the clinical development of GLP-1 receptor agonists, ultimately leading to the approval of higher-dose formulations for obesity management, again with evidence of cardiovascular benefit.",
+    "author_name": "The Lancet Diabetes & Endocrinology (2026)",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-18T23:30:01+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Lancet Diabetes & Endocrinology"
+    },
+    "collected_at": "2026-12-19T05:09:17+00:00",
     "triage": {
       "score": 6.0,
       "category": "research",
       "author_type": "organisation",
       "duplicate": false,
-      "reason": "Harvard release on tree nuts and diabetes risk; short summary",
-      "at": "2026-12-18T20:09:23+00:00"
+      "reason": "Journal comment on incretin pipeline including ribupatide; expert overview, not new data.",
+      "at": "2026-12-19T05:09:49+00:00"
     }
   }
 ]
