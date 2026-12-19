@@ -495,5 +495,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-18T20:00:25+00:00"
+  },
+  "2026-12-19-oral-ribupatide-led-to-up-to-11-9-weight-loss-over-26-weeks-in-chinese": {
+    "kind": "readout",
+    "body": "Jiangsu Hengrui Pharmaceuticals",
+    "subject": "oral ribupatide (HRS9531)",
+    "condition": "obesity",
+    "country": "China",
+    "outcome": "met primary endpoint",
+    "date": "2026-12-19",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-19T09:30:25+00:00"
   }
 }
