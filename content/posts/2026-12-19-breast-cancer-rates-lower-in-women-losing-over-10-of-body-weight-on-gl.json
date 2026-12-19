@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-19-breast-cancer-rates-lower-in-women-losing-over-10-of-body-weight-on-gl",
+  "headline": "Breast cancer rates lower in women losing over 10% of body weight on GLP-1 agonists",
+  "seo_title": "GLP-1 weight loss over 10% linked to lower breast cancer",
+  "dek": "A SABCS analysis of 5,237 GLP-1 users without diabetes found breast cancer in 1.03% of women losing more than 10% of body weight versus 2.55% of those losing 10% or less.",
+  "body": "Women who lost more than 10% of their body weight while taking GLP-1 receptor agonists had a lower rate of breast cancer than those who lost less, according to an analysis presented at the 2026 San Antonio Breast Cancer Symposium (SABCS).\n\nAmong 5237 GLP-1 users without diabetes who had weight data, the mean maximum weight loss was 18.5% (SD, 9.4%). Breast cancer occurred in 2.55% of women who lost 10% or less of their body weight, 1.16% of those who lost 10.1% to 20%, and 0.89% of those who lost more than 20% (P = .0015 across the three groups). Women with more than 10% weight loss had a breast cancer rate of 1.03% versus 2.55% among those with 10% or less (OR, 0.40; 95% CI, 0.24–0.66; P = .0003).\n\nElizabeth McDonald, MD, PhD, a professor of radiology at the University of Pennsylvania Perelman School of Medicine and a breast radiologist at Penn Medicine's Abramson Cancer Center, discussed the findings with CancerNetwork. She described a 60% difference in breast cancer risk between women with less than 10% and more than 10% weight loss, and noted a dose gradient, with risk reduction seen in each weight-loss category.\n\nMcDonald explained that the cohort was built using propensity score matching, so the groups should be similar apart from the variable of interest. \"The only thing we know about the lower-risk subgroup is that this is a group that lost weight on GLP-1 agonists,\" she said.\n\nThe abstract, titled \"Time-to-event analysis associates GLP-1 use with lower breast cancer incidence and weight loss identifies a lower-risk subgroup\" (Abstract PS12-10), was presented at SABCS, held 8–11 December 2026 in San Antonio, Texas.",
+  "key_quote": "The only thing we know about the lower-risk subgroup is that this is a group that lost weight on GLP-1 agonists.",
+  "tags": [
+    "glp-1",
+    "obesity",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [
+    "Elizabeth McDonald"
+  ],
+  "for_patients": "In an analysis of women without diabetes taking GLP-1 medicines, those who lost more than 10% of their body weight had a lower rate of breast cancer than those who lost less. The findings were presented at a conference.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-19T14:29:05+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.cancernetwork.com/view/weight-loss-over-10-on-glp-1-agonists-marks-a-lower-breast-cancer-risk"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:0253740c13c7c4e6",
+    "source": "rss",
+    "url": "https://www.cancernetwork.com/view/weight-loss-over-10-on-glp-1-agonists-marks-a-lower-breast-cancer-risk",
+    "title": "Weight Loss Over 10% on GLP-1 Agonists Marks a Lower Breast Cancer Risk",
+    "author_name": "CancerNetwork",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-19T13:03:28+00:00",
+    "extra": {
+      "feed": "Google News — GLP-1",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

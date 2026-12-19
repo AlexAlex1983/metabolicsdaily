@@ -1875,5 +1875,52 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-19-mounjaro-users-with-type-2-diabetes-more-often-met-strict-a1c-and-weig",
+    "headline": "Mounjaro users with type 2 diabetes more often met strict A1C and weight targets than Ozempic users",
+    "seo_title": "Mounjaro vs Ozempic: more met strict A1C, weight goals",
+    "dek": "A Lilly-sponsored claims-database study found higher adherence and more patients reaching strict targets with tirzepatide than with semaglutide over 12 months.",
+    "body": "Adults with type 2 diabetes who started Mounjaro (tirzepatide) were more likely to continue treatment and to reach strict blood sugar and weight-loss targets than those who started Ozempic (semaglutide), according to a study in the Journal of Managed Care & Specialty Pharmacy. Eli Lilly, which makes Mounjaro, sponsored the work, and several authors are Lilly employees.\n\nResearchers used the Healthcare Integrated Research Database, which combines insurance claims with laboratory results. They studied adults who started either drug between May 2022 and May 2023 and followed each group for 12 months. Patients were matched on their characteristics, giving 10,702 pairs who were new to GLP-1 medicines and 5,577 pairs who had used one before.\n\nAmong new users, 30% of those on Mounjario reached an A1C below 5.7%, compared with 18% on Ozempic. Twenty-three percent lost at least 15% of body weight, against 10%. Among previous GLP-1 users, 17% on Mounjaro reached an A1C below 5.7%, versus 6% on Ozempic, and 17% lost at least 15% of body weight, versus 5%.\n\nAdherence, defined as having the medicine available at least 80% of the time, was 60% for Mounjaro and 45% for Ozempic among new users, and 66% and 48% among previous users. Persistence, defined as no treatment gap of 45 days or longer, was 62% versus 47% in new users and 68% versus 49% in previous users.\n\nThe researchers also calculated diabetes-drug costs per patient reaching each goal. For an A1C below 5.7% among new users, this was about $45,300 for Mounjaro and $65,300 for Ozempic.\n\nThe study was retrospective and patients were not randomly assigned, so differences in who received each medicine, insurance coverage or dosage could explain some of the results. Most people with type 2 diabetes aim for an A1C of 7% or less, according to the American Diabetes Association, which says an A1C below 5.7% is a very strict target that not every patient should pursue.",
+    "key_quote": "An A1C below 5.7% is a very strict target that not every patient should pursue.",
+    "tags": [
+      "type-2",
+      "diabetes",
+      "glp-1",
+      "obesity",
+      "therapeutics"
+    ],
+    "people": [],
+    "for_patients": "A company-funded study of insurance records found that more people with type 2 diabetes taking Mounjaro stayed on treatment and reached very strict blood sugar and weight targets than those taking Ozempic. It was not a randomised trial, so differences between patients may play a part.",
+    "category": "research",
+    "score": 6.0,
+    "created_at": "2026-12-19T14:28:56+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "Misattribution: the body says the American Diabetes Association \"says an A1C below 5.7% is a very strict target that not every patient should pursue.\" In the source, only the 7%-or-less goal and its variation between people are credited to the ADA. The \"very strict target\" sentence is the source's own statement. The key_quote, which is that sentence, therefore sits under an unsupported attribution.",
+        "Typo in a product name: \"Mounjario\" appears in the third paragraph instead of \"Mounjaro\". This is minor, but should be corrected."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://mx.ibtimes.com/mounjaro-ozempic-diabetes-goals-7098"
+    },
+    "mentions": [],
+    "source": {
+      "id": "rss:6ecfc296ed3a4138",
+      "source": "rss",
+      "url": "https://mx.ibtimes.com/mounjaro-ozempic-diabetes-goals-7098",
+      "title": "Mounjaro Users With Type 2 Diabetes More Often Met Strict Blood Sugar and Weight Goals Than Ozempic Users",
+      "author_name": "International Business Times",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-19T14:15:27+00:00",
+      "extra": {
+        "feed": "Google News — diabetes",
+        "page_fetched": true
+      }
+    },
+    "status": "held"
   }
 ]
