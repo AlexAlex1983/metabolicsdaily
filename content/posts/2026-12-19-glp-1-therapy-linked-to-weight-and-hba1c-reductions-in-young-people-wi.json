@@ -1,5 +1,5 @@
 {
-  "slug": "2026-12-18-glp-1-therapy-linked-to-weight-and-hba1c-reductions-in-young-people-wi",
+  "slug": "2026-12-19-glp-1-therapy-linked-to-weight-and-hba1c-reductions-in-young-people-wi",
   "headline": "GLP-1 therapy linked to weight and HbA1c reductions in young people with type 1 diabetes",
   "seo_title": "GLP-1 therapy in young people with type 1 diabetes",
   "dek": "A chart review of 84 adolescents and young adults found greater weight, BMI and short-term HbA1c reductions with GLP-1RA therapy than in matched controls.",
@@ -48,5 +48,7 @@
       "first_author": "Lauren A Waterman"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-19T10:45:20+00:00",
+  "shared": {}
 }
