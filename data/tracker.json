@@ -507,5 +507,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-19T09:30:25+00:00"
+  },
+  "2026-12-19-fda-draft-obesity-guidance-makes-handling-of-treatment-discontinuation": {
+    "kind": "policy",
+    "body": "FDA",
+    "subject": "January 2025 draft guidance on obesity drug trials",
+    "condition": "obesity",
+    "country": "",
+    "outcome": "proposed / consultation",
+    "date": "2026-12-19",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-19T14:00:27+00:00"
   }
 }
