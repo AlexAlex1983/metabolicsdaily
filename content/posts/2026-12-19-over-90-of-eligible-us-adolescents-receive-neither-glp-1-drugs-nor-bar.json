@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-19-over-90-of-eligible-us-adolescents-receive-neither-glp-1-drugs-nor-bar",
+  "headline": "Over 90% of eligible US adolescents receive neither GLP-1 drugs nor bariatric surgery, study finds",
+  "seo_title": "90% of eligible teens get no GLP-1 or obesity surgery",
+  "dek": "A JAMA Pediatrics analysis of more than 1.4 million US adolescents found GLP-1 prescribing rose 35.5-fold from 2017 to 2025, while surgery use fell after a 2022 peak.",
+  "body": "More than 9 in 10 eligible adolescents receive neither a GLP-1 receptor agonist nor metabolic and bariatric surgery (MBS), according to research published in JAMA Pediatrics by investigators at Ann & Robert H. Lurie Children's Hospital of Chicago.\n\nThe retrospective, cross-sectional analysis used Epic Cosmos electronic health record data from January 2017 to December 2025. It included 1,428,086 adolescents aged 12 to 19 years who met MBS eligibility criteria: a BMI of at least 40, or a BMI of 35 to less than 40 with at least one obesity-related comorbidity. Over the study period, 65,859 (4.6%) received at least one prescription for semaglutide or liraglutide, and 5604 (0.39%) underwent MBS. By the fourth quarter of 2025, 90.4% of eligible adolescents had received neither.\n\nGLP-1 prescribing rose 35.5-fold between the first quarter of 2017 and the fourth quarter of 2025. MBS use peaked in the third quarter of 2022 and fell 28.5% by late 2025. The findings are observational and cannot show whether increased GLP-1 prescribing caused the decline in surgery.\n\nStudy coauthor Justin R. Ryder, PhD, said limited access to specialised paediatric obesity programmes is a major obstacle. He noted that Lurie Children's Hospital has a waitlist of more than 1000 children, with some patients potentially waiting about a year. He said roughly 85% to 90% of adult obesity medication prescriptions originate in community settings, compared with only 10% to 15% of paediatric prescriptions written by community-based primary care providers.\n\nRyder argued that greater paediatrician familiarity with obesity pharmacotherapy could widen access, and referred to the American Academy of Pediatrics' 2023 clinical practice guideline, which supports offering weight-loss pharmacotherapy to adolescents aged 12 years and older with obesity.",
+  "key_quote": "I wouldn't necessarily see it as a last resort, but I guess that's currently maybe how the field is viewing it",
+  "tags": [
+    "obesity",
+    "glp-1",
+    "paediatrics",
+    "access",
+    "primary-care"
+  ],
+  "people": [
+    "Justin R. Ryder"
+  ],
+  "for_patients": "A large US study found that more than 9 in 10 teenagers who are eligible for obesity medicines or weight-loss surgery receive neither. Researchers point to long waits for specialist clinics as one barrier.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-19T11:08:59+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.contemporarypediatrics.com/view/more-than-90-of-eligible-teens-miss-obesity-treatments-study-finds"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:840ae80514b1e8b2",
+    "source": "rss",
+    "url": "https://www.contemporarypediatrics.com/view/more-than-90-of-eligible-teens-miss-obesity-treatments-study-finds",
+    "title": "More than 90% of eligible teens miss obesity treatments, study finds",
+    "author_name": "Contemporary Pediatrics",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-18T20:48:14+00:00",
+    "extra": {
+      "feed": "Google News — obesity",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

@@ -1,91 +1,23 @@
 [
   {
-    "id": "rss:3af72fdedaa8cce8",
+    "id": "rss:9829dd8424bf23a6",
     "source": "rss",
-    "url": "https://www.nature.com/articles/s42255-026-01666-x",
-    "title": "Microbiome-derived succinate promotes GLP-1 secretion from colonic enteroendocrine cells through SUCNR1",
-    "text": "Microbiome-derived succinate promotes GLP-1 secretion from colonic enteroendocrine cells through SUCNR1 Nature\n\nARTICLE PAGE TEXT:\nThank you for visiting nature.com. You are using a browser version with limited support for CSS. To obtain the best experience, we recommend you use a more up to date browser (or turn off compatibility mode in Internet Explorer). In the meantime, to ensure continued support, we are displaying the site without styles and JavaScript.\nGlucagon-like peptide-1 (GLP-1) is a regulator of postprandial glucose metabolism, and its secretion is controlled by nutrient- and microbiota-derived signals. Here, we show that succinate, a bacterial fermentation product, regulates GLP-1 secretion through its receptor, succinate receptor 1 (SUCNR1). In male mice, postprandial luminal succinate increased in a microbiota-dependent manner and enhanced colonic GLP-1 secretion. In vitro and ex vivo studies confirmed Sucnr1 expression in colonic L cells and demonstrated that SUCNR1 activation stimulates GLP-1 secretion through G q - and G s -dependent pathways. Inducible deletion of Sucnr1 in the intestinal epithelium impaired succinate-induced and postprandial GLP-1 secretion, establishing epithelial SUCNR1 as a requirement for this response. Germline Sucnr1 deficiency was associated with intestinal remodelling and inflammation. In diet-induced obese mice, the succinate–SUCNR1 axis was attenuated, with reduced postprandial intestinal succinate levels and secretory responsiveness despite preserved receptor expression. In humans, circulating succinate correlated positively with GLP-1 under both fasting and fed conditions, supporting the potential translational relevance of this axis.\nThis is a preview of subscription content, access via your institution\nAccess Nature and 54 other Nature Portfolio journals\nGet Nature+, our best-value online-access subscription\nReceive 12 digital issues and online access to articles\nPrices may be subject to local taxes which are calculated during checkout\nFig. 2 : L cells express SUCNR1. Fig. 3 : Intestinal epithelial SUCNR1 is required for succinate-induced and postprandial GLP-1 secretion. Fig. 4 : Succinate–SUCNR1-induced GLP-1 gene expression and secretion in enteroendocrine cells are mediated through both G q and G s signalling. Fig. 5 : Obesity influences succinate–SUCNR1-mediated GLP-1 regulation. Explore related subjects Discover the latest articles and news in related subjects. Gastrointestinal hormones Metabolism Obesity Incretin-Based Therapeutics for Type 2 Diabetes Management Data availability The single-cell RNA-seq dataset reanalysed in this study is available from the NCBI GEO under accession number GSE269778 (ref. 30 ), and the bulk L cell RNA-seq dataset is available under accession number GSE114913 (ref. 29 ). The 16S rRNA gene amplicon sequencing data generated in this study have been deposited in the European Nucleotide Archive (ENA) under accession number PRJEB127253 . Individual-level human data are not publicly available because the informed consent signed by the participants and the applicable European and Spanish data protection legislation do not permit the public release of potentially identifying clinical data. De-identified individual-level human data, any other data supporting the findings of this study, and unique biological materials are available to qualified researchers for noncommercial research on reasonable request to the corresponding authors (sonia.fernandez@irbcatsud.cat; lidia.cedo@irbcatsud.cat). Requests will be answered within 4 weeks and will require a data transfer agreement approved by the relevant ethics committee. Source data are provided with this paper.\nThe ad hoc pipeline written in R that was used for the 16S rRNA gene amplicon analysis and the scripts used for the reanalysis of the publicly available single-cell RNA-seq dataset are available at https://doi.org/10.34810/DATA3684 . No other custom code was generated in this study.\nBakar, R. B., Reimann, F. & Gribble, F. M. The intestine as an endocrine organ and the role of gut hormones in metabolic regulation. Nat.",
-    "author_name": "Nature",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9OcnFUYmpMY0JmWE1DTjh1ek5zRDRlY0xhZHNEam9ZNl9JS3owUkwyckxUVV9lSTlkdzU1RzF1UHhERDE3OUYwY1hZQTlsTjQwdV9YQlRjbmRfNlU1cDBTNzNmMlhraUZHY3VuNnlxcVp4RlMzNldEeUU5TENlUQ?oc=5",
+    "title": "Ampath Labs Launches SPOT-MAS Blood Test for 10 Cancers",
+    "text": "Ampath Labs Launches SPOT-MAS Blood Test for 10 Cancers eHealth Magazine",
+    "author_name": "eHealth Magazine",
     "author_handle": "",
     "author_url": "",
     "author_headline": "",
-    "published_at": "2026-12-18T10:27:47+00:00",
+    "published_at": "2026-12-17T08:00:00+00:00",
     "metrics": {
       "likes": 0,
       "reposts": 0,
       "comments": 0
     },
     "extra": {
-      "feed": "Google News — GLP-1",
-      "page_fetched": true
+      "feed": "Google News — metabolic appointments"
     },
-    "collected_at": "2026-12-18T14:29:15+00:00",
-    "triage": {
-      "score": 7.0,
-      "category": "research",
-      "author_type": "organisation",
-      "duplicate": false,
-      "reason": "Nature mechanistic study: microbiome succinate drives colonic GLP-1 secretion",
-      "at": "2026-12-19T08:49:24+00:00"
-    }
-  },
-  {
-    "id": "rss:840ae80514b1e8b2",
-    "source": "rss",
-    "url": "https://www.contemporarypediatrics.com/view/more-than-90-of-eligible-teens-miss-obesity-treatments-study-finds",
-    "title": "More than 90% of eligible teens miss obesity treatments, study finds",
-    "text": "More than 90% of eligible teens miss obesity treatments, study finds Contemporary Pediatrics\n\nARTICLE PAGE TEXT:\nMore than 90% of eligible adolescents receive neither GLP-1 medications nor bariatric surgery, highlighting major gaps in pediatric obesity care.\nDespite the availability of effective pharmacologic and surgical treatments for adolescent obesity, more than 9 in 10 eligible adolescents receive neither option, according to research published in JAMA Pediatrics .¹\nThe study, conducted by investigators at Ann & Robert H. Lurie Children's Hospital of Chicago, examined glucagon-like peptide-1 receptor agonist (GLP-1 RA) prescribing and metabolic and bariatric surgery (MBS) utilization among more than 1.4 million US adolescents between 2017 and 2025.¹\nJustin R. Ryder, PhD, study coauthor and researcher at Lurie Children's Hospital, discussed the findings and their implications for pediatricians, emphasizing the need to expand access to evidence-based obesity treatment beyond specialty centers.\nResearchers conducted a retrospective, cross-sectional analysis using Epic Cosmos electronic health record data from January 2017 through December 2025.\nThe study included 1,428,086 adolescents aged 12 to 19 years who met MBS eligibility criteria, defined as a body mass index (BMI) of at least 40 or a BMI of 35 to less than 40 with at least 1 obesity-related comorbidity.¹\nDuring the study period, 65,859 adolescents (4.6%) received at least 1 prescription for semaglutide or liraglutide, while 5604 (0.39%) underwent MBS.¹\nBy the fourth quarter of 2025, 90.4% of eligible adolescents received neither a GLP-1 RA prescription nor MBS.\nGLP-1 prescribing rates increased 35.5-fold between the first quarter of 2017 and the fourth quarter of 2025. Meanwhile, MBS utilization peaked in the third quarter of 2022 before declining 28.5% by late 2025.¹\nRyder suggested that clinicians may be increasingly trying pharmacotherapy before considering surgical intervention.\n\"I wouldn't necessarily see it as a last resort, but I guess that's currently maybe how the field is viewing it,\" he said of bariatric surgery.\nHowever, the observational findings cannot establish whether increased GLP-1 prescribing caused the decline in surgery utilization.\nRyder identified limited access to specialized pediatric obesity programs as a major obstacle.\nHe noted that Lurie Children's Hospital has a waitlist exceeding 1000 children, with some patients potentially waiting approximately a year for an appointment.\nThe shortage of centers equipped to provide comprehensive adolescent obesity care, particularly bariatric surgery, can delay evaluation and treatment.\nRyder also highlighted differences between adult and pediatric prescribing patterns.\nAccording to Ryder, approximately 85% to 90% of adult obesity medication prescriptions originate in community settings, whereas only 10% to 15% of pediatric prescriptions are written by community-based primary care providers.\nMost pediatric prescribing remains concentrated in tertiary care centers.\nRyder argued that increasing pediatricians' familiarity with obesity pharmacotherapy could help expand treatment access.\nThis includes understanding prescribing criteria, providing longitudinal monitoring, navigating insurance requirements, and managing treatment over time.\nRyder emphasized that pediatricians should become more comfortable discussing pharmacologic and surgical treatment options with eligible adolescents and their families.\nHe referenced the American Academy of Pediatrics' 2023 clinical practice guideline, which supports offering weight-loss pharmacotherapy to adolescents aged 12 years and older with obesity, according to medication indications and as an adjunct to health behavior and lifestyle treatment.\nFor eligible patients, Ryder encouraged pediatricians to initiate conversations about available therapies rather than assuming specialty referral is the only pathway.\nHe also highlighted the importance of recognizing surgical eligibility and establishing referral relationships with qualified adolescent bariatric centers.\nThe AAP",
-    "author_name": "Contemporary Pediatrics",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-18T20:48:14+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — obesity",
-      "page_fetched": true
-    },
-    "collected_at": "2026-12-19T05:09:17+00:00",
-    "triage": {
-      "score": 7.0,
-      "category": "research",
-      "author_type": "media",
-      "duplicate": false,
-      "reason": "JAMA Pediatrics study: over 90% of eligible teens miss obesity treatment",
-      "at": "2026-12-19T08:49:24+00:00"
-    }
-  },
-  {
-    "id": "rss:972640eb96b231ac",
-    "source": "rss",
-    "url": "https://www.thelancet.com/journals/landia/article/PIIS2213-8587(26)00309-8/fulltext?rss=yes",
-    "title": "[Comment] Ribupatide joins the expanding number of incretin medicines in development",
-    "text": "It is now over 20 years since the first GLP-1 receptor agonist was licensed for the treatment of type 2 diabetes and innovation within the incretin class continues at a remarkable pace. Early injectable GLP-1 receptor agonists rapidly evolved from twice-daily administration to convenient weekly formulations. Most notable among these were semaglutide and dulaglutide, which both showed cardiovascular benefits versus placebo.1,2 Weight reduction was recognised early in the clinical development of GLP-1 receptor agonists, ultimately leading to the approval of higher-dose formulations for obesity management, again with evidence of cardiovascular benefit.",
-    "author_name": "The Lancet Diabetes & Endocrinology (2026)",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-18T23:30:01+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Lancet Diabetes & Endocrinology"
-    },
-    "collected_at": "2026-12-19T05:09:17+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "voices",
-      "author_type": "organisation",
-      "duplicate": false,
-      "reason": "Lancet D&E comment on incretin pipeline; expert view, no new data",
-      "at": "2026-12-19T08:49:24+00:00"
-    }
+    "collected_at": "2026-12-19T11:08:34+00:00"
   }
 ]

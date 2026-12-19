@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-19-fda-draft-obesity-guidance-makes-handling-of-treatment-discontinuation",
+  "headline": "FDA draft obesity guidance makes handling of treatment discontinuation central to trial design",
+  "seo_title": "FDA obesity trial guidance targets discontinuation data",
+  "dek": "The Clinical Trial Vanguard reports that FDA's January 2025 draft guidance keeps the efficacy bar but puts new weight on collecting data from participants who stop treatment.",
+  "body": "FDA's January 2025 draft guidance on obesity drug trials updates the 2007 recommendations for weight-management products, according to The Clinical Trial Vanguard. The publication said more than half of patients who start a GLP-1 receptor agonist for obesity stop taking it within a year, and that this is now shaping trial design.\n\nThe core efficacy requirement is unchanged. A drug must beat placebo by at least 5 percentage points in mean weight reduction after one year at the maintenance dose, and the difference must be statistically significant. The operational change concerns participants who stop treatment. The article said FDA's preferred estimand treats every randomised patient as a data point until they explicitly withdraw consent. A site that records a discontinuation as a withdrawal and stops collecting that patient's one-year weight removes data that statisticians need to impute for other missing participants, which it said can erode the observed treatment difference over a 68- to 72-week trial.\n\nFor safety, FDA generally recommends 3,000 participants on the investigational drug and at least 1,500 on placebo, each for at least one year at the maintenance dose. The article said this gives 80% power to detect roughly a 50% increase in an adverse event occurring in 3% of placebo participants. Sponsors should discuss combining data across trials with FDA at or before the end of Phase 2. Phase 2 is expected to run long enough to capture near-maximal weight reduction and any dose-escalation period.\n\nThe article advised sponsors to check that sites have disposition tracking and consent language that keep off-treatment participants attending weight measurements.",
+  "key_quote": "a drug must beat placebo by at least 5 percentage points in mean weight reduction after one year at the maintenance dose",
+  "tags": [
+    "obesity",
+    "glp-1",
+    "policy",
+    "guidelines",
+    "trial"
+  ],
+  "people": [],
+  "for_patients": "Draft FDA guidance on obesity drug trials says researchers should keep collecting weight data from participants, even those who stop taking the study drug, unless they withdraw consent.",
+  "category": "policy",
+  "score": 7.0,
+  "created_at": "2026-12-19T11:09:16+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.clinicaltrialvanguard.com/news/fda-updates-obesity-drug-trial-guidance-discontinuation-rates-now-key-design-factor/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:fb87cfae21305564",
+    "source": "rss",
+    "url": "https://www.clinicaltrialvanguard.com/news/fda-updates-obesity-drug-trial-guidance-discontinuation-rates-now-key-design-factor/",
+    "title": "FDA Updates Obesity Drug Trial Guidance; Discontinuation Rates Now Key Design Factor",
+    "author_name": "The Clinical Trial Vanguard",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-19T07:44:35+00:00",
+    "extra": {
+      "feed": "Google News — obesity",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

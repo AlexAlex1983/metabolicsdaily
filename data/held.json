@@ -1830,5 +1830,50 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-19-gut-bacterial-succinate-stimulates-glp-1-release-from-colonic-l-cells",
+    "headline": "Gut bacterial succinate stimulates GLP-1 release from colonic L cells via SUCNR1, mouse study finds",
+    "seo_title": "Microbiome succinate boosts GLP-1 secretion via SUCNR1",
+    "dek": "A study in mice reports that succinate, a bacterial fermentation product, triggers GLP-1 secretion in the colon through its receptor SUCNR1, and that this axis is weakened in obesity.",
+    "body": "Succinate, a product of bacterial fermentation, regulates secretion of glucagon-like peptide-1 (GLP-1) through succinate receptor 1 (SUCNR1), according to a study published in Nature Metabolism.\n\nIn male mice, luminal succinate rose after feeding in a microbiota-dependent manner and enhanced GLP-1 secretion from the colon. In vitro and ex vivo experiments confirmed that Sucnr1 is expressed in colonic L cells. They also showed that activating SUCNR1 stimulates GLP-1 secretion through G q- and G s-dependent pathways.\n\nThe authors deleted Sucnr1 in the intestinal epithelium in an inducible manner. This impaired both succinate-induced and postprandial GLP-1 secretion, which the researchers said establishes epithelial SUCNR1 as a requirement for the response. Germline Sucnr1 deficiency was associated with intestinal remodelling and inflammation.\n\nIn diet-induced obese mice, the succinate–SUCNR1 axis was attenuated. Postprandial intestinal succinate levels and secretory responsiveness were reduced, even though receptor expression was preserved.\n\nIn humans, circulating succinate correlated positively with GLP-1 under both fasting and fed conditions. The authors said this supports the potential translational relevance of the axis.",
+    "key_quote": "In humans, circulating succinate correlated positively with GLP-1 under both fasting and fed conditions, supporting the potential translational relevance of this axis.",
+    "tags": [
+      "glp-1",
+      "obesity",
+      "diabetes",
+      "nutrition"
+    ],
+    "people": [],
+    "for_patients": "In mice, a compound made by gut bacteria helped trigger release of the hormone GLP-1 after eating, and this effect was weaker in obese mice. In people, blood levels of the compound and GLP-1 were linked, but this does not show a treatment benefit.",
+    "category": "research",
+    "score": 6.0,
+    "created_at": "2026-12-19T11:09:27+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The article says the study was \"published in Nature Metabolism\". The source names only \"Nature\" as author and the \"Nature Portfolio\" in general, and the journal metadata field is null. The specific journal name is therefore not supported by the source text."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://www.nature.com/articles/s42255-026-01666-x"
+    },
+    "mentions": [],
+    "source": {
+      "id": "rss:3af72fdedaa8cce8",
+      "source": "rss",
+      "url": "https://www.nature.com/articles/s42255-026-01666-x",
+      "title": "Microbiome-derived succinate promotes GLP-1 secretion from colonic enteroendocrine cells through SUCNR1",
+      "author_name": "Nature",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-18T10:27:47+00:00",
+      "extra": {
+        "feed": "Google News — GLP-1",
+        "page_fetched": true
+      }
+    },
+    "status": "held"
   }
 ]
