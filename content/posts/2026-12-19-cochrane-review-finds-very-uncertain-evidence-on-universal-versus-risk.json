@@ -1,5 +1,5 @@
 {
-  "slug": "2026-12-18-cochrane-review-finds-very-uncertain-evidence-on-universal-versus-risk",
+  "slug": "2026-12-19-cochrane-review-finds-very-uncertain-evidence-on-universal-versus-risk",
   "headline": "Cochrane review finds very uncertain evidence on universal versus risk factor-based screening for gestational diabetes",
   "seo_title": "Universal vs risk-based gestational diabetes screening: review",
   "dek": "A Cochrane review of two studies found universal screening may detect more gestational diabetes, but evidence on maternal and infant outcomes was of very low certainty.",
@@ -51,5 +51,7 @@
       "first_author": "Susan Banda"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-19T06:00:18+00:00",
+  "shared": {}
 }
