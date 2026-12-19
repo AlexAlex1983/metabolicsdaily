@@ -40,5 +40,10 @@
       "page_fetched": true
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-19T10:00:19+00:00",
+  "shared": {
+    "x": "2134227804686319660",
+    "x_at": "2026-12-19T10:02:15+00:00"
+  }
 }
