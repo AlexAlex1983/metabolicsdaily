@@ -1,42 +1,5 @@
 [
   {
-    "id": "pubmed:43204075",
-    "source": "pubmed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43204075/",
-    "title": "Diagnostic Accuracy of the ADA Diabetes Risk Test for Prediabetes and Undiagnosed Type 2 Diabetes: A Systematic Review and Bivariate Meta-Analysis.",
-    "text": "INTRODUCTION: A brief risk questionnaire may help prioritize laboratory testing for adults with unrecognized dysglycemia. We estimated the diagnostic accuracy of the American Diabetes Association Diabetes Risk Test at a score cutoff of 5 or higher for prediabetes and undiagnosed type 2 diabetes. METHODS: We searched PubMed, Scopus, Embase, and Web of Science, including the Science Citation Index Expanded and SciELO Citation Index, from inception of each database through August 13, 2026. We used a reduced bivariate model with the correlation fixed at zero for prediabetes and an unrestricted Reitsma model for undiagnosed type 2 diabetes. We assessed risk of bias and certainty using the Quality Assessment of Diagnostic Accuracy Studies-2 and Grading of Recommendations Assessment, Development, and Evaluation for Diagnostic Test Accuracy frameworks. RESULTS: Twenty reports were eligible for the systematic review; an update in August 2026 yielded no additional full-text reports. For prediabetes (3 studies; n = 1,286), pooled sensitivity was 0.77 (95% CI, 0.73-0.81), and specificity was 0.59 (95% CI, 0.43-0.74). For undiagnosed type 2 diabetes (7 studies; n = 24,330), pooled sensitivity was 0.78 (95% CI, 0.63-0.89), and specificity was 0.64 (95% CI, 0.51-0.75). The unrestricted prediabetes model yielded similar estimates but reached a correlation boundary. Between-study heterogeneity in diagnostic accuracy was substantial, and certainty of evidence was very low. CONCLUSION: The findings suggest that the American Diabetes Association Diabetes Risk Test may help prioritize laboratory testing for prediabetes or undiagnosed type 2 diabetes. A score of 5 or higher indicates increased risk and requires biochemical testing to establish glycemic status.",
-    "author_name": "Víctor Juan Vera-Ponce, Jhosmer Ballena-Caicedo, Lupita Ana Maria Valladolid-Sandoval et al.",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-17T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "journal": "Preventing chronic disease",
-      "doi": "10.5888/pcd23.260398",
-      "pub_types": [
-        "Journal Article",
-        "Systematic Review",
-        "Meta-Analysis",
-        "Review"
-      ],
-      "first_author": "Víctor Juan Vera-Ponce"
-    },
-    "collected_at": "2026-12-19T05:09:17+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "research",
-      "author_type": "person",
-      "duplicate": false,
-      "reason": "Meta-analysis of ADA Diabetes Risk Test accuracy; useful but not top-journal",
-      "at": "2026-12-19T08:08:42+00:00"
-    }
-  },
-  {
     "id": "rss:3af72fdedaa8cce8",
     "source": "rss",
     "url": "https://www.nature.com/articles/s42255-026-01666-x",
@@ -62,8 +25,8 @@
       "category": "research",
       "author_type": "organisation",
       "duplicate": false,
-      "reason": "Nature mechanistic study linking microbial succinate to GLP-1 secretion; mouse-based",
-      "at": "2026-12-19T08:08:42+00:00"
+      "reason": "Nature mechanistic study: microbiome succinate drives colonic GLP-1 secretion",
+      "at": "2026-12-19T08:49:24+00:00"
     }
   },
   {
@@ -88,41 +51,12 @@
     },
     "collected_at": "2026-12-19T05:09:17+00:00",
     "triage": {
-      "score": 6.0,
+      "score": 7.0,
       "category": "research",
       "author_type": "media",
       "duplicate": false,
-      "reason": "Study on teens missing obesity treatment; headline only, limited detail",
-      "at": "2026-12-19T08:08:42+00:00"
-    }
-  },
-  {
-    "id": "rss:692185765ede47ee",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa3p6YmFoZGt6NDBUSnpnUGh0WjZlV1FERUhvU1dVWW5PUmNoQ3BXZTE2RVBwb2VVV0RaREZlS2diU2s2UFlVdnd3NXR6WTNadWdwSzFRMm9uSF85T2lGc1d3bF9nSnNhQ0hJOXhmcEs5YnN4SGVJVUt2V3FnRHQwVUlOdkxiU3NiTDNoLWl3V28zT3FiaWVKTzF4eUtockVCRzZGYU5INA?oc=5",
-    "title": "FDA targets compounded GLP-1 marketing amid leadership transition",
-    "text": "FDA targets compounded GLP-1 marketing amid leadership transition McDermott Will & Schulte",
-    "author_name": "McDermott Will & Schulte",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-18T22:33:14+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — GLP-1"
-    },
-    "collected_at": "2026-12-19T05:09:17+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "policy",
-      "author_type": "organisation",
-      "duplicate": false,
-      "reason": "Law firm note on FDA action against compounded GLP-1 marketing; limited depth",
-      "at": "2026-12-19T08:08:42+00:00"
+      "reason": "JAMA Pediatrics study: over 90% of eligible teens miss obesity treatment",
+      "at": "2026-12-19T08:49:24+00:00"
     }
   },
   {
@@ -150,8 +84,8 @@
       "category": "voices",
       "author_type": "organisation",
       "duplicate": false,
-      "reason": "Lancet D&E comment on the incretin pipeline including ribupatide; opinion piece",
-      "at": "2026-12-19T08:08:42+00:00"
+      "reason": "Lancet D&E comment on incretin pipeline; expert view, no new data",
+      "at": "2026-12-19T08:49:24+00:00"
     }
   }
 ]

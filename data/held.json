@@ -1774,5 +1774,61 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-19-ada-diabetes-risk-test-shows-moderate-accuracy-for-prediabetes-and-und",
+    "headline": "ADA Diabetes Risk Test shows moderate accuracy for prediabetes and undiagnosed type 2 diabetes, meta-analysis finds",
+    "seo_title": "ADA Diabetes Risk Test: moderate accuracy in meta-analysis",
+    "dek": "A systematic review and meta-analysis estimated pooled sensitivity of about 0.77-0.78 and specificity of 0.59-0.64 for the questionnaire at a cutoff of 5 or higher, with very low certainty of evidence.",
+    "body": "A systematic review and bivariate meta-analysis published in Preventing Chronic Disease has estimated the diagnostic accuracy of the American Diabetes Association (ADA) Diabetes Risk Test at a score cutoff of 5 or higher. The authors, led by Víctor Juan Vera-Ponce, examined its performance for prediabetes and undiagnosed type 2 diabetes.\n\nThe researchers searched PubMed, Scopus, Embase and Web of Science, including the Science Citation Index Expanded and SciELO Citation Index, from inception of each database through 13 August 2026. Twenty reports were eligible for the systematic review. Risk of bias and certainty of evidence were assessed using QUADAS-2 and GRADE for diagnostic test accuracy.\n\nFor prediabetes, based on three studies with 1,286 participants, pooled sensitivity was 0.77 (95% CI, 0.73-0.81) and specificity was 0.59 (95% CI, 0.43-0.74). For undiagnosed type 2 diabetes, based on seven studies with 24,330 participants, pooled sensitivity was 0.78 (95% CI, 0.63-0.89) and specificity was 0.64 (95% CI, 0.51-0.75).\n\nThe prediabetes analysis used a reduced bivariate model with the correlation fixed at zero, while an unrestricted Reitsma model was used for undiagnosed type 2 diabetes. An unrestricted prediabetes model gave similar estimates but reached a correlation boundary. Between-study heterogeneity in diagnostic accuracy was substantial, and the certainty of evidence was very low.\n\nThe authors concluded that the findings suggest the test may help prioritise laboratory testing for prediabetes or undiagnosed type 2 diabetes. They wrote that a score of 5 or higher indicates increased risk and requires biochemical testing to establish glycaemic status.",
+    "key_quote": "A score of 5 or higher indicates increased risk and requires biochemical testing to establish glycemic status.",
+    "tags": [
+      "type-2",
+      "diabetes",
+      "screening",
+      "diagnostics"
+    ],
+    "people": [
+      "Víctor Juan Vera-Ponce",
+      "Jhosmer Ballena-Caicedo",
+      "Lupita Ana Maria Valladolid-Sandoval"
+    ],
+    "for_patients": "A review of earlier studies found that a short risk questionnaire from the American Diabetes Association may help identify adults who should have blood tests for prediabetes or undiagnosed type 2 diabetes. A high score does not confirm diabetes; blood tests are still needed.",
+    "category": "research",
+    "score": 6.0,
+    "created_at": "2026-12-19T08:49:36+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The headline and seo_title describe the test as having 'moderate accuracy'. The source never uses that characterization. It reports only pooled sensitivity and specificity, substantial heterogeneity and very low certainty of evidence, and concludes only that the test 'may help prioritize laboratory testing'. The headline presents the outlet's own judgement as the finding, and it leaves out the very low certainty."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43204075/"
+    },
+    "mentions": [],
+    "source": {
+      "id": "pubmed:43204075",
+      "source": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43204075/",
+      "title": "Diagnostic Accuracy of the ADA Diabetes Risk Test for Prediabetes and Undiagnosed Type 2 Diabetes: A Systematic Review and Bivariate Meta-Analysis.",
+      "author_name": "Víctor Juan Vera-Ponce, Jhosmer Ballena-Caicedo, Lupita Ana Maria Valladolid-Sandoval et al.",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "extra": {
+        "journal": "Preventing chronic disease",
+        "doi": "10.5888/pcd23.260398",
+        "pub_types": [
+          "Journal Article",
+          "Systematic Review",
+          "Meta-Analysis",
+          "Review"
+        ],
+        "first_author": "Víctor Juan Vera-Ponce"
+      }
+    },
+    "status": "held"
   }
 ]
