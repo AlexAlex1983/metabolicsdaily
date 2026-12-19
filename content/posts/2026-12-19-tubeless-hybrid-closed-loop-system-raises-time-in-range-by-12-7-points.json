@@ -1,5 +1,5 @@
 {
-  "slug": "2026-12-18-tubeless-hybrid-closed-loop-system-raises-time-in-range-by-12-7-points",
+  "slug": "2026-12-19-tubeless-hybrid-closed-loop-system-raises-time-in-range-by-12-7-points",
   "headline": "Tubeless hybrid closed-loop system raises time in range by 12.7 points in type 1 and type 2 diabetes",
   "seo_title": "Tubeless closed-loop system improves time in range in diabetes",
   "dek": "In a 90-day single-arm trial at 10 Chinese centres, the Medtrum TouchCare system raised time in range and lowered HbA1c without severe hypoglycaemia.",
@@ -48,5 +48,10 @@
       "first_author": "Jing Lu"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-19T09:00:32+00:00",
+  "shared": {
+    "x": "2134212648283914492",
+    "x_at": "2026-12-19T09:02:01+00:00"
+  }
 }
