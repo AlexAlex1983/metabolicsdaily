@@ -1,5 +1,5 @@
 {
-  "slug": "2026-12-18-thirty-years-of-dpv-registry-data-show-lower-hba1c-and-fewer-acute-com",
+  "slug": "2026-12-19-thirty-years-of-dpv-registry-data-show-lower-hba1c-and-fewer-acute-com",
   "headline": "Thirty years of DPV registry data show lower HbA1c and fewer acute complications in children with type 1 diabetes",
   "seo_title": "30 years of paediatric type 1 diabetes outcomes: DPV registry",
   "dek": "Data on 107,721 under-18s from Germany, Switzerland, Austria and Luxembourg show falling HbA1c and acute complication rates alongside rapid growth in diabetes technology use.",
@@ -48,5 +48,10 @@
       "first_author": "Nicolas Wilms"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-19T08:00:19+00:00",
+  "shared": {
+    "x": "2134197594481975631",
+    "x_at": "2026-12-19T08:02:12+00:00"
+  }
 }
