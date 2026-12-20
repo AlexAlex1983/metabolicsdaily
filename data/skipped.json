@@ -1,16 +1,5 @@
 [
   {
-    "at": "2026-12-06T08:09:18+00:00",
-    "id": "rss:a963f197bf647e3f",
-    "kind": "writer",
-    "score": 8.0,
-    "source": "rss",
-    "author": "Quiver Quantitative",
-    "title": "Representative Delia C. Ramirez introduces H.R. 11226: Kidney, Nephrology, and Dialysis Care at VA Act",
-    "url": "https://www.quiverquant.com/news/Representative+Delia+C.+Ramirez+introduces+H.R.+11226%3A+Kidney%2C+Nephrology%2C+and+Dialysis+Care+at+VA+Act",
-    "why": "writer: Only a one-sentence bill summary; no substantive detail for an article"
-  },
-  {
     "at": "2026-12-06T14:36:09+00:00",
     "id": "rss:cbabac15bcd17bea",
     "kind": "thin",
@@ -1164,5 +1153,16 @@
     "title": "PhilHealth extends pilot coverage for children’s automated peritoneal dialysis",
     "url": "https://newsinfo.inquirer.net/2360480/philhealth-extends-pilot-coverage-for-childrens-automated-peritoneal-dialysis",
     "why": "source too thin (12 words of text)"
+  },
+  {
+    "at": "2026-12-20T11:08:44+00:00",
+    "id": "rss:361ac838cc55eec6",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "News-Medical",
+    "title": "GLP-1 weight-loss drugs associated with slightly higher optic nerve risks",
+    "url": "https://www.news-medical.net/news/20261218/GLP-1-weight-loss-drugs-associated-with-slightly-higher-optic-nerve-risks.aspx",
+    "why": "source too thin (14 words of text)"
   }
 ]

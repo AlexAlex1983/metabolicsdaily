@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-20-web-based-mydiamate-tool-reduces-diabetes-distress-in-adults-with-type",
+  "headline": "Web-based MyDiaMate tool reduces diabetes distress in adults with type 1 diabetes in 3-month trial",
+  "seo_title": "MyDiaMate online tool cuts diabetes distress in type 1 trial",
+  "dek": "A randomised trial across four European countries found that an unguided online self-help tool lowered diabetes distress more than waitlist control in adults with type 1 diabetes.",
+  "body": "An unguided, web-based self-help application called MyDiaMate reduced diabetes-related distress in adults with type 1 diabetes, according to a randomised controlled trial published in EClinicalMedicine.\n\nThe 3-month, unblinded trial was conducted across the Netherlands, Germany, Spain and the UK. Adults with type 1 diabetes for at least six months and elevated diabetes distress were randomly assigned 2:1 to access MyDiaMate (412 participants) or a waitlist control (212). In total, 624 participants were randomised between April 2024 and June 2025, and 81 discontinued the study. The primary outcome was change in diabetes distress, measured with the Problem Areas In Diabetes-20 scale.\n\nMean baseline distress was 45.06. At three months it had fallen to 37.02 in the intervention group and 41.77 in the control group, a between-group difference of -4.14 points in favour of MyDiaMate (95% CI -6.23 to -2.04; adjusted p = 0.0070; d = -0.49). A statistically reliable decrease in distress was seen in 99 intervention participants (29%) compared with 31 control participants (16%).\n\nSignificant between-group differences were also reported for fatigue and diabetes self-efficacy. No adverse events were recorded.\n\nThe authors concluded that MyDiaMate significantly reduced diabetes distress and illustrates its potential as a scalable, low-cost psychological intervention. Breakthrough T1D (formerly JDRF) fully funded the MyREMEDY trial, which is registered as NCT06308549.",
+  "key_quote": "MyDiaMate significantly reduced diabetes distress in adults with type 1 diabetes across four European countries, illustrating its potential as a scalable, low-cost psychological intervention.",
+  "tags": [
+    "type-1",
+    "diabetes",
+    "digital-health",
+    "trial"
+  ],
+  "people": [
+    "Theresa Christine Mohr",
+    "Maartje de Wit",
+    "Dominic Ehrmann"
+  ],
+  "for_patients": "",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-20T11:08:55+00:00",
+  "checker": {
+    "pass": true,
+    "issues": [],
+    "note": "patient box removed by fact-check"
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43217436/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43217436",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43217436/",
+    "title": "Effectiveness of MyDiaMate, an unguided, web-based support tool for adults with type 1 diabetes and elevated diabetes distress: an international, unblinded randomised-controlled trial.",
+    "author_name": "Theresa Christine Mohr, Maartje de Wit, Dominic Ehrmann et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-10T00:00:00+00:00",
+    "extra": {
+      "journal": "EClinicalMedicine",
+      "doi": "10.1016/j.eclinm.2026.104381",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Theresa Christine Mohr"
+    }
+  },
+  "status": "ready"
+}
