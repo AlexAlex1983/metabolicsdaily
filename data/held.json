@@ -1922,5 +1922,53 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-20-phenome-india-study-finds-age-adjusted-masld-prevalence-of-38-9-among",
+    "headline": "Phenome India study finds age-adjusted MASLD prevalence of 38.9% among adults in 27 cities",
+    "seo_title": "MASLD affects 38.9% of Indian adults, Lancet study finds",
+    "dek": "A Lancet Regional Health - Southeast Asia analysis of 7,764 adults found 47.8% met MASLD criteria, with prevalence varying widely between Indian cities.",
+    "body": "A study in The Lancet Regional Health - Southeast Asia has found that nearly four in ten adults in India have metabolic dysfunction-associated steatotic liver disease (MASLD), commonly known as fatty liver.\n\nThe research, titled \"Burden of MASLD and liver fibrosis: evidence from Phenome India cohort\", analysed 7,764 adults across 27 Indian cities. In total, 47.8% of participants met the criteria for MASLD. After adjustment for age, prevalence was 38.9%. The study identified obesity as a major driver of the condition.\n\nPrevalence varied across the country. Age-adjusted estimates were 27% in Thiruvananthapuram and nearly 50% in Roorkee and Bhopal. Major cities including Delhi, Bengaluru, Pune, Hyderabad and Chennai reported levels between 37% and 42%.\n\nSignificant liver fibrosis was found in 2.4% of participants overall, rising to 6.3% among those with MASLD. Older adults and people with diabetes or obesity were particularly vulnerable, according to the study.\n\nThe report describes MASLD as no longer linked only to alcohol consumption, but associated with metabolic health, including obesity, high blood pressure, abnormal cholesterol levels and insulin resistance. The researchers noted that early-stage fatty liver is reversible, and that lifestyle measures such as maintaining a healthy weight, limiting sugar, avoiding highly processed food and managing blood sugar and cholesterol can reduce liver fat.",
+    "key_quote": "",
+    "tags": [
+      "masld",
+      "liver",
+      "obesity",
+      "diabetes",
+      "global-health"
+    ],
+    "people": [],
+    "for_patients": "A large study of adults in 27 Indian cities found fatty liver disease is common, and more so in older people and those with diabetes or obesity. The researchers noted that early-stage fatty liver is reversible.",
+    "category": "research",
+    "score": 7.0,
+    "created_at": "2026-12-20T17:09:46+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "for_patients: it says fatty liver disease is \"more so\" common in older people and those with diabetes or obesity. The source only says these groups were \"particularly vulnerable\", which in context refers to fibrosis, not higher MASLD prevalence. This changes the meaning and adds a claim the source does not make.",
+        "for_patients: it says early-stage fatty liver is reversible without the source's condition that lifestyle changes (weight, sugar, diet) reduce liver fat. This could mislead readers into thinking reversal happens on its own.",
+        "The seo_title says \"MASLD affects 38.9% of Indian adults\", but the figure is an age-adjusted estimate from a sample of 7,764 adults in 27 cities. This is a minor overgeneralisation of the source."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://www.indianewsnetwork.com/en/lancet-study-finds-4-10-indians-have-fatty-liver-disease-20261219"
+    },
+    "mentions": [],
+    "source": {
+      "id": "rss:af99ace9a4b99c8a",
+      "source": "rss",
+      "url": "https://www.indianewsnetwork.com/en/lancet-study-finds-4-10-indians-have-fatty-liver-disease-20261219",
+      "title": "Lancet Study Finds 4 in 10 Indians Have Fatty Liver Disease",
+      "author_name": "India News Network",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-19T08:31:13+00:00",
+      "extra": {
+        "feed": "Google News — liver disease",
+        "page_fetched": true
+      }
+    },
+    "status": "held"
   }
 ]
