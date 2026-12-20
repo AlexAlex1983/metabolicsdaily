@@ -48,5 +48,10 @@
       "first_author": "Yiyi Fu"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-20T08:00:19+00:00",
+  "shared": {
+    "x": "2134560014698193302",
+    "x_at": "2026-12-20T08:02:20+00:00"
+  }
 }
