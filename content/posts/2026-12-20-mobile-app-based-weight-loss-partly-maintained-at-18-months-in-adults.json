@@ -48,5 +48,10 @@
       "first_author": "Jaakko O Markkanen"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-20T06:00:22+00:00",
+  "shared": {
+    "x": "2134529872273826091",
+    "x_at": "2026-12-20T06:02:33+00:00"
+  }
 }
