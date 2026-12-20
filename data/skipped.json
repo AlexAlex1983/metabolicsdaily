@@ -1,27 +1,5 @@
 [
   {
-    "at": "2026-12-06T14:36:09+00:00",
-    "id": "rss:cbabac15bcd17bea",
-    "kind": "thin",
-    "score": 7.0,
-    "source": "rss",
-    "author": "Medscape",
-    "title": "First-Line SGLT2i No Better Than Metformin for Early T2D",
-    "url": "https://www.medscape.com/viewarticle/first-line-sglt2-inhibitors-no-better-than-metformin-early-2026a1001awe",
-    "why": "source too thin (11 words of text)"
-  },
-  {
-    "at": "2026-12-06T20:08:24+00:00",
-    "id": "rss:08907f99447dc6b8",
-    "kind": "thin",
-    "score": 7.0,
-    "source": "rss",
-    "author": "EMJ",
-    "title": "GLP-1 Lowers Recurrence and Mortality in Breast Cancer Survivors",
-    "url": "https://www.emjreviews.com/oncology/news/glp-1-lowers-recurrence-and-mortality-in-breast-cancer-survivors/",
-    "why": "source too thin (11 words of text)"
-  },
-  {
     "at": "2026-12-07T08:09:13+00:00",
     "id": "rss:e3482f5d42bc7d19",
     "kind": "thin",
@@ -1164,5 +1142,27 @@
     "title": "GLP-1 weight-loss drugs associated with slightly higher optic nerve risks",
     "url": "https://www.news-medical.net/news/20261218/GLP-1-weight-loss-drugs-associated-with-slightly-higher-optic-nerve-risks.aspx",
     "why": "source too thin (14 words of text)"
+  },
+  {
+    "at": "2026-12-20T20:08:44+00:00",
+    "id": "rss:377fc4839a5c2d37",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "더파마뉴스",
+    "title": "Zealand Pharma pauses Phase 1 trial of obesity candidate ZP6590",
+    "url": "https://thepharmanews.net/en/article/jillaendeu-pama-biman-hubo-zp6590-imsang1sang-ilsi-jungdan",
+    "why": "source too thin (11 words of text)"
+  },
+  {
+    "at": "2026-12-20T20:08:58+00:00",
+    "id": "rss:a4280227885689ae",
+    "kind": "writer",
+    "score": 6.0,
+    "source": "rss",
+    "author": "www.elsevier.com",
+    "title": "Association of nonselective β blockers with the development of hepatocellular carcinoma in liver cirrhosis: a meta-analysis",
+    "url": "https://www.elsevier.es/en-revista-annals-hepatology-16-articulo-association-nonselective-blockers-with-S1665268125003989",
+    "why": "writer: Only introduction text; no meta-analysis findings or results are provided."
   }
 ]

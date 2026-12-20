@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-20-beta-bionics-3d-intelligence-algorithm-cleared-by-fda-twiist-adds-dexc",
+  "headline": "Beta Bionics' 3D Intelligence algorithm cleared by FDA; twiist adds Dexcom G7 compatibility",
+  "seo_title": "FDA clears iLet 3D Intelligence; twiist adds Dexcom G7",
+  "dek": "Beta Bionics has received FDA clearance for a three-experience dosing algorithm, while Sequel Med Tech's twiist system now works with Dexcom G7 sensors.",
+  "body": "Two developments in automated insulin delivery (AID) are giving people with diabetes more choice of sensor and dosing approach, according to HCPLive. Sequel Med Tech's twiist system now works with Dexcom G7 continuous glucose monitors (CGMs), and Beta Bionics has received FDA clearance for 3D Intelligence, a dosing algorithm with three selectable experiences.\n\nThe updates were reviewed on an episode of Diabetes Dialogue by hosts Diana Isaacs, PharmD, and Natalie Bellini, DNP. twiist runs the Tidepool Loop algorithm and previously paired with the FreeStyle Libre 3 Plus and Eversense CGMs. Users of the Dexcom integration keep the Dexcom G7 app, Clarity reports and the Follow app. The hosts said the integration may also widen off-label twiist use during pregnancy, a population in which Dexcom sensors are widely used.\n\nBeta Bionics built 3D Intelligence from real-world data on roughly 40,000 iLet users with very different bolusing habits. Alongside the original algorithm, an optimized experience aims to reduce hypoglycaemia without increasing time in hyperglycaemia. A third, conservative experience is intended for people at higher risk of hypoglycaemia, trading a modest loss of time in range for fewer lows.\n\nThe hosts named possible candidates for the conservative setting, including people with diabetes after pancreatectomy for cancer or severe pancreatitis, older or frail adults, and people who live alone. One suggested approach is to start new users on the optimized experience and reassess existing users at follow-up visits.\n\n3D Intelligence will run on the tubed iLet and on Mint, Beta Bionics' patch pump, which is expected to launch in the first quarter of 2027.\n\nIsaacs reports disclosures with Dexcom, Abbott, Lilly, Novo Nordisk, Medtronic, Insulet and others. Bellini reports disclosures with Abbott Diabetes Care, MannKind, Povention Bio and others.",
+  "key_quote": "Adding Dexcom removes a common barrier for patients reluctant to give up a familiar sensor when starting pump therapy.",
+  "tags": [
+    "diabetes",
+    "technology",
+    "digital-health",
+    "guidelines"
+  ],
+  "people": [
+    "Diana Isaacs",
+    "Natalie Bellini"
+  ],
+  "for_patients": "Beta Bionics' iLet system has a newly cleared algorithm with three settings, including one designed to reduce low blood sugar. The twiist pump system can now also be used with Dexcom G7 sensors.",
+  "category": "approvals",
+  "score": 8.0,
+  "created_at": "2026-12-20T20:08:56+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.hcplive.com/view/twiist-adds-dexcom-g7-ilet-3d-algorithm-cleared-by-fda"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:1321d660fee0ec21",
+    "source": "rss",
+    "url": "https://www.hcplive.com/view/twiist-adds-dexcom-g7-ilet-3d-algorithm-cleared-by-fda",
+    "title": "Twiist Adds Dexcom G7, iLet 3D Algorithm Cleared by FDA",
+    "author_name": "HCPLive",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-20T20:04:17+00:00",
+    "extra": {
+      "feed": "Google News — diabetes devices",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
