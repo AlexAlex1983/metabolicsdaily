@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-20-panama-laboratory-data-show-only-9-71-of-adults-had-full-ckd-testing-1",
+  "headline": "Panama laboratory data show only 9.71% of adults had full CKD testing; 11.86% of those tested met criteria",
+  "seo_title": "Panama CKD surveillance reveals major albuminuria testing gap",
+  "dek": "A retrospective analysis of Panamanian Social Security Fund laboratory data found a substantial CKD burden among tested adults and low rates of albuminuria and dual-marker testing.",
+  "body": "A retrospective, cross-sectional study has used national laboratory data from Panama to examine chronic kidney disease (CKD) detection, reporting a substantial burden among tested patients and a major testing gap. The work was published in Kidney International Reports.\n\nThe authors, led by Karen Courville, Jorge Lezcano and Norman Bustamante, said estimating CKD burden in Latin America is hindered by fragmented health systems. They used secondary laboratory data from adults aged 18 years or older who accessed the Panamanian Social Security Fund network between 1 January 2022 and 1 January 2024. The study was designed to identify screening gaps and regional detection challenges rather than population prevalence.\n\nOf 1,011,004 eligible adults, 98,165 had both serum creatinine and valid albuminuria data and formed the dual-marker cohort. CKD was defined using strict laboratory criteria requiring persistence over at least 90 days. By this definition, 11,640 people (11.86%) met criteria for CKD. An elevated A2 or A3 albuminuria result was seen in 29,443 individuals (29.99%), while persistent A2 or A3 albuminuria was confirmed in 4,562 (4.65%).\n\nComplete data on glycated haemoglobin (HbA1c), minimum estimated glomerular filtration rate (eGFR), age and sex were available for 51,968 individuals. After adjustment, each 1% increase in mean HbA1c was associated with a 0.26 ml/min per 1.73 m2 lower minimum eGFR (β = -0.26; 95% CI, -0.37 to -0.14; P < 0.001).\n\nThe authors concluded that only 10.82% of eligible adults had an albuminuria test and only 9.71% received complete dual-marker evaluation.",
+  "key_quote": "Only 10.82% of eligible adults had an albuminuria test and only 9.71% received complete dual-marker evaluation.",
+  "tags": [
+    "ckd",
+    "kidney",
+    "screening",
+    "diagnostics",
+    "diabetes"
+  ],
+  "people": [
+    "Karen Courville",
+    "Jorge Lezcano",
+    "Norman Bustamante"
+  ],
+  "for_patients": "A study of laboratory records in Panama found that few adults had the full set of kidney tests, including a urine albumin test. Among those tested, about 12 in 100 met strict criteria for chronic kidney disease.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-20T08:09:04+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43214850/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43214850",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43214850/",
+    "title": "CKD Surveillance in a Panamanian Laboratory Cohort.",
+    "author_name": "Karen Courville, Jorge Lezcano, Norman Bustamante et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2027-02-11T00:00:00+00:00",
+    "extra": {
+      "journal": "Kidney international reports",
+      "doi": "10.1016/j.ekir.2026.107185",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Karen Courville"
+    }
+  },
+  "status": "ready"
+}

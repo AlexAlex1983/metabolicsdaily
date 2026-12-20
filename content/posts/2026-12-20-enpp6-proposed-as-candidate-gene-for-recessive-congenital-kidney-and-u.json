@@ -1,0 +1,51 @@
+{
+  "slug": "2026-12-20-enpp6-proposed-as-candidate-gene-for-recessive-congenital-kidney-and-u",
+  "headline": "ENPP6 proposed as candidate gene for recessive congenital kidney and urinary tract anomalies",
+  "seo_title": "ENPP6 proposed as candidate gene for CAKUT",
+  "dek": "Exome sequencing in 1265 families identified a homozygous ENPP6 variant in a boy with posterior urethral valves, though causality remains unproven.",
+  "body": "Researchers have proposed ENPP6 as a candidate gene for autosomal recessive congenital anomalies of the kidney and urinary tract (CAKUT), according to a study in Kidney International Reports.\n\nThe authors note that CAKUT is a leading cause of childhood chronic kidney disease, and that current genetic testing provides a molecular diagnosis in 12% to 20% of cases. To search for new candidate genes, they performed exome sequencing in 1265 families with CAKUT.\n\nIn a boy with posterior urethral valves, they found a homozygous missense variant in ENPP6, p.Met243Val. Through GeneMatcher, they identified three further individuals with homozygous ENPP6 missense variants (p.Met363Thr, p.Val410Met and p.Val235Ile) and possible kidney or urogenital phenotypes.\n\nFunctional testing used a fluorescent-probe cell assay, Xenopus larvae experiments, Enpp6 -/- mice and liquid chromatography-mass spectrometry of urinary metabolites. The p.Met243Val variant showed consistent partial loss of function across assays. Results for p.Met363Thr were inconclusive, while p.Val410Met and p.Val235Ile showed no evidence of altered enzymatic function. Xenopus work showed dosage-sensitive effects of enpp6 on pronephric development and functional conservation between human ENPP6 and the Xenopus gene.\n\nThe index patient excreted β-glycerophosphocholine in urine, a feature seen in Enpp6 -/- mice but absent in unaffected wild-type and heterozygous family members. However, the Enpp6 -/- mice showed no CAKUT phenotype on macroscopic or histological examination.\n\nThe authors concluded that the findings support partial loss of ENPP6 function because of p.Met243Val and support ENPP6 as a candidate gene for CAKUT. They said additional families with CAKUT and ENPP6 loss-of-function variants are needed to establish causality.",
+  "key_quote": "additional families with CAKUT and ENPP6 loss-of-function variants are needed to establish causality",
+  "tags": [
+    "kidney",
+    "ckd",
+    "paediatrics",
+    "diagnostics"
+  ],
+  "people": [
+    "Nils D Mertens",
+    "Gijs A C Franken",
+    "Fanny Hardet"
+  ],
+  "for_patients": "Researchers found a possible new gene linked to inherited kidney and urinary tract malformations in children. The finding is at an early stage, and more families need to be studied to confirm it.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-20T08:09:11+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43214008/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43214008",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43214008/",
+    "title": "ENPP6 is a Novel Candidate Gene for Autosomal Recessive Congenital Anomalies of the Kidney and Urinary Tract.",
+    "author_name": "Nils D Mertens, Gijs A C Franken, Fanny Hardet et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2027-01-08T00:00:00+00:00",
+    "extra": {
+      "journal": "Kidney international reports",
+      "doi": "10.1016/j.ekir.2026.107135",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Nils D Mertens"
+    }
+  },
+  "status": "ready"
+}

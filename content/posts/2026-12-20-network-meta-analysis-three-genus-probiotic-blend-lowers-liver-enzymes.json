@@ -1,0 +1,53 @@
+{
+  "slug": "2026-12-20-network-meta-analysis-three-genus-probiotic-blend-lowers-liver-enzymes",
+  "headline": "Network meta-analysis: three-genus probiotic blend lowers liver enzymes and stiffness in MASLD",
+  "seo_title": "Probiotic blend lowers liver enzymes in MASLD: meta-analysis",
+  "dek": "A network meta-analysis of 14 randomised trials found a Bifidobacterium, Lactobacillus and Streptococcus combination reduced ALT, AST and liver stiffness versus placebo.",
+  "body": "A systematic review and network meta-analysis published in Frontiers in Nutrition compared different probiotic formulations in people with metabolic dysfunction-associated steatotic liver disease (MASLD). The authors, led by Yi Wang, said the effects of probiotics on liver function and disease progression have been inadequately explored.\n\nThe team searched PubMed, Web of Science, Embase, the Cochrane Library and ClinicalTrials.gov for randomised controlled trials from database inception to 30 April 2026. Control groups received placebo or usual care. Liver enzymes and liver stiffness measurement (LSM) were the primary outcomes. Risk of bias was assessed with the Cochrane tool, and confidence in the evidence with the CINeMA web application. The review was registered with PROSPERO (CRD420251119233).\n\nFourteen trials involving 851 participants were included. Compared with placebo, a combination of Bifidobacterium, Lactobacillus and Streptococcus significantly reduced ALT (mean difference -11.15, 95% CI -21.17 to -1.14) and AST (MD -11.64, 95% CI -21.46 to -1.82). It also reduced LSM (MD -0.60, 95% CI -0.70 to -0.50) and total cholesterol (SMD -2.06, 95% CI -3.52 to -0.59). A Bifidobacterium and Lactobacillus combination significantly reduced AST (MD -7.04, 95% CI -12.78 to -1.30).\n\nComparisons among the probiotic interventions showed no significant differences in GGT, HOMA-IR, LDL-C, HDL-C or triglycerides.\n\nThe authors concluded that the three-genus formulation is an effective intervention for MASLD. They noted strain heterogeneity and limited LSM data, and said the findings warrant validation in strain-specific, head-to-head randomised trials.",
+  "key_quote": "Given strain heterogeneity and limited LSM data, these findings warrant validation via strain-specific, head-to-head RCTs.",
+  "tags": [
+    "masld",
+    "liver",
+    "nutrition",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [
+    "Yi Wang",
+    "Yudan Fu",
+    "Jiqi Ouyang"
+  ],
+  "for_patients": "A pooled analysis of 14 trials found that a probiotic blend of three bacterial groups lowered liver enzymes and liver stiffness in people with fatty liver disease (MASLD). The authors say further trials are needed to confirm this.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-20T08:09:22+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43213933/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43213933",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43213933/",
+    "title": "Comparative efficacy of different probiotic formulations for metabolic dysfunction-associated steatotic liver disease: a systematic review and network meta-analysis.",
+    "author_name": "Yi Wang, Yudan Fu, Jiqi Ouyang et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-04T00:00:00+00:00",
+    "extra": {
+      "journal": "Frontiers in nutrition",
+      "doi": "10.3389/fnut.2026.2020874",
+      "pub_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "first_author": "Yi Wang"
+    }
+  },
+  "status": "ready"
+}
