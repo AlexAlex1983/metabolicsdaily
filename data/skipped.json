@@ -1,49 +1,5 @@
 [
   {
-    "at": "2026-12-05T21:30:37+00:00",
-    "id": "rss:ed9d3acf72b242a6",
-    "kind": "thin",
-    "score": 9.0,
-    "source": "rss",
-    "author": "Cardiovascular Business",
-    "title": "FDA approves larger dose of Novo Nordisk’s semaglutide pill",
-    "url": "https://cardiovascularbusiness.com/topics/clinical/heart-health/glp-1-drugs/fda-approves-larger-dose-novo-nordisks-semaglutide-pill",
-    "why": "source too thin (12 words of text)"
-  },
-  {
-    "at": "2026-12-05T21:30:38+00:00",
-    "id": "rss:2fa30fc0a1cb0170",
-    "kind": "thin",
-    "score": 9.0,
-    "source": "rss",
-    "author": "더파마뉴스",
-    "title": "Novo Nordisk wins FDA approval for 25-mg Ozempic tablets",
-    "url": "https://thepharmanews.net/en/article/nobo-nodiseukeu-gyeonggu-ojempik-25-goyongnyang-fda-seungin",
-    "why": "source too thin (11 words of text)"
-  },
-  {
-    "at": "2026-12-05T21:30:40+00:00",
-    "id": "rss:dbbd221efa07b4c7",
-    "kind": "thin",
-    "score": 9.0,
-    "source": "rss",
-    "author": "MLQ.ai",
-    "title": "NICE backs Wegovy on the NHS for MASH liver disease with liver scarring",
-    "url": "https://mlq.ai/news/nice-backs-wegovy-on-the-nhs-for-mash-liver-disease-with-liver-scarring/",
-    "why": "source too thin (15 words of text)"
-  },
-  {
-    "at": "2026-12-05T21:43:10+00:00",
-    "id": "rss:31a377a6c99834ff",
-    "kind": "thin",
-    "score": 8.0,
-    "source": "rss",
-    "author": "Medical Device and Diagnostic industry",
-    "title": "CMS Proposes Narrower Medicare CGM Coverage for Type 2 Diabetes",
-    "url": "https://www.mddionline.com/diabetes/medicare-s-narrow-cgm-proposal-sends-dexcom-abbott-shares-tumbling",
-    "why": "source too thin (15 words of text)"
-  },
-  {
     "at": "2026-12-06T08:09:18+00:00",
     "id": "rss:a963f197bf647e3f",
     "kind": "writer",
@@ -1175,5 +1131,27 @@
     "title": "[Articles] Efficacy and safety of oral ribupatide (HRS9531) in Chinese adults with obesity: a multicentre, randomised, double-blind, placebo-controlled, phase 2",
     "url": "https://www.thelancet.com/journals/landia/article/PIIS2213-8587(26)00283-4/fulltext?rss=yes",
     "why": "source too thin (24 words of text)"
+  },
+  {
+    "at": "2026-12-20T05:09:05+00:00",
+    "id": "rss:71da6f4ce23ba154",
+    "kind": "thin",
+    "score": 7.0,
+    "source": "rss",
+    "author": "Inquirer.net",
+    "title": "PhilHealth extends pilot coverage for children’s automated peritoneal dialysis",
+    "url": "https://newsinfo.inquirer.net/2360480/philhealth-extends-pilot-coverage-for-childrens-automated-peritoneal-dialysis",
+    "why": "source too thin (12 words of text)"
+  },
+  {
+    "at": "2026-12-20T05:09:05+00:00",
+    "id": "rss:b0be7bf97f0d4481",
+    "kind": "thin",
+    "score": 7.0,
+    "source": "rss",
+    "author": "The Lancet",
+    "title": "Effects of semaglutide on anthropometrics, cardiometabolic risk factors, and quality of life in women with overweight or obesity by menopausal status: an explor",
+    "url": "https://www.thelancet.com/journals/lanogw/article/PIIS3050-5038(26)00330-4/abstract",
+    "why": "source too thin (33 words of text)"
   }
 ]

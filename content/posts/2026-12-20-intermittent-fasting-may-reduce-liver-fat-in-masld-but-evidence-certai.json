@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-20-intermittent-fasting-may-reduce-liver-fat-in-masld-but-evidence-certai",
+  "headline": "Intermittent fasting may reduce liver fat in MASLD, but evidence certainty is mostly low",
+  "seo_title": "Intermittent fasting and liver fat in MASLD: meta-analysis",
+  "dek": "A network meta-analysis of 20 randomised trials found that some intermittent fasting-related diets reduced liver fat markers in adults with MASLD, though confidence in most estimates was low.",
+  "body": "A systematic review and network meta-analysis published in Frontiers in Medicine compared intermittent fasting-related dietary strategies for hepatic and metabolic outcomes in adults with metabolic dysfunction-associated steatotic liver disease (MASLD). The authors, led by Wenfan Wang, searched eight bibliographic databases and two trial registries for randomised trials.\n\nTwenty trials with 1,828 participants were included. Seventeen contributed to the network meta-analysis and three to qualitative synthesis only. Compared with usual care, controlled attenuation parameter (CAP), a measure of liver fat, fell with the 5:2 diet (mean difference -22 dB/m), daily time-restricted eating or feeding (-30 dB/m) and time-restricted eating plus a structured diet (-39 dB/m). The 5:2 diet also reduced liver fat content/intrahepatic triglyceride content by 2.6 percentage points versus usual care.\n\nVersus continuous calorie restriction, the 5:2 diet reduced CAP (-21 dB/m) and liver fat content/intrahepatic triglyceride content (-3.5 percentage points). However, both point estimates remained within the operational equivalence margins. The daily time-restricted eating CAP estimate came from one crossover trial and was unavailable once that trial was excluded.\n\nNo clear effects emerged for liver stiffness or aminotransferases. Weight and waist circumference generally decreased, while glycaemic and lipid effects were inconsistent. Confidence was moderate for the 5:2 diet versus usual care for liver fat content, low or very low for the significant CAP comparisons, and mostly low or very low otherwise.\n\nThe authors concluded that current evidence does not establish superiority over continuous calorie restriction or identify a single optimal regimen.",
+  "key_quote": "Intermittent fasting-related dietary strategies may reduce hepatic steatosis and adiposity in adults with MASLD, but the magnitude and certainty of benefit vary.",
+  "tags": [
+    "masld",
+    "liver",
+    "nutrition",
+    "trial"
+  ],
+  "people": [
+    "Wenfan Wang",
+    "Wenhui Zhu",
+    "Yayun Wang"
+  ],
+  "for_patients": "A review of 20 trials found that some intermittent fasting diets, such as the 5:2 diet, may reduce liver fat in adults with MASLD. Confidence in most results was low, and they were not shown to beat standard calorie restriction.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-20T05:09:40+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43201136/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43201136",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43201136/",
+    "title": "Comparative effects of intermittent fasting-related dietary strategies on hepatic and metabolic outcomes in adults with MASLD: a systematic review and network meta-analysis.",
+    "author_name": "Wenfan Wang, Wenhui Zhu, Yayun Wang et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "extra": {
+      "journal": "Frontiers in medicine",
+      "doi": "10.3389/fmed.2026.2003516",
+      "pub_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "first_author": "Wenfan Wang"
+    }
+  },
+  "status": "ready"
+}

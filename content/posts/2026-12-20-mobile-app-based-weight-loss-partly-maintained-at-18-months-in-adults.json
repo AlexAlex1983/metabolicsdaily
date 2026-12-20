@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-20-mobile-app-based-weight-loss-partly-maintained-at-18-months-in-adults",
+  "headline": "Mobile app-based weight loss partly maintained at 18 months in adults with obesity, randomised trial finds",
+  "seo_title": "Mobile health app weight loss partly kept at 18 months",
+  "dek": "In a 200-participant trial, adults with immediate access to a stand-alone mobile support system lost 1.5% of body weight at 18 months, though few reached 5% loss.",
+  "body": "A stand-alone mobile health behaviour change support system (mHBCSS) was associated with partly maintained weight loss at 18 months, according to follow-up results of a randomised controlled trial published in BMC Medicine.\n\nThe trial included 200 adults aged 18-65 years with a BMI of 30-40 kg/m2. Participants were 88.5% women, with a mean BMI of 34.3 kg/m2 and a mean age of 46.5 years. They were randomised to immediate access to the mHBCSS or to a wait-list control group. The intervention lasted 12 months, comprising a 6-month active phase followed by continued access to the system. The retention rate at 18 months was 79% (n = 158). The primary outcome was within-group weight change at 18 months, analysed by intention to treat using a mixed model for repeated measures.\n\nThe group with immediate access lost 2.5% of body weight at 6 months (95% CI -3.2 to -1.8, p < 0.001). This was partially maintained at 18 months, at -1.5% (95% CI -2.6 to -0.4, p = 0.009 versus baseline). At 18 months, almost one fifth of this group had achieved weight loss of 5% or more, while one third had gained weight relative to baseline.\n\nThe authors concluded that use of the system is associated with longer-term weight loss without face-to-face or other human counselling, although only a minority of users reach a 5% loss or more. They wrote that further research is needed to identify who this minimal-resource approach suits, and who would benefit from additional counselling or combination with other treatments. The trial is registered at ClinicalTrials.gov (NCT04558801).",
+  "key_quote": "The use of the mHBCSS is associated with a longer-term weight loss without any face-to-face or other human counselling included, although only a minority of the users achieve a weight loss of 5% or more.",
+  "tags": [
+    "obesity",
+    "digital-health",
+    "trial",
+    "technology"
+  ],
+  "people": [
+    "Jaakko O Markkanen",
+    "Noora Oikarinen",
+    "Markku J Savolainen"
+  ],
+  "for_patients": "In a trial of 200 adults with obesity, people using a mobile app-based programme with no human counselling had lost 1.5% of their weight on average after 18 months. Only about one in five lost 5% or more, and about one in three had gained weight.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-20T05:09:16+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43206929/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43206929",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43206929/",
+    "title": "Weight-loss maintenance after treatment of obesity with mobile health behaviour change support system: 18-month results of a randomised trial.",
+    "author_name": "Jaakko O Markkanen, Noora Oikarinen, Markku J Savolainen et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-14T00:00:00+00:00",
+    "extra": {
+      "journal": "BMC medicine",
+      "doi": "10.1186/s12916-026-05488-2",
+      "pub_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "first_author": "Jaakko O Markkanen"
+    }
+  },
+  "status": "ready"
+}

@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-20-masld-linked-to-modestly-higher-alzheimer-s-risk-in-meta-analysis-but",
+  "headline": "MASLD linked to modestly higher Alzheimer's risk in meta-analysis, but evidence is preliminary",
+  "seo_title": "MASLD and Alzheimer's risk: meta-analysis of cohorts",
+  "dek": "A pooled analysis of ten cohort studies found MASLD was associated with a 12% higher hazard of Alzheimer's disease, but not of all-cause dementia, with substantial heterogeneity.",
+  "body": "A systematic review and meta-analysis published in Frontiers in aging neuroscience has examined whether metabolic dysfunction-associated steatotic liver disease (MASLD) and its MetALD subtype are linked to dementia. The authors, led by Yiyi Fu, Wanjia Zhang and Weiqing Yang, said earlier studies of steatotic liver disease and dementia had produced contradictory findings.\n\nFollowing PRISMA 2020 guidelines, the team searched PubMed, Web of Science, the Cochrane Library and Embase for cohort studies reporting hazard ratios (HRs) for dementia in people with MASLD or MetALD. Ten studies, comprising 11 independent cohorts and more than four million participants, were included. Pooled HRs were estimated with random-effects models.\n\nMASLD was associated with an increased risk of Alzheimer's disease (HR 1.12, 95% CI 1.06-1.19; I2 = 68%), although the association was sensitive to the exclusion of individual studies. There were no significant associations between MASLD and all-cause dementia (HR 1.04, 95% CI 0.96-1.11) or vascular dementia (HR 1.14, 95% CI 0.97-1.34). In an exploratory sensitivity analysis, excluding one study produced a significant association with vascular dementia (HR 1.23, 95% CI 1.16-1.32; I2 = 0%).\n\nMetALD was associated with an increased risk of vascular dementia (HR 1.28, 95% CI 1.13-1.46; I2 = 0%), though this rested on only two cohorts. No significant associations were seen between MetALD and all-cause dementia or Alzheimer's disease.\n\nThe authors described the findings as preliminary evidence and said substantial heterogeneity and limited data call for cautious interpretation. They wrote that the associations do not indicate an independent causal relationship, and suggested MASLD may be a hepatic manifestation and phenotypic marker of cumulative cardiometabolic and genetic burdens linked to long-term neurodegenerative outcomes. They called for further large prospective studies using advanced imaging.",
+  "key_quote": "MASLD may serve as a hepatic manifestation and phenotypic marker of cumulative systemic cardiometabolic and genetic burdens linked to long-term neurodegenerative outcomes.",
+  "tags": [
+    "masld",
+    "liver",
+    "cardiometabolic",
+    "trial"
+  ],
+  "people": [
+    "Yiyi Fu",
+    "Wanjia Zhang",
+    "Weiqing Yang"
+  ],
+  "for_patients": "A review of ten studies found that people with fatty liver disease linked to metabolic problems had a somewhat higher chance of Alzheimer's disease. The authors said the evidence is preliminary and does not show that the liver disease causes dementia.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-20T05:09:27+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43201376/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43201376",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43201376/",
+    "title": "MASLD and risk of Alzheimer's disease and vascular dementia: a systematic review and meta-analysis of cohort studies.",
+    "author_name": "Yiyi Fu, Wanjia Zhang, Weiqing Yang et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "extra": {
+      "journal": "Frontiers in aging neuroscience",
+      "doi": "10.3389/fnagi.2026.1846563",
+      "pub_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "first_author": "Yiyi Fu"
+    }
+  },
+  "status": "ready"
+}
