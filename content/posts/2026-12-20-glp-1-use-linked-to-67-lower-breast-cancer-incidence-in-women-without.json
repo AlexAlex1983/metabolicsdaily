@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-20-glp-1-use-linked-to-67-lower-breast-cancer-incidence-in-women-without",
+  "headline": "GLP-1 use linked to 67% lower breast cancer incidence in women without diabetes in observational analysis",
+  "seo_title": "GLP-1 use linked to lower breast cancer incidence",
+  "dek": "Elizabeth McDonald presented observational data at SABCS 2026 and said a decade of evidence shows no signal of increased cancer risk with GLP-1 agonists.",
+  "body": "Women without diabetes who used GLP-1 receptor agonists for at least one year had a 67% lower breast cancer incidence rate than matched non-users, according to a time-to-event analysis presented at the 2026 San Antonio Breast Cancer Symposium (HR, 0.35; 95% CI, 0.27-0.45; P <.0001).\n\nElizabeth McDonald, MD, PhD, professor of radiology at the University of Pennsylvania Perelman School of Medicine and a breast radiologist at Penn Medicine's Abramson Cancer Center, discussed what her team's findings mean for breast cancer survivors who use these drugs for weight management. The abstract is titled \"Time-to-event analysis associates GLP-1 use with lower breast cancer incidence and weight loss identifies a lower-risk subgroup\" (Abstract PS12-10).\n\nMcDonald emphasised that observational data cannot establish causality. She said a decade of observational data has not shown a signal for increased cancer risk with GLP-1 agonists, including for medullary thyroid cancer, which is the subject of a black box warning. She pointed to two recent meta-analyses and a study from the University of North Carolina that did not see a signal for increased cancer.\n\nObservational studies have also suggested a lower risk of recurrence, McDonald said, but these findings are subject to confounding. \"We don't know if it's a reduction in risk,\" she said, adding that patients should take the drugs only for an approved indication.\n\nMcDonald and colleagues have proposed the randomised INSPIRE trial to test whether GLP-1 agonists prevent breast cancer in women at elevated risk.",
+  "key_quote": "I don’t think there is a signal for increased cancer.",
+  "tags": [
+    "glp-1",
+    "obesity",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [
+    "Elizabeth McDonald"
+  ],
+  "for_patients": "In an observational analysis, women without diabetes who used GLP-1 drugs for at least a year had fewer breast cancers than similar non-users. The researcher said this does not prove cause and effect, and that the drugs should be used only for approved indications.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-20T14:29:14+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.cancernetwork.com/view/glp-1-data-show-no-increased-cancer-signal-for-breast-cancer-survivors"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:985a87009cdc9707",
+    "source": "rss",
+    "url": "https://www.cancernetwork.com/view/glp-1-data-show-no-increased-cancer-signal-for-breast-cancer-survivors",
+    "title": "GLP-1 Data Show No Increased Cancer Signal for Breast Cancer Survivors",
+    "author_name": "CancerNetwork",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-20T13:04:17+00:00",
+    "extra": {
+      "feed": "Google News — GLP-1",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
