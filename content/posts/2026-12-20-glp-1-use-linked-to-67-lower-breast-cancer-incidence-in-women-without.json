@@ -41,5 +41,7 @@
       "page_fetched": true
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-20T14:32:25+00:00",
+  "shared": {}
 }
