@@ -48,5 +48,7 @@
       "first_author": "Theresa Christine Mohr"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-20T13:00:19+00:00",
+  "shared": {}
 }
