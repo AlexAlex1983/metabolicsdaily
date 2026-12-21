@@ -524,5 +524,17 @@
     "kind": "none",
     "v": 1,
     "at": "2026-12-20T14:00:31+00:00"
+  },
+  "2026-12-21-beta-bionics-3d-intelligence-algorithm-cleared-by-fda-twiist-adds-dexc": {
+    "kind": "approval",
+    "body": "FDA",
+    "subject": "3D Intelligence",
+    "condition": "diabetes",
+    "country": "",
+    "outcome": "approved",
+    "date": "2026-12-21",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-21T06:00:20+00:00"
   }
 }

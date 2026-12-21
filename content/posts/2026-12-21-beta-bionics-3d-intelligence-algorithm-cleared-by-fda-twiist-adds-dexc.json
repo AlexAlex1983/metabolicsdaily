@@ -1,5 +1,5 @@
 {
-  "slug": "2026-12-20-beta-bionics-3d-intelligence-algorithm-cleared-by-fda-twiist-adds-dexc",
+  "slug": "2026-12-21-beta-bionics-3d-intelligence-algorithm-cleared-by-fda-twiist-adds-dexc",
   "headline": "Beta Bionics' 3D Intelligence algorithm cleared by FDA; twiist adds Dexcom G7 compatibility",
   "seo_title": "FDA clears iLet 3D Intelligence; twiist adds Dexcom G7",
   "dek": "Beta Bionics has received FDA clearance for a three-experience dosing algorithm, while Sequel Med Tech's twiist system now works with Dexcom G7 sensors.",
@@ -42,5 +42,7 @@
       "page_fetched": true
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-21T06:00:19+00:00",
+  "shared": {}
 }
