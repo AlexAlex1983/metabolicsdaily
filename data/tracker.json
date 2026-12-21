@@ -536,5 +536,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-21T06:00:20+00:00"
+  },
+  "2026-12-21-fda-approves-novo-nordisk-s-cagrisema-for-obesity-to-be-sold-in-the-us": {
+    "kind": "approval",
+    "body": "US Food and Drug Administration",
+    "subject": "",
+    "condition": "obesity",
+    "country": "US",
+    "outcome": "approved",
+    "date": "2026-12-21",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-21T09:30:22+00:00"
   }
 }
