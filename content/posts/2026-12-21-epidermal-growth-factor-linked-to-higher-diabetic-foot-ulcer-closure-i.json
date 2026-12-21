@@ -49,5 +49,10 @@
       "first_author": "Ricardo Antonio González-Jaramillo"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-21T09:00:19+00:00",
+  "shared": {
+    "x": "2134937503979168134",
+    "x_at": "2026-12-21T09:02:20+00:00"
+  }
 }
