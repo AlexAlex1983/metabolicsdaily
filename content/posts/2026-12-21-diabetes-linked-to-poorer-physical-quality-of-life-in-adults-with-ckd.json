@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-21-diabetes-linked-to-poorer-physical-quality-of-life-in-adults-with-ckd",
+  "headline": "Diabetes linked to poorer physical quality of life in adults with CKD, meta-analysis finds",
+  "seo_title": "Diabetes and quality of life in CKD: meta-analysis",
+  "dek": "A systematic review of 16 studies found diabetes was associated with lower physical quality-of-life scores in adults with chronic kidney disease, though certainty of evidence was very low.",
+  "body": "A systematic review and meta-analysis published in BMC Psychology has examined how diabetes relates to health-related quality of life (HRQoL) in adults with chronic kidney disease (CKD), comparing non-dialysis CKD with maintenance haemodialysis.\n\nThe authors searched PubMed, Embase, Web of Science Core Collection and Scopus for English-language studies that compared validated HRQoL measures in adults with CKD with and without diabetes within the same treatment stratum. Seventy-four reports representing 73 distinct studies met the review criteria. Sixteen independent studies, with 9,146 participants, contributed to four prespecified meta-analyses of physical and mental component summary scores (PCS and MCS). The remaining 57 studies were synthesised narratively.\n\nIn maintenance haemodialysis, diabetes was associated with lower PCS (12 studies, n = 4,042; Hedges' g = -0.33, 95% CI -0.50 to -0.16) and lower MCS (Hedges' g = -0.29, 95% CI -0.38 to -0.20). In non-dialysis CKD, diabetes was associated with lower PCS (4 studies, n = 5,104; Hedges' g = -0.43, 95% CI -0.46 to -0.41). The MCS estimate in non-dialysis CKD was small (Hedges' g = -0.08, 95% CI -0.18 to 0.03) and compatible with both a modest deficit and no difference.\n\nThe pooled estimates were unadjusted observational contrasts, and certainty of evidence was very low for all pooled outcomes. The non-dialysis findings rested on only four independent studies, which the authors say limits generalisability. Peritoneal-dialysis evidence was too sparse and heterogeneous for meta-analysis and was synthesised narratively. The authors said the findings should be interpreted cautiously because of residual confounding, limited non-dialysis evidence and possible publication bias.",
+  "key_quote": "Very-low-certainty unadjusted observational evidence suggests poorer physical HRQoL among adults with CKD and diabetes in both non-dialysis and haemodialysis settings",
+  "tags": [
+    "diabetes",
+    "ckd",
+    "dialysis",
+    "kidney"
+  ],
+  "people": [
+    "Qian He",
+    "Tiangang Zhai",
+    "Xinbo Yu"
+  ],
+  "for_patients": "A review of 16 studies found that adults with kidney disease who also had diabetes tended to report poorer physical quality of life. The evidence was of very low certainty, so the results need careful interpretation.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-21T11:10:27+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43218555/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43218555",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43218555/",
+    "title": "Health-related quality of life in adults with chronic kidney disease with and without diabetes: a systematic review and meta-analysis.",
+    "author_name": "Qian He, Tiangang Zhai, Xinbo Yu et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-11-26T00:00:00+00:00",
+    "extra": {
+      "journal": "BMC psychology",
+      "doi": "10.1186/s40359-026-06005-z",
+      "pub_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "first_author": "Qian He"
+    }
+  },
+  "status": "ready"
+}

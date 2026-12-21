@@ -1,49 +1,5 @@
 [
   {
-    "at": "2026-12-07T08:09:13+00:00",
-    "id": "rss:e3482f5d42bc7d19",
-    "kind": "thin",
-    "score": 7.0,
-    "source": "rss",
-    "author": "Reuters",
-    "title": "Novo Nordisk to launch its Wegovy obesity pill in Denmark on December 21",
-    "url": "https://www.reuters.com/world/novo-nordisk-launch-its-wegovy-obesity-pill-denmark-december-21-2026-12-07/",
-    "why": "source too thin (14 words of text)"
-  },
-  {
-    "at": "2026-12-07T08:09:17+00:00",
-    "id": "rss:97ac32a0bfe9b390",
-    "kind": "thin",
-    "score": 6.0,
-    "source": "rss",
-    "author": "ANTARA News",
-    "title": "Hua Medicine Announces Positive Topline Results from U.S. Phase 1b Multiple Ascending Dose Trial of Once-Daily HMS1005",
-    "url": "https://en.antaranews.com/amp/news/447991/hua-medicine-announces-positive-topline-results-from-us-phase-1b-multiple-ascending-dose-trial-of-once-daily-hms1005",
-    "why": "source too thin (21 words of text)"
-  },
-  {
-    "at": "2026-12-07T11:08:39+00:00",
-    "id": "rss:3e3dea1a6564dd34",
-    "kind": "thin",
-    "score": 7.0,
-    "source": "rss",
-    "author": "Wiley: Obesity: Table of Contents",
-    "title": "Associations of Smoking With BMI and Weight Change Across Adulthood: A Study of 13 Longitudinal Twin Cohorts",
-    "url": "https://onlinelibrary.wiley.com/doi/10.1002/oby.70338?af=R",
-    "why": "source too thin (2 words of text)"
-  },
-  {
-    "at": "2026-12-07T11:08:40+00:00",
-    "id": "rss:1d9c836821deeb20",
-    "kind": "thin",
-    "score": 7.0,
-    "source": "rss",
-    "author": "Journal of Hepatology (2026)",
-    "title": "Human genome-wide CRISPR-Cas9 knockout screen identifies candidate MASLD markers and therapeutic targets.",
-    "url": "https://www.journal-of-hepatology.eu/article/S0168-8278(26)03149-1/fulltext?rss=yes",
-    "why": "source too thin (27 words of text)"
-  },
-  {
     "at": "2026-12-07T14:29:17+00:00",
     "id": "rss:9248ebf298353004",
     "kind": "thin",
@@ -1186,5 +1142,38 @@
     "title": "Zealand Pharma halts phase 1 obesity trial indefinitely",
     "url": "https://medwatch.com/News/Pharma___Biotech/article19942477.ece",
     "why": "writer: Paywalled teaser only; too few facts for a useful article."
+  },
+  {
+    "at": "2026-12-21T11:10:16+00:00",
+    "id": "rss:80bcba90814eb38a",
+    "kind": "thin",
+    "score": 8.0,
+    "source": "rss",
+    "author": "The National News Desk",
+    "title": "FDA requires new warning labels on GLP-1 drugs over rare eye stroke vision risk",
+    "url": "https://thenationaldesk.com/top-videos/gallery/fda-requires-new-warning-labels-glp-1-drugs-rare-eye-stroke-vision-risk-diabetes-weight-loss-blood-pressure-medication",
+    "why": "source too thin (19 words of text)"
+  },
+  {
+    "at": "2026-12-21T11:10:17+00:00",
+    "id": "rss:cf428f2a6812004b",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "Medscape",
+    "title": "Can Rapid A1c Reduction Harm the Eyes in Adults With T2D?",
+    "url": "https://www.medscape.com/viewarticle/larger-early-hemoglobin-a1c-declines-not-linked-more-sight-2026a1001deq",
+    "why": "source too thin (12 words of text)"
+  },
+  {
+    "at": "2026-12-21T11:10:45+00:00",
+    "id": "rss:7cc3061650e5dc86",
+    "kind": "writer",
+    "score": 6.0,
+    "source": "rss",
+    "author": "medwatch.com",
+    "title": "Novo seeks US import ban on semaglutide copies from 32 companies",
+    "url": "https://medwatch.com/News/Pharma___Biotech/article19946783.ece",
+    "why": "writer: Paywalled teaser; only headline-level facts, too thin for an article"
   }
 ]

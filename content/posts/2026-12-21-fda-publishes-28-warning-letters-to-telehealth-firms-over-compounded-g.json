@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-21-fda-publishes-28-warning-letters-to-telehealth-firms-over-compounded-g",
+  "headline": "FDA publishes 28 warning letters to telehealth firms over compounded GLP-1 marketing",
+  "seo_title": "FDA warns 28 telehealth firms on compounded GLP-1 claims",
+  "dek": "The US regulator says websites selling compounded GLP-1 products made false or misleading claims, and four letters also address unapproved compounded retatrutide.",
+  "body": "The US Food and Drug Administration (FDA) published 28 warning letters on 8 December 2026 to telehealth companies that market certain compounded GLP-1 products, according to a Legal 500 report. The Center for Drug Evaluation and Research issued the letters on 24 November 2026 under the subject \"False & Misleading Claims/Misbranded (Telehealth)\".\n\nThe letters are substantially similar. Each alleges that the recipient's website contains false or misleading representations that cause its compounded drugs to be misbranded under Sections 502(a) and 502(bb) of the Federal Food, Drug, and Cosmetic Act. The targeted practices include misleading branding, claims implying FDA approval and mischaracterisation of regulatory status. They were signed under then-Acting Commissioner Kyle Diamantas and posted days after Dr Sara Brenner became acting commissioner.\n\nFour letters also allege that the recipients' compounded retatrutide products are unapproved new drugs and misbranded. FDA said retatrutide has no applicable United States Pharmacopeia or National Formulary monograph, is not a component of an approved drug, is on neither the 503A nor 503B bulks list, and is not used to compound a drug on the shortage list. One letter extends the allegations to compounded liraglutide.\n\nRecipients have 15 working days to name the entities producing their compounded products, provide representative labelling and address or remove other false or misleading claims. FDA told them to reassess advertising \"across all platforms, including television and social media\". It warned that failure to correct violations may lead to legal action, including seizure and injunction.\n\nLegal 500 noted that the letters follow a September 2026 warning letter to a compounding pharmacy. That letter questioned whether additive-based changes to compounded semaglutide and tirzepatide avoided the \"essentially a copy\" restriction under Section 503A.",
+  "key_quote": "across all platforms, including television and social media",
+  "tags": [
+    "glp-1",
+    "policy",
+    "digital-health",
+    "therapeutics"
+  ],
+  "people": [
+    "Kyle Diamantas",
+    "Sara Brenner"
+  ],
+  "for_patients": "The US FDA has written to 28 telehealth companies about claims it considers false or misleading in the marketing of compounded GLP-1 products. Four letters also said compounded retatrutide products offered by those companies are unapproved.",
+  "category": "policy",
+  "score": 6.0,
+  "created_at": "2026-12-21T11:10:41+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.legal500.com/intelligence/united-states/food-drugs-healthcare-life-sciences/fda-targets-compounded-glp-1-marketing-amid-leadership-transition"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:d8ca3e94ddc1e24f",
+    "source": "rss",
+    "url": "https://www.legal500.com/intelligence/united-states/food-drugs-healthcare-life-sciences/fda-targets-compounded-glp-1-marketing-amid-leadership-transition",
+    "title": "FDA Targets Compounded GLP-1 Marketing Amid Leadership Transition",
+    "author_name": "Legal 500",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-21T08:48:15+00:00",
+    "extra": {
+      "feed": "Google News — GLP-1",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
