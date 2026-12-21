@@ -1,0 +1,47 @@
+{
+  "slug": "2026-12-21-non-coding-rna-gene-variants-identified-as-cause-of-autoimmune-neonata",
+  "headline": "Non-coding RNA gene variants identified as cause of autoimmune neonatal diabetes",
+  "seo_title": "Non-coding RNA gene changes cause neonatal diabetes",
+  "dek": "University of Exeter researchers link changes in two RNA-producing genes to autoimmune neonatal diabetes in 19 children, pointing to a part of the genome rarely examined in inherited disease.",
+  "body": "Researchers at the University of Exeter and international collaborators have identified a previously unknown genetic cause of diabetes in babies, in a part of the genome that has received relatively little attention.\n\nMost research into inherited diseases has focused on 'coding' genes, which carry instructions for making proteins. The Exeter team found that genetic changes in two genes that produce functional RNA molecules instead, RNU4ATAC and RNU6ATAC, were responsible for autoimmune neonatal diabetes in 19 children. Using genome sequencing, with support from the NIHR Exeter Biomedical Research Centre and the Exeter NIHR Clinical Research Facility, they examined each person's complete DNA sequence. The patients were identified through a University of Exeter initiative that offers free genetic testing worldwide to children suspected of having inherited forms of diabetes.\n\nAll 19 children had an autoimmune form of diabetes, in which the immune system attacks the insulin-producing beta cells, as in type 1 diabetes. Analysis of the children's samples showed that the mutations disrupted the normal functioning of about 800 other genes, many of them associated with the immune system.\n\nStudy lead Associate Professor Elisa De Franco said: \"For the first time, we found that DNA changes in non-protein-coding genes cause neonatal diabetes.\" She added that with up to half of people with rare diseases living without a diagnosis, exploring non-coding DNA could provide answers for families.\n\nCo-first author Dr Matthew Johnson said the finding suggests that one or more of the 800 genes has a central role in autoimmune diabetes, and could uncover new biology and potential drug targets for more common type 1 diabetes. Co-first author Dr James Russ-Silsby said combining DNA sequencing with analysis of blood samples gave a deeper view of how the changes play out inside the cell.",
+  "key_quote": "For the first time, we found that DNA changes in non-protein-coding genes cause neonatal diabetes.",
+  "tags": [
+    "diabetes",
+    "type-1",
+    "paediatrics",
+    "diagnostics"
+  ],
+  "people": [
+    "Elisa De Franco",
+    "James Russ-Silsby",
+    "Matthew Johnson"
+  ],
+  "for_patients": "Researchers found that changes in two genes caused a rare, autoimmune form of diabetes in 19 children. The finding could help scientists better understand how type 1 diabetes develops.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-21T14:29:45+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261215225744.htm"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:0798ed8e81dd6f53",
+    "source": "rss",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261215225744.htm",
+    "title": "Scientists discover a hidden cause of diabetes in a long-ignored part of our DNA",
+    "author_name": "Science Daily",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-21T13:13:09+00:00",
+    "extra": {
+      "feed": "Google News — diabetes",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

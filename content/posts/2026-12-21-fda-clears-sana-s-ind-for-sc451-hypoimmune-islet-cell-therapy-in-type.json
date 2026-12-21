@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-21-fda-clears-sana-s-ind-for-sc451-hypoimmune-islet-cell-therapy-in-type",
+  "headline": "FDA clears Sana's IND for SC451 hypoimmune islet cell therapy in type 1 diabetes",
+  "seo_title": "FDA clears Sana's SC451 islet cell therapy trial in T1D",
+  "dek": "Sana Biotechnology said the FDA has cleared its application to begin a Phase 1/2 trial of SC451, a gene-modified stem cell-derived islet therapy, in adults with type 1 diabetes.",
+  "body": "Sana Biotechnology said on 21 December 2026 that the US Food and Drug Administration (FDA) has cleared its Investigational New Drug application to start a Phase 1/2 clinical trial of SC451 in patients with type 1 diabetes. The first US clinical site has been opened, allowing enrolment to begin, and the company expects other sites to be added over the next several months.\n\nSC451 is an O-negative, hypoimmune (HIP)-modified, induced pluripotent stem cell-derived pancreatic islet cell therapy. According to the company, gene modifications allow the cells to evade immune detection, avoiding the immunosuppression required by other deceased-donor and stem-cell-derived islet programmes. It is being developed as a one-time treatment with the goal of long-term normal blood glucose without insulin therapy or immunosuppression.\n\nThe study will assess the safety, tolerability and efficacy of SC451 in patients aged 18 to 65 years with type 1 diabetes and is expected to enrol approximately 12 patients. C-peptide will be assessed as early as 28 days after transplant. The primary efficacy endpoint is the change from baseline in peak C-peptide during a mixed meal tolerance test between Day 90 and Day 180. Secondary endpoints include the proportion of patients who are insulin independent.\n\nSteve Harr, Sana's President and Chief Executive Officer, said data from UP421, a primary human HIP-modified islet cell therapy published in The New England Journal of Medicine, showed that such cells transplanted without immunosuppression can survive, evade immune detection and produce insulin in a patient with type 1 diabetes. He said SC451 is designed to build on this with a potentially more scalable manufacturing process and a therapeutic dose. The company aims to report SC451 proof-of-concept data in 2027.\n\nSana also said it has priced a $100 million registered direct offering with select healthcare investors, and now expects its cash runway to extend into 2028.",
+  "key_quote": "SC451 is designed to build on this clinical proof of concept with a potentially more scalable manufacturing process and a therapeutic dose.",
+  "tags": [
+    "type-1",
+    "diabetes",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [
+    "Steve Harr"
+  ],
+  "for_patients": "A first-in-human trial of SC451, an experimental one-time cell therapy for adults aged 18 to 65 with type 1 diabetes, has been cleared by the US FDA. The first US site is open and about 12 patients are expected to take part.",
+  "category": "approvals",
+  "score": 7.0,
+  "created_at": "2026-12-21T14:29:30+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.manilatimes.net/2026/12/21/tmt-newswire/globenewswire/sana-biotechnology-announces-fda-clearance-of-investigational-new-drug-application-for-sc451-a-hypoimmune-pancreatic-islet-cell-therapy-activation-of-first-clinical-site-initiation-of-phase-12-study-in-type-1-diabetes-and-pricing-of-100m-registered-direct-offering/2495460"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:0518e784b3438815",
+    "source": "rss",
+    "url": "https://www.manilatimes.net/2026/12/21/tmt-newswire/globenewswire/sana-biotechnology-announces-fda-clearance-of-investigational-new-drug-application-for-sc451-a-hypoimmune-pancreatic-islet-cell-therapy-activation-of-first-clinical-site-initiation-of-phase-12-study-in-type-1-diabetes-and-pricing-of-100m-registered-direct-offering/2495460",
+    "title": "Sana Biotechnology Announces FDA Clearance of Investigational New Drug Application for SC451, a Hypoimmune Pancreatic Islet Cell Therapy; Activation of First Clinical Site; Initiation of Phase 1/2 Study in Type 1 Diabetes; and Pricing of $100M Registered",
+    "author_name": "The Manila Times",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-21T13:33:36+00:00",
+    "extra": {
+      "feed": "Google News — diabetes",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

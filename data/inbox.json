@@ -1,1 +1,31 @@
-[]
+[
+  {
+    "id": "rss:2e8838e8d094ac4a",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORUtkYmhTLTNwUWc4MW8tbjFOWXdodGMxVjFUREIweEljOE9YRW9sUTJvczdxY2VJVHNRRlNGdEVZOHA2cTkyNWNPYWtoZGE4SXlITU1mWS1HUDZrS2RNWDI5ejBqZF83bnpSN1htc21UMzNZeDJWRnFEU0d6OFc3WDdPN3M0bFU1WVlFMkoyRzhSNmh4a2VYbWlxeTczZw?oc=5",
+    "title": "AbbVie (NYSE:ABBV) Signs $150M Raynovent Obesity Deal",
+    "text": "AbbVie (NYSE:ABBV) Signs $150M Raynovent Obesity Deal grafa.com",
+    "author_name": "grafa.com",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-21T13:18:43+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — metabolic trial results"
+    },
+    "collected_at": "2026-12-21T14:28:34+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "events",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "AbbVie obesity licensing deal; modest deal size, no trial data",
+      "at": "2026-12-21T14:29:10+00:00"
+    }
+  }
+]
