@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-21-oral-orforglipron-raises-weight-loss-and-hba1c-target-rates-versus-pla",
+  "headline": "Oral orforglipron raises weight-loss and HbA1c target rates versus placebo in meta-analysis of eight trials",
+  "seo_title": "Orforglipron meta-analysis: weight loss and HbA1c targets",
+  "dek": "A pooled analysis of eight randomised trials in 6,408 adults with obesity, with or without type 2 diabetes, found more patients reached weight and HbA1c targets on orforglipron than on placebo.",
+  "body": "A systematic review and meta-analysis published in The Journal of Clinical Endocrinology and Metabolism has updated the efficacy and safety profile of once-daily oral orforglipron in adults with obesity, with or without type 2 diabetes, looking beyond weight loss alone.\n\nThe authors, led by Hilária Saugo Faria, searched PubMed, Embase and CENTRAL for randomised controlled trials comparing orforglipron with placebo. Eight studies covering 6,408 patients were analysed. The primary outcomes were the proportion of patients reaching body weight loss thresholds and HbA1c targets.\n\nAccording to the study, orforglipron significantly increased the proportion of patients achieving weight loss of at least 5% (RR 2.79), at least 10% (RR 4.41) and at least 15% (RR 8.30), compared with placebo. It also raised the proportion reaching HbA1c targets of 6.5% or below (RR 3.95) and 7% or below (RR 2.44). All of these results were reported as p<0.05.\n\nAmong secondary outcomes, orforglipron significantly reduced appetite, urine albumin-creatinine ratio (UACR) and hepatic enzymes (ALT and AST). It also increased lipase, amylase and gastrointestinal adverse events. There were no significant differences between groups in deaths or serious adverse events.\n\nThe authors concluded that orforglipron increased the proportion of patients reaching clinically meaningful weight and HbA1c thresholds, with favourable changes in appetite, UACR, ALT and AST, but that pancreatic enzymes and gastrointestinal adverse events rose significantly.",
+  "key_quote": "OFG significantly increased the proportion of patients achieving clinically meaningful body weight thresholds and HbA1c targets",
+  "tags": [
+    "obesity",
+    "type-2",
+    "glp-1",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [
+    "Hilária Saugo Faria",
+    "Thainá Torres Cavalheiro",
+    "Louise Dalla Corte Dalle"
+  ],
+  "for_patients": "A pooled analysis of eight trials found that more adults with obesity, with or without type 2 diabetes, reached weight loss and blood sugar targets on the oral drug orforglipron than on placebo. Stomach and bowel side effects were more common.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-21T17:09:24+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43221852/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43221852",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43221852/",
+    "title": "Once-Daily Oral Orforglipron for Obesity With or Without Type 2 Diabetes Beyond Weight Loss: An Updated Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
+    "author_name": "Hilária Saugo Faria, Thainá Torres Cavalheiro, Louise Dalla Corte Dalle et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-21T00:00:00+00:00",
+    "extra": {
+      "journal": "The Journal of clinical endocrinology and metabolism",
+      "doi": "10.1210/clinem/dgag507",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Hilária Saugo Faria"
+    }
+  },
+  "status": "ready"
+}

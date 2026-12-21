@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-21-adipose-tissue-aromatase-expression-is-higher-in-women-after-menopause",
+  "headline": "Adipose tissue aromatase expression is higher in women after menopause and in those with obesity or type 2 diabetes",
+  "seo_title": "Adipose aromatase higher after menopause, in obesity and T2D",
+  "dek": "A study of subcutaneous fat from 126 women found aromatase mRNA was higher after menopause and in women with obesity or type 2 diabetes, and linked to central adiposity and insulin resistance.",
+  "body": "Expression of aromatase, the enzyme that converts androgens to oestrogen, is elevated in the fat tissue of postmenopausal women and of women with obesity or type 2 diabetes, according to a study in The Journal of Clinical Endocrinology and Metabolism.\n\nThe authors noted that adipose tissue is a key site of oestrogen synthesis outside the gonads. Higher aromatase levels in subcutaneous fat have previously been associated with obesity and type 2 diabetes in men, but the role in women has been unclear. The researchers analysed subcutaneous adipose tissue from 126 pre- and postmenopausal women, with and without type 2 diabetes or obesity, for aromatase mRNA and protein expression.\n\nSubcutaneous aromatase mRNA expression was higher in postmenopausal than in premenopausal women with similar BMI (p<0.05). It was also higher in women with type 2 diabetes or obesity (p<0.01 versus women without type 2 diabetes or obesity, respectively). Protein levels were concordant in women with obesity (p<0.05).\n\nAromatase mRNA correlated positively with HOMA-IR, a measure of insulin resistance, and with waist-to-hip ratio (both p<0.001). In women without type 2 diabetes, the two independently predicted aromatase mRNA (p=0.04 and p<0.001, respectively). In paired samples from eight women, aromatase protein was higher in visceral than in subcutaneous adipose tissue (p<0.05).\n\nThe authors concluded that higher aromatase expression is associated with central adiposity and insulin resistance. They added that whether it contributes to the development of metabolic disorders remains to be determined.",
+  "key_quote": "Higher ARO mRNA expression is associated with central adiposity and insulin resistance.",
+  "tags": [
+    "obesity",
+    "type-2",
+    "diabetes",
+    "cardiometabolic"
+  ],
+  "people": [
+    "Hanna de Leeuw",
+    "Susanne Hetty",
+    "Martin H Lundqvist"
+  ],
+  "for_patients": "",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-21T17:09:35+00:00",
+  "checker": {
+    "pass": true,
+    "issues": [],
+    "note": "patient box removed by fact-check"
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43221837/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43221837",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43221837/",
+    "title": "Adipose tissue aromatase expression in women: implications for obesity and type 2 diabetes.",
+    "author_name": "Hanna de Leeuw, Susanne Hetty, Martin H Lundqvist et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-21T00:00:00+00:00",
+    "extra": {
+      "journal": "The Journal of clinical endocrinology and metabolism",
+      "doi": "10.1210/clinem/dgag508",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Hanna de Leeuw"
+    }
+  },
+  "status": "ready"
+}

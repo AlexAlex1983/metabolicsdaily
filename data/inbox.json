@@ -1,31 +1,23 @@
 [
   {
-    "id": "rss:2e8838e8d094ac4a",
+    "id": "rss:17332e772815d16e",
     "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORUtkYmhTLTNwUWc4MW8tbjFOWXdodGMxVjFUREIweEljOE9YRW9sUTJvczdxY2VJVHNRRlNGdEVZOHA2cTkyNWNPYWtoZGE4SXlITU1mWS1HUDZrS2RNWDI5ejBqZF83bnpSN1htc21UMzNZeDJWRnFEU0d6OFc3WDdPN3M0bFU1WVlFMkoyRzhSNmh4a2VYbWlxeTczZw?oc=5",
-    "title": "AbbVie (NYSE:ABBV) Signs $150M Raynovent Obesity Deal",
-    "text": "AbbVie (NYSE:ABBV) Signs $150M Raynovent Obesity Deal grafa.com",
-    "author_name": "grafa.com",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTU1wUS1CLXlwbUFXaDR5V2tpY0taSW05OVlRZlBFdHBsQ0J5X2xFUHEzay0tVFRfVVBtNGdoSExKcEhoMy1TaUF1b3B1UXcwZ1NET04tSUtEdnBQWU1wS3VKY1c3ZzZ5blZud00yWUhyZW5oOTB1YUg1SGE4ektGa01Zcw?oc=5",
+    "title": "HCG Launches AI Digital Platform Across 26 Indian Hospitals",
+    "text": "HCG Launches AI Digital Platform Across 26 Indian Hospitals eHealth Magazine",
+    "author_name": "eHealth Magazine",
     "author_handle": "",
     "author_url": "",
     "author_headline": "",
-    "published_at": "2026-12-21T13:18:43+00:00",
+    "published_at": "2026-12-19T08:00:00+00:00",
     "metrics": {
       "likes": 0,
       "reposts": 0,
       "comments": 0
     },
     "extra": {
-      "feed": "Google News — metabolic trial results"
+      "feed": "Google News — metabolic appointments"
     },
-    "collected_at": "2026-12-21T14:28:34+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "events",
-      "author_type": "media",
-      "duplicate": false,
-      "reason": "AbbVie obesity licensing deal; modest deal size, no trial data",
-      "at": "2026-12-21T14:29:10+00:00"
-    }
+    "collected_at": "2026-12-21T17:08:35+00:00"
   }
 ]

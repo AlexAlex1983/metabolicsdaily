@@ -2077,5 +2077,53 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-21-glp-1-drugs-linked-to-lower-breast-cancer-mortality-but-lower-pcr-in-t",
+    "headline": "GLP-1 drugs linked to lower breast cancer mortality but lower pCR in TNBC, SABCS data show",
+    "seo_title": "GLP-1 agonists and breast cancer: SABCS 2026 findings",
+    "dek": "Five presentations at SABCS 2026 suggest GLP-1 receptor agonist effects on breast cancer risk, survival and treatment response depend on the clinical setting.",
+    "body": "Data presented at the 2026 San Antonio Breast Cancer Symposium (SABCS) suggest that the effects of GLP-1 receptor agonists (GLP-1 RAs) in breast cancer depend on the clinical setting, according to a CancerNetwork summary of five presentations.\n\nAcross the studies, GLP-1 RA use was associated with lower all-cause mortality among patients with breast cancer, lower breast cancer incidence in women without diabetes, and fewer contralateral breast cancers among survivors.\n\nA multicentre analysis in early-stage triple-negative breast cancer (TNBC) pointed the other way. It linked GLP-1 exposure during neoadjuvant chemoimmunotherapy with a lower pathologic complete response (pCR) rate. Separately, preclinical work began to examine the metabolic mechanisms behind the prevention signal.\n\nAccording to CancerNetwork, nearly all of the clinical data are retrospective, and presenters consistently called for prospective validation. The article notes that GLP-1 RA prescribing for diabetes and obesity continues to grow among patients with, and at risk of, breast cancer.",
+    "key_quote": "Nearly all the clinical data are retrospective, and presenters consistently called for prospective validation.",
+    "tags": [
+      "glp-1",
+      "obesity",
+      "diabetes",
+      "trial",
+      "therapeutics"
+    ],
+    "people": [],
+    "for_patients": "Studies presented at a breast cancer meeting found links between GLP-1 medicines and both lower death rates and lower breast cancer rates, but also lower treatment response in one TNBC group. Most data are retrospective, so firm conclusions need further research.",
+    "category": "research",
+    "score": 6.0,
+    "created_at": "2026-12-21T17:09:48+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The headline says GLP-1 drugs are linked to 'lower breast cancer mortality'. The source reports lower all-cause mortality among patients with breast cancer, not breast cancer-specific mortality, so the headline misstates the finding.",
+        "The article is thin. It mostly paraphrases the source's opening summary and gives no study-level details such as the individual presentations, effect sizes, populations or presenters. A reader learns little beyond the headline.",
+        "for_patients: 'lower breast cancer rates' leaves out that the lower incidence was reported in women without diabetes, so it generalizes the finding. It also says 'lower death rates' without noting that this means all-cause mortality."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://www.cancernetwork.com/view/5-takeaways-on-glp-1-agonists-in-breast-cancer-from-sabcs-2026"
+    },
+    "mentions": [],
+    "source": {
+      "id": "rss:ed3bfd43bbaec9e7",
+      "source": "rss",
+      "url": "https://www.cancernetwork.com/view/5-takeaways-on-glp-1-agonists-in-breast-cancer-from-sabcs-2026",
+      "title": "5 Takeaways on GLP-1 Agonists in Breast Cancer From SABCS 2026",
+      "author_name": "CancerNetwork",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-21T17:04:37+00:00",
+      "extra": {
+        "feed": "Google News — GLP-1",
+        "page_fetched": true
+      }
+    },
+    "status": "held"
   }
 ]

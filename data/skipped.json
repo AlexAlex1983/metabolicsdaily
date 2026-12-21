@@ -1175,5 +1175,27 @@
     "title": "Chronic Kidney Disease in High-Altitude Populations: Epidemiology, Mechanisms, and Implications for Kidney Health Equity: A Scoping Review",
     "url": "https://www.kidney-international.org/article/S0085-2538(26)01118-X/fulltext?rss=yes",
     "why": "source too thin (27 words of text)"
+  },
+  {
+    "at": "2026-12-21T17:09:14+00:00",
+    "id": "rss:f9fccab96c91c129",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "Reuters",
+    "title": "Novo files US trade complaint to block semaglutide imports",
+    "url": "https://www.reuters.com/legal/legalindustry/novo-files-us-trade-complaint-block-semaglutide-imports-2026-12-21/",
+    "why": "source too thin (10 words of text)"
+  },
+  {
+    "at": "2026-12-21T17:09:14+00:00",
+    "id": "rss:1d07a02908aa4ddb",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "Cell Metabolism (2026)",
+    "title": "Clostridium scindens protects against diet-induced obesity by preserving TGR5-dependent spatial control of gut lipid handling",
+    "url": "https://www.cell.com/cell-metabolism/fulltext/S1550-4131(26)00545-0?rss=yes",
+    "why": "source too thin (50 words of text)"
   }
 ]
