@@ -560,5 +560,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-21T10:00:25+00:00"
+  },
+  "2026-12-21-jw-pharmaceutical-wins-korean-approval-for-phase-3-trial-of-bopangglut": {
+    "kind": "approval",
+    "body": "Ministry of Food and Drug Safety",
+    "subject": "bopangglutide",
+    "condition": "type 2 diabetes",
+    "country": "South Korea",
+    "outcome": "approved",
+    "date": "2026-12-21",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-21T10:30:21+00:00"
   }
 }
