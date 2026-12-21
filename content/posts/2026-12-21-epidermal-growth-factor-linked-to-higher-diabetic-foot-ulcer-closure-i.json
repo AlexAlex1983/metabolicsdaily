@@ -1,0 +1,53 @@
+{
+  "slug": "2026-12-21-epidermal-growth-factor-linked-to-higher-diabetic-foot-ulcer-closure-i",
+  "headline": "Epidermal growth factor linked to higher diabetic foot ulcer closure in meta-analysis of nine trials",
+  "seo_title": "Epidermal growth factor and diabetic foot ulcer closure",
+  "dek": "A meta-analysis of nine randomised trials found complete wound closure was more frequent with recombinant human epidermal growth factor, though certainty was low and the effect of administration route is unclear.",
+  "body": "A systematic review and meta-analysis published in Wound Repair and Regeneration has examined recombinant human epidermal growth factor added to standard care for diabetic foot ulcers. The growth factor is either applied topically or injected into the ulcer.\n\nThe authors included randomised trials comparing the growth factor plus standard care with placebo, vehicle, standard care alone, or an antiseptic dressing. Nine trials with 679 participants contributed: two used intralesional administration and seven used topical administration. Using a random-effects model, the pooled odds ratio for complete closure was 3.46 (95% confidence interval 2.30-5.21), with no detectable statistical heterogeneity. The authors estimated that where 44 of 100 control patients healed, about 73 of 100 would heal with the growth factor, and noted that the gain is smaller where healing is rarer.\n\nThe authors cautioned that trials differed in ulcer severity, comparator, standard care and timing, and that certainty of the evidence was low. Odds ratios were similar for intralesional (3.16) and topical (3.53) treatment, but route was confounded with ulcer severity and product, so a difference between routes can be neither shown nor excluded.\n\nAdverse events were an exploratory aim. In the one intralesional trial with a complete adverse-event table, shivering (32.1% vs 4.2%) and chills (20.8% vs 2.1%) were more frequent than with placebo and increased with dose. Topical trials reported adverse events too inconsistently to allow comparison.\n\nThe review was registered with PROSPERO (CRD420261435948).",
+  "key_quote": "The growth factor may increase complete closure; whether route changes efficacy or safety is unknown.",
+  "tags": [
+    "diabetes",
+    "therapeutics",
+    "trial"
+  ],
+  "people": [
+    "Ricardo Antonio González-Jaramillo",
+    "Minerva Irene Hernández-Rejón",
+    "Gabriela Alejandra Wong-Ruiz"
+  ],
+  "for_patients": "A review of nine trials found that diabetic foot ulcers closed completely more often when a growth factor was added to standard care. The evidence was low certainty, and chills and shivering were more common with injections in one trial.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-21T05:09:31+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43207165/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43207165",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43207165/",
+    "title": "Recombinant Human Epidermal Growth Factor for Complete Closure of Diabetic Foot Ulcers: A Systematic Review and Meta-Analysis of Randomised Trials With an Exploratory Description of Adverse Events.",
+    "author_name": "Ricardo Antonio González-Jaramillo, Minerva Irene Hernández-Rejón, Gabriela Alejandra Wong-Ruiz et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-01-01T00:00:00+00:00",
+    "extra": {
+      "journal": "Wound repair and regeneration : official publication of the Wound Healing Society [and] the European Tissue Repair Society",
+      "doi": "10.1111/wrr.70256",
+      "pub_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis",
+        "Review"
+      ],
+      "first_author": "Ricardo Antonio González-Jaramillo"
+    }
+  },
+  "status": "ready"
+}

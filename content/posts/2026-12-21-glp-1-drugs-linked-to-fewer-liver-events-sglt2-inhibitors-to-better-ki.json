@@ -1,0 +1,53 @@
+{
+  "slug": "2026-12-21-glp-1-drugs-linked-to-fewer-liver-events-sglt2-inhibitors-to-better-ki",
+  "headline": "GLP-1 drugs linked to fewer liver events, SGLT2 inhibitors to better kidney outcomes in MASLD review",
+  "seo_title": "GLP-1RA vs SGLT2i in MASLD: liver and kidney outcomes",
+  "dek": "A systematic review of nine cohort studies found GLP-1 receptor agonists were associated with lower advanced liver risk, while SGLT2 inhibitors were associated with better kidney preservation.",
+  "body": "A systematic review published in Frontiers in Medicine has compared glucagon-like peptide-1 receptor agonists (GLP-1RA) with sodium-glucose cotransporter-2 inhibitors (SGLT2i) in adults with metabolic dysfunction-associated steatotic liver disease (MASLD). The authors, led by Ziming Gu, Junwei Duan and Zhijiang Shao, noted that the comparative effectiveness of the two drug classes in MASLD remains poorly characterised.\n\nThe team searched PubMed, Embase, the Cochrane Library and Web of Science from inception to 22 February 2026. They included randomised controlled trials and cohort studies that directly compared the two classes. Outcomes covered major adverse liver outcomes, hepatic decompensation, hepatocellular carcinoma, all-cause mortality, cardiovascular events and chronic kidney disease (CKD) progression. Because of differences in populations, exposures, outcomes and follow-up, they used structured narrative synthesis.\n\nNine cohort studies were included; no eligible randomised trial was identified. Compared with SGLT2i, GLP-1RA use was associated with a lower risk of major adverse liver outcomes in three studies (hazard ratio range 0.66-0.84), although one of these evaluated tirzepatide rather than a conventional GLP-1RA. Results for hepatic decompensation, cirrhosis, hepatocellular carcinoma and all-cause mortality were mixed. Cardiovascular evidence came from two studies, with a favourable finding only for tirzepatide.\n\nGLP-1RA use was associated with a higher risk of severe CKD or composite end-stage renal disease (hazard ratio range 1.30-3.13), in both CKD and non-CKD subgroups.\n\nThe authors concluded that GLP-1RA use may be associated with a lower risk of advanced hepatic complications, whereas SGLT2i use is associated with better renal preservation. They said tirzepatide findings should be considered agent-specific and that therapy should be individualised according to organ-specific risk profiles. The review is registered with PROSPERO (CRD420261425753).",
+  "key_quote": "In patients with MASLD, GLP-1RA use may be associated with a lower risk of advanced hepatic complications, whereas SGLT2i use is associated with better renal preservation.",
+  "tags": [
+    "masld",
+    "glp-1",
+    "kidney",
+    "liver",
+    "therapeutics"
+  ],
+  "people": [
+    "Ziming Gu",
+    "Junwei Duan",
+    "Zhijiang Shao"
+  ],
+  "for_patients": "A review of nine observational studies in people with fatty liver disease (MASLD) found GLP-1 medicines were linked to fewer serious liver problems, while SGLT2 inhibitors were linked to better kidney protection. No randomised trials were available.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-21T05:09:20+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43213724/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43213724",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43213724/",
+    "title": "Comparative effectiveness of glucagon-like peptide-1 receptor agonists and sodium-glucose transporter 2 inhibitors in the treatment of metabolic dysfunction-associated steatotic liver disease: a systematic review.",
+    "author_name": "Ziming Gu, Junwei Duan, Zhijiang Shao et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-04T00:00:00+00:00",
+    "extra": {
+      "journal": "Frontiers in medicine",
+      "doi": "10.3389/fmed.2026.1940741",
+      "pub_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "first_author": "Ziming Gu"
+    }
+  },
+  "status": "ready"
+}

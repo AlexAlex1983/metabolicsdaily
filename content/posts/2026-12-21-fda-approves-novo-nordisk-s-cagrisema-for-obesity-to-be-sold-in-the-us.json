@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-21-fda-approves-novo-nordisk-s-cagrisema-for-obesity-to-be-sold-in-the-us",
+  "headline": "FDA approves Novo Nordisk's CagriSema for obesity, to be sold in the US as Glemway",
+  "seo_title": "FDA approves CagriSema (Glemway) for obesity",
+  "dek": "The once-weekly semaglutide and cagrilintide injection is reported to be the first GLP-1 and amylin combination approved for obesity in the US, with availability expected in early January.",
+  "body": "The US Food and Drug Administration has approved Novo Nordisk's CagriSema for obesity, New Atlas reported. It will be sold in the US as Glemway and is expected to be widely available in early January.\n\nGlemway is a once-weekly subcutaneous injection that combines semaglutide, the GLP-1 receptor agonist found in Ozempic and Wegovy, with cagrilintide, an amylin analogue. It uses fixed doses of semaglutide up to 2.4 mg and cagrilintide up to 2.4 mg. New Atlas described it as the first dual GLP-1 and amylin combination available for obesity treatment in the US.\n\nIn the 68-week Redefine 1 Phase 3 trial, participants given CagriSema lost an average of 22.7% of their body weight, about 54 lb, from an average baseline of 236 lb. One in four lost 30% or more. The drug also met additional endpoints, with double the improvement in physical functioning seen with placebo. According to the report, this makes CagriSema the first weight-loss drug to include improved physical function as an expected outcome. Side effects were similar to those seen with semaglutide alone.\n\nNovo Nordisk said Glemway will have \"immediate availability\" from early January for adults with obesity, and for adults with overweight and at least one weight-related comorbidity. In September, the company published results of its Reimagine 5 trial comparing CagriSema with tirzepatide; New Atlas said it again showed superior weight-loss efficacy.\n\nMike Doustdar, president and CEO of Novo Nordisk, said: \"By combining the established science of semaglutide with our innovation in amylin biology, Glemway offers people living with obesity a new way to achieve substantial weight loss while also helping improve physical function.\"",
+  "key_quote": "Wegovy opened the door to a new era in obesity care. Glemway opens a new pathway",
+  "tags": [
+    "obesity",
+    "glp-1",
+    "therapeutics",
+    "trial"
+  ],
+  "people": [
+    "Mike Doustdar"
+  ],
+  "for_patients": "The US FDA has approved Glemway (CagriSema), a weekly injection for adults with obesity, or with overweight and at least one weight-related health condition. Novo Nordisk says it will be available in the US from early January.",
+  "category": "approvals",
+  "score": 6.0,
+  "created_at": "2026-12-21T05:09:58+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://newatlas.com/diet-nutrition/first-next-gen-weight-loss-drug/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:fa156a6668bd1ccd",
+    "source": "rss",
+    "url": "https://newatlas.com/diet-nutrition/first-next-gen-weight-loss-drug/",
+    "title": "First next-gen weight-loss drug of its kind hits US shelves within weeks",
+    "author_name": "New Atlas",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-21T02:44:36+00:00",
+    "extra": {
+      "feed": "Google News — obesity",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

@@ -1,1 +1,83 @@
-[]
+[
+  {
+    "id": "rss:5c8b47054faa8aa2",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVjBxckRTbXUyOVMxc3VvV3VsNW9EN1JSWmF6b2YyaVBRTjNYdFZQNm9PVDJzd1k0dXNDVVRCOWY3cFZZUnR6dFhvbVhIYmRZM0ZFb25ZWUZqQlhScGkxcjRraVZpdjNTOTltYXBYTmlYamFHNk43azJzNHBWNFlMd1U1ZDkzWVFhTmM2WVRQOE1KNjJJZ01iSC1yREI5dFdHV291bHFLUGpkaFBzb3lseWgxUmkxWUpxOEQwRjk0NHl3bGJLeE83akZR0gHKAUFVX3lxTE8xZll4SlN4OWUxcE5iUzN0a1lvMy1jVEFtWm5BMS1HNDB6S3RjbUdGVFNvazVlaEdUYzhrVWNyZ2c5M1E0SDhoTmtwc0lDa0gwZm5ndGVWSTlpcmF1RWFyMmNyVFgwc0E2YTFEMDQzRlBnNFhsYmZGaUNycktGRW1hdmYtRkN1UXNGMXMyUk1XY21wZXBmUEp0eWxCREJxTVFHOVhZV2otLVlWbjJrcEI4UEFsYy1JN2NaOUFzZ3BYV1ZYT2RIN0hIZFE?oc=5",
+    "title": "15 scientists and experts who left US to pursue careers in China in 2026",
+    "text": "15 scientists and experts who left US to pursue careers in China in 2026 South China Morning Post",
+    "author_name": "South China Morning Post",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-21T03:20:08+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — metabolic awards"
+    },
+    "collected_at": "2026-12-21T05:08:32+00:00"
+  },
+  {
+    "id": "rss:f724a7d707b6fb63",
+    "source": "rss",
+    "url": "https://www.nature.com/articles/s41598-026-85157-9",
+    "title": "Machine learning identifies obesity-related indicators for predicting type 2 diabetes in Chinese adults",
+    "text": "Machine learning identifies obesity-related indicators for predicting type 2 diabetes in Chinese adults Nature\n\nARTICLE PAGE TEXT:\nThank you for visiting nature.com. You are using a browser version with limited support for CSS. To obtain the best experience, we recommend you use a more up to date browser (or turn off compatibility mode in Internet Explorer). In the meantime, to ensure continued support, we are displaying the site without styles and JavaScript.\nType 2 diabetes (T2D) is a growing burden in China. Obesity is a key modifiable risk factor, yet the optimal predictive indicator remains unclear. This study compared obesity-related indicators for T2D and built a predictive model in Chinese adults. The cross-sectional CHARLS analysis included 7,214 participants, of whom 6,486 participants without baseline T2D formed the longitudinal model-development cohort. While external validation used 5,980 participants from the NAGALA cohort, the machine learning (ML) model was constructed using the suitable obesity-related indicator to predict T2D risk. The predictive performance was evaluated with the area under the curve (AUC), F1 score, Brier score, Net Reclassification Improvement (NRI), and Integrated Discrimination Improvement (IDI). A Machine Learning Risk Score (MLRS) was generated to predict T2D incidence. In longitudinal analysis, the multilayer perceptron (MLP) model incorporating triglyceride glucose-waist-to-height ratio (TyG-WHtR) demonstrated comprehensive performance, with a higher F1 score and lower Brier score, alongside significant improvements in reclassification (continuous NRI = 0.201, 95% CI: 0.061–0.346, P = 0.006; IDI = 0.031, 95% CI: 0.017–0.047, P < 0.001). This model achieved an AUC of 0.757 in the training set, 0.766 in the testing set, and 0.783 in external validation. TyG-WHtR may be a promising obesity-related indicator for predicting T2D in Chinese adults. The MLRS derived from the model incorporating TyG-WHtR showed promising capacity for long-term T2D risk stratification, but requires recalibration and prospective validation before clinical use.\nType 2 diabetes (T2D) comprises a group of metabolic disorders characterized by dysregulated carbohydrate metabolism. This condition involves both impaired glucose utilization as an energy source and excessive glucose production due to aberrant gluconeogenesis and glycogenolysis, collectively leading to chronic hyperglycemia 1 . With the rapid growth of the Chinese economy, the nation’s diabetes prevalence has also increased quickly. Although T2D affected less than 1% of the population in 1980, its prevalence grew sharply after 2000. According to 2018 data, 12.4% of Chinese adults were affected by the disease 2 . The prevalence of comorbidities and complications remains consistently high among individuals with T2D in China. It was estimated that 14.9% of Chinese adult outpatients with T2D had cardiovascular diseases, while approximately 21.3% of those with diabetes were diagnosed with chronic kidney disease 3 . Diabetic retinopathy affected 16.3% of this population, with vision-threatening diabetic retinopathy present in 3.2% 4 . These complications showed a positive correlation with longer diabetes duration and poorer metabolic control, including elevated glucose and dyslipidemia. Therefore, identifying predictive markers is crucial for targeting interventions to high-risk individuals, thereby reducing diabetes-related mortality in the population.\nNumerous studies have identified a range of factors associated with the development of T2D. Beyond non-modifiable risk factors like age and genetics, obesity is a key modifiable driver of T2D 5 . Obesity has been proven to increase the risk of T2D, primarily through its promotion of insulin resistance and lipid metabolism disorders. Body mass index (BMI) has been widely used as a conventional metric for assessing overall obesity. Regardless of baseline BMI levels, long-term maintenance of BMI within the range of 18.5–23 kg/m² has been associated with a reduced risk of new-onset T2D 6 . However, studies suggest that BMI cannot",
+    "author_name": "Nature",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-21T04:06:49+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — diabetes",
+      "page_fetched": true
+    },
+    "collected_at": "2026-12-21T05:08:32+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "Machine learning obesity indicators predicting type 2 diabetes; thin summary",
+      "at": "2026-12-21T05:08:47+00:00"
+    }
+  },
+  {
+    "id": "rss:178dbf9adb506909",
+    "source": "rss",
+    "url": "https://hgpi.org/en/events/dmb-ckd-ncd-20261127.html",
+    "title": "[Event Report] Non-partisan Diet Member Briefing–30-minute Health Policy Update“Finding and Connecting People with Chronic Kidney Disease (CKD): Advancing Proactive Preventive Healthcare through Data and Behavioral Science” (November 27, 2026)",
+    "text": "[Event Report] Non-partisan Diet Member Briefing–30-minute Health Policy Update“Finding and Connecting People with Chronic Kidney Disease (CKD): Advancing Proactive Preventive Healthcare through Data and Behavioral Science” (November 27, 2026) 医療政策機構\n\nARTICLE PAGE TEXT:\nTags: Diet Member Briefing , Kidney Disease , NCDs\nHealth and Global Policy Institute (HGPI) held an installment of 30-minute Health Policy Update, a series of briefings for Diet members on key health policy issues. This installment was titled “Finding and Connecting People with Chronic Kidney Disease (CKD): Advancing Proactive Preventive Healthcare through Data and Behavioral Science.”\nDr. Shingo Fukuma (Professor, Department of Epidemiology, Disease Control and Prevention, Hiroshima University Graduate School of Biomedical and Health Sciences / Professor, Human Health Sciences, Kyoto University Graduate School of Medicine) presented a lecture on the current state of the “bridge to care” between health checkups and medical care for chronic kidney disease (CKD), initiatives to promote behavior change using nudges and personal health records (PHRs), and his hopes for future prevention policies.\nThe Q&A session following the lecture drew many questions and comments from the Diet members, providing an opportunity for lively discussion among the attendees.\nOpening Remarks and Explanatory Introduction\nMasahiro Ishida (Member, House of Councillors / Secretary-General, Parliamentary Association for Promoting Chronic Kidney Disease Measures Together with Patients (CKD Parliamentary Association))\nLecture: “Finding and Connecting People with Chronic Kidney Disease (CKD): Advancing Proactive Preventive Healthcare through Data and Behavioral Science”\nShingo Fukuma (Professor, Department of Epidemiology, Disease Control and Prevention, Hiroshima University Graduate School of Biomedical and Health Sciences / Professor, Human Health Sciences, Kyoto University Graduate School of Medicine)\n[Registration Open](Webinar) The 5th J-PEP Seminar “The Past and Future of the Myotonic Dystrophy Patients’ Group of Japan: Considering What Lies Ahead for Rare Diseases” (January 28, 2027)\n[Registration Open] (Webinar) The 147th HGPI Seminar “Homes That Protect Lives from Heat and Cold: Rethinking Heat-Health Measures Through Evidence on Housing Insulation and Health” (February 3, 2027)",
+    "author_name": "医療政策機構",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-21T00:43:11+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — kidney disease",
+      "page_fetched": true
+    },
+    "collected_at": "2026-12-21T05:08:32+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "events",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "Policy briefing report on CKD detection and proactive prevention.",
+      "at": "2026-12-21T05:08:56+00:00"
+    }
+  }
+]

@@ -1970,5 +1970,61 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-21-meta-analysis-sglt2-inhibitors-glp-1ras-and-nonsteroidal-mras-cut-rena",
+    "headline": "Meta-analysis: SGLT2 inhibitors, GLP-1RAs and nonsteroidal MRAs cut renal and CV events in type 2 diabetes",
+    "seo_title": "SGLT2i, GLP-1RA and NSMRA cardiorenal outcomes in T2D",
+    "dek": "A pooled analysis of 23 randomised trials found the three drug classes were associated with fewer renal and cardiovascular events in adults with type 2 diabetes.",
+    "body": "A systematic review and meta-analysis published in BMC Endocrine Disorders has pooled randomised trial data on three drug classes used in type 2 diabetes: SGLT2 inhibitors, GLP-1 receptor agonists and nonsteroidal mineralocorticoid receptor antagonists (NSMRAs).\n\nThe authors, led by Yavuz Ayar, followed the PRISMA 2020 statement. They searched PubMed, Embase, Web of Science, the Cochrane Library and Google Scholar for studies from January 2010 to March 2024. Eligible trials enrolled adults with type 2 diabetes receiving one of the three drug classes and reported renal and/or cardiovascular outcomes. Hazard ratios were pooled using inverse-variance random-effects models.\n\nTwenty-three randomised controlled trials were included. Treatment was associated with a significant reduction in renal adverse outcomes (pooled HR 0.72, 95% CI 0.67-0.78) and in cardiovascular events (pooled HR 0.85, 95% CI 0.82-0.88). Heterogeneity was moderate for renal outcomes (I²=43.7%) and low for cardiovascular outcomes (I²=26.3%). Sensitivity analyses confirmed the robustness of the pooled estimates. Publication bias was assessed with Egger's regression test and trim-and-fill analyses, and the authors interpreted the results cautiously given the limited number of studies.\n\nThe authors say pooling across pharmacologically distinct drug classes requires careful interpretation. They conclude that the findings support current ADA and KDIGO recommendations for individualised use of these agents as complementary cardiorenal protective therapies. They call for head-to-head trials and individual patient-data meta-analyses to better define comparative effectiveness.",
+    "key_quote": "Contemporary cardiorenal therapies, including SGLT2 inhibitors, GLP-1 receptor agonists, and NSMRAs, are consistently associated with improved renal and cardiovascular outcomes in adults with T2DM.",
+    "tags": [
+      "type-2",
+      "ckd",
+      "glp-1",
+      "cardiometabolic",
+      "trial"
+    ],
+    "people": [
+      "Yavuz Ayar",
+      "Serdar Kahveci̇oglu",
+      "Nimet Aktas"
+    ],
+    "for_patients": "A review of 23 trials found that three types of diabetes medicine were linked to fewer kidney and heart problems in adults with type 2 diabetes. The authors say more studies are needed to compare the drugs directly.",
+    "category": "research",
+    "score": 6.0,
+    "created_at": "2026-12-21T05:09:43+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "Headline overstates the source: it says the drugs \"cut\" renal and CV events, which is causal wording. The source only says treatment was \"associated with\" reductions. The source also pooled the three classes together and cautions that pooling across distinct classes needs careful interpretation, so the headline wrongly implies each class was shown to cut events."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43206909/"
+    },
+    "mentions": [],
+    "source": {
+      "id": "pubmed:43206909",
+      "source": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43206909/",
+      "title": "Cardiorenal effects of SGLT2 inhibitors, GLP-1 receptor agonists, and nonsteroidal mineralocorticoid receptor antagonists in type 2 diabetes: a systematic review and meta-analysis.",
+      "author_name": "Yavuz Ayar, Serdar Kahveci̇oglu, Nimet Aktas et al.",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-09-29T00:00:00+00:00",
+      "extra": {
+        "journal": "BMC endocrine disorders",
+        "doi": "10.1186/s12902-026-02586-3",
+        "pub_types": [
+          "Journal Article",
+          "Systematic Review",
+          "Meta-Analysis"
+        ],
+        "first_author": "Yavuz Ayar"
+      }
+    },
+    "status": "held"
   }
 ]

@@ -1164,5 +1164,27 @@
     "title": "Association of nonselective β blockers with the development of hepatocellular carcinoma in liver cirrhosis: a meta-analysis",
     "url": "https://www.elsevier.es/en-revista-annals-hepatology-16-articulo-association-nonselective-blockers-with-S1665268125003989",
     "why": "writer: Only introduction text; no meta-analysis findings or results are provided."
+  },
+  {
+    "at": "2026-12-21T05:09:12+00:00",
+    "id": "rss:7b5d9f6134d19aa7",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "AFP.com",
+    "title": "Japan island overwhelmed by South Korean rush for cheap 'weight-loss' drug",
+    "url": "https://www.afp.com/es/node/3856017",
+    "why": "source too thin (14 words of text)"
+  },
+  {
+    "at": "2026-12-21T05:10:01+00:00",
+    "id": "rss:7f3f2320a1fd6f79",
+    "kind": "writer",
+    "score": 6.0,
+    "source": "rss",
+    "author": "MedWatch",
+    "title": "Zealand Pharma halts phase 1 obesity trial indefinitely",
+    "url": "https://medwatch.com/News/Pharma___Biotech/article19942477.ece",
+    "why": "writer: Paywalled teaser only; too few facts for a useful article."
   }
 ]
