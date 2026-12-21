@@ -15,6 +15,7 @@
   python -m metabolicsdaily.run from-url <url> [category]  write an article from a press release / announcement link
   python -m metabolicsdaily.run patients-monthly [force]  "Living with metabolic conditions" monthly issue (beehiiv)
   python -m metabolicsdaily.run qa <content/qa/file.md>   publish an email Q&A (answers as given) at the next slot
+  python -m metabolicsdaily.run newsletter-area [force] [area]  Mon-Thu area newsletter + round-up article
   python -m metabolicsdaily.run newsletter [force]  this week's digest + area posts (beehiiv feeds / draft / editor copy)
   python -m metabolicsdaily.run dashboard [YYYY-MM]  monthly dashboard: subscribers, open/click rates, sources, site visits
   python -m metabolicsdaily.run linkedin-digest [force]  email the twice-weekly LinkedIn round-up draft to the editor
@@ -143,6 +144,10 @@ def main(argv: list[str]) -> int:
         if sub in ("create", "preview"):
             for p in top10.preview(month, Path("top10-preview")):
                 log.info("Top 10 preview PDF: %s", p)
+    elif cmd == "newsletter-area":
+        from . import newsletter
+        rest = argv[1:]
+        newsletter.area_daily(force="force" in rest, area_slug=next((a for a in rest if a != "force"), None))
     elif cmd == "newsletter":
         from . import newsletter
         newsletter.run(force=len(argv) > 1 and argv[1] == "force")

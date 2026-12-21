@@ -36,6 +36,8 @@ def source_type(p: dict) -> dict:
         return {"key": "qa", "label": "Email Q&A"}
     if p.get("kind") == "review":
         return {"key": "review", "label": "Round-up of our week's stories"}
+    if p.get("kind") == "roundup":
+        return {"key": "review", "label": "Round-up of our week's stories"}
     if kind == "pubmed" or any(j in host for j in JOURNALS):
         return {"key": "paper", "label": "Peer-reviewed paper"}
     if any(x in host for x in PREPRINTS):
@@ -98,6 +100,8 @@ def area_of(p: dict, area_list: list[dict] | None = None, hub_by_slug: dict | No
     if area_list is None or digital is None:
         al, dg = areas()
         area_list, digital = area_list or al, digital or dg
+    if p.get("area_slug") and any(a["slug"] == p["area_slug"] for a in area_list + [digital]):
+        return p["area_slug"]          # set by the area newsletter round-ups
     if hub_by_slug is None:
         hub_by_slug = {h["slug"]: h for h in hubs()}
     if is_digital(p, digital, hub_by_slug):
