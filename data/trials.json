@@ -1,10 +1,24 @@
 {
-  "fetched_at": "2026-12-21T00:31:58+00:00",
+  "fetched_at": "2026-12-21T23:12:28+00:00",
   "groups": [
     {
       "slug": "diabetes",
       "label": "Diabetes",
       "rows": [
+        {
+          "nct": "NCT08004984",
+          "title": "Insulin Resistance in Type 2 Diabetes: Evaluating the Pathogenic Mechanisms of Insulin Resistance in the Myocardium and the Effects of the Treatments With GLP-1RA and SGLT2i",
+          "phase": "Phase 4",
+          "sponsor": "Hospital Universitari Vall d'Hebron Research Institute",
+          "countries": [
+            "Spain"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-21",
+          "status": "RECRUITING",
+          "enrollment": 60,
+          "url": "https://clinicaltrials.gov/study/NCT08004984"
+        },
         {
           "nct": "NCT07999355",
           "title": "Oral Verapamil is Stage 2 T1D",
@@ -62,6 +76,20 @@
           "url": "https://clinicaltrials.gov/study/NCT07985913"
         },
         {
+          "nct": "NCT07983313",
+          "title": "Study on the Effects of Miglitol on Body Weight and Intrahepatic Fat in Patients With Type 2 Diabetes Mellitus Complicated by Overweight or Obesity",
+          "phase": "Phase 4",
+          "sponsor": "Peking Union Medical College Hospital",
+          "countries": [
+            "China"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-09",
+          "status": "RECRUITING",
+          "enrollment": 23,
+          "url": "https://clinicaltrials.gov/study/NCT07983313"
+        },
+        {
           "nct": "NCT07981987",
           "title": "A Study to Test Whether BI 3034701 Helps Control Blood Sugar in Adults With Type 2 Diabetes",
           "phase": "Phase 2",
@@ -79,20 +107,6 @@
           "status": "RECRUITING",
           "enrollment": 240,
           "url": "https://clinicaltrials.gov/study/NCT07981987"
-        },
-        {
-          "nct": "NCT07983313",
-          "title": "Study on the Effects of Miglitol on Body Weight and Intrahepatic Fat in Patients With Type 2 Diabetes Mellitus Complicated by Overweight or Obesity",
-          "phase": "Phase 4",
-          "sponsor": "Peking Union Medical College Hospital",
-          "countries": [
-            "China"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-12-09",
-          "status": "RECRUITING",
-          "enrollment": 23,
-          "url": "https://clinicaltrials.gov/study/NCT07983313"
         },
         {
           "nct": "NCT07979803",
@@ -163,20 +177,6 @@
           "status": "RECRUITING",
           "enrollment": 400,
           "url": "https://clinicaltrials.gov/study/NCT07956143"
-        },
-        {
-          "nct": "NCT07953296",
-          "title": "Exercise and Energy Metabolism in Adults With Type 2 Diabetes",
-          "phase": "N/A",
-          "sponsor": "China Institute of Sport Science",
-          "countries": [
-            "China"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-11-23",
-          "status": "RECRUITING",
-          "enrollment": 25,
-          "url": "https://clinicaltrials.gov/study/NCT07953296"
         }
       ]
     },
@@ -213,20 +213,6 @@
           "url": "https://clinicaltrials.gov/study/NCT08000395"
         },
         {
-          "nct": "NCT07993648",
-          "title": "Effects of Semaglutide and Tirzepatide on Antropyloroduodenal Motility and Gastric Emptying of Solids in Obesity",
-          "phase": "Phase 4",
-          "sponsor": "Mayo Clinic",
-          "countries": [
-            "United States"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-12-15",
-          "status": "RECRUITING",
-          "enrollment": 12,
-          "url": "https://clinicaltrials.gov/study/NCT07993648"
-        },
-        {
           "nct": "NCT07995858",
           "title": "A Real-World Study of GLP-1 RA Treatment Persistence in Patients Using Semagultide Tablets for Weight Management With Biolinq Shine™",
           "phase": "—",
@@ -255,6 +241,20 @@
           "url": "https://clinicaltrials.gov/study/NCT07994337"
         },
         {
+          "nct": "NCT07993648",
+          "title": "Effects of Semaglutide and Tirzepatide on Antropyloroduodenal Motility and Gastric Emptying of Solids in Obesity",
+          "phase": "Phase 4",
+          "sponsor": "Mayo Clinic",
+          "countries": [
+            "United States"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-15",
+          "status": "RECRUITING",
+          "enrollment": 12,
+          "url": "https://clinicaltrials.gov/study/NCT07993648"
+        },
+        {
           "nct": "NCT07990710",
           "title": "The Influence of Genetic Background, Dietary Habits, and Selected Environmental and Family Factors on Body Weight and Intellectual Development in Children Aged 2-18 Years-Medical University of Bialystok, Poland.",
           "phase": "—",
@@ -267,20 +267,6 @@
           "status": "RECRUITING",
           "enrollment": 3000,
           "url": "https://clinicaltrials.gov/study/NCT07990710"
-        },
-        {
-          "nct": "NCT07988838",
-          "title": "Muscle, Soft Tissue, and Functional Changes Under GLP-1 and GIP/GLP-1 Agonist Therapy",
-          "phase": "—",
-          "sponsor": "Hacettepe University",
-          "countries": [
-            "Turkey (Türkiye)"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-12-11",
-          "status": "RECRUITING",
-          "enrollment": 30,
-          "url": "https://clinicaltrials.gov/study/NCT07988838"
         },
         {
           "nct": "NCT07989553",
@@ -297,8 +283,22 @@
           "url": "https://clinicaltrials.gov/study/NCT07989553"
         },
         {
+          "nct": "NCT07988838",
+          "title": "Muscle, Soft Tissue, and Functional Changes Under GLP-1 and GIP/GLP-1 Agonist Therapy",
+          "phase": "—",
+          "sponsor": "Hacettepe University",
+          "countries": [
+            "Turkey (Türkiye)"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-11",
+          "status": "RECRUITING",
+          "enrollment": 30,
+          "url": "https://clinicaltrials.gov/study/NCT07988838"
+        },
+        {
           "nct": "NCT07987304",
-          "title": "Fresh Watermelon Consumption and Cardiovascular Health: A 12-week Dose-Response Randomized Controlled Parallel-Arm Trial",
+          "title": "Fresh Watermelon Consumption and Cardiovascular Health",
           "phase": "N/A",
           "sponsor": "University of Nevada, Las Vegas",
           "countries": [
@@ -309,20 +309,6 @@
           "status": "RECRUITING",
           "enrollment": 90,
           "url": "https://clinicaltrials.gov/study/NCT07987304"
-        },
-        {
-          "nct": "NCT07984600",
-          "title": "Impact of GLP-1 Receptor Agonists on Ocular and Systemic Microvascular Blood Flow",
-          "phase": "—",
-          "sponsor": "University of Maryland, Baltimore",
-          "countries": [
-            "United States"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-12-09",
-          "status": "RECRUITING",
-          "enrollment": 50,
-          "url": "https://clinicaltrials.gov/study/NCT07984600"
         },
         {
           "nct": "NCT07983313",
@@ -337,6 +323,20 @@
           "status": "RECRUITING",
           "enrollment": 23,
           "url": "https://clinicaltrials.gov/study/NCT07983313"
+        },
+        {
+          "nct": "NCT07984600",
+          "title": "Impact of GLP-1 Receptor Agonists on Ocular and Systemic Microvascular Blood Flow",
+          "phase": "—",
+          "sponsor": "University of Maryland, Baltimore",
+          "countries": [
+            "United States"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-09",
+          "status": "RECRUITING",
+          "enrollment": 50,
+          "url": "https://clinicaltrials.gov/study/NCT07984600"
         },
         {
           "nct": "NCT07980180",
@@ -473,20 +473,6 @@
           "url": "https://clinicaltrials.gov/study/NCT07954817"
         },
         {
-          "nct": "NCT07954297",
-          "title": "Using Virtual Reality Based Mindfulness and Self-Compassion to Improve Mental Health in Hemodialysis",
-          "phase": "N/A",
-          "sponsor": "McGill University Health Centre/Research Institute of the McGill University Health Centre",
-          "countries": [
-            "Canada"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-11-23",
-          "status": "RECRUITING",
-          "enrollment": 25,
-          "url": "https://clinicaltrials.gov/study/NCT07954297"
-        },
-        {
           "nct": "NCT07952711",
           "title": "ItaliVas: Long-Term Outcomes in ANCA-Associated Vasculitis",
           "phase": "—",
@@ -499,6 +485,20 @@
           "status": "RECRUITING",
           "enrollment": 900,
           "url": "https://clinicaltrials.gov/study/NCT07952711"
+        },
+        {
+          "nct": "NCT07954297",
+          "title": "Using Virtual Reality Based Mindfulness and Self-Compassion to Improve Mental Health in Hemodialysis",
+          "phase": "N/A",
+          "sponsor": "McGill University Health Centre/Research Institute of the McGill University Health Centre",
+          "countries": [
+            "Canada"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-11-23",
+          "status": "RECRUITING",
+          "enrollment": 25,
+          "url": "https://clinicaltrials.gov/study/NCT07954297"
         },
         {
           "nct": "NCT07947485",
@@ -577,20 +577,6 @@
           "url": "https://clinicaltrials.gov/study/NCT07993050"
         },
         {
-          "nct": "NCT07983053",
-          "title": "Safety, Tolerability, Pharmacokinetics, and Preliminary Efficacy of SG12 in Healthy Adult Participants and HBeAg-Negative Patients With Chronic Hepatitis B",
-          "phase": "Phase 1",
-          "sponsor": "SicaGene BioScience Co., Ltd.",
-          "countries": [
-            "China"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-12-09",
-          "status": "RECRUITING",
-          "enrollment": 64,
-          "url": "https://clinicaltrials.gov/study/NCT07983053"
-        },
-        {
           "nct": "NCT07983313",
           "title": "Study on the Effects of Miglitol on Body Weight and Intrahepatic Fat in Patients With Type 2 Diabetes Mellitus Complicated by Overweight or Obesity",
           "phase": "Phase 4",
@@ -617,6 +603,20 @@
           "status": "RECRUITING",
           "enrollment": 4000,
           "url": "https://clinicaltrials.gov/study/NCT07984470"
+        },
+        {
+          "nct": "NCT07983053",
+          "title": "Safety, Tolerability, Pharmacokinetics, and Preliminary Efficacy of SG12 in Healthy Adult Participants and HBeAg-Negative Patients With Chronic Hepatitis B",
+          "phase": "Phase 1",
+          "sponsor": "SicaGene BioScience Co., Ltd.",
+          "countries": [
+            "China"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-09",
+          "status": "RECRUITING",
+          "enrollment": 64,
+          "url": "https://clinicaltrials.gov/study/NCT07983053"
         },
         {
           "nct": "NCT07979738",
@@ -666,20 +666,6 @@
           "url": "https://clinicaltrials.gov/study/NCT07969559"
         },
         {
-          "nct": "NCT07965880",
-          "title": "A Phase Ia/Ib Study in Which Healthy Participants and Participants With Chronic HBV Infection Will be Assessed for Safety, Tolerability, and Pharmacokinetics (PK)",
-          "phase": "Phase 1",
-          "sponsor": "Chengdu Brilliant AcuRNA Biopharmaceuticals Co., Ltd.",
-          "countries": [
-            "China"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-12-01",
-          "status": "RECRUITING",
-          "enrollment": 66,
-          "url": "https://clinicaltrials.gov/study/NCT07965880"
-        },
-        {
           "nct": "NCT07967115",
           "title": "Global Physician Survey on Hepatocellular Carcinoma: Real-World Care, Outcomes, and Practice.",
           "phase": "—",
@@ -692,6 +678,20 @@
           "status": "RECRUITING",
           "enrollment": 333,
           "url": "https://clinicaltrials.gov/study/NCT07967115"
+        },
+        {
+          "nct": "NCT07965880",
+          "title": "A Phase Ia/Ib Study in Which Healthy Participants and Participants With Chronic HBV Infection Will be Assessed for Safety, Tolerability, and Pharmacokinetics (PK)",
+          "phase": "Phase 1",
+          "sponsor": "Chengdu Brilliant AcuRNA Biopharmaceuticals Co., Ltd.",
+          "countries": [
+            "China"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-01",
+          "status": "RECRUITING",
+          "enrollment": 66,
+          "url": "https://clinicaltrials.gov/study/NCT07965880"
         },
         {
           "nct": "NCT07963332",
