@@ -1,27 +1,5 @@
 [
   {
-    "at": "2026-12-07T17:09:22+00:00",
-    "id": "rss:64d8fabbd83ff3d9",
-    "kind": "thin",
-    "score": 7.0,
-    "source": "rss",
-    "author": "Bioengineer.org",
-    "title": "Alcohol and MASH Drive Growing Share of US Cirrhosis Cases",
-    "url": "https://bioengineer.org/alcohol-and-mash-drive-growing-share-of-us-cirrhosis-cases/",
-    "why": "source too thin (12 words of text)"
-  },
-  {
-    "at": "2026-12-07T20:08:49+00:00",
-    "id": "rss:d7af6a048e2271f9",
-    "kind": "thin",
-    "score": 7.0,
-    "source": "rss",
-    "author": "MLQ.ai",
-    "title": "Eli Lilly unveils monthly obesity drug brenipatide data and targets 15 quarterly-dosing programs",
-    "url": "https://mlq.ai/news/eli-lilly-unveils-monthly-obesity-drug-brenipatide-data-and-targets-15-quarterly-dosing-programs/",
-    "why": "source too thin (16 words of text)"
-  },
-  {
     "at": "2026-12-08T08:08:26+00:00",
     "id": "rss:1c4c93a06ffd4c5f",
     "kind": "thin",
@@ -1197,5 +1175,16 @@
     "title": "Clostridium scindens protects against diet-induced obesity by preserving TGR5-dependent spatial control of gut lipid handling",
     "url": "https://www.cell.com/cell-metabolism/fulltext/S1550-4131(26)00545-0?rss=yes",
     "why": "source too thin (50 words of text)"
+  },
+  {
+    "at": "2026-12-21T20:09:02+00:00",
+    "id": "rss:25e6a584c951b70e",
+    "kind": "thin",
+    "score": 7.0,
+    "source": "rss",
+    "author": "TipRanks",
+    "title": "Madrigal publishes positive two-year Rezdiffra data in compensated cirrhosis",
+    "url": "https://www.tipranks.com/news/the-fly/madrigal-publishes-positive-two-year-rezdiffra-data-in-compensated-cirrhosis-thefly-news",
+    "why": "source too thin (11 words of text)"
   }
 ]
