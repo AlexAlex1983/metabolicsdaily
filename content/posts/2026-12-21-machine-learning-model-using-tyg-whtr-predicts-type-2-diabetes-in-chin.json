@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-21-machine-learning-model-using-tyg-whtr-predicts-type-2-diabetes-in-chin",
+  "headline": "Machine learning model using TyG-WHtR predicts type 2 diabetes in Chinese adults, study finds",
+  "seo_title": "TyG-WHtR machine learning model predicts type 2 diabetes",
+  "dek": "A multilayer perceptron model built on the triglyceride glucose-waist-to-height ratio reached an AUC of 0.783 in external validation, though the authors say it needs recalibration before clinical use.",
+  "body": "A study published on nature.com has compared obesity-related indicators for predicting type 2 diabetes (T2D) in Chinese adults and built a machine learning model around one of them. The authors note that obesity is a key modifiable risk factor for T2D, but that the best predictive indicator remains unclear.\n\nThe cross-sectional analysis used data from CHARLS and included 7,214 participants. Of these, 6,486 without T2D at baseline formed the longitudinal cohort used to develop the model. External validation used 5,980 participants from the NAGALA cohort. Performance was assessed with the area under the curve (AUC), F1 score, Brier score, Net Reclassification Improvement (NRI) and Integrated Discrimination Improvement (IDI).\n\nIn the longitudinal analysis, a multilayer perceptron model incorporating the triglyceride glucose-waist-to-height ratio (TyG-WHtR) showed a higher F1 score and a lower Brier score. It also produced significant improvements in reclassification: continuous NRI was 0.201 (95% CI 0.061–0.346, P = 0.006) and IDI was 0.031 (95% CI 0.017–0.047, P < 0.001). The model's AUC was 0.757 in the training set, 0.766 in the testing set and 0.783 in external validation.\n\nThe researchers generated a Machine Learning Risk Score (MLRS) from the model to predict T2D incidence. They concluded that it showed promising capacity for long-term risk stratification, but that it requires recalibration and prospective validation before clinical use.",
+  "key_quote": "TyG-WHtR may be a promising obesity-related indicator for predicting T2D in Chinese adults.",
+  "tags": [
+    "type-2",
+    "obesity",
+    "ai",
+    "screening",
+    "diagnostics"
+  ],
+  "people": [],
+  "for_patients": "",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-21T08:10:52+00:00",
+  "checker": {
+    "pass": true,
+    "issues": [],
+    "note": "patient box removed by fact-check"
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.nature.com/articles/s41598-026-85157-9"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:f724a7d707b6fb63",
+    "source": "rss",
+    "url": "https://www.nature.com/articles/s41598-026-85157-9",
+    "title": "Machine learning identifies obesity-related indicators for predicting type 2 diabetes in Chinese adults",
+    "author_name": "Nature",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-21T04:06:49+00:00",
+    "extra": {
+      "feed": "Google News — diabetes",
+      "page_fetched": true
+    }
+  },
+  "figure": {
+    "file": "2026-12-21-machine-learning-model-using-tyg-whtr-predicts-type-2-diabetes-in-chin.jpg",
+    "caption": "Fig. 1",
+    "credit": "Nature",
+    "licence": "CC BY 4.0",
+    "source_url": "https://www.nature.com/articles/s41598-026-85157-9"
+  },
+  "status": "ready"
+}

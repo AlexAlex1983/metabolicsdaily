@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-21-jw-pharmaceutical-wins-korean-approval-for-phase-3-trial-of-bopangglut",
+  "headline": "JW Pharmaceutical wins Korean approval for Phase 3 trial of bopangglutide in type 2 diabetes",
+  "seo_title": "Bopangglutide Phase 3 type 2 diabetes trial cleared in Korea",
+  "dek": "South Korea's drug regulator has approved JW Pharmaceutical's application for a 174-patient Phase 3 trial of the long-acting GLP-1 receptor agonist in type 2 diabetes.",
+  "body": "JW Pharmaceutical announced that the Ministry of Food and Drug Safety has approved its Investigational New Drug application for a Phase 3 trial of bopangglutide in type 2 diabetes, according to Newsworks.\n\nThe trial will enrol 174 adults in Korea whose blood glucose is not adequately controlled despite treatment with metformin and an SGLT-2 inhibitor. Participants will receive bopangglutide or a placebo on top of their existing treatment for 44 weeks. Efficacy and safety will be assessed by comparing changes in HbA1c and other parameters.\n\nBopangglutide is a long-acting GLP-1 receptor agonist. JW Pharmaceutical secured exclusive development and commercialisation rights in Korea from China's Gannanri Pharmaceuticals last April. It is being developed as a subcutaneous injection given every two weeks.\n\nIn a Phase 2b trial of 272 patients with type 2 diabetes in China, HbA1c fell by 1.87 to 2.28 percentage points from baseline after 24 weeks in the bopangglutide group. The reduction in the group taking semaglutide 1 mg once weekly was 1.60 percentage points. Gastrointestinal symptoms were the most common adverse event, mostly mild to moderate, and there was no severe hypoglycaemia. The study was published in Annals of Internal Medicine.\n\nThe drug is also being developed for obesity. In the Chinese Phase 3 GRADUAL-1 trial, average weight loss after 52 weeks was 15.12% with 24 mg and 18.54% with 48 mg, against 1.11% with placebo. A marketing application for long-term weight management was submitted to China's Center for Drug Evaluation last September. In August, JW Pharmaceutical applied for a Phase 3 obesity trial in South Korea, so development is now moving forward in Korea for two indications.",
+  "key_quote": "It is a mechanism that promotes insulin secretion in a blood glucose-dependent manner and delays gastric emptying",
+  "tags": [
+    "type-2",
+    "diabetes",
+    "glp-1",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [],
+  "for_patients": "A Phase 3 trial of bopangglutide, an experimental fortnightly GLP-1 injection, has been approved in Korea. It will involve adults with type 2 diabetes whose blood sugar remains inadequately controlled on metformin plus an SGLT-2 inhibitor.",
+  "category": "approvals",
+  "score": 6.0,
+  "created_at": "2026-12-21T08:10:36+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.newsworks.co.kr/en/articleView.html?idxno=907562"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:49180a94655fdb04",
+    "source": "rss",
+    "url": "https://www.newsworks.co.kr/en/articleView.html?idxno=907562",
+    "title": "JW Pharmaceutical receives approval for Phase 3 clinical trial of new drug for type 2 diabetes, 'Bopangglutide'",
+    "author_name": "뉴스웍스",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-21T07:33:17+00:00",
+    "extra": {
+      "feed": "Google News — diabetes",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

@@ -2026,5 +2026,56 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-21-diet-members-briefed-on-finding-and-connecting-people-with-ckd-to-care",
+    "headline": "Diet members briefed on finding and connecting people with CKD to care",
+    "seo_title": "HGPI briefs Diet members on CKD prevention and care",
+    "dek": "The Health and Global Policy Institute held a briefing on 27 November 2026 on the gap between health checkups and medical care for chronic kidney disease.",
+    "body": "The Health and Global Policy Institute (HGPI) held a briefing for Diet members on chronic kidney disease (CKD) on 27 November 2026. It was part of the \"30-minute Health Policy Update\" series on key health policy issues. The session was titled \"Finding and Connecting People with Chronic Kidney Disease (CKD): Advancing Proactive Preventive Healthcare through Data and Behavioral Science.\"\n\nDr Shingo Fukuma gave the lecture. He is a professor in the Department of Epidemiology, Disease Control and Prevention at Hiroshima University Graduate School of Biomedical and Health Sciences, and a professor of Human Health Sciences at Kyoto University Graduate School of Medicine. He covered the current state of the \"bridge to care\" between health checkups and medical care for CKD, initiatives to promote behaviour change using nudges and personal health records (PHRs), and his hopes for future prevention policies.\n\nMasahiro Ishida, a member of the House of Councillors and secretary-general of the Parliamentary Association for Promoting Chronic Kidney Disease Measures Together with Patients, gave the opening remarks and an introduction. According to HGPI, the question-and-answer session after the lecture drew many questions and comments from Diet members and led to lively discussion.",
+    "key_quote": "initiatives to promote behavior change using nudges and personal health records (PHRs)",
+    "tags": [
+      "ckd",
+      "kidney",
+      "policy",
+      "screening",
+      "ncds"
+    ],
+    "people": [
+      "Shingo Fukuma",
+      "Masahiro Ishida"
+    ],
+    "for_patients": "",
+    "category": "policy",
+    "score": 7.0,
+    "created_at": "2026-12-21T08:10:03+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The article is thin. The source is only an event notice and says nothing about what Fukuma actually presented. It has no findings, data, statistics, policy proposals or Q&A content. The article restates the title, speaker affiliations and lecture topic list, so a reader learns almost nothing beyond the headline.",
+        "The key_quote is only a description of the lecture's topic, not a statement from anyone. It adds no substance.",
+        "The 'screening' tag is not supported by the source, which never mentions screening. This is a minor issue."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://hgpi.org/en/events/dmb-ckd-ncd-20261127.html"
+    },
+    "mentions": [],
+    "source": {
+      "id": "rss:178dbf9adb506909",
+      "source": "rss",
+      "url": "https://hgpi.org/en/events/dmb-ckd-ncd-20261127.html",
+      "title": "[Event Report] Non-partisan Diet Member Briefing–30-minute Health Policy Update“Finding and Connecting People with Chronic Kidney Disease (CKD): Advancing Proactive Preventive Healthcare through Data and Behavioral Science” (November 27, 2026)",
+      "author_name": "医療政策機構",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-21T00:43:11+00:00",
+      "extra": {
+        "feed": "Google News — kidney disease",
+        "page_fetched": true
+      }
+    },
+    "status": "held"
   }
 ]
