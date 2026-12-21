@@ -49,5 +49,10 @@
       "first_author": "Ziming Gu"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-21T08:00:41+00:00",
+  "shared": {
+    "x": "2134922381252862463",
+    "x_at": "2026-12-21T08:02:15+00:00"
+  }
 }
