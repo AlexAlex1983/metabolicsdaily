@@ -1,0 +1,51 @@
+{
+  "slug": "2026-12-22-glycaemic-control-in-mexican-adults-with-diagnosed-type-2-diabetes-imp",
+  "headline": "Glycaemic control in Mexican adults with diagnosed type 2 diabetes improved to 2018, then worsened",
+  "seo_title": "Mexico HbA1c trends: type 2 diabetes control worsened after 2018",
+  "dek": "National survey data show the share of Mexican adults with diagnosed type 2 diabetes reaching HbA1c below 7% rose to 2018, then fell by 2021-2024.",
+  "body": "Glycaemic control among Mexican adults with diagnosed type 2 diabetes (T2D) improved between 2012 and 2018 but deteriorated afterwards, according to a study in BMJ Open Diabetes Research & Care.\n\nThe researchers, led by Francisco Canto-Osorio, Alan Reyes-García and Ana Basto-Abreu, used data from the Mexican National Health and Nutrition Survey (ENSANUT) conducted in 2012, 2016, 2018 and 2021-2024. They included 4,988 adults aged 20 years or older with valid HbA1c measurements who had diagnosed T2D or met criteria for undiagnosed T2D. They examined changes across the full HbA1c distribution rather than only the proportion meeting targets.\n\nAmong adults with diagnosed T2D, the HbA1c distribution shifted towards lower levels between 2012 and 2018, then moved back towards higher levels in 2021-2024. The proportion with HbA1c below 7% rose from 27.2% in 2012 to 42.5% in 2018, before falling to 33.6% in 2021-2024. The prevalence of very poor control (HbA1c above 11%) fell from 24.9% to 12.3% between 2012 and 2018, then rose to 15.2% in 2021-2024.\n\nAmong adults with undiagnosed T2D, the HbA1c distribution remained largely unchanged. However, the prevalence of HbA1c above 11% increased from 6.3% in 2016 to 10.7% in 2021-2024.\n\nThe authors concluded that monitoring the full HbA1c distribution may offer insight into population-level glycaemic control and help identify groups at highest risk of complications.",
+  "key_quote": "Glycemic control among Mexican adults with diagnosed T2D improved between 2012 and 2018 but deteriorated thereafter.",
+  "tags": [
+    "type-2",
+    "diabetes",
+    "global-health",
+    "screening"
+  ],
+  "people": [
+    "Francisco Canto-Osorio",
+    "Alan Reyes-García",
+    "Ana Basto-Abreu"
+  ],
+  "for_patients": "A national survey in Mexico found that blood sugar control in adults with diagnosed type 2 diabetes got better up to 2018 but worse in 2021-2024. Very high blood sugar also became more common in people with undiagnosed diabetes.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-22T08:09:00+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43223627/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43223627",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43223627/",
+    "title": "Trends in HbA1c and prevalence of very poor control among adults with diagnosed and undiagnosed type 2 diabetes in Mexico, 2012-2024.",
+    "author_name": "Francisco Canto-Osorio, Alan Reyes-García, Ana Basto-Abreu et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-21T00:00:00+00:00",
+    "extra": {
+      "journal": "BMJ open diabetes research & care",
+      "doi": "10.1136/bmjdrc-2026-006522",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Francisco Canto-Osorio"
+    }
+  },
+  "status": "ready"
+}

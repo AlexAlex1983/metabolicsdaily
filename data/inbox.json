@@ -1,39 +1,5 @@
 [
   {
-    "id": "pubmed:43223627",
-    "source": "pubmed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43223627/",
-    "title": "Trends in HbA1c and prevalence of very poor control among adults with diagnosed and undiagnosed type 2 diabetes in Mexico, 2012-2024.",
-    "text": "INTRODUCTION: Population surveillance of type 2 diabetes (T2D) has focused on the proportion of adults achieving glycated hemoglobin (HbA1c) targets, potentially obscuring important changes across the full HbA1c distribution. We characterized national trends in the HbA1c distribution among adults with diagnosed and undiagnosed T2D in Mexico between 2012 and 2024. RESEARCH DESIGN AND METHODS: We used data from the Mexican National Health and Nutrition Survey (ENSANUT) conducted in 2012, 2016, 2018, and 2021-2024. We included adults aged ≥20 years with valid HbA1c measurements who had diagnosed T2D or met criteria for undiagnosed T2D (n=4988). We examined changes in the HbA1c distributions and estimated the proportion of adults across clinically relevant HbA1c categories. RESULTS: Among adults with diagnosed T2D, the HbA1c distribution shifted toward lower levels between 2012 and 2018 but shifted back toward higher levels in 2021-2024. The proportion achieving glycemic control (HbA1c <7%) increased from 27.2% in 2012 to 42.5% in 2018, then declined to 33.6% in 2021-2024. Conversely, the prevalence of very poor glycemic control (HbA1c >11%) decreased from 24.9% to 12.3% between 2012 and 2018 but increased to 15.2% in 2021-2024. Among adults with undiagnosed T2D, the HbA1c distribution remained largely unchanged, although the prevalence of HbA1c >11% increased from 6.3% in 2016 to 10.7% in 2021-2024. CONCLUSIONS: Glycemic control among Mexican adults with diagnosed T2D improved between 2012 and 2018 but deteriorated thereafter. Monitoring the full HbA1c distribution may provide important insights into population-level glycemic control and identify groups at highest risk of complications.",
-    "author_name": "Francisco Canto-Osorio, Alan Reyes-García, Ana Basto-Abreu et al.",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-21T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "journal": "BMJ open diabetes research & care",
-      "doi": "10.1136/bmjdrc-2026-006522",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "first_author": "Francisco Canto-Osorio"
-    },
-    "collected_at": "2026-12-22T05:08:33+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "research",
-      "author_type": "person",
-      "duplicate": false,
-      "reason": "Mexican national survey trends in HbA1c distribution, 2012-2024",
-      "at": "2026-12-22T05:08:43+00:00"
-    }
-  },
-  {
     "id": "pubmed:43223399",
     "source": "pubmed",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43223399/",
@@ -63,8 +29,8 @@
       "category": "research",
       "author_type": "person",
       "duplicate": false,
-      "reason": "Large MASLD cohort on routine markers guiding liver stiffness monitoring",
-      "at": "2026-12-22T05:08:43+00:00"
+      "reason": "Global MASLD cohort on routine markers to prioritise liver stiffness monitoring",
+      "at": "2026-12-22T08:08:42+00:00"
     }
   },
   {
@@ -98,43 +64,8 @@
       "category": "research",
       "author_type": "person",
       "duplicate": false,
-      "reason": "Scoping review of kidney disease at high altitude; equity angle",
-      "at": "2026-12-22T05:08:43+00:00"
-    }
-  },
-  {
-    "id": "pubmed:43218478",
-    "source": "pubmed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43218478/",
-    "title": "Mechanistic heterogeneity in diabetic cardiomyopathy: a framework for endotype discovery and validation.",
-    "text": "Diabetic cardiomyopathy (DbCM) refers to diabetes-associated myocardial dysfunction or remodeling. In this condition, diabetes-related biological processes are considered central after competing and coexisting contributors have been evaluated. Clinical phenotypes remain essential for diagnosis, staging, risk assessment, and management. However, they may not fully capture the biological heterogeneity underlying myocardial injury in diabetes. In this Review, we organize current evidence around five overlapping candidate mechanistic domains. These domains are metabolic-energy remodeling, inflammatory-immune activation, fibrotic remodeling, microvascular-endothelial dysfunction, and mitochondrial-organelle stress. They are not treated as five validated patient endotypes. We examine their biological architecture and cross-talk, their relationships with clinical phenotypes and disease stage, and candidate measurements derived from cardiovascular imaging, circulating biomarkers, and multi-omics approaches. We further consider how multimodal data may be integrated into continuous mixed-membership profiles that preserve biological overlap and uncertainty. We propose a staged framework in which candidate profiles progress from analytically robust measurement and profile discovery to model locking, external replication, longitudinal evaluation, and validation for a prespecified intended use. Prognostic, monitoring, trial-enrichment, and treatment-selection claims require distinct forms of evidence. Current guideline-based care remains independent of research profiles. Mechanism-matched treatment should remain a hypothesis for prospective testing. This framework therefore provides a roadmap for DbCM endotype discovery and validation rather than an established taxonomy or an actionable precision-medicine system.",
-    "author_name": "Kaijia Shi, Yonghao Fan, Xu Chen et al.",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-09-30T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "journal": "Cardiovascular diabetology",
-      "doi": "10.1186/s12933-026-03392-w",
-      "pub_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "first_author": "Kaijia Shi"
-    },
-    "collected_at": "2026-12-22T05:08:33+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "research",
-      "author_type": "person",
-      "duplicate": false,
-      "reason": "Review framing mechanistic heterogeneity in diabetic cardiomyopathy",
-      "at": "2026-12-22T05:08:43+00:00"
+      "reason": "Scoping review of kidney outcomes in high-altitude populations",
+      "at": "2026-12-22T08:08:42+00:00"
     }
   },
   {
@@ -167,37 +98,66 @@
       "category": "research",
       "author_type": "person",
       "duplicate": false,
-      "reason": "Single-cell kidney biopsy study of rapid decline in diabetic kidney disease",
-      "at": "2026-12-22T05:08:43+00:00"
+      "reason": "Single-cell profiling of rapid decline in low-proteinuric diabetic kidney disease",
+      "at": "2026-12-22T08:08:42+00:00"
     }
   },
   {
-    "id": "rss:545cabdd9af74d05",
+    "id": "rss:c7f27b79048ddf17",
     "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZGRZV1hLZVUteW1iUXpUNHFZQkYtYVlFWXdYLW0wVERfSThPaFlKcElGOWN0c1NYNGZhSEVSVllDY19SNDVBUGhSSDlkeUF4U29iMUc3ekNwNFpDRGpwWUNZcFR0T1Jjd2c4QWNPNlllMjdCY0w4SEhTMGxTUy1oejJmazN0X1dNdnJ5a0RTcFJXY2YwZ1IxU3phVGZYZw?oc=5",
-    "title": "Widespread misclassification of childhood obesity in Africa may mask millions in medical costs",
-    "text": "Widespread misclassification of childhood obesity in Africa may mask millions in medical costs Medical Xpress",
-    "author_name": "Medical Xpress",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOHZ0b0pWUDUzYlRZYWNjRGY0Y1B2bXlCVklJbktfeGMwd05BZFQ2QVBqOHRrYk05cGhIdGhoZWdnNHAyUlJSZmltRFhiRHV3cHdLLXFQV1RtSjhmb3VPQ0JUM2lDbWFFYkxOZWM5LXRnaTllTk4xR3ZQb0tIZU5jbdIBlAFBVV95cUxPa0I5cU53YjZkQmlWeXVzZVJwRF9ZZ2lDYnFGNTBCSXdNNTRaeGtIZ1VDMTFMLTF6ZHNFYlp2U2V1NVk5U0tfSU1NSVo4cW90aTJfVHBZLTNrZGF2SHA0dld1LXVaSUVicDdlU3Y2XzlzR1FIeEo0cWJ4N0JLM3FjTlg4U2lnOFE5bVBEYmxwSU1oOW1R?oc=5",
+    "title": "Pharmicell wins approval for kidney disease stem cell study",
+    "text": "Pharmicell wins approval for kidney disease stem cell study Chosunbiz",
+    "author_name": "Chosunbiz",
     "author_handle": "",
     "author_url": "",
     "author_headline": "",
-    "published_at": "2026-12-21T23:30:03+00:00",
+    "published_at": "2026-12-22T05:30:00+00:00",
     "metrics": {
       "likes": 0,
       "reposts": 0,
       "comments": 0
     },
     "extra": {
-      "feed": "Google News — obesity"
+      "feed": "Google News — kidney disease"
     },
-    "collected_at": "2026-12-22T05:08:33+00:00",
+    "collected_at": "2026-12-22T08:08:32+00:00",
     "triage": {
-      "score": 7.0,
-      "category": "research",
+      "score": 6.0,
+      "category": "approvals",
       "author_type": "media",
       "duplicate": false,
-      "reason": "Study on childhood obesity misclassification and hidden costs in Africa",
-      "at": "2026-12-22T05:08:54+00:00"
+      "reason": "Korean approval of stem cell trial in CKD; early-phase regulatory clearance",
+      "at": "2026-12-22T08:08:53+00:00"
+    }
+  },
+  {
+    "id": "rss:804564373426868e",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSzlNejU3LXhZbWtqU3V5Z1YxVHhvSTRKNjlFLWRlenlkR09vSTllM1c3OXdMVjVzTjJJYUZGMFVWdmxwVUc5ZmJ5cm9pUWtVTnJSV2hRVE5tdW1xZXVMR3AzanQ5M2tNYUhaRmU0YnNLaEVJTC1TZDl6MnlYT1ZLbjhvZ0V0RktEQXRENE54LWlMWngzNUNMS01tNk5VT2FGV3l6dWp4V0FQVUpjN0JCUk9Vd3JnTE9SX2c?oc=5",
+    "title": "Celltrion to seek FDA clearance for obesity drug trial in January",
+    "text": "Celltrion to seek FDA clearance for obesity drug trial in January Korea JoongAng Daily",
+    "author_name": "Korea JoongAng Daily",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-22T06:12:41+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — metabolic approvals"
+    },
+    "collected_at": "2026-12-22T08:08:32+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "approvals",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "Celltrion plans FDA trial application for obesity drug; company plan",
+      "at": "2026-12-22T08:08:53+00:00"
     }
   },
   {
@@ -221,112 +181,112 @@
     },
     "collected_at": "2026-12-22T05:08:33+00:00",
     "triage": {
-      "score": 7.0,
+      "score": 6.0,
       "category": "research",
       "author_type": "organisation",
       "duplicate": false,
-      "reason": "Large Nature study on lifestyle behaviours and MASLD across 5.2 million adults",
-      "at": "2026-12-22T05:08:54+00:00"
+      "reason": "Large Bayesian network study of lifestyle behaviours and MASLD, headline only",
+      "at": "2026-12-22T08:08:42+00:00"
     }
   },
   {
-    "id": "rss:469f8617ca71d832",
+    "id": "rss:d6b0eb325a41e9dd",
     "source": "rss",
-    "url": "https://www.thelancet.com/journals/landia/article/PIIS2213-8587(26)00299-8/fulltext?rss=yes",
-    "title": "[Review] Heart failure with preserved ejection fraction in type 2 diabetes: management in the diabetes outpatient clinic",
-    "text": "Heart failure with preserved ejection fraction (HFpEF), a cardiovascular complication of type 2 diabetes, represents the cardiac manifestation of a broader cardiovascular–kidney–metabolic disorder. Chronic hyperglycaemia, insulin resistance, low-grade inflammation, coronary microvascular dysfunction, visceral and cardiac adiposity, kidney disease, metabolic dysfunction-associated steatotic liver disease, and alterations in the gut microbiome interact across organs to promote myocardial stiffness, impaired relaxation, and reduced functional reserve despite a preserved left ventricular ejection fraction.",
-    "author_name": "The Lancet Diabetes & Endocrinology (2026)",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRkJFU0hYNVdiYWNJNUdlT0NfNGVzRlFHNnR4T1V1Nm5WR1VjVWRmcVhlU0dVamQ1VHhwMldvbngzRjJGUXowbW1oT0QtaGFSSzFGVEdLZzhJYmkwRVNCNVN1WDJxZjd5dDR5Qm5sTmQ0V0V5QTdPMUdBeWlXaE5kU2dicUFpZVZWdHYzdWtER1BqbWhqQlFNVi1Lc0pMVjUxSHVaMlp4WVhmMGhzWHhJRw?oc=5",
+    "title": "Body-fat checks triple obesity estimates across eight countries",
+    "text": "Body-fat checks triple obesity estimates across eight countries News-Medical",
+    "author_name": "News-Medical",
     "author_handle": "",
     "author_url": "",
     "author_headline": "",
-    "published_at": "2026-12-21T23:30:01+00:00",
+    "published_at": "2026-12-22T06:11:00+00:00",
     "metrics": {
       "likes": 0,
       "reposts": 0,
       "comments": 0
     },
     "extra": {
-      "feed": "Lancet Diabetes & Endocrinology"
+      "feed": "Google News — obesity"
     },
-    "collected_at": "2026-12-22T05:08:33+00:00",
-    "triage": {
-      "score": 7.0,
-      "category": "research",
-      "author_type": "organisation",
-      "duplicate": false,
-      "reason": "Substantive review on HFpEF management in type 2 diabetes clinics",
-      "at": "2026-12-22T05:09:05+00:00"
-    }
-  },
-  {
-    "id": "rss:9d38b09e1a6586d3",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYmtWaUlGTjJXdDFacDB0YW56RENBNzRyb0FSbE5vc0VYajg0QVl0X1llZmljODJQdHI1Y2c5cWxpNWNJVy04dzRuVy1GV0lfOGtFQVItT2VqQlp2RER5T1BBS0NmRG9GdHVCTGYxNC1GOW5rZjRzU1lPQU5DbWhxVnJJUXVWUzdDUUJRRHFJaGloMG8?oc=5",
-    "title": "Tirzepatide Linked to Weight Loss, Less Pain in Psoriatic Cohort",
-    "text": "Tirzepatide Linked to Weight Loss, Less Pain in Psoriatic Cohort The American Journal of Managed Care",
-    "author_name": "The American Journal of Managed Care",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-21T21:18:10+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — GLP-1"
-    },
-    "collected_at": "2026-12-22T05:08:33+00:00",
+    "collected_at": "2026-12-22T08:08:32+00:00",
     "triage": {
       "score": 6.0,
       "category": "research",
       "author_type": "media",
       "duplicate": false,
-      "reason": "Tirzepatide weight and pain outcomes in psoriatic cohort; modest study",
-      "at": "2026-12-22T05:08:54+00:00"
+      "reason": "Body-fat measures versus BMI in obesity prevalence across eight countries",
+      "at": "2026-12-22T08:08:42+00:00"
     }
   },
   {
-    "id": "rss:844f441fb6c25a88",
+    "id": "rss:4aee15f622e6927f",
     "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQellTbjZvUWVYV3U0OVdqaU80ZFBiaW5Od0xjS05STVYxWEVuZ2xLVDZJR2JUQ0RTc2ZpMWdyNnZ0VG9vV05xRmlGd0prbjllQmdVaS1hYnFPMnZSbkZUY2xHUmViS3IzczlERWNTNXRoSGp6WHk3ZVVJNGt0SndrNVVmY9IBiAFBVV95cUxPNzhXSTAzZjNJUk5NWHdUNDdfblB6dklTVEM3b3I5Szk2VllIMmNGLU9TZDVjN3JDSkFXYmVqZldzc1NkOUZvN01aQmtpTXkxcDRzeDcxb3o3dmtYMDNEM1pWRU9IY2tmOW9hZTZEd3BCU01mLXNONl9KVUMzY0RMV0U4N0FCLXJP?oc=5",
-    "title": "Many tirzepatide users stop taking drug within a year, UCLA study finds",
-    "text": "Many tirzepatide users stop taking drug within a year, UCLA study finds NewsNation",
-    "author_name": "NewsNation",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kMXVkMEZYSEdFdUJFd3JfOG4tM1NMNDVfRUIwS2ZFeGRPNUpSQy0tYWJPZ3dqb1c0dXZyenRpd2pqcWJHbmJfODFwd3h4WmhQdVA2eEd4Z3pCblRpaE83TWV5eG9fVVc1WjNUdkJ30gFyQVVfeXFMUEllazVsMHBnaURxMTBESHdvN2xXNWhLcm9aQnkzdTBLNjB3LXpGNlpTdlg2YVlxUHpjM0JGczF6S19KQTFORlNqYU1KY1FrSXMtaTQzM3ozQXVxSFBMNGVjZ0JEeXBqMktDRFNqY0hLcHFn?oc=5",
+    "title": "GLP-1 obesity drugs not linked to higher overall risk of sight-threatening eye complications: study",
+    "text": "GLP-1 obesity drugs not linked to higher overall risk of sight-threatening eye complications: study Korea Biomedical Review",
+    "author_name": "Korea Biomedical Review",
     "author_handle": "",
     "author_url": "",
     "author_headline": "",
-    "published_at": "2026-12-22T01:51:54+00:00",
+    "published_at": "2026-12-22T04:57:51+00:00",
     "metrics": {
       "likes": 0,
       "reposts": 0,
       "comments": 0
     },
     "extra": {
-      "feed": "Google News — GLP-1"
+      "feed": "Google News — obesity"
     },
-    "collected_at": "2026-12-22T05:08:33+00:00",
+    "collected_at": "2026-12-22T08:08:32+00:00",
     "triage": {
       "score": 6.0,
       "category": "research",
       "author_type": "media",
       "duplicate": false,
-      "reason": "UCLA data on tirzepatide discontinuation within a year; notable real-world study",
-      "at": "2026-12-22T05:08:54+00:00"
+      "reason": "Study on GLP-1 obesity drugs and eye complication risk; notable but single study",
+      "at": "2026-12-22T08:08:53+00:00"
     }
   },
   {
-    "id": "rss:0dd3a8dd41bbe253",
+    "id": "rss:b93d5ea5ea926335",
     "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOX0JsSDJ1TUNGeFFUaFNzb1hhY1dBZDVjWTdPOTFvX0hvekNtLUg4YTFxMnZkVFRiUlAtczhZbVBCZ2VDT3QwNThza1ZUdG8tRFNqQUozSlRLMkJZVnhvcVd1azY4cEtzZWxQSlFGdXZMbEdGQmhQME1IM0FOc2wyUnhDTTZxYmJPQUlEOGJJQjNXbXhkMjJvcFc3cmNaOGxPNnc?oc=5",
-    "title": "Muscle Hormone From Exercise Curbs Fatty Liver, Study Finds",
-    "text": "Muscle Hormone From Exercise Curbs Fatty Liver, Study Finds Seoul Economic Daily",
-    "author_name": "Seoul Economic Daily",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNS0tLMnVxYVYydkt3WFo5dHMzUlFxTVp6N2p1eTJnUHdVRTU5VGVnc0tZU2dETXRYY0pqRklCUHZRN1QzQnptODdpeWpXcndsVGdNQnowOWstR1pqV3JoWlNfZmxjZFVZYkxvZDlOdUFPeTFUNTljblQ0bVRKcXdjd3oyRUE1cXhfR0xz?oc=5",
+    "title": "NxStage VersiHD dialysis users told to lock screens after reports of flow rates changing without input",
+    "text": "NxStage VersiHD dialysis users told to lock screens after reports of flow rates changing without input Medical Daily",
+    "author_name": "Medical Daily",
     "author_handle": "",
     "author_url": "",
     "author_headline": "",
-    "published_at": "2026-12-22T03:32:48+00:00",
+    "published_at": "2026-12-22T05:20:44+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — kidney disease"
+    },
+    "collected_at": "2026-12-22T08:08:32+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "policy",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "Safety notice on dialysis machine flow rate changes; relevant to kidney care",
+      "at": "2026-12-22T08:08:53+00:00"
+    }
+  },
+  {
+    "id": "rss:8a67a1df2dc4d03c",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeGNSZlkwZzRORnR0Y19TdHl6SFlFZ3NzelZTX3ZaZENsb0lacEEwZFJvVTF0SkN4bkdGMmlsTTlhZ0gxOUNGNHhCVFdraWlNaThTLXp2UkZqRVhWeW4yQ0dueno5MmVEdWszd1BwUllhb1RhVGxsNzJFNzBVZDNJNDZBYjVVa0NhejhXQjRpdG1nSjIzVjNyQjJtMW9BS0Z5OXlZZA?oc=5",
+    "title": "Sleeve Gastrectomy Improves Labs, but MASLD Persists in Many",
+    "text": "Sleeve Gastrectomy Improves Labs, but MASLD Persists in Many Medscape",
+    "author_name": "Medscape",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-22T05:49:55+00:00",
     "metrics": {
       "likes": 0,
       "reposts": 0,
@@ -335,14 +295,14 @@
     "extra": {
       "feed": "Google News — liver disease"
     },
-    "collected_at": "2026-12-22T05:08:33+00:00",
+    "collected_at": "2026-12-22T08:08:32+00:00",
     "triage": {
       "score": 6.0,
       "category": "research",
       "author_type": "media",
       "duplicate": false,
-      "reason": "Exercise hormone and fatty liver study; minor new result",
-      "at": "2026-12-22T05:09:05+00:00"
+      "reason": "Sleeve gastrectomy labs improve but MASLD persists; moderately useful finding",
+      "at": "2026-12-22T08:08:53+00:00"
     }
   }
 ]
