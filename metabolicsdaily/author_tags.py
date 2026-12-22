@@ -368,6 +368,14 @@ def zernio_test() -> bool:
                 except ValueError:
                     pass
                 log.info("Zernio test: known person: lookup failed (%s %s)", getattr(r, "status_code", type(e).__name__), code)
+    # no known person with a profile link in voices.yaml: check the lookup itself on a public test profile
+    probe = str(_cfg().get("zernio_test_profile") or "")
+    aid = next((a.get("_id") or a.get("id") for a in rows if str(a.get("platform", "")).lower() == "linkedin"), None)
+    if probe and aid:
+        try:
+            log.info("Zernio test: lookup works: %s", str(_zernio(f"/accounts/{aid}/linkedin-mentions", url=probe).get("urn") or "").startswith("urn:li:person:"))
+        except (requests.RequestException, ValueError) as e:
+            log.info("Zernio test: lookup failed (%s)", getattr(getattr(e, "response", None), "status_code", type(e).__name__))
     return True
 
 
