@@ -1,27 +1,5 @@
 [
   {
-    "at": "2026-12-08T08:08:26+00:00",
-    "id": "rss:1c4c93a06ffd4c5f",
-    "kind": "thin",
-    "score": 7.0,
-    "source": "rss",
-    "author": "Discover Magazine",
-    "title": "Historic Milestone for Pig Kidney Transplants as First Recipient Reaches One Year Without Dialysis",
-    "url": "https://www.discovermagazine.com/historic-milestone-for-pig-kidney-transplants-as-first-recipient-reaches-one-year-without-dialysis-50078",
-    "why": "source too thin (16 words of text)"
-  },
-  {
-    "at": "2026-12-08T11:09:21+00:00",
-    "id": "rss:26941a13d917d485",
-    "kind": "thin",
-    "score": 7.0,
-    "source": "rss",
-    "author": "News-Medical",
-    "title": "Early or late eating? What a six-month trial reveals about adolescent obesity",
-    "url": "https://www.news-medical.net/news/20261208/Early-or-late-eating-What-a-six-month-trial-reveals-about-adolescent-obesity.aspx",
-    "why": "source too thin (15 words of text)"
-  },
-  {
     "at": "2026-12-08T14:28:36+00:00",
     "id": "rss:d475fdda34c69519",
     "kind": "thin",
@@ -1186,5 +1164,16 @@
     "title": "Madrigal publishes positive two-year Rezdiffra data in compensated cirrhosis",
     "url": "https://www.tipranks.com/news/the-fly/madrigal-publishes-positive-two-year-rezdiffra-data-in-compensated-cirrhosis-thefly-news",
     "why": "source too thin (11 words of text)"
+  },
+  {
+    "at": "2026-12-22T11:10:30+00:00",
+    "id": "rss:405d6fe3cd57ceec",
+    "kind": "writer",
+    "score": 7.0,
+    "source": "rss",
+    "author": "MedWatch",
+    "title": "Zealand Pharma's dasiglucagon gets new chance at FDA approval",
+    "url": "https://medwatch.com/News/Pharma___Biotech/article19949276.ece",
+    "why": "writer: Paywalled teaser; only headline and standfirst, no substantive facts."
   }
 ]

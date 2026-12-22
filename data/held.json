@@ -2125,5 +2125,60 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-22-coeliac-disease-diagnosed-before-type-1-diabetes-linked-to-lower-later",
+    "headline": "Coeliac disease diagnosed before type 1 diabetes linked to lower later T1D risk in Swedish cohort",
+    "seo_title": "Earlier coeliac diagnosis linked to lower type 1 diabetes risk",
+    "dek": "A Swedish register study of 12.3 million people found much lower type 1 diabetes risk when coeliac disease was diagnosed first, particularly at a young age.",
+    "body": "People diagnosed with coeliac disease before type 1 diabetes (T1D) had a substantially lower subsequent risk of T1D than those diagnosed with coeliac disease afterwards, according to a nationwide Swedish register study published in EClinicalMedicine.\n\nThe researchers, led by Katarina Ejeskär, Jonas Bacelis and Nicole Kerekes, analysed data on 12.3 million individuals, including 52,266 coeliac disease cases, matched to population controls and siblings. They used national inpatient (1964-2017) and outpatient (2001-2017) registers, and treated a coeliac disease diagnosis as a proxy for a major dietary change, notably starting a gluten-free diet.\n\nOverall, coeliac disease was associated with an increased T1D risk (hazard ratio 11.7 versus controls; 5.9 versus siblings). Diagnosis sequence mattered, however. Those diagnosed with coeliac disease before T1D had a hazard ratio of 3.4 (2.82-4.21), compared with 27.1 (22.54-32.47) for those diagnosed after T1D, versus population controls. Against sibling controls, the figures were 2.1 (1.30-3.50) and 11.5 (7.44-17.78).\n\nAge at diagnosis was also relevant. Children diagnosed with coeliac disease before 1.5 years had an odds ratio of 1.6 (95% CI 0.59-4.26), against 17.91 (12.68-25.28) at 8 to under 10 years. The patterns persisted when people undergoing routine coeliac screening after a T1D diagnosis were excluded. No comparable reduction followed diagnosis of five other immune-mediated diseases or food allergy. Non-coeliac siblings born after an older sibling's coeliac diagnosis also had lower T1D risk (HR 0.70, 0.50-0.99).\n\nThe authors wrote that the findings are consistent with an environmental change accompanying coeliac diagnosis. They said starting a gluten-free diet is a likely explanation, though confounders may contribute, and suggested that early detection and treatment of coeliac disease may be associated with lower subsequent T1D incidence. The work was funded by the US National Institute of Allergy and Infectious Diseases, National Institutes of Health.",
+    "key_quote": "We suggest that early detection and treatment of CD may be associated with lower subsequent incidence of T1D.",
+    "tags": [
+      "type-1",
+      "diabetes",
+      "nutrition",
+      "screening",
+      "paediatrics"
+    ],
+    "people": [
+      "Katarina Ejeskär",
+      "Jonas Bacelis",
+      "Nicole Kerekes"
+    ],
+    "for_patients": "A large Swedish study found that people diagnosed with coeliac disease before type 1 diabetes were less likely to develop type 1 diabetes later than those diagnosed afterwards. The authors say a gluten-free diet is a likely explanation, but other factors may contribute.",
+    "category": "research",
+    "score": 7.0,
+    "created_at": "2026-12-22T11:10:29+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "Unsupported claim: the article says the researchers were \"led by Katarina Ejeskär, Jonas Bacelis and Nicole Kerekes\". The source only lists them as the first three of several authors (\"et al.\") and says nothing about who led the study.",
+        "for_patients: the plain-language box says people diagnosed with coeliac disease first were \"less likely to develop type 1 diabetes later than those diagnosed afterwards\". The comparison group already had T1D when coeliac disease was diagnosed, so this wording is confusing and may mislead. The box also omits that risk was still raised (HR 3.4) after a coeliac diagnosis made before T1D."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225555/"
+    },
+    "mentions": [],
+    "source": {
+      "id": "pubmed:43225555",
+      "source": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225555/",
+      "title": "Value of a celiac disease diagnosis in reducing subsequent incidence of type 1 diabetes: a large Swedish nationwide register-based cohort study.",
+      "author_name": "Katarina Ejeskär, Jonas Bacelis, Nicole Kerekes et al.",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2027-01-14T00:00:00+00:00",
+      "extra": {
+        "journal": "EClinicalMedicine",
+        "doi": "10.1016/j.eclinm.2026.104394",
+        "pub_types": [
+          "Journal Article"
+        ],
+        "first_author": "Katarina Ejeskär"
+      }
+    },
+    "status": "held"
   }
 ]

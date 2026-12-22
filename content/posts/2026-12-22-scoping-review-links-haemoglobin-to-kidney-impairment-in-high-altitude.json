@@ -1,0 +1,53 @@
+{
+  "slug": "2026-12-22-scoping-review-links-haemoglobin-to-kidney-impairment-in-high-altitude",
+  "headline": "Scoping review links haemoglobin to kidney impairment in high-altitude residents, but role of altitude unclear",
+  "seo_title": "Chronic kidney disease at high altitude: scoping review",
+  "dek": "A scoping review of 12 studies with primary kidney data found lower filtration in La Paz than in Lima, but the independent contribution of altitude remains uncertain.",
+  "body": "A scoping review published in Kidney International has examined chronic kidney disease (CKD) in people living at 2,500 m or above. The authors, led by Talerngsak Kanjanabuch, Rubash Nath Yogi and Wubshet Jote Tolossa, note that more than 80 million people live at such altitudes, mainly in the Andes, the Tibetan Plateau and the Ethiopian highlands, and that their kidney disease burden is poorly documented.\n\nThe team searched five databases through 31 May 2026. Of 43 sources identified, 12 reported primary kidney data at high altitude. Mean estimated glomerular filtration rate was 69.5 ml/min per 1.73 m2 in La Paz and 102.2 in Lima. The adjusted odds ratio for a value below 90 in La Paz versus Lima was 14.8 (95% confidence interval 6.5-33.8). Higher haemoglobin was associated with lower filtration.\n\nOn the Tibetan Plateau, standardised CKD prevalence was 19.1%. An EPAS1 haplotype is associated with a smaller haemoglobin response in Tibetans, and polycythaemia was more frequent in Han than in Tibetan residents. In a Tibetan survey, 28 of 58 participants (48%) with reduced filtration had no albuminuria. Cobalt exposure may contribute to severe erythrocytosis in Andean mining communities. Some Ethiopian highlanders have near-sea-level haemoglobin, but Ethiopian studies lacked altitude-specific kidney data.\n\nThe authors report that no study matched highland and lowland groups for ancestry, occupation and access to care. They conclude that Andean and Tibetan studies link haemoglobin to kidney impairment, but that the contribution of altitude remains uncertain. They propose working criteria for identifying \"high-altitude renal syndrome\" and outline priorities for highland kidney care under the World Health Assembly kidney health resolution.",
+  "key_quote": "Andean and Tibetan studies link hemoglobin to kidney impairment, but the contribution of altitude remains uncertain.",
+  "tags": [
+    "ckd",
+    "kidney",
+    "global-health",
+    "equity",
+    "diagnostics"
+  ],
+  "people": [
+    "Talerngsak Kanjanabuch",
+    "Rubash Nath Yogi",
+    "Wubshet Jote Tolossa"
+  ],
+  "for_patients": "A review of studies in people living at high altitude found signs of poorer kidney function in some Andean and Tibetan communities. It is not yet clear how much altitude itself is responsible.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-22T11:10:15+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43223254/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43223254",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43223254/",
+    "title": "Chronic Kidney Disease in High-Altitude Populations: Epidemiology, Mechanisms, and Implications for Kidney Health Equity: A Scoping Review.",
+    "author_name": "Talerngsak Kanjanabuch, Rubash Nath Yogi, Wubshet Jote Tolossa et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-21T00:00:00+00:00",
+    "extra": {
+      "journal": "Kidney international",
+      "doi": "10.1016/j.kint.2026.12.006",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "first_author": "Talerngsak Kanjanabuch"
+    }
+  },
+  "status": "ready"
+}

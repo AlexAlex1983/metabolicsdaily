@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-22-single-cell-study-links-endothelial-and-tubular-changes-to-rapid-kidne",
+  "headline": "Single-cell study links endothelial and tubular changes to rapid kidney decline in low-proteinuric diabetic kidney disease",
+  "seo_title": "Endothelial, tubular changes in low-proteinuric DKD decline",
+  "dek": "Kidney biopsy sequencing from three patients suggests rapid decline without heavy proteinuria has a transcriptional profile distinct from classical proteinuric diabetic kidney disease.",
+  "body": "A single-cell analysis of kidney biopsies has identified endothelial and tubular transcriptional alterations in patients with diabetic kidney disease (DKD) who lose kidney function rapidly despite minimal proteinuria. The study, led by Shunichiro Tsukamoto, Ryosuke Jikuya, Hiromichi Wakui and colleagues, was published in Cardiovascular Diabetology.\n\nThe researchers performed single-cell RNA sequencing on biopsy specimens from three patients with low-proteinuric DKD and sustained rapid decline (DKD-RD). This was defined as a urinary protein-to-creatinine ratio below 0.15 g/g creatinine, an eGFR slope steeper than -5 mL/min/1.73 m2 per year, and an annual relative eGFR decline above 10% over at least two years. Non-diabetic kidney tissue from two nephrectomy specimens served as controls.\n\nAcross 35,352 cells, DKD-RD samples showed lower expression of genes linked to endothelial differentiation, vascular integrity and vascular development, together with higher NOX4 expression and reactive oxygen species-related programmes. Proximal tubular cells showed increased CUBN and LRP2 expression, alongside reduced expression of several sodium-dependent solute transporter genes.\n\nGlomerular lesions were mild and heterogeneous. Electron microscopy showed focal endothelial abnormalities in some cases, while podocyte foot processes were largely preserved. Immune cell analysis found no evidence of a uniform inflammatory activation state. An exploratory comparison with a published classical/proteinuric DKD dataset showed limited concordance in transcriptional patterns.\n\nThe authors concluded that this phenotype is associated with endothelial and tubular alterations without uniform advanced glomerular filtration-barrier lesions. They said it may have a transcriptional profile distinct from classical DKD, but that confirmation in larger cohorts is needed.",
+  "key_quote": "Low-proteinuric DKD with sustained rapid kidney function decline is associated with endothelial and tubular transcriptional alterations without uniform advanced glomerular filtration-barrier lesions.",
+  "tags": [
+    "diabetes",
+    "kidney",
+    "ckd",
+    "diagnostics"
+  ],
+  "people": [
+    "Shunichiro Tsukamoto",
+    "Ryosuke Jikuya",
+    "Hiromichi Wakui"
+  ],
+  "for_patients": "",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-22T11:10:43+00:00",
+  "checker": {
+    "pass": true,
+    "issues": [],
+    "note": "patient box removed by fact-check"
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43218485/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43218485",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43218485/",
+    "title": "Single-cell profiling identifies endothelial and tubular transcriptional alterations associated with rapid kidney function decline in low-proteinuric diabetic kidney disease.",
+    "author_name": "Shunichiro Tsukamoto, Ryosuke Jikuya, Hiromichi Wakui et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-09-22T00:00:00+00:00",
+    "extra": {
+      "journal": "Cardiovascular diabetology",
+      "doi": "10.1186/s12933-026-03373-z",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Shunichiro Tsukamoto"
+    }
+  },
+  "status": "ready"
+}

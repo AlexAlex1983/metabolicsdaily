@@ -1,142 +1,10 @@
 [
   {
-    "id": "pubmed:43223399",
-    "source": "pubmed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43223399/",
-    "title": "ROUTINE MARKERS FOR MONITORING LIVER STIFFNESS IN PATIENTS WITH MASLD AND LOW-RISK FIBROSIS.",
-    "text": "BACKGROUND & AIMS: In patients with metabolic dysfunction-associated steatotic liver disease (MASLD), raised FIB-4, and normal vibration-controlled transient elastography (VCTE) (<8 kPa), guidelines provide limited guidance on monitoring. Repeated VCTE for all patients may be excessive. We evaluated whether changes in routine markers could help prioritize patients for VCTE re-referral. METHODS: The VCTE-Prognosis study is a global MASLD cohort (2004-2023) with serial routine markers and VCTE assessments. We modelled liver stiffness measurement (LSM) trajectories over 36 months using latent growth mixture analysis in patients with baseline LSM <8 kPa. Linear mixed-effects models evaluated changes in 14 routine markers, including metabolic and liver-related markers and two scores within each trajectory and their association with LSM progression. RESULTS: Among 10,789 patients, three LSM trajectories were identified. Class 1 (62.4%; baseline LSM 4.6 kPa, 95% CI 4.5-4.6) and Class 2 (35.8%; 6.5 kPa, 95% CI 6.4-6.6) had stable LSM over time, whereas Class 3 (1.8%; 7.6 kPa, 95% CI 7.5-8.1) showed increasing LSM (0.2 kPa/month, 95% CI 0.2-0.2). Within three years, 4 (0.0%), 250 (6.4%), and 185 (93.4%) patients in Classes 1-3, respectively, exceeded 8 kPa with a ≥30% increase (i.e., clinically significant LSM change) in LSM. FIB-4 most closely mirrored LSM progression by 1% increase per month in Class 3 but still has limited ability to capture LSM progression. CONCLUSIONS: Liver stiffness measurement progression to ≥8 kPa with a ≥30% increase was uncommon (less than 5%) within three years. Most patients had stable liver stiffness measurements, particularly those with stable FIB-4. Monitoring intervals may be extended to three years or longer in patients with vibration-controlled transient elastography <8 kPa.",
-    "author_name": "Merle Roeren, Jérôme Boursier, Elisabetta Bugianesi et al.",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-21T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "journal": "JHEP reports : innovation in hepatology",
-      "doi": "10.1016/j.jhepr.2026.102137",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "first_author": "Merle Roeren"
-    },
-    "collected_at": "2026-12-22T05:08:33+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "research",
-      "author_type": "person",
-      "duplicate": false,
-      "reason": "Global MASLD cohort on routine markers to prioritise liver stiffness monitoring",
-      "at": "2026-12-22T08:08:42+00:00"
-    }
-  },
-  {
-    "id": "pubmed:43223254",
-    "source": "pubmed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43223254/",
-    "title": "Chronic Kidney Disease in High-Altitude Populations: Epidemiology, Mechanisms, and Implications for Kidney Health Equity: A Scoping Review.",
-    "text": "BACKGROUND: More than 80 million people live at ≥2500 m, mainly in the Andes, the Tibetan Plateau and the Ethiopian highlands. Their kidney disease burden is poorly documented. METHODS: We searched 5 databases through 31 May 2026 for kidney outcomes in residents at ≥2500 m. Two reviewers independently screened records and extracted data. Reporting followed the Preferred Reporting Items for Systematic Reviews and Meta-Analyses extension for Scoping Reviews. RESULTS: Of 43 sources, 12 reported primary kidney data at high altitude. Mean estimated glomerular filtration rate was 69.5 ml/min per 1.73 m2 in La Paz and 102.2 in Lima. The adjusted odds ratio for values below 90 in La Paz versus Lima was 14.8 (95% confidence interval 6.5-33.8). Higher hemoglobin was associated with lower filtration. On the Tibetan Plateau, where an EPAS1 haplotype is associated with a smaller hemoglobin response in Tibetans, standardized chronic kidney disease prevalence was 19.1%. Polycythemia was more frequent in Han than in Tibetan residents. Some Ethiopian highlanders have near-sea-level hemoglobin, but Ethiopian studies lacked altitude-specific kidney data. Cobalt exposure may contribute to severe erythrocytosis in Andean mining communities. Of 58 participants with reduced filtration in a Tibetan survey, 28 (48%) had no albuminuria. No study matched highland and lowland groups for ancestry, occupation and access to care. CONCLUSIONS: Andean and Tibetan studies link hemoglobin to kidney impairment, but the contribution of altitude remains uncertain. We propose working criteria for the identification of high-altitude renal syndrome and outline priorities for highland kidney care under the World Health Assembly kidney health resolution.",
-    "author_name": "Talerngsak Kanjanabuch, Rubash Nath Yogi, Wubshet Jote Tolossa et al.",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-21T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "journal": "Kidney international",
-      "doi": "10.1016/j.kint.2026.12.006",
-      "pub_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "first_author": "Talerngsak Kanjanabuch"
-    },
-    "collected_at": "2026-12-22T05:08:33+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "research",
-      "author_type": "person",
-      "duplicate": false,
-      "reason": "Scoping review of kidney outcomes in high-altitude populations",
-      "at": "2026-12-22T08:08:42+00:00"
-    }
-  },
-  {
-    "id": "pubmed:43218485",
-    "source": "pubmed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43218485/",
-    "title": "Single-cell profiling identifies endothelial and tubular transcriptional alterations associated with rapid kidney function decline in low-proteinuric diabetic kidney disease.",
-    "text": "BACKGROUND: Some patients with diabetic kidney disease (DKD) experience rapid loss of kidney function despite minimal proteinuria; however, the cellular and pathological features associated with this phenotype remain unclear. In this study, we aimed to characterize the cell-specific transcriptional and pathological alterations associated with sustained rapid kidney function decline in low-proteinuric DKD. METHODS: We performed single-cell RNA sequencing of kidney biopsy specimens from three patients with low-proteinuric DKD with sustained rapid kidney function decline (DKD-RD), defined by a urinary protein-to-creatinine ratio < 0.15 g/g creatinine, an absolute estimated glomerular filtration rate (eGFR) slope < - 5 mL/min/1.73 m2/year, and an annual relative eGFR decline > 10% over at least 2 years. Non-diabetic kidney tissues from two nephrectomy specimens served as controls. Donor-level pseudobulk differential-expression and pathway analyses were integrated with histopathological and ultrastructural findings. We also conducted an exploratory comparison with a published classical/proteinuric DKD dataset. RESULTS: Analysis of 35,352 cells showed lower expression of genes related to endothelial differentiation, vascular integrity, and vascular development in DKD-RD, accompanied by higher NOX4 expression and reactive oxygen species-related programs. Tubular cells exhibited segment-specific remodeling, characterized by increased expression of CUBN and LRP2 in proximal tubular cells alongside reduced expression of several sodium-dependent solute transporter genes. Glomerular lesions were mild and heterogeneous; electron microscopy showed focal endothelial abnormalities in some cases, while podocyte foot processes were largely preserved. Immune cell analysis revealed no evidence of a uniform inflammatory activation state. Comparison with a published classical/proteinuric DKD dataset showed limited concordance in disease-associated transcriptional patterns. CONCLUSIONS: Low-proteinuric DKD with sustained rapid kidney function decline is associated with endothelial and tubular transcriptional alterations without uniform advanced glomerular filtration-barrier lesions. These findings raise the possibility that this phenotype has a transcriptional profile distinct from that of classical/proteinuric DKD, although confirmation in larger cohorts is needed.",
-    "author_name": "Shunichiro Tsukamoto, Ryosuke Jikuya, Hiromichi Wakui et al.",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-09-22T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "journal": "Cardiovascular diabetology",
-      "doi": "10.1186/s12933-026-03373-z",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "first_author": "Shunichiro Tsukamoto"
-    },
-    "collected_at": "2026-12-22T05:08:33+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "research",
-      "author_type": "person",
-      "duplicate": false,
-      "reason": "Single-cell profiling of rapid decline in low-proteinuric diabetic kidney disease",
-      "at": "2026-12-22T08:08:42+00:00"
-    }
-  },
-  {
-    "id": "rss:c7f27b79048ddf17",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOHZ0b0pWUDUzYlRZYWNjRGY0Y1B2bXlCVklJbktfeGMwd05BZFQ2QVBqOHRrYk05cGhIdGhoZWdnNHAyUlJSZmltRFhiRHV3cHdLLXFQV1RtSjhmb3VPQ0JUM2lDbWFFYkxOZWM5LXRnaTllTk4xR3ZQb0tIZU5jbdIBlAFBVV95cUxPa0I5cU53YjZkQmlWeXVzZVJwRF9ZZ2lDYnFGNTBCSXdNNTRaeGtIZ1VDMTFMLTF6ZHNFYlp2U2V1NVk5U0tfSU1NSVo4cW90aTJfVHBZLTNrZGF2SHA0dld1LXVaSUVicDdlU3Y2XzlzR1FIeEo0cWJ4N0JLM3FjTlg4U2lnOFE5bVBEYmxwSU1oOW1R?oc=5",
-    "title": "Pharmicell wins approval for kidney disease stem cell study",
-    "text": "Pharmicell wins approval for kidney disease stem cell study Chosunbiz",
-    "author_name": "Chosunbiz",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-22T05:30:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — kidney disease"
-    },
-    "collected_at": "2026-12-22T08:08:32+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "approvals",
-      "author_type": "media",
-      "duplicate": false,
-      "reason": "Korean approval of stem cell trial in CKD; early-phase regulatory clearance",
-      "at": "2026-12-22T08:08:53+00:00"
-    }
-  },
-  {
     "id": "rss:804564373426868e",
     "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSzlNejU3LXhZbWtqU3V5Z1YxVHhvSTRKNjlFLWRlenlkR09vSTllM1c3OXdMVjVzTjJJYUZGMFVWdmxwVUc5ZmJ5cm9pUWtVTnJSV2hRVE5tdW1xZXVMR3AzanQ5M2tNYUhaRmU0YnNLaEVJTC1TZDl6MnlYT1ZLbjhvZ0V0RktEQXRENE54LWlMWngzNUNMS01tNk5VT2FGV3l6dWp4V0FQVUpjN0JCUk9Vd3JnTE9SX2c?oc=5",
+    "url": "https://www.koreajoongangdaily.com/business/celltrion-to-seek-fda-clearance-for-obesity-drug-trial-in-january/13035061",
     "title": "Celltrion to seek FDA clearance for obesity drug trial in January",
-    "text": "Celltrion to seek FDA clearance for obesity drug trial in January Korea JoongAng Daily",
+    "text": "Celltrion to seek FDA clearance for obesity drug trial in January Korea JoongAng Daily\n\nARTICLE PAGE TEXT:\nCelltrion plans to seek FDA clearance in January for a Phase 1 trial of its four-pathway obesity drug candidate CT-G32.\nKIM MIN-YOUNG KIM MIN-YOUNG BUSINESS REPORTER Published December 22, 2026 - 3:12 p.m. Make us preferred on Google The Celltrion logo is seen at the company's factory in Songdo, Incheon CELLTRION Celltrion plans to ask the U.S. Food and Drug Administration (FDA) in January to clear human trials of its obesity drug candidate CT-G32, a month earlier than previously targeted, the company said Tuesday.\nThe company said it has completed key toxicity studies and aims to begin dosing in a Phase 1 trial in the first half of 2027, pending FDA review.\nCT-G32, co-developed with Japan's Scohia Pharma, targets four hormone pathways: glucagon-like peptide-1, or GLP-1, a pathway used by drugs such as Wegovy and Zepbound; glucose-dependent insulinotropic polypeptide; glucagon; and amylin.\nPreliminary and four-week repeat-dose studies involved 252 rats and 48 monkeys. Analysis to date of the four-week study found no target organ toxicity beyond changes expected from the drug's action, the company said. Three genotoxicity studies found nothing notable, it said.\nIn a separate animal study, CT-G32 reduced body weight by 24.9 percent after 21 days, compared to 12.7 percent for the same dose of Eli Lilly's retatrutide, a triple-action candidate, Celltrion said. Lean body mass accounted for 39 percent of the weight lost, versus 47 percent for retatrutide.\nA Celltrion representative said the company will take every care with its final data review and trial application so that it can enter global trials without delay in the first half of 2027.\nCelltrion is also developing oral and longer-acting obesity treatments.\nBY KIM MIN-YOUNG [kim.minyoung5@joongang.co.kr]\nThe Science Ministry approved SK Broadband's data center and submarine cable split-off, requiring major infrastructure investment and consumer safeguards.\nThe passage of tighter export controls by the U.S. Congress complicates the landscape for Samsung and SK hynix mere weeks before their licenses expire.\nNexon Korea nominated finance executive Lee Seung-myun as co-CEO alongside Kang Dae-hyun, with both appointments set for finalization in March 2027.\nShoppers can preorder Lunar New Year gift sets on the Emart app and collect them at a store near their hometown.\nSecurity adviser says Lee-Trump summit a ‘turning point’ to move along rocky ties despite trade deficit hurdle China warns of retaliation over U.S. AI curbs Pohang Steelers name Dutchman Melvin Boel as new gaffer SK Broadband wins approval for AI infrastructure spin-off South Korean think tank expects Trump will continue to seek summit with Kim Jong-un in 2027 Male parental leave use tops 40% at Korea science and tech institutions Lee Kang-in claims best Korean men’s footballer for second year running in KFA awards U.S. chip bill clouds license renewals for Samsung, SK hynix plants in China",
     "author_name": "Korea JoongAng Daily",
     "author_handle": "",
     "author_url": "",
@@ -148,7 +16,8 @@
       "comments": 0
     },
     "extra": {
-      "feed": "Google News — metabolic approvals"
+      "feed": "Google News — metabolic approvals",
+      "page_fetched": true
     },
     "collected_at": "2026-12-22T08:08:32+00:00",
     "triage": {
@@ -156,16 +25,16 @@
       "category": "approvals",
       "author_type": "media",
       "duplicate": false,
-      "reason": "Celltrion plans FDA trial application for obesity drug; company plan",
-      "at": "2026-12-22T08:08:53+00:00"
+      "reason": "Planned FDA trial clearance for obesity drug, phase trial start",
+      "at": "2026-12-22T11:09:26+00:00"
     }
   },
   {
     "id": "rss:86ccb4216ecda940",
     "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ucU14cmtSZTNKYTZYVTZCU0JwVEI1bTA4RTJlZnNmWTA3Wld5T2lWM1VkTXIzcTVydWVON19NdjQtdTByS2lMdHNJa2pyd2tzUzlMeUd2SUdYQkJ5TmJJ?oc=5",
+    "url": "https://www.nature.com/articles/s41746-026-03719-7",
     "title": "Profile-specific Bayesian network prioritization of lifestyle behaviors associated with MASLD in 5.2 million adults",
-    "text": "Profile-specific Bayesian network prioritization of lifestyle behaviors associated with MASLD in 5.2 million adults Nature",
+    "text": "Profile-specific Bayesian network prioritization of lifestyle behaviors associated with MASLD in 5.2 million adults Nature\n\nARTICLE PAGE TEXT:\nThank you for visiting nature.com. You are using a browser version with limited support for CSS. To obtain the best experience, we recommend you use a more up to date browser (or turn off compatibility mode in Internet Explorer). In the meantime, to ensure continued support, we are displaying the site without styles and JavaScript.\nGuidelines recommend lifestyle modification for metabolic dysfunction-associated steatotic liver disease (MASLD), but priorities remain unclear. In this cross-sectional study of 5,199,213 Japanese adults aged 18–75 years in the Japan Medical Data Center health-screening database, we evaluated six modifiable behaviors using multivariable logistic regression and Bayesian network analysis. MASLD, defined by SLD based on FLI and/or claims-based fatty liver diagnosis together with cardiometabolic and alcohol criteria, affected 771,294 individuals. All six unhealthy behaviors were associated with MASLD; in the primary age- and sex-adjusted analysis, fast eating (odds ratio, 1.71) and slow walking (1.51) showed the strongest associations. In model-based hypothetical simulations, which do not represent causal intervention effects, setting individual unhealthy behaviors to healthy yielded model-predicted changes, including decreases of up to 12.8 percentage points. The largest point estimates were observed for eating speed in men and walking speed in women.\nMetabolic dysfunction-associated steatotic liver disease (MASLD), which affects approximately 30% of the global population, is associated with serious complications, including hepatocellular carcinoma (HCC) 1 . Although resmetirom and, more recently, semaglutide have been approved for treating metabolic dysfunction-associated steatohepatitis with significant fibrosis 2 , 3 , the administration of pharmacotherapy remains limited to advanced disease stages, which makes lifestyle intervention the cornerstone of MASLD prevention and management in the broader patient population 4 . Current guidelines recommend dietary modification and increased physical activity as first-line strategies, yet they offer limited guidance on which specific behaviors should be prioritized when counseling individual patients.\nSeveral modifiable behaviors have been individually linked to MASLD risk, including insufficient physical activity and prolonged sedentary time 5 , skipping breakfast and late-night eating 6 , 7 , 8 , and fast eating speed 9 . Previous studies have also evaluated multiple lifestyle factors. For example, a longitudinal Japanese health-check study examined lifestyle factors including eating between meals, eating fast, and walking speed in relation to incident MASLD 10 , while a prospective Chinese cohort evaluated a seven-component healthy lifestyle score in relation to incident MASLD 11 . Because lifestyle behaviors tend to cluster within individuals, evaluating each one separately may not accurately reflect its relative contribution. Because of this gap, clinicians do not have an evidence base that could guide them in answering the most practical question in behavioral counseling: which habit change should be recommended first to a given individual? Furthermore, the relative importance of each behavior may differ by sex and age 12 , 13 , 14 , yet subgroup-specific prioritization has not been systematically investigated.\nUsing nationwide health-screening data from approximately 5.2 million Japanese adults, we aimed to simultaneously compare the relative contributions of six modifiable lifestyle behaviors (regular exercise, daily physical activity, walking speed, eating speed, late-night eating, and skipping breakfast) to the presence and model-predicted probability of MASLD, with stratification by sex and age group, as the relative importance of lifestyle behaviors may differ meaningfully across these demographic dimensions. We used Bayesian network (BN) analysis, a practical tool that can be used to learn the conditional dependency structure among variables,",
     "author_name": "Nature",
     "author_handle": "",
     "author_url": "",
@@ -177,16 +46,114 @@
       "comments": 0
     },
     "extra": {
-      "feed": "Google News — liver disease"
+      "feed": "Google News — liver disease",
+      "page_fetched": true
     },
     "collected_at": "2026-12-22T05:08:33+00:00",
     "triage": {
-      "score": 6.0,
+      "score": 7.0,
       "category": "research",
       "author_type": "organisation",
       "duplicate": false,
-      "reason": "Large Bayesian network study of lifestyle behaviours and MASLD, headline only",
-      "at": "2026-12-22T08:08:42+00:00"
+      "reason": "Large lifestyle-behaviour analysis of MASLD across 5.2 million adults",
+      "at": "2026-12-22T11:09:26+00:00"
+    }
+  },
+  {
+    "id": "pubmed:43225069",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43225069/",
+    "title": "Approach to the Patient: Management of type 2 diabetes across preconception and pregnancy.",
+    "text": "Type 2 diabetes is increasingly common in pregnancy and is associated with substantial maternal and perinatal morbidity. This morbidity arises from the effects of hyperglycemia, along with associated comorbidities. Optimal management of type 2 diabetes can reduce complications, but requires an individualized, multidisciplinary approach across the reproductive continuum. Preconception care should address pregnancy intent, glycemic optimization, diabetes complications, comorbidities, and suitability of medications for pregnancy. During pregnancy, insulin remains the preferred glucose-lowering treatment, supported by frequent glucose monitoring, personalized nutrition and physical activity counseling, and surveillance for maternal and fetal complications. Metformin use should be individualized, balancing potential maternal benefits against uncertainty regarding fetal and long-term offspring effects. Postpartum care requires prompt insulin dose reduction and attention to breastfeeding, contraception, weight management, and continuity of diabetes care. Using an illustrative case, this review provides a practical approach to managing type 2 diabetes before, during, and after pregnancy. Contemporary controversies including use of newer glucose-lowering therapies, continuous glucose monitoring, metformin and postpartum transitions are addressed in detail.",
+    "author_name": "Ashley N Battarbee, Aoife M Egan",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-22T00:00:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "journal": "The Journal of clinical endocrinology and metabolism",
+      "doi": "10.1210/clinem/dgag513",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Ashley N Battarbee"
+    },
+    "collected_at": "2026-12-22T11:09:17+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "person",
+      "duplicate": false,
+      "reason": "Clinical review of type 2 diabetes management across pregnancy",
+      "at": "2026-12-22T11:09:26+00:00"
+    }
+  },
+  {
+    "id": "pubmed:43224843",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43224843/",
+    "title": "Plasma Proteomic Signature of Kidney Function in KORA FF4: An Observational and Bidirectional Two-Sample Mendelian Randomisation Study.",
+    "text": "AIMS: This study aimed at examining associations between plasma proteins and kidney function assessed by various estimated glomerular filtration rates (eGFR) based on creatinine (eGFRcr), cystatin-C (eGFRcc) and their combined measure (eGFRcrcc). MATERIALS AND METHODS: We included 1803 participants (157 with CKD, 1646 without CKD) from the Cooperative Health Research in the Region of Augsburg (KORA) FF4 cross-sectional study. Using untargeted liquid chromatography-tandem mass spectrometry proteomics, we assessed the associations of 842 proteins with three kidney function outcomes: eGFRcr, eGFRcc and eGFRcrcc. Associations were examined using multivariable linear regression models adjusted for relevant confounders. Multiple testing was controlled using the Benjamini-Hochberg false discovery rate (FDR < 0.05). Enrichment analyses were conducted to explore biological mechanisms. Bidirectional two-sample Mendelian randomisation (MR) assessed potential causality. RESULTS: In the basic models, 25, 165 and 46 proteins were significantly associated with eGFRcr, eGFRcc and eGFRcrcc, respectively. In the full models, 22, 81 and 23 proteins were significant. Complement factor D (CFAD) showed the strongest association with all three eGFR measures. Ten proteins were overlapped for all models across the eGFR measures, from which two proteins emerged as novel biomarkers. Enrichment analyses highlighted the complement activation cascade and immune response as key contributors to CKD. Reverse MR showed a potential causal association of kidney function with all outcomes and identified seven proteins, including CFAD and beta-2-microglobulin. CONCLUSIONS: Proteomic profiling identified distinct signatures across eGFR measures, revealing key molecular alterations underlying kidney function loss and providing candidate biomarkers requiring external validation.",
+    "author_name": "Esienanwan Esien Efiong, Homa Bazireh, Jiefei Niu et al.",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-21T00:00:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "journal": "Diabetes, obesity & metabolism",
+      "doi": "10.1111/dom.71704",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Esienanwan Esien Efiong"
+    },
+    "collected_at": "2026-12-22T11:09:17+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "person",
+      "duplicate": false,
+      "reason": "Plasma proteomics and kidney function with Mendelian randomisation",
+      "at": "2026-12-22T11:09:26+00:00"
+    }
+  },
+  {
+    "id": "rss:ec7092cf50f35c7a",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeHJMRDZERjRKaVRueGIwcWgyay03UnRXMWRBWFFQYmRxNm9ISlBNWlZjVkNoZVBaTVBOU2JfLWxCdkM4WXRJckthZDctZXJscDlfLUVVZzR2Nl9VT0VMcnNQVmtPTm80Y0VNcWMzamlNUl8taF85MkdQdExmdnZHT1VEa1JPNDQyZkRyLUpMRloyandjMXI0SQ?oc=5",
+    "title": "Obesity Among Post-9/11 Veterans Doubled to 47% as Diabetes and Blood Pressure Climbed, VA-DOD Study Finds",
+    "text": "Obesity Among Post-9/11 Veterans Doubled to 47% as Diabetes and Blood Pressure Climbed, VA-DOD Study Finds Military.com",
+    "author_name": "Military.com",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-22T10:00:16+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — obesity"
+    },
+    "collected_at": "2026-12-22T11:09:17+00:00",
+    "triage": {
+      "score": 7.0,
+      "category": "research",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "VA-DOD study showing veteran obesity doubling alongside diabetes rise",
+      "at": "2026-12-22T11:09:36+00:00"
     }
   },
   {
@@ -214,8 +181,8 @@
       "category": "research",
       "author_type": "media",
       "duplicate": false,
-      "reason": "Body-fat measures versus BMI in obesity prevalence across eight countries",
-      "at": "2026-12-22T08:08:42+00:00"
+      "reason": "Body-fat measures triple obesity estimates across eight countries",
+      "at": "2026-12-22T11:09:26+00:00"
     }
   },
   {
@@ -243,8 +210,8 @@
       "category": "research",
       "author_type": "media",
       "duplicate": false,
-      "reason": "Study on GLP-1 obesity drugs and eye complication risk; notable but single study",
-      "at": "2026-12-22T08:08:53+00:00"
+      "reason": "Korean study finds no overall eye-risk rise with GLP-1 obesity drugs",
+      "at": "2026-12-22T11:09:26+00:00"
     }
   },
   {
@@ -269,11 +236,11 @@
     "collected_at": "2026-12-22T08:08:32+00:00",
     "triage": {
       "score": 6.0,
-      "category": "policy",
+      "category": "events",
       "author_type": "media",
       "duplicate": false,
-      "reason": "Safety notice on dialysis machine flow rate changes; relevant to kidney care",
-      "at": "2026-12-22T08:08:53+00:00"
+      "reason": "Device safety notice for dialysis machine screen flow-rate changes",
+      "at": "2026-12-22T11:09:26+00:00"
     }
   },
   {
@@ -301,8 +268,66 @@
       "category": "research",
       "author_type": "media",
       "duplicate": false,
-      "reason": "Sleeve gastrectomy labs improve but MASLD persists; moderately useful finding",
-      "at": "2026-12-22T08:08:53+00:00"
+      "reason": "Sleeve gastrectomy outcomes with persistent MASLD, summary of study",
+      "at": "2026-12-22T11:09:26+00:00"
+    }
+  },
+  {
+    "id": "rss:48c263a28586ea8a",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQd1Z6X2p1WGhGbS1Mdzc4cWFIcWw0R1pDaTFUTVdKam4tdHhVSDU3Z0JCUVJ2VFBEMFhEWlFLNXZwbnl6UXdmdXpNSXQwRGZERl93dFpzR0szeHpQbXF4dEJ4U25PNXp5T2toTk1hREw3NllWZzRZMG9LUGEzXzZmRVVEMXEyTDlKbmRvZ2FDTlBTUnp1SnQ2bm5mNGdrZ2JYclVhbDAyclhXWTV3Z0Y3dFB3?oc=5",
+    "title": "Can we boost our own GLP-1 as an alternative to drugs like Ozempic?",
+    "text": "Can we boost our own GLP-1 as an alternative to drugs like Ozempic? New Scientist",
+    "author_name": "New Scientist",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-22T10:30:53+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — GLP-1"
+    },
+    "collected_at": "2026-12-22T11:09:17+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "Feature on boosting endogenous GLP-1; explanatory, not a new result",
+      "at": "2026-12-22T11:09:36+00:00"
+    }
+  },
+  {
+    "id": "rss:b877cc38dae6abb2",
+    "source": "rss",
+    "url": "https://www.nature.com/articles/s41366-026-02197-x",
+    "title": "Roux-en-Y gastric bypass reduces preprandial appetite and energy intake without altering relative macronutrient intake",
+    "text": "International Journal of Obesity, Published online: 22 December 2026; doi:10.1038/s41366-026-02197-x Roux-en-Y gastric bypass reduces preprandial appetite and energy intake without altering relative macronutrient intake",
+    "author_name": "International Journal of Obesity, Published online: 2026-12-22; | doi:10.1038/s41366-026-02197-x",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-22T00:00:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "International Journal of Obesity"
+    },
+    "collected_at": "2026-12-22T11:09:17+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "Bypass appetite and energy intake study; notable but single new study",
+      "at": "2026-12-22T11:09:46+00:00"
     }
   }
 ]

@@ -1,0 +1,51 @@
+{
+  "slug": "2026-12-22-liver-stiffness-rarely-progresses-within-three-years-in-masld-patients",
+  "headline": "Liver stiffness rarely progresses within three years in MASLD patients with low-risk fibrosis",
+  "seo_title": "MASLD with low liver stiffness: progression is uncommon",
+  "dek": "A global cohort of 10,789 patients found that progression to clinically significant liver stiffness within three years was uncommon, with most patients stable.",
+  "body": "Liver stiffness measurement (LSM) progression to 8 kPa or above, with an increase of at least 30%, was uncommon within three years in patients with metabolic dysfunction-associated steatotic liver disease (MASLD) and low-risk fibrosis. This is according to a study in JHEP Reports by Merle Roeren, Jérôme Boursier, Elisabetta Bugianesi and colleagues.\n\nThe authors noted that guidelines give limited direction on monitoring patients with MASLD, a raised FIB-4 score and normal vibration-controlled transient elastography (VCTE) results below 8 kPa. They asked whether changes in routine markers could help prioritise patients for repeat VCTE, since repeating it for everyone may be excessive.\n\nThe VCTE-Prognosis study is a global MASLD cohort (2004-2023) with serial routine markers and VCTE assessments. Among 10,789 patients with baseline LSM below 8 kPa, latent growth mixture analysis identified three LSM trajectories over 36 months. Class 1 (62.4%; baseline 4.6 kPa) and Class 2 (35.8%; 6.5 kPa) had stable LSM over time. Class 3 (1.8%; 7.6 kPa) showed increasing LSM, at 0.2 kPa per month.\n\nWithin three years, 4 patients (0.0%) in Class 1, 250 (6.4%) in Class 2 and 185 (93.4%) in Class 3 exceeded 8 kPa with a rise of at least 30%. The researchers used linear mixed-effects models to assess changes in 14 routine markers within each trajectory. FIB-4 most closely mirrored LSM progression, rising 1% per month in Class 3, but its ability to capture progression remained limited.\n\nThe authors concluded that most patients had stable liver stiffness, particularly those with stable FIB-4, and that monitoring intervals may be extended to three years or longer in patients with VCTE below 8 kPa.",
+  "key_quote": "Monitoring intervals may be extended to three years or longer in patients with vibration-controlled transient elastography <8 kPa.",
+  "tags": [
+    "masld",
+    "liver",
+    "diagnostics",
+    "guidelines"
+  ],
+  "people": [
+    "Merle Roeren",
+    "Jérôme Boursier",
+    "Elisabetta Bugianesi"
+  ],
+  "for_patients": "In a large international study of people with metabolic-related fatty liver disease and low liver stiffness scan results, most had stable stiffness over three years. The authors suggest repeat scans may be spaced further apart for this group.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-22T11:10:06+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43223399/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43223399",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43223399/",
+    "title": "ROUTINE MARKERS FOR MONITORING LIVER STIFFNESS IN PATIENTS WITH MASLD AND LOW-RISK FIBROSIS.",
+    "author_name": "Merle Roeren, Jérôme Boursier, Elisabetta Bugianesi et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-21T00:00:00+00:00",
+    "extra": {
+      "journal": "JHEP reports : innovation in hepatology",
+      "doi": "10.1016/j.jhepr.2026.102137",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Merle Roeren"
+    }
+  },
+  "status": "ready"
+}
