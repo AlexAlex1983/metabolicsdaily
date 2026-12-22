@@ -1,0 +1,53 @@
+{
+  "slug": "2026-12-22-us-mothers-with-hepatitis-b-face-higher-risk-of-adverse-pregnancy-outc",
+  "headline": "US mothers with hepatitis B face higher risk of adverse pregnancy outcomes, meta-analysis finds",
+  "seo_title": "Hepatitis B in US pregnancy linked to more adverse outcomes",
+  "dek": "A systematic review of seven US studies found HBV-infected mothers had higher odds of gestational diabetes, intrauterine growth restriction and any adverse pregnancy outcome than non-infected mothers.",
+  "body": "A systematic review and meta-analysis published in the Journal of Viral Hepatitis has examined the prevalence and risk of adverse pregnancy outcomes (APOs) and adverse neonatal outcomes (ANOs) among mothers with hepatitis B virus (HBV) infection in the United States. The authors said the US is unique in its epidemiological risk factors for HBV infection and its resource-rich obstetric management.\n\nThe researchers searched three databases for studies published between 1 January 2008 and 1 March 2026. They included studies of HBV-infected women from a US population that reported at least one APO or ANO of interest. The analysis included seven studies, totalling 61,505 HBV-infected mothers.\n\nPreterm birth or labour (10%) and gestational diabetes mellitus (GDM) (8%) were the most common APOs, while small for gestational age (20%) was the most common ANO. Compared with non-infected mothers, those with HBV had an increased risk of GDM (OR 1.91, p < 0.001), intrauterine growth restriction (OR 1.07, p = 0.01) and any APO overall (OR 1.73, p < 0.01).\n\nThe authors concluded that there is high to moderate quality evidence that HBV-infected mothers and their infants in the US may be at increased risk of APOs in general, especially GDM and intrauterine growth restriction. They wrote that this should be incorporated into counselling of individuals with HBV during pregnancy, and that future studies should explore whether antiviral treatment during pregnancy can mitigate the risk of these outcomes.",
+  "key_quote": "HBV-infected mothers and their infants in the United States may be at increased risk of APOs in general, especially GDM and intrauterine growth restriction",
+  "tags": [
+    "hepatitis",
+    "pregnancy",
+    "diabetes",
+    "trial"
+  ],
+  "people": [
+    "Marcia Lange",
+    "Jeanette Rios",
+    "Lital Aliasi-Sinai"
+  ],
+  "for_patients": "A review of US studies found that pregnant women with hepatitis B had higher rates of gestational diabetes and other pregnancy complications than women without the infection. The authors say this should be part of counselling during pregnancy.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-22T17:10:17+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43225992/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43225992",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43225992/",
+    "title": "HBV-Infected Mothers in the United States Have an Increased Risk of Adverse Pregnancy Outcomes: Systematic Review and Meta-Analysis.",
+    "author_name": "Marcia Lange, Jeanette Rios, Lital Aliasi-Sinai et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2027-01-01T00:00:00+00:00",
+    "extra": {
+      "journal": "Journal of viral hepatitis",
+      "doi": "10.1111/jvh.70285",
+      "pub_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis"
+      ],
+      "first_author": "Marcia Lange"
+    }
+  },
+  "status": "ready"
+}

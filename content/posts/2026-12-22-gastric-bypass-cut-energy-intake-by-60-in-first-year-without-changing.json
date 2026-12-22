@@ -1,0 +1,49 @@
+{
+  "slug": "2026-12-22-gastric-bypass-cut-energy-intake-by-60-in-first-year-without-changing",
+  "headline": "Gastric bypass cut energy intake by 60% in first year without changing macronutrient mix, study finds",
+  "seo_title": "Gastric bypass cuts energy intake 60% without diet shift",
+  "dek": "A multi-centre observational study of 23 women found Roux-en-Y gastric bypass reduced preprandial appetite and total energy intake, while relative macronutrient intake stayed unchanged.",
+  "body": "Roux-en-Y gastric bypass (RYGB) reduced total energy intake by 60% within the first year after surgery without changing relative macronutrient intake, according to a study published in the International Journal of Obesity.\n\nThe multi-centre, prospective observational study used a four-choice drinkometer test to measure energy intake directly. The four stimuli differed in caloric density and macronutrient composition. Participants were 23 adult women tested before surgery and at 1, 3, 6 and 12 months afterwards. They were compared with women with obesity (n = 24) and women of normal weight (n = 11).\n\nAppetite assessments indicated reduced preprandial appetite after surgery. Together with the lower absolute energy intake, this resulted in balanced satiation quotients, the authors reported.\n\nThe authors concluded that RYGB primarily reduces meal size through appetite regulation rather than by altering dietary preferences. They noted that the effects of metabolic and bariatric surgery on dietary behaviour, particularly energy intake from macronutrients and appetite regulation, remain to be fully elucidated. They also pointed out that self-reported measures of intake, such as 24-hour recalls and food frequency questionnaires, are prone to inaccuracy and underreporting, and said direct measurements give more precise and reproducible data.",
+  "key_quote": "These findings suggest that RYGB primarily reduces meal size through appetite regulation rather than altering dietary preferences.",
+  "tags": [
+    "obesity",
+    "trial",
+    "nutrition"
+  ],
+  "people": [],
+  "for_patients": "In a small study of women, gastric bypass surgery lowered appetite before meals and reduced the amount of energy people consumed by 60% in the first year. The balance of fats, carbohydrates and proteins they chose did not change.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-22T17:10:27+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.nature.com/articles/s41366-026-02197-x"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:b877cc38dae6abb2",
+    "source": "rss",
+    "url": "https://www.nature.com/articles/s41366-026-02197-x",
+    "title": "Roux-en-Y gastric bypass reduces preprandial appetite and energy intake without altering relative macronutrient intake",
+    "author_name": "International Journal of Obesity, Published online: 2026-12-22; | doi:10.1038/s41366-026-02197-x",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-22T00:00:00+00:00",
+    "extra": {
+      "feed": "International Journal of Obesity",
+      "page_fetched": true
+    }
+  },
+  "figure": {
+    "file": "2026-12-22-gastric-bypass-cut-energy-intake-by-60-in-first-year-without-changing.jpg",
+    "caption": "Fig. 1 : Study design and flow diagram.",
+    "credit": "International Journal of Obesity, Published online: 2026-12-22; | doi:10.1038/s41366-026-02197-x",
+    "licence": "CC BY 4.0",
+    "source_url": "https://www.nature.com/articles/s41366-026-02197-x"
+  },
+  "status": "ready"
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-22-glp-1-obesity-drugs-not-tied-to-higher-overall-risk-of-sight-threateni",
+  "headline": "GLP-1 obesity drugs not tied to higher overall risk of sight-threatening eye complications",
+  "seo_title": "GLP-1 obesity drugs and eye risk: no overall increase",
+  "dek": "A large Korean-US analysis found no significant rise in combined sight-threatening eye complications with GLP-1-based obesity drugs, but a modest increase in optic nerve dysfunction.",
+  "body": "GLP-1-based obesity treatments, including Wegovy and Mounjaro, were not associated with a significantly higher overall risk of sight-threatening eye complications compared with other weight-loss medications, according to a study by Korean and US researchers. The study found a modest increase in the risk of optic nerve dysfunction.\n\nAjou University Hospital said the team, including Professor Kim Chung-soo of Ajou University School of Medicine and researchers from Yale School of Medicine, analysed records from Epic Cosmos, a nationwide US electronic health record network. They identified 1,634,116 adults who started pharmacological weight-loss treatment between June 2021 and May 2025. Using propensity score matching, they compared 456,593 patients who started liraglutide, semaglutide or tirzepatide with an equal number who started other obesity medications. Median follow-up was 27 months.\n\nThe combined risk of sight-threatening eye complications, including blindness and diabetic retinopathy, was not significantly higher among GLP-1-based drug users (HR 1.01; 95% CI 0.95-1.06). The risk of optic nerve dysfunction was 13% higher (HR 1.13; 95% CI 1.06-1.21), corresponding to about 22 additional cases per 100,000 patients at one year. Nonarteritic anterior ischemic optic neuropathy (NAION), a rare condition that can cause sudden vision loss, was assessed separately. That association was not statistically significant (HR 1.13; 95% CI 0.84-1.53), though the researchers could not rule out a modest increase.\n\nIn an exploratory comparison, semaglutide was associated with a 16% higher hazard of combined eye complications than tirzepatide. The observational design limits conclusions about comparative safety.\n\nThe findings follow the FDA's November announcement that it would require updated safety labelling for GLP-1 medications to warn of a potential increased risk of NAION. The researchers said the results did not warrant changes to routine prescribing but called for further investigation of optic nerve complications. They recommended prompt ophthalmic evaluation for patients with sudden vision loss or other acute visual disturbances. The study was published in the 15 December issue of the Journal of the American College of Cardiology.",
+  "key_quote": "However, the study found a modest increase in the risk of optic nerve dysfunction, warranting further investigation.",
+  "tags": [
+    "glp-1",
+    "obesity",
+    "therapeutics",
+    "cardiometabolic"
+  ],
+  "people": [
+    "Kim Chung-soo"
+  ],
+  "for_patients": "A large US records study found people taking GLP-1 obesity drugs did not have a higher overall rate of serious eye problems than those on other weight-loss drugs. It did find a small increase in optic nerve problems, which researchers said needs more study.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-22T17:10:07+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34279"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:4aee15f622e6927f",
+    "source": "rss",
+    "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34279",
+    "title": "GLP-1 obesity drugs not linked to higher overall risk of sight-threatening eye complications: study",
+    "author_name": "Korea Biomedical Review",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-22T04:57:51+00:00",
+    "extra": {
+      "feed": "Google News — obesity",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

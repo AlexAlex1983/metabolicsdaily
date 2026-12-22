@@ -1,27 +1,5 @@
 [
   {
-    "at": "2026-12-08T17:08:43+00:00",
-    "id": "rss:b4ac0a448f8010aa",
-    "kind": "thin",
-    "score": 9.0,
-    "source": "rss",
-    "author": "JAMA",
-    "title": "Updated Guidance Released for Type 2 Diabetes Care",
-    "url": "https://jamanetwork.com/journals/jama/fullarticle/2856884",
-    "why": "source too thin (28 words of text)"
-  },
-  {
-    "at": "2026-12-08T17:08:44+00:00",
-    "id": "rss:b0e151720c46d25f",
-    "kind": "thin",
-    "score": 7.0,
-    "source": "rss",
-    "author": "Diabetologia",
-    "title": "Socioeconomic inequalities in the prevalence of type 2 diabetes in 28 European countries in 2021–2022",
-    "url": "https://link.springer.com/article/10.1007/s00125-026-06950-9",
-    "why": "source too thin (2 words of text)"
-  },
-  {
     "at": "2026-12-09T05:09:32+00:00",
     "id": "rss:ff365a0aa5f35d3c",
     "kind": "thin",
@@ -1186,5 +1164,38 @@
     "title": "Body-fat checks triple obesity estimates across eight countries",
     "url": "https://www.news-medical.net/news/20261222/Body-fat-checks-triple-obesity-estimates-across-eight-countries.aspx",
     "why": "source too thin (11 words of text)"
+  },
+  {
+    "at": "2026-12-22T17:09:48+00:00",
+    "id": "rss:32f08acab2842a79",
+    "kind": "thin",
+    "score": 7.0,
+    "source": "rss",
+    "author": "Journal of Hepatology (2026)",
+    "title": "TIPS under-dilation is associated with lower rates of mortality and hepatic encephalopathy: An international multicenter cohort study",
+    "url": "https://www.journal-of-hepatology.eu/article/S0168-8278(26)03160-0/fulltext?rss=yes",
+    "why": "source too thin (58 words of text)"
+  },
+  {
+    "at": "2026-12-22T17:09:55+00:00",
+    "id": "rss:526f6c4fe598f7c8",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "Diabetologia",
+    "title": "Change in haematocrit following institution of SGLT2 inhibitors in patients with type 2 diabetes and its relationship with cardiovascular outcomes and mid-term ",
+    "url": "https://link.springer.com/article/10.1007/s00125-026-06932-x",
+    "why": "source too thin (2 words of text)"
+  },
+  {
+    "at": "2026-12-22T17:10:40+00:00",
+    "id": "rss:0ca47fed3efe492c",
+    "kind": "writer",
+    "score": 6.0,
+    "source": "rss",
+    "author": "springermedicine.com",
+    "title": "Trends in deaths with co-recorded chronic kidney disease and substance use–related diagnoses in U.S. adults: a CDC WONDER analysis, 1999–2025",
+    "url": "https://www.springermedicine.com/trends-in-deaths-with-co-recorded-chronic-kidney-disease-and-sub/54123844",
+    "why": "writer: Only a title and promotional text; no study findings stated."
   }
 ]

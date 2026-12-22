@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-22-semaglutide-linked-to-multifaceted-kidney-protection-in-remodel-trial",
+  "headline": "Semaglutide linked to multifaceted kidney protection in REMODEL trial",
+  "seo_title": "Semaglutide shows multifaceted kidney protection in trial",
+  "dek": "A 52-week randomised study of 106 participants examined how semaglutide may protect the kidney, reporting effects on kidney fat, blood flow and endothelial cell gene expression.",
+  "body": "Researchers led by Katherine R. Tuttle, MD, have investigated the mechanisms by which semaglutide, a GLP-1 receptor agonist, protects the kidney. A prior trial had shown that the drug protects kidney function in people with chronic kidney disease and type 2 diabetes, but the underlying mechanisms are not fully known.\n\nThe study randomised 106 participants at 28 sites in 8 countries to semaglutide or placebo for 52 weeks. Semaglutide was given weekly at 0.25 mg for 4 weeks, then 0.5 mg for 4 weeks, then 1.0 mg thereafter, followed by 5 weeks of posttreatment follow-up. The team carried out kidney magnetic resonance imaging and biopsy for histology (n=33), along with single-nucleus transcriptomics (n=22) and spatial transcriptomics (n=13) on paired samples.\n\nThe MRI analysis showed no significant differences in outcomes between semaglutide and placebo. Secondary outcomes, however, linked semaglutide to stabilisation of the apparent diffusion coefficient and a significantly decreased renal artery resistive index, which the researchers said suggests protection against fibrosis progression. Secondary transcriptomic outcomes indicated substantial effects on glomerular endothelial cells, consistent with spatial analyses showing fewer immune cells near these cells.\n\nThe researchers concluded that semaglutide offers multifaceted kidney benefits, including fat reduction within and around the kidney, attenuation of endothelial fibroinflammatory and metabolic signalling, improved glomerular haemodynamics and healthier gene expression in endothelial cells. They wrote that these changes would collectively lead to relief of glomerular endothelial stress and repair of the filtration barrier.",
+  "key_quote": "REMODEL provides mechanistic evidence pointing to direct kidney effects of a GLP-1 receptor agonist",
+  "tags": [
+    "glp-1",
+    "kidney",
+    "ckd",
+    "type-2",
+    "trial"
+  ],
+  "people": [
+    "Katherine R. Tuttle"
+  ],
+  "for_patients": "A 52-week trial in 106 people looked at how semaglutide may protect the kidneys. The researchers reported signs of effects on kidney fat, blood flow and blood vessel cells that go beyond blood sugar control and weight loss.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-22T17:10:54+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.docwirenews.com/post/semaglutide-offers-multifaceted-kidney-protection-in-clinical-trial"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:225ad79e6b296975",
+    "source": "rss",
+    "url": "https://www.docwirenews.com/post/semaglutide-offers-multifaceted-kidney-protection-in-clinical-trial",
+    "title": "Semaglutide Offers Multifaceted Kidney Protection in Clinical Trial",
+    "author_name": "DocWireNews",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-22T15:55:16+00:00",
+    "extra": {
+      "feed": "Google News — GLP-1",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
