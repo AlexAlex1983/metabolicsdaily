@@ -49,5 +49,7 @@
       "first_author": "Talerngsak Kanjanabuch"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-22T14:00:33+00:00",
+  "shared": {}
 }
