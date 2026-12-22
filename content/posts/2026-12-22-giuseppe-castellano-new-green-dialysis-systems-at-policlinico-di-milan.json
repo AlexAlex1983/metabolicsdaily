@@ -1,5 +1,5 @@
 {
-  "slug": "2026-12-21-giuseppe-castellano-new-green-dialysis-systems-at-policlinico-di-milan",
+  "slug": "2026-12-22-giuseppe-castellano-new-green-dialysis-systems-at-policlinico-di-milan",
   "headline": "Giuseppe Castellano: new 'green dialysis' systems at Policlinico di Milano to cut plastic use by 90%",
   "seo_title": "Green dialysis to cut plastic use by 90%, Milan",
   "dek": "The director of nephrology at Policlinico di Milano said the new Sforza Pavilion dialysis unit, opened on 21 December, uses systems intended to reduce plastic waste by 90%.",
@@ -41,5 +41,10 @@
       "page_fetched": true
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-22T09:30:28+00:00",
+  "shared": {
+    "x": "2135307378195410972",
+    "x_at": "2026-12-22T09:32:05+00:00"
+  }
 }
