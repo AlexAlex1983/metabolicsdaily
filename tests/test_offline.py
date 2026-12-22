@@ -258,6 +258,129 @@ _sp.write_text(_y.safe_dump(_sd))
 _m4 = linkedin_share.linkedin_mentions(_r4)
 assert _m4 == [("Kim Park, MD", "urn:li:person:KP_5", True), ("Prof. John Smith, PhD", "urn:li:person:Js_1", False)], _m4
 assert "Featuring: @[Prof. John Smith, PhD](urn:li:person:Js\\_1)" in linkedin_share.little_text(_r4, "u", [], _m4)
+
+# author tags: names, institutions, namesakes, the daily email and the optional Zernio route
+from metabolicsdaily import author_tags as _at, featured as _ft
+for _a, _b, _want in [("Guy G Brusselle", "Guy Brusselle", True), ("Juan C. Celedón", "Juan Carlos Celedon, MD, DrPH", True),
+                      ("Manuel López-Meseguer", "Manuel López Meseguer, MD, PhD", True), ("Philip W Stone", "Philip John Stone", False),
+                      ("J Smith", "John Smith", False), ("Wei Wang", "Wei Zhang", False)]:
+    assert _at.same_name(_a, _b) is _want, (_a, _b)
+assert _at.same_place("University of Leeds", "School of Medicine, University of Leeds, Leeds, UK.")
+assert not _at.same_place("University of Leeds", "University of Oxford, UK")
+assert not _at.same_place("University Hospital", "University Hospital, Ghent, Belgium"), "generic words prove nothing"
+assert _at.clean_affil("Dept, Leeds, UK. Electronic address: a.b@leeds.ac.uk.") == "Dept, Leeds, UK"
+_xml = pubmed.parse_efetch("<S><PubmedArticle><PMID>9</PMID><Article><ArticleTitle>T</ArticleTitle><Abstract><AbstractText>x</AbstractText></Abstract><AuthorList>"
+    + "".join(f"<Author><LastName>{l}</LastName><ForeName>{f}</ForeName><AffiliationInfo><Affiliation>{a}</Affiliation></AffiliationInfo></Author>"
+              for f, l, a in [("Ada", "First", "University of Leeds, UK. a@b.uk"), ("Bo", "Mid", "X"), ("Cy", "Two", "X"), ("Di", "Three", "X"), ("John Q", "Smith", "Ghent University, Belgium")])
+    + "</AuthorList></Article></PubmedArticle></S>")[0]
+assert [a["name"] for a in _xml["extra"]["authors"]][::4] == ["Ada First", "John Q Smith"]
+assert _xml["extra"]["authors"][0]["affil"] == "University of Leeds, UK"
+_r5 = {"slug": "r5", "headline": "Asthma study", "dek": "", "body": "", "people": ["Ada First"], "source": _xml, "status": "published", "score": 8,
+       "published_at": _at.now().isoformat(), "shared": {"linkedin": "make", "linkedin_at": _at.now().isoformat()}}
+_js = ("Prof. John Smith, PhD", "urn:li:person:Js_1", False)
+assert _js in linkedin_share.linkedin_mentions(_r5), "senior author tagged although the text does not name him"
+_at.write_json(_at.AFFILS, {"urn:li:person:Js_1": {"affils": ["University of Oxford, UK"]}})
+assert _js not in linkedin_share.linkedin_mentions(_r5), "namesake at another institution"
+assert _at.known("John Q Smith", "Ghent University, Belgium") == "elsewhere"
+_row = {"firstName": "Ada", "lastName": "First", "linkedinUrl": "https://www.linkedin.com/in/ada-first?x=1", "headline": "Pulmonologist",
+        "experience": [{"companyName": "University of Leeds"}]}
+_other = dict(_row, linkedinUrl="https://www.linkedin.com/in/ada-first-2", experience=[{"companyName": "Acme Bank"}])
+_calls = []
+class _Resp:
+    def __init__(s, d): s.d = d
+    def raise_for_status(s): pass
+    def json(s): return s.d
+_rp0, _rg0, _send0, _rdy0 = _at.requests.post, _at.requests.get, _ft.send, _ft.smtp_ready
+_at.requests.post = lambda url, **k: (_calls.append(k["json"]), _Resp([_other, _row]))[1]
+_mail = []
+_ft.smtp_ready, _ft.send = (lambda c=None: True), (lambda to, subj, text, html, cfg, attachments=None: _mail.append((to, subj, text, html)) or True)
+_os.environ["APIFY_TOKEN"] = "t"; _at.apify_spent = lambda: 1.0
+_keep = {p: p.read_text() for p in POSTS.glob("*.json")}
+for _p in _keep: _p.unlink()
+(POSTS / "r5.json").write_text(json.dumps(_r5))
+assert _at.run() and len(_mail) == 1, _mail
+assert _mail[0][0] == "editor@lungdaily.org" and "in/ada-first " not in _mail[0][2] and "in/ada-first\n" in _mail[0][2] and "ada-first-2" not in _mail[0][2], _mail[0][2]
+assert "another institution" in _mail[0][2]
+assert "Ada" not in _at.STATE.read_text() and "ada" not in _at.STATE.read_text(), "public repo: no unconfirmed people saved"
+assert not _at.run(), "each article is emailed once"
+_n = len(_calls)
+_st = json.loads(_at.STATE.read_text()); _st["searches"] = 800; _at.write_json(_at.STATE, _st)
+assert _at.search({"name": "Ada First", "evidence": "x"}, dict(_st)) is None and len(_calls) == _n, "monthly limit"
+_st["searches"] = 0; _at.write_json(_at.STATE, _st)
+# Zernio: an article with a new, clearly matched person is posted there once; anything else goes to Make
+# people the sister site can tag are used here without a new search
+def _sget(url, **k):
+    d = {"linkedin_people": {"urn:li:person:Bo_1": {"linkedin_name": "Bo Mid, PhD"}}, "author_affils": {}, "zernio_people": {"urn:li:person:Bo_z": {"linkedin_name": "Bo Mid", "affils": []}}}
+    r = _Resp(d[url.split("/")[-1][:-5]]); r.status_code = 200; return r
+_at.requests.get = _sget
+assert _at.sister_sync() == 1
+assert ("Bo Mid, PhD", "urn:li:person:Bo_1", False) in linkedin_share.linkedin_mentions(_r5, 9), linkedin_share.linkedin_mentions(_r5, 9)
+_at.requests.get = _rg0; _at.SISTER.unlink()
+_os.environ["ZERNIO_API_KEY"] = _os.environ["ZERNIO_POST_KEY"] = "z"
+_args = ("https://metabolicsdaily.org/news/r5/", "https://metabolicsdaily.org/cards/r5.png", ["COPD"], 5)
+_at.requests.get = lambda url, params=None, **k: _Resp({"accounts": [{"_id": "a1", "platform": "linkedin"}]} if url.endswith("/accounts")
+                                                       else {"urn": "urn:li:person:Ada_9", "displayName": "Ada First"})
+_zposts, _answer = [], [None]
+def _zpost(url, **k):
+    if "apify" in url: return _Resp([_other, _row])
+    _zposts.append(k["json"])
+    if isinstance(_answer[0], Exception): raise _answer[0]
+    r = _Resp({"post": {"platforms": [{"status": _answer[0]}]}, "code": "x"}); r.status_code = 422 if _answer[0] == "no" else 201; r.ok = r.status_code < 400
+    return r
+_at.requests.post = _zpost
+import time as _tm; _slp = _tm.sleep; _tm.sleep = lambda s: None
+_answer[0] = "published"
+_sd["author_tags"]["zernio_posts"] = False; _sp.write_text(_y.safe_dump(_sd))
+assert _at.post_new_people(dict(_r5), *_args) is None and not _zposts, "switched off: Make posts"
+_sd["author_tags"]["zernio_posts"] = True; _sp.write_text(_y.safe_dump(_sd))
+assert _at.post_new_people(dict(_r5), *_args) == "zernio"
+_n = len(_calls); _seen = []
+_rs = _at.search; _at.search = lambda p, s: (_seen.append(p["name"]), _rs(p, s))[1]
+_p2 = _at.plan(dict(_r5, slug="r5b"), *_args[:1], _args[2], 5, {**json.loads(_at.AUTO.read_text())})
+assert "Ada First" not in _seen and not _seen, _seen     # tagged before, or searched without a sure match: no new search
+_at.search = _rs
+assert "Ada" not in _at.AUTO.read_text(), "missed people are kept only as anonymous marks"
+_at.ZPEOPLE.unlink()
+assert [p["name"] for p in _at.involved(_r5, 20, everyone=True)] == ["Ada First", "John Q Smith", "Bo Mid", "Cy Two", "Di Three"]
+_ms = _at.apify_spent; _at.apify_spent = lambda: 4.2; _at._spend.clear()
+assert _at.search({"name": "Ada First", "evidence": "University of Leeds"}, {}) is None, "stops at the spending limit"
+_at.apify_spent = _ms; _at._spend.clear()
+assert "Featuring: @[Ada First](urn:li:person:Ada_9)" in _zposts[0]["content"] and "Js_1" not in _zposts[0]["content"], _zposts[0]
+assert "Ada_9" not in (DATA / "linkedin_people.json").read_text(), "Zernio's ids must never reach Make"
+assert _at.post_new_people(dict(_r5), *_args) is None and len(_zposts) == 1, "one try per person and article"
+_page = [""]
+linkedin_share.page_posts = lambda: _page[0]
+def _again(ans, page):
+    _at.AUTO.unlink(missing_ok=True); _answer[0], _page[0] = ans, page
+    r = dict(_r5); return _at.post_new_people(r, *_args), r
+assert _again("no", "")[0] is None, "a clear refusal: Make posts"
+_to = _at.requests.ReadTimeout()
+assert _again(_to, '{"commentary":"Asthma study\\n\\nx"}')[0] == "zernio", "time-out but it is on the page"
+assert _again(_to, '{"commentary":"Something else"}')[0] is None, "time-out and not on the page: Make posts"
+_w, _wr = _again(_to, "")
+assert _w == "wait" and _wr["zernio_unclear"] == 1, "page unreadable: never risk a second post"
+_n = len(_zposts); _page[0] = '{"commentary":"Asthma study"}'
+assert _at.post_new_people(_wr, *_args) == "zernio" and len(_zposts) == _n and "zernio_unclear" not in _wr
+# the supervised test post: only the approved wording goes out
+_old = dict(_r5, slug="r6", published_at="2026-11-01T10:00:00+00:00", shared={})
+(POSTS / "r6.json").write_text(json.dumps(_old)); _mail.clear(); _n = len(_zposts)
+assert _at.test_prepare() and len(_zposts) == _n and "TEST POST" in _mail[0][2]
+import re as _re
+_code = _re.search(r"Code: (\w+)", _mail[0][2]).group(1)
+assert not _at.test_send("r6", "0" * 20) and len(_zposts) == _n, "wrong approval code"
+linkedin_share.image_ready = lambda *a, **k: True
+_answer[0] = "published"
+assert _at.test_send("r6", _code) and len(_zposts) == _n + 1 and _zposts[-1]["content"] in _mail[0][2]
+assert not _at.test_send("r6", _code), "never twice"
+(POSTS / "r6.json").unlink(); _tm.sleep = _slp
+_sd["author_tags"]["zernio_posts"] = False; _sp.write_text(_y.safe_dump(_sd))
+_os.environ.pop("ZERNIO_POST_KEY")
+_at.requests.post, _at.requests.get, _ft.send, _ft.smtp_ready = _rp0, _rg0, _send0, _rdy0
+_os.environ.pop("ZERNIO_API_KEY"); _os.environ.pop("APIFY_TOKEN")
+(POSTS / "r5.json").unlink()
+for _p, _tx in _keep.items(): _p.write_text(_tx)
+for _p in (_at.STATE, _at.AFFILS, _at.AUTO): _p.unlink(missing_ok=True)
+print("OK author tags")
 _sd["amplify"]["linkedin_tag_people"] = False
 _sp.write_text(_y.safe_dump(_sd))
 (DATA / "linkedin_people.json").unlink()

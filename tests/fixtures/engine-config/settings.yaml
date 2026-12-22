@@ -229,3 +229,17 @@ top10:
   accent_color: "#e4572e"
   tint_color: "#f7f3f7"
 
+# Tagging the people behind each article on LinkedIn (metabolicsdaily/author_tags.py, author-tags.yml).
+author_tags:
+  enabled: true
+  email_time: "18:50"             # daily email, local time, started by the Slot clock
+  sister_repo: "AlexAlex1983/LungDaily"   # people that site can already tag are used here too (same Make and Zernio connections)
+  people_per_article: 2           # first and last author of a paper; for news, the first people named
+  max_searches_per_day: 12        # LinkedIn name searches via Apify in the daily email run
+  max_searches_per_month: 800     # upper limit; stop_at_usd usually comes first
+  stop_at_usd: 4.0                # no more searches once Apify's monthly spend reaches this (free credit is $5, also used to read LinkedIn posts)
+  search_again_days: 90           # an author without a sure profile is not searched again for this long
+  zernio_people_per_article: 20   # Zernio posts: look up all authors of a paper, up to this many
+  profiles_per_search: 5
+  to: ""                          # "" = editor@metabolicsdaily.com
+  zernio_posts: false             # true = an article with a new, clearly matched person is posted once via Zernio (tagged); all others via Make

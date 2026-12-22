@@ -91,6 +91,8 @@ Setup: Make scenario = **Webhooks › Custom webhook** → **HTTP › Download a
 
    Manual alternative: save the posts JSON (or any text with `@[Name](urn:li:person:…)`) to a file and run `python -m metabolicsdaily.run linkedin-learn that-file.json`.
 
+**Finding the authors to tag** (`metabolicsdaily/author_tags.py`, settings `author_tags`): the **Author tags** workflow runs daily at `email_time` (18:40, started by the Slot clock). For articles shared on LinkedIn since the last email it looks up the first and last author (for news, the people named) through Apify, keeps profiles whose name and institution both fit (searching stops at `stop_at_usd` of Apify spend a month), and emails them to editor@ to tag once by hand. A known person is not tagged when the paper's affiliation has nothing in common with the one on file (likely namesake). Unconfirmed names and profiles are never logged or saved, because this repository is public. Optional (`author_tags.zernio_posts`, secrets `ZERNIO_API_KEY` read-only and `ZERNIO_POST_KEY` read-write): an article with a new, clearly matched person is posted once through Zernio with the tag; the tag reader then learns the id for Make. All other posts, and any post Zernio refuses, go through Make. After an unclear answer the page is read first, so nothing is posted twice. Zernio's own ids never go to Make (LinkedIn ids are specific to each app).
+
 ### Posting via our own LinkedIn app (alternative; needs LinkedIn approval of a registered business)
 
 Each new article is shared on the Metabolics Daily company page (headline, summary, source credit, up to 3 hashtags, and a link card with the branded image). It stays switched off until the secrets exist. Setup:

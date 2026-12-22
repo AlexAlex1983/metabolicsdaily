@@ -23,6 +23,7 @@
   python -m metabolicsdaily.run skipped          list items skipped as too thin (14 days) and the latest held articles
   python -m metabolicsdaily.run reshares         check X for shares of Metabolics Daily now and print the sharing-loop report
   python -m metabolicsdaily.run tracker [N]      read up to N published Approvals/Policy articles into the open-data tracker
+  python -m metabolicsdaily.run author-tags [force]  email the editor the likely LinkedIn profiles of new authors to tag
   python -m metabolicsdaily.run qa-invite [force]  email this week's Q&A invitation drafts to the editor
   python -m metabolicsdaily.run week-review [force|draft]  The Week in Review (Wednesdays; force = now, published at once;
                                                draft = now, on the site but X/LinkedIn held)
@@ -126,6 +127,18 @@ def main(argv: list[str]) -> int:
         reshares.check_x(force=True)
         print("\n".join(reshares.summary_lines()))
         reshares.write_summary()
+    elif cmd == "author-tags" and argv[1:2] == ["zernio-test"]:
+        from . import author_tags
+        return 0 if author_tags.zernio_test() else 3
+    elif cmd == "author-tags" and argv[1:2] == ["test-prepare"]:
+        from . import author_tags
+        return 0 if author_tags.test_prepare(argv[2] if len(argv) > 2 else "") else 3
+    elif cmd == "author-tags" and argv[1:2] == ["test-send"] and len(argv) > 3:
+        from . import author_tags
+        return 0 if author_tags.test_send(argv[2], argv[3]) else 3
+    elif cmd == "author-tags":
+        from . import author_tags
+        author_tags.run(force=len(argv) > 1 and argv[1] == "force")
     elif cmd == "linkedin-digest":
         from . import linkedin_digest
         linkedin_digest.run(force=len(argv) > 1 and argv[1] == "force")

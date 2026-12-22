@@ -244,8 +244,31 @@ def linkedin_mentions(rec: dict, limit: int = 3) -> list[tuple[str, str, bool]]:
                 or (a_url and a_url == (v.get("linkedin") or "").lower().rstrip("/"))):
             add(v, is_source=True)
     text = " ".join([rec.get("headline", ""), rec.get("body", ""), " ".join(rec.get("people") or [])])
+    # People first (authors in paper order: first, last, then the rest), then organisations.
+    # A person at a different institution from the paper's author of that name is a namesake: no tag.
+    from .author_tags import fits, paper_authors, same_name
+    authors = paper_authors(rec)
+    order = authors[:1] + (authors[-1:] if len(authors) > 1 else []) + authors[1:-1]
+    named = [{"name": p} for p in rec.get("people") or []]
+    ranked = []
     for v in voices:
-        if any(re.search(rf"(?<!\w){re.escape(n)}(?!\w)", text) for n in names(v)):
+        person = not v.get("linkedin_id")
+        in_text = any(re.search(rf"(?<!\w){re.escape(n)}(?!\w)", text) for n in names(v))
+        if not person:
+            if in_text:
+                ranked.append((1, 0, v))
+            continue
+        hits = [i for i, a in enumerate(order) if any(same_name(a["name"], n) for n in names(v))]
+        if hits:
+            ok = [i for i in hits if fits(v, order[i].get("affil", ""))]
+            if ok:
+                ranked.append((0, ok[0], v))
+        elif in_text or any(same_name(p["name"], n) for p in named for n in names(v)):
+            ranked.append((0, 99, v))
+    orgs = 0
+    for is_org, _, v in sorted(ranked, key=lambda r: r[:2]):
+        orgs += is_org
+        if not is_org or orgs <= 3:     # every author, but at most 3 organisations
             add(v)
     return out[:limit]
 
@@ -276,6 +299,25 @@ def little_text(rec: dict, url: str, hashtags: list[str], mentions: list[tuple[s
     if hs:
         parts.append(hs)
     return "\n\n".join(parts)[:2900]
+
+
+def image_ready(image_url: str, tries: int = 3, wait: int = 20) -> bool:
+    """True when the card image is live on the site. Make stops the whole scenario if it cannot
+    download the image (GitHub Pages can lag a minute or two after deploy), so check first."""
+    import time
+    for i in range(tries):
+        try:
+            r = requests.get(image_url, timeout=20, stream=True)
+            ok = r.status_code == 200 and r.headers.get("Content-Type", "").startswith("image/")
+            r.close()
+            if ok:
+                return True
+            log.info("LinkedIn: card image not live yet (%s), try %d of %d", r.status_code, i + 1, tries)
+        except requests.RequestException as e:
+            log.info("LinkedIn: card image check failed (%s), try %d of %d", e, i + 1, tries)
+        if i + 1 < tries:
+            time.sleep(wait)
+    return False
 
 
 def post_via_make(rec: dict, url: str, image_url: str, hashtags: list[str], max_mentions: int = 3) -> str | None:
@@ -365,8 +407,13 @@ def run_pending() -> int:
         tags = [h[1:] for h in hashtags_for(rec)[:1]]
         tags = (tags + [HASHTAGS[t][1:] for t in rec.get("tags") or [] if t in HASHTAGS])[: int(acfg.get("linkedin_hashtags", 3))]
         if use_make:
-            res = post_via_make(rec, url, f"{base}/cards/{rec['slug']}.png?v={stamp}", tags,
-                                int(acfg.get("linkedin_max_mentions", 3)))
+            from . import author_tags
+            image_url, most = f"{base}/cards/{rec['slug']}.png?v={stamp}", int(acfg.get("linkedin_max_mentions", 3))
+            res = author_tags.post_new_people(rec, url, image_url, tags, most)   # None = the usual way, Make
+            if res == "wait":       # may already be on the page: do not post again, look at the next run
+                write_json(p, rec)
+                continue
+            res = res or post_via_make(rec, url, image_url, tags, most)
         else:
             res = post(rec, url, acfg, tags)
         shared = rec.setdefault("shared", {})
@@ -425,12 +472,16 @@ _TITLES = re.compile(r"^(?:(?:dr|prof|professor|mr|mrs|ms|mx|sir|dame)\.?\s+)+",
 def learned_voices() -> list[dict]:
     """People learned from tagged comments, in voices.yaml shape (name for matching articles,
     linkedin_name exactly as LinkedIn showed it in the tag)."""
+    from .author_tags import AFFILS, SISTER
     from .util import DATA, read_json
+    extra = read_json(AFFILS, {})
     out = []
-    for urn, p in sorted(read_json(DATA / PEOPLE_FILE, {}).items()):
+    both = {**(read_json(SISTER, {}).get("people") or {}), **read_json(DATA / PEOPLE_FILE, {})}
+    for urn, p in sorted(both.items()):
         full = p.get("linkedin_name") or ""
         out.append({"name": match_name(full), "linkedin_name": full, "linkedin_person_urn": urn,
-                    "aliases": [a for a in p.get("aliases") or [] if a]})
+                    "aliases": [a for a in p.get("aliases") or [] if a],
+                    "affils": (p.get("affils") or []) + ((extra.get(urn) or {}).get("affils") or [])})
     return out
 
 
@@ -541,7 +592,21 @@ def remember_tags(tags: list[tuple[str, str]]) -> int:
     return new
 
 
-def learn_tags(source: str | None = None) -> int:
+def page_posts() -> str:
+    """The page's recent posts as Make's reader returns them ("" when they cannot be read)."""
+    from .util import settings
+    hook = _env("MAKE_LINKEDIN_READ_WEBHOOK")
+    if not hook:
+        return ""
+    try:
+        r = requests.post(hook, json={"org_urn": f"urn:li:organization:{org_id()}",
+                                      "posts": int((settings().get("amplify") or {}).get("linkedin_learn_posts", 20))}, timeout=120)
+        return r.text if r.ok else ""
+    except requests.RequestException:
+        return ""
+
+
+def learn_tags(source: str | None = None, force: bool = False) -> int:
     """Ask the Make reader scenario for recent comments (or read a saved JSON/text file) and remember
     the people tagged in page posts. Returns the number of new people."""
     from .util import settings
@@ -560,7 +625,7 @@ def learn_tags(source: str | None = None) -> int:
     from .util import DATA, now, parse_date, read_json, write_json
     state_path = DATA / "linkedin_learn.json"
     last = parse_date(read_json(state_path, {}).get("last"))
-    if last and now() - last < dt.timedelta(hours=float(acfg.get("linkedin_learn_every_hours", 6))):
+    if not force and last and now() - last < dt.timedelta(hours=float(acfg.get("linkedin_learn_every_hours", 6))):
         return 0
     write_json(state_path, {"last": now().isoformat(timespec="seconds")})
     try:
