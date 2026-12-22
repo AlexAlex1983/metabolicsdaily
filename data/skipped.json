@@ -1197,5 +1197,27 @@
     "title": "Trends in deaths with co-recorded chronic kidney disease and substance use–related diagnoses in U.S. adults: a CDC WONDER analysis, 1999–2025",
     "url": "https://www.springermedicine.com/trends-in-deaths-with-co-recorded-chronic-kidney-disease-and-sub/54123844",
     "why": "writer: Only a title and promotional text; no study findings stated."
+  },
+  {
+    "at": "2026-12-22T20:09:01+00:00",
+    "id": "rss:ff46e3540f388d4d",
+    "kind": "thin",
+    "score": 8.0,
+    "source": "rss",
+    "author": "JAMA",
+    "title": "FDA Approves Weekly Insulin for Pediatric Type 2 Diabetes",
+    "url": "https://jamanetwork.com/journals/jama/fullarticle/2857201",
+    "why": "source too thin (34 words of text)"
+  },
+  {
+    "at": "2026-12-22T20:09:02+00:00",
+    "id": "rss:b9638fef83ba257e",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "Diabetologia",
+    "title": "Adjustment of body composition measurements identifies differences in fat mass and fat-free mass across diabetes types and novel subtypes",
+    "url": "https://link.springer.com/article/10.1007/s00125-026-06937-6",
+    "why": "source too thin (2 words of text)"
   }
 ]

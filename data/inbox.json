@@ -1,70 +1,41 @@
 [
   {
-    "id": "rss:fe42afc2f34cdc9f",
+    "id": "rss:6fbdd8e4ff86af8a",
     "source": "rss",
-    "url": "https://www.infectiousdiseaseadvisor.com/news/semaglutide-lower-mortality-adult-congenital-heart-disease-diabetes/",
-    "title": "Semaglutide Linked to Lower Mortality in Adult Congenital Heart Disease With T2DM",
-    "text": "Semaglutide Linked to Lower Mortality in Adult Congenital Heart Disease With T2DM Infectious Disease Advisor\n\nARTICLE PAGE TEXT:\nSemaglutide initiation is associated with fewer emergency department (ED) visits, less hospitalization, and lower all-cause mortality among patients with adult congenital heart disease (ACHD) and type 2 diabetes mellitus (T2DM), according to study findings published in The American Journal of Cardiology .\nIt has become increasingly common for patients with ACHD to develop T2DM, and yet this group is often excluded from cardiovascular outcome trials, leaving the effects of semaglutide undetermined. Therefore, investigators examined cardiovascular outcomes associated with semaglutide initiation among patients with ACHD who have developed T2DM.\nThe investigators conducted a new-user active-comparator retrospective study from December 2017 to December 2025 that included patients with ACHD and T2DM who initiated either semaglutide (n=2385) or a dipeptidyl peptidase-4 (DPP-4) inhibitor (n=2889).\nIn this…analysis of adults with congenital heart disease and type 2 diabetes, semaglutide was associated with lower 3-year all-cause mortality, hospitalization, and emergency department use…\nPropensity score matching in a 1:1 ratio resulted in 1422 pairs of patients who were followed for 3 years. Patients in the semaglutide group (n=1422) had a mean age of 63.3 years, 43% were women, and 72% were White. Patients in the DPP-4 group had similar demographics and similar comorbidities, including hypertension, hyperlipidemia, atherosclerotic heart disease, and heart failure. Congenital lesion categories in the semaglutide vs DPP-4 groups were well-balanced after matching, including congenital aortic insufficiency (18% vs 17%), other aortic or mitral valve malformation (14% vs 14%), atrial septal defect (14% vs 15%), and malformation of coronary vessels (9% vs 9%).\nSemaglutide vs DPP-4 was associated with fewer ED visits (35% vs 43%; hazard ratio [HR], 0.85; 95% CI, 0.75-0.96), less hospitalization (40% vs 55%; HR, 0.68; 95% CI, 0.61-0.76), and lower all-cause mortality (7% vs 12%; HR, 0.66; 95% CI, 0.51-0.85). ED visits, hospitalization, and mortality were all significant at 1-, 3-, and 5-years in all sensitivity analyses.\nSemaglutide vs DPP-4 were additionally associated with fewer major adverse cardiovascular events (MACE; 12.0% vs 19.4%; HR, 0.71; 95% CI, 0.56-0.89), less heart failure (6.9% vs 10.6%; HR, 0.74; 95% CI, 0.56-0.98), and fewer strokes (3.9% vs 6.9%; HR, 0.65; 95% CI, 0.46-0.92). No association was found with arrhythmia (HR, 0.99) or acute myocardial infarction (HR, 0.97). MACE, heart failure, and stroke associations were null at 1 year, reached statistical significance at 3 and 5 years, and did not persist after body mass index restriction (20-45 kg/m 2 ) or in every sensitivity analysis. Before propensity score matching, congenital aortic insufficiency was nearly twice as common among semaglutide initiators compared with DPP-4 inhibitor initiators (23.2% vs 12.3%).\nStudy limitations include the inability to determine adherence, dose, or duration of therapy, the observational design and use of electronic health record data, BMI was still unbalanced after matching and differentially recorded, and congenital diagnoses were derived from administrative codes without chart validation. Additionally, patients with a late index date could not complete the 3-year or 5-year observation periods.\n“In this active-comparator analysis of adults with congenital heart disease and type 2 diabetes , semaglutide was associated with lower 3-year all-cause mortality, hospitalization, and emergency department use, and with lower rates of composite MACE, heart failure, and stroke,” the investigators concluded. “Mortality, hospitalization, and emergency visits were significant at 1, 3, and 5 years and in every sensitivity analysis we performed, whereas MACE, heart failure, and stroke were significant only at 3 and 5 years, were null at 1 year, and did not persist after body mass index restriction.”\nThis article originally appeared on The Cardiology",
-    "author_name": "Infectious Disease Advisor",
+    "url": "https://www.nature.com/articles/s41598-026-84483-2",
+    "title": "Association of the EASO extended anthropometric criterion and waist-to-height ratio with incident cardiometabolic disease in Spanish adults",
+    "text": "Association of the EASO extended anthropometric criterion and waist-to-height ratio with incident cardiometabolic disease in Spanish adults Nature\n\nARTICLE PAGE TEXT:\nThank you for visiting nature.com. You are using a browser version with limited support for CSS. To obtain the best experience, we recommend you use a more up to date browser (or turn off compatibility mode in Internet Explorer). In the meantime, to ensure continued support, we are displaying the site without styles and JavaScript.\nThe European Association for the Study of Obesity (EASO) has proposed a diagnostic framework that extends the anthropometric definition of obesity to individuals with a body mass index (BMI) of 25–29.9 kg/m2 and a waist-to-height ratio (WHtR) of 0.50 or above. How this criterion behaves in a Southern European population, how many people it actually reclassifies, and whether the conventional WHtR threshold is the most informative value, remain undescribed. We analysed the di@bet.es study, a nationwide population-based cohort of Spanish adults aged 18 years or over, examined in 2008–2010 ( n = 5,057 with complete anthropometry) and re-examined in 2016–2017 (mean follow-up 7.5 (SD 0.6) years). Participants were classified according to the anthropometric component of the EASO framework as BMI-defined obesity (BMI 30 kg/m2 or above), extended criterion (BMI 25–29.9 kg/m2 with WHtR 0.50 or above) or no EASO-defined adiposity. Associations with incident diabetes, hypertension, metabolic syndrome and cardiovascular disease (CVD) were estimated by logistic regression (odds ratios, OR) and, because all outcomes were common, by Poisson regression with robust variance (relative risks, RR). Discrimination of BMI and WHtR was compared by the DeLong test; data-driven WHtR cut-offs were derived with the Youden index. Of 5,057 participants, 36.8% met the extended criterion and 30.6% had BMI-defined obesity. Two boundary findings dominate. Among the 2,011 individuals with overweight only 151 (7.5%) had a WHtR under 0.50, so the criterion reclassifies 92.5% of the overweight population; and 629 of the 1,500 participants with a BMI under 25 kg/m2 (41.9%) had a WHtR of 0.50 or above and are not captured by the framework. Individuals meeting the extended criterion showed an intermediate risk profile (adjusted OR 1.9 for diabetes, 2.0 for hypertension, 2.9 for metabolic syndrome and 1.7 for CVD), with adjusted relative risks consistently closer to the null. In nested models, WHtR added information to BMI for diabetes ( p = 0.020), metabolic syndrome ( p = 0.025) and CVD ( p = 0.004) but not for hypertension ( p = 0.90). Modelled with splines, the association between WHtR and every outcome was smooth and monotonic with no evidence of a threshold effect (all p for non-linearity > 0.06). The EASO extended anthropometric criterion orders cardiometabolic risk correctly, but risk increases continuously with central adiposity with no evidence of a threshold effect, so the conventional 0.50 value should be retained because it favours sensitivity. In this Southern European population the practical limits of the criterion lie at its boundaries: it reclassifies almost everyone with overweight, while leaving unclassified many individuals with a healthy BMI and elevated central adiposity.\nObesity is increasingly recognized as a complex, multifactorial, chronic, and relapsing disease characterized by abnormal or excessive accumulation of body fat that poses a risk to health 1 . The prevalence of obesity has increased dramatically worldwide over recent decades, making it one of the most important global public health challenges 2 . This condition is associated with a wide range of comorbidities, including type 2 diabetes, metabolic dysfunction–associated steatotic liver disease, hypertension, metabolic syndrome, cardiovascular disease, osteoarthritis, obstructive sleep apnoea, several cancers, and reduced quality of life 3 .\nTraditionally, obesity has been diagnosed based on body mass index (BMI) thresholds 1 . However, increasing evidence indicates that BMI alone is insufficient to adequately capture adipose tissue distribution and",
+    "author_name": "Nature",
     "author_handle": "",
     "author_url": "",
     "author_headline": "",
-    "published_at": "2026-12-22T05:00:00+00:00",
+    "published_at": "2026-12-22T15:18:32+00:00",
     "metrics": {
       "likes": 0,
       "reposts": 0,
       "comments": 0
     },
     "extra": {
-      "feed": "Google News — GLP-1",
+      "feed": "Google News — cardiometabolic",
       "page_fetched": true
     },
     "collected_at": "2026-12-22T17:09:18+00:00",
     "triage": {
       "score": 6.0,
       "category": "research",
-      "author_type": "media",
+      "author_type": "organisation",
       "duplicate": false,
-      "reason": "Cohort finding semaglutide mortality benefit in congenital heart disease with T2DM",
-      "at": "2026-12-22T17:09:40+00:00"
+      "reason": "Nature cohort on anthropometric criteria and cardiometabolic disease incidence",
+      "at": "2026-12-22T20:08:47+00:00"
     }
   },
   {
-    "id": "rss:bc7a4937da40785f",
+    "id": "rss:51d404a77563d749",
     "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVnNuNVpnc3RsMzlCRnUxRWlWY0k3ZUc5Q2NTUTlleHI2TU54elM1Qm9VQkVnbXVQcU53M0V2M2RQM0EyS1VLYUZDQ0ozQk9DMXl6ZXljS05XUzdOVnlabWFZVjBGVjlmZ3BaeG9sTkN4RThIVjJreDd4eE4zZmRSRmVYc2dQclBJSTlFbUxCcTNCTk9QS2hJaVIwYUpCQVp4RmhpWjNB?oc=5",
-    "title": "Urinary Fetuin-A Identifies Residual Risk and Predicts Kidney Outcomes",
-    "text": "Urinary Fetuin-A Identifies Residual Risk and Predicts Kidney Outcomes DocWireNews",
-    "author_name": "DocWireNews",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-22T16:30:49+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — kidney disease"
-    },
-    "collected_at": "2026-12-22T17:09:18+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "research",
-      "author_type": "media",
-      "duplicate": false,
-      "reason": "Urinary fetuin-A biomarker study predicting kidney outcomes, notable new study",
-      "at": "2026-12-22T17:09:40+00:00"
-    }
-  },
-  {
-    "id": "rss:b9638fef83ba257e",
-    "source": "rss",
-    "url": "https://link.springer.com/article/10.1007/s00125-026-06937-6",
-    "title": "Adjustment of body composition measurements identifies differences in fat mass and fat-free mass across diabetes types and novel subtypes",
-    "text": "Aims/hypothesis",
-    "author_name": "Diabetologia",
+    "url": "https://jamanetwork.com/journals/jama/fullarticle/2857211",
+    "title": "Dapagliflozin and Acute Kidney Injury After Cardiac Surgery",
+    "text": "To the Editor A recent trial reported that perioperative dapagliflozin reduced acute kidney injury (AKI) after elective cardiac surgery (28% vs 52%; relative risk, 0.54). I am concerned that this conclusion, and the recommendation to prescribe dapagliflozin for renoprotection, rests entirely on the urine output component of the Kidney Disease: Improving Global Outcomes (KDIGO) definition, unsupported by any measure of parenchymal injury.",
+    "author_name": "JAMA",
     "author_handle": "",
     "author_url": "",
     "author_headline": "",
@@ -75,16 +46,16 @@
       "comments": 0
     },
     "extra": {
-      "feed": "Diabetologia"
+      "feed": "JAMA"
     },
-    "collected_at": "2026-12-22T17:09:18+00:00",
+    "collected_at": "2026-12-22T20:08:37+00:00",
     "triage": {
       "score": 6.0,
       "category": "research",
-      "author_type": "organisation",
+      "author_type": "person",
       "duplicate": false,
-      "reason": "Diabetologia study on body composition across diabetes subtypes",
-      "at": "2026-12-22T17:09:40+00:00"
+      "reason": "Expert letter questioning SGLT2 kidney-protection claims after cardiac surgery",
+      "at": "2026-12-22T20:08:56+00:00"
     }
   },
   {
@@ -112,37 +83,37 @@
       "category": "research",
       "author_type": "organisation",
       "duplicate": false,
-      "reason": "Umbrella review linking environmental factors to diabetes risk",
-      "at": "2026-12-22T17:09:40+00:00"
+      "reason": "Diabetologia umbrella review of climate and diabetes links",
+      "at": "2026-12-22T20:08:47+00:00"
     }
   },
   {
-    "id": "rss:6fbdd8e4ff86af8a",
+    "id": "rss:d8457fcce4705341",
     "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE92Mkpxc1huRGJxVVRPXzMzX1BkTGEtRjJOdXlORmJYYXRkWjBoYnVlUlJJaGE1RjdTWFNXcml0UmNPUXBiX3p5WVdTc1BoOEZIa3gteGRuT2liWmVyRHdN?oc=5",
-    "title": "Association of the EASO extended anthropometric criterion and waist-to-height ratio with incident cardiometabolic disease in Spanish adults",
-    "text": "Association of the EASO extended anthropometric criterion and waist-to-height ratio with incident cardiometabolic disease in Spanish adults Nature",
-    "author_name": "Nature",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQY3lXYy1vdTgtZFdNZnRhZnNkdHMyQ2VFY3BQVTVzeV95aUNkeGRsME1OcEJPaDlxUGRmZHhmdjM2eVhvR2tKV2RBYVJZUncxR2JaSVJtQUNldVpiam8zbFJINVZXWXNINnBFMjQwSHVCcnpuc09rdXJfQjJTbkcycC05VjZ6aFZQNHlOS2lHSlU?oc=5",
+    "title": "Obesity May Be Linked to Worse Outcomes With LA CAB/RPV in HIV-1",
+    "text": "Obesity May Be Linked to Worse Outcomes With LA CAB/RPV in HIV-1 Infectious Disease Advisor",
+    "author_name": "Infectious Disease Advisor",
     "author_handle": "",
     "author_url": "",
     "author_headline": "",
-    "published_at": "2026-12-22T15:18:32+00:00",
+    "published_at": "2026-12-22T05:00:00+00:00",
     "metrics": {
       "likes": 0,
       "reposts": 0,
       "comments": 0
     },
     "extra": {
-      "feed": "Google News — cardiometabolic"
+      "feed": "Google News — obesity"
     },
-    "collected_at": "2026-12-22T17:09:18+00:00",
+    "collected_at": "2026-12-22T20:08:37+00:00",
     "triage": {
       "score": 6.0,
       "category": "research",
-      "author_type": "organisation",
+      "author_type": "media",
       "duplicate": false,
-      "reason": "Spanish cohort on obesity criteria and cardiometabolic disease incidence",
-      "at": "2026-12-22T17:09:47+00:00"
+      "reason": "Obesity linked to worse LA CAB/RPV outcomes in HIV; relevant obesity angle",
+      "at": "2026-12-22T20:08:47+00:00"
     }
   }
 ]

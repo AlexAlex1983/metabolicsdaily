@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-22-semaglutide-linked-to-lower-mortality-than-dpp-4-inhibitors-in-adults",
+  "headline": "Semaglutide linked to lower mortality than DPP-4 inhibitors in adults with congenital heart disease and type 2 diabetes",
+  "seo_title": "Semaglutide and lower mortality in adult congenital heart disease",
+  "dek": "A retrospective study found semaglutide initiation was associated with fewer deaths, hospitalisations and emergency visits than DPP-4 inhibitors in adults with congenital heart disease and type 2 diabetes.",
+  "body": "Starting semaglutide was associated with fewer emergency department (ED) visits, less hospitalisation and lower all-cause mortality than starting a dipeptidyl peptidase-4 (DPP-4) inhibitor among adults with congenital heart disease (ACHD) and type 2 diabetes, according to a study published in The American Journal of Cardiology.\n\nThe investigators noted that type 2 diabetes is increasingly common in patients with ACHD, yet this group is often excluded from cardiovascular outcome trials, leaving the effects of semaglutide undetermined. They ran a new-user, active-comparator retrospective study covering December 2017 to December 2025, including patients who started semaglutide (n=2,385) or a DPP-4 inhibitor (n=2,889). One-to-one propensity score matching produced 1,422 pairs, followed for three years. In the semaglutide group the mean age was 63.3 years, 43% were women and 72% were White.\n\nSemaglutide was associated with fewer ED visits (35% vs 43%; hazard ratio [HR] 0.85; 95% CI 0.75-0.96), less hospitalisation (40% vs 55%; HR 0.68; 95% CI 0.61-0.76) and lower all-cause mortality (7% vs 12%; HR 0.66; 95% CI 0.51-0.85). These results were significant at one, three and five years and in all sensitivity analyses.\n\nSemaglutide was also associated with fewer major adverse cardiovascular events (12.0% vs 19.4%; HR 0.71), less heart failure (6.9% vs 10.6%; HR 0.74) and fewer strokes (3.9% vs 6.9%; HR 0.65). There was no association with arrhythmia (HR 0.99) or acute myocardial infarction (HR 0.97). The associations for these outcomes were null at one year, significant at three and five years, and did not persist after restricting body mass index to 20-45 kg/m².\n\nThe limitations listed include the observational design, the use of electronic health record data, an inability to determine adherence, dose or duration of therapy, unbalanced and differentially recorded BMI after matching, and congenital diagnoses derived from administrative codes without chart validation.",
+  "key_quote": "semaglutide was associated with lower 3-year all-cause mortality, hospitalization, and emergency department use",
+  "tags": [
+    "type-2",
+    "glp-1",
+    "cardiometabolic",
+    "diabetes",
+    "therapeutics"
+  ],
+  "people": [],
+  "for_patients": "A large records-based study found that adults with congenital heart disease and type 2 diabetes who started semaglutide had fewer deaths and hospital stays than those who started another diabetes medicine. The design cannot prove semaglutide was the cause.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-22T20:09:29+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.infectiousdiseaseadvisor.com/news/semaglutide-lower-mortality-adult-congenital-heart-disease-diabetes/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:fe42afc2f34cdc9f",
+    "source": "rss",
+    "url": "https://www.infectiousdiseaseadvisor.com/news/semaglutide-lower-mortality-adult-congenital-heart-disease-diabetes/",
+    "title": "Semaglutide Linked to Lower Mortality in Adult Congenital Heart Disease With T2DM",
+    "author_name": "Infectious Disease Advisor",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-22T05:00:00+00:00",
+    "extra": {
+      "feed": "Google News — GLP-1",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

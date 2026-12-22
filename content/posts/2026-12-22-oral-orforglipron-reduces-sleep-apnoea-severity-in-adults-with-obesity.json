@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-22-oral-orforglipron-reduces-sleep-apnoea-severity-in-adults-with-obesity",
+  "headline": "Oral orforglipron reduces sleep apnoea severity in adults with obesity in two phase 3 trials",
+  "seo_title": "Orforglipron cuts sleep apnoea severity in phase 3 trials",
+  "dek": "Two 52-week ATTAIN-OSA trials in JAMA found once-daily oral orforglipron lowered the apnoea-hypopnoea index versus placebo, with or without positive airway pressure therapy.",
+  "body": "Once-daily oral orforglipron (Foundayo; Eli Lilly) significantly reduced the severity of moderate to severe obstructive sleep apnoea compared with placebo in adults with obesity or overweight, according to two phase 3 randomised trials published in JAMA, as reported by Pharmacy Times.\n\nThe 52-week, double-blind ATTAIN-OSA trials enrolled 363 patients not using positive airway pressure (PAP) therapy (trial 1) and 349 patients who had used PAP for at least 3 months and planned to continue (trial 2). Participants had a body mass index of 27 or higher and an apnoea-hypopnoea index (AHI) of at least 15 events per hour. People with type 1 or type 2 diabetes were excluded.\n\nUnder the primary treatment regimen estimand, AHI fell by about 17.8 events per hour with orforglipron versus 4.5 with placebo in trial 1, and by 17.3 versus 5.3 in trial 2. Body weight fell by about 10.4% versus 2.2% in trial 1 and 10.7% versus 1.1% in trial 2. Six of seven key secondary end points favoured orforglipron; patient-reported sleep-related impairment did not reach significance in the pooled analysis (P = .07).\n\nGastrointestinal adverse events occurred in 68.0% versus 37.4% of patients in trial 1 and 70.6% versus 36.6% in trial 2, and were generally mild to moderate. Discontinuation because of adverse events was 12.2% versus 3.8% in trial 1 and 6.8% versus 0.6% in trial 2. No thyroid malignancies or adjudication-confirmed pancreatitis cases were reported.\n\nCorresponding author Atul Malhotra, of University of California San Diego Health, said the study compared medication with placebo rather than with CPAP.",
+  "key_quote": "The drug was better than a placebo but does not replace the need for CPAP.",
+  "tags": [
+    "obesity",
+    "glp-1",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [
+    "Atul Malhotra"
+  ],
+  "for_patients": "In two year-long trials, a once-daily pill, orforglipron, reduced sleep apnoea severity more than placebo in adults with overweight or obesity, including people who also used PAP therapy. Nausea, diarrhoea and constipation were common side effects.",
+  "category": "approvals",
+  "score": 6.0,
+  "created_at": "2026-12-22T20:09:17+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.pharmacytimes.com/view/orforglipron-reduces-sleep-apnea-severity-in-adults-with-obesity"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:9f7800ff2b250daa",
+    "source": "rss",
+    "url": "https://www.pharmacytimes.com/view/orforglipron-reduces-sleep-apnea-severity-in-adults-with-obesity",
+    "title": "Orforglipron Reduces Sleep Apnea Severity in Adults With Obesity",
+    "author_name": "Pharmacy Times",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-22T19:07:28+00:00",
+    "extra": {
+      "feed": "Google News — obesity",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
