@@ -589,5 +589,17 @@
     "kind": "none",
     "v": 1,
     "at": "2026-12-21T15:00:26+00:00"
+  },
+  "2026-12-22-bioage-s-oral-bge-102-lowers-inflammation-markers-in-phase-2-trial-in": {
+    "kind": "readout",
+    "body": "BioAge Labs",
+    "subject": "QUELL-CV",
+    "condition": "obesity",
+    "country": "",
+    "outcome": "met primary endpoint",
+    "date": "2026-12-22",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-22T16:30:20+00:00"
   }
 }
