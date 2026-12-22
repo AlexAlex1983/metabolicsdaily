@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-22-obesity-among-post-9-11-us-veterans-rose-from-22-2-to-47-over-15-years",
+  "headline": "Obesity among post-9/11 US veterans rose from 22.2% to 47% over 15 years, cohort study finds",
+  "seo_title": "Obesity in post-9/11 US veterans rose to 47%, study finds",
+  "dek": "A Millennium Cohort Study analysis reports steep rises in obesity, diabetes and hypertension among post-9/11 veterans, alongside a fall in smoking.",
+  "body": "Obesity prevalence among post-9/11 US veterans rose from 22.2% to 47% over a 15-year period, according to an analysis of the Millennium Cohort Study published this month in Preventive Medicine.\n\nThe study was led by Claire Kolaja, an epidemiologist at the Naval Health Research Center in San Diego, and sponsored by the Department of Veterans Affairs and the Department of Defense. It analysed data from 43,769 participants and examined cardiovascular risk factors including smoking, diabetes, hypertension and obesity. The researchers also tracked conditions such as stroke, heart attack and coronary heart disease.\n\nDiabetes prevalence rose from 1.6% to 7%, an increase of more than fourfold. Hypertension rose from 9% to 23.5%, and the prevalence of cardiovascular conditions rose from 0.8% to 3%. Cigarette smoking fell from 19.6% to 12.1% over the same period.\n\nThe average age at enrolment was 37.2 years. About 73% of participants were men, and about half had been deployed during their military service.\n\nThe authors wrote that the transition out of the military \"may also result in suboptimal cardiovascular health as physical activity levels potentially decline in the absence of strict military fitness requirements\". They concluded that programmes for veterans moving to civilian life should consider weight management and healthy lifestyle factors related to cardiovascular disease prevention.",
+  "key_quote": "Treatment and intervention programs targeted toward veterans transitioning to civilian life should consider weight management and healthy lifestyle factors related to CVD prevention",
+  "tags": [
+    "obesity",
+    "diabetes",
+    "cardiometabolic",
+    "primary-care"
+  ],
+  "people": [
+    "Claire Kolaja"
+  ],
+  "for_patients": "A large US study of post-9/11 veterans found that obesity, diabetes and high blood pressure became much more common over 15 years, while smoking fell. The researchers say weight management should be part of support for veterans leaving the military.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-22T14:29:49+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.military.com/half-of-post-911-veterans-have-obesity-says-study-44000-participants"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:ec7092cf50f35c7a",
+    "source": "rss",
+    "url": "https://www.military.com/half-of-post-911-veterans-have-obesity-says-study-44000-participants",
+    "title": "Obesity Among Post-9/11 Veterans Doubled to 47% as Diabetes and Blood Pressure Climbed, VA-DOD Study Finds",
+    "author_name": "Military.com",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-22T10:00:16+00:00",
+    "extra": {
+      "feed": "Google News — obesity",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

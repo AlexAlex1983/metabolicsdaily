@@ -1,16 +1,5 @@
 [
   {
-    "at": "2026-12-08T14:28:36+00:00",
-    "id": "rss:d475fdda34c69519",
-    "kind": "thin",
-    "score": 7.0,
-    "source": "rss",
-    "author": "BioPharma Dive",
-    "title": "Most seniors still don’t know about Medicare’s GLP-1 pilot, survey finds",
-    "url": "https://www.biopharmadive.com/news/medicare-glp1-bridge-program-wegovy-zepbound-foundayo/876528/",
-    "why": "source too thin (16 words of text)"
-  },
-  {
     "at": "2026-12-08T17:08:43+00:00",
     "id": "rss:b4ac0a448f8010aa",
     "kind": "thin",
@@ -1175,5 +1164,27 @@
     "title": "Zealand Pharma's dasiglucagon gets new chance at FDA approval",
     "url": "https://medwatch.com/News/Pharma___Biotech/article19949276.ece",
     "why": "writer: Paywalled teaser; only headline and standfirst, no substantive facts."
+  },
+  {
+    "at": "2026-12-22T14:28:58+00:00",
+    "id": "rss:0797b151239f4cbb",
+    "kind": "thin",
+    "score": 7.0,
+    "source": "rss",
+    "author": "Journal of Hepatology (2026)",
+    "title": "PNPLA3, HSD17B13, and TM6SF2 variants and the response to tirzepatide in patients with MASH: Post-hoc analysis from SYNERGY-NASH",
+    "url": "https://www.journal-of-hepatology.eu/article/S0168-8278(26)03163-6/fulltext?rss=yes",
+    "why": "source too thin (52 words of text)"
+  },
+  {
+    "at": "2026-12-22T14:28:59+00:00",
+    "id": "rss:d6b0eb325a41e9dd",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "News-Medical",
+    "title": "Body-fat checks triple obesity estimates across eight countries",
+    "url": "https://www.news-medical.net/news/20261222/Body-fat-checks-triple-obesity-estimates-across-eight-countries.aspx",
+    "why": "source too thin (11 words of text)"
   }
 ]

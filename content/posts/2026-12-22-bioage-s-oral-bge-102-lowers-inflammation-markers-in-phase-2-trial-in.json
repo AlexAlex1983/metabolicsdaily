@@ -1,0 +1,43 @@
+{
+  "slug": "2026-12-22-bioage-s-oral-bge-102-lowers-inflammation-markers-in-phase-2-trial-in",
+  "headline": "BioAge's oral BGE-102 lowers inflammation markers in Phase 2 trial in adults with obesity",
+  "seo_title": "BGE-102 cuts inflammation markers in Phase 2 obesity trial",
+  "dek": "BioAge Labs said all three doses of BGE-102 met the primary endpoint in the Phase 2 QUELL-CV trial, reducing hsCRP and IL-6 against placebo at Week 12.",
+  "body": "BioAge Labs (NASDAQ: BIOA) reported that all three doses of its investigational drug BGE-102 met the primary endpoint in the Phase 2 QUELL-CV trial. The trial tested the drug against placebo over 12 weeks in 156 adults with obesity, elevated systemic inflammation and at least one additional cardiovascular risk factor.\n\nAt Week 12, median high-sensitivity C-reactive protein (hsCRP) fell by 71–78% across the three BGE-102 doses, compared with a 10% reduction on placebo. Median interleukin-6 (IL-6) levels declined by 58–63% with BGE-102, against a 2% increase with placebo.\n\nThe company also reported that no serious or severe adverse events, and no treatment discontinuations due to adverse events, occurred through Week 12.\n\nBioAge plans to release additional QUELL-CV findings and to identify another inflammatory disease indication in 2027. Topline results from its Phase 2 QUELL-DME trial are expected in the second half of that year.\n\nShares in the longevity-focused biotech climbed on Monday after the announcement, according to the report. The source describes BGE-102 as an experimental oral drug.",
+  "key_quote": "all three doses of its investigational drug BGE-102 met the primary endpoint in the Phase 2 QUELL-CV trial",
+  "tags": [
+    "obesity",
+    "cardiometabolic",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [],
+  "for_patients": "An experimental oral drug, BGE-102, lowered blood markers of inflammation more than placebo over 12 weeks in a trial of 156 adults with obesity and heart-risk factors. It is still being tested and is not an approved treatment.",
+  "category": "approvals",
+  "score": 6.0,
+  "created_at": "2026-12-22T14:29:33+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://grafa.com/en/news/united-states/bioage-bge-102-phase-2-quell-cv-inflammation-results"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:f232efafa45c8e84",
+    "source": "rss",
+    "url": "https://grafa.com/en/news/united-states/bioage-bge-102-phase-2-quell-cv-inflammation-results",
+    "title": "BioAge Reports Positive Phase 2 Results for BGE-102",
+    "author_name": "grafa.com",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-22T12:39:53+00:00",
+    "extra": {
+      "feed": "Google News — metabolic trial results",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

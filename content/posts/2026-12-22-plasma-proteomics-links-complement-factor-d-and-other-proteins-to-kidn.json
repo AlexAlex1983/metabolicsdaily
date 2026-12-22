@@ -1,0 +1,51 @@
+{
+  "slug": "2026-12-22-plasma-proteomics-links-complement-factor-d-and-other-proteins-to-kidn",
+  "headline": "Plasma proteomics links complement factor D and other proteins to kidney function in KORA FF4",
+  "seo_title": "Plasma proteins linked to kidney function in KORA FF4",
+  "dek": "A proteomic analysis of 1,803 participants found proteins associated with three eGFR measures, with complement factor D showing the strongest association across all of them.",
+  "body": "A study in Diabetes, Obesity & Metabolism has profiled plasma proteins in relation to kidney function, combining an observational analysis with bidirectional two-sample Mendelian randomisation.\n\nThe researchers included 1,803 participants from the cross-sectional KORA FF4 study, based on the Cooperative Health Research in the Region of Augsburg. Of these, 157 had chronic kidney disease (CKD) and 1,646 did not. Using untargeted liquid chromatography-tandem mass spectrometry, they measured 842 proteins and tested their associations with three estimated glomerular filtration rate (eGFR) outcomes: eGFR based on creatinine (eGFRcr), on cystatin-C (eGFRcc) and a combined measure (eGFRcrcc). Multivariable linear regression was used, with a false discovery rate threshold of 0.05.\n\nIn the basic models, 25, 165 and 46 proteins were significantly associated with eGFRcr, eGFRcc and eGFRcrcc respectively. In the full models, the numbers were 22, 81 and 23. Complement factor D (CFAD) showed the strongest association with all three measures. Ten proteins overlapped across all models and eGFR measures, and two of these were identified as novel biomarkers.\n\nEnrichment analyses pointed to the complement activation cascade and immune response as key contributors to CKD. Reverse Mendelian randomisation suggested a potential causal association of kidney function with all outcomes and identified seven proteins, including CFAD and beta-2-microglobulin.\n\nThe authors concluded that proteomic profiling revealed distinct signatures across eGFR measures and offers candidate biomarkers that require external validation.",
+  "key_quote": "Enrichment analyses highlighted the complement activation cascade and immune response as key contributors to CKD.",
+  "tags": [
+    "ckd",
+    "kidney",
+    "diagnostics",
+    "cardiometabolic"
+  ],
+  "people": [
+    "Esienanwan Esien Efiong",
+    "Homa Bazireh",
+    "Jiefei Niu"
+  ],
+  "for_patients": "Researchers measured hundreds of blood proteins in about 1,800 people and found several linked to how well the kidneys work. These are candidate markers that still need to be confirmed in other studies.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-22T14:29:22+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43224843/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43224843",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43224843/",
+    "title": "Plasma Proteomic Signature of Kidney Function in KORA FF4: An Observational and Bidirectional Two-Sample Mendelian Randomisation Study.",
+    "author_name": "Esienanwan Esien Efiong, Homa Bazireh, Jiefei Niu et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-21T00:00:00+00:00",
+    "extra": {
+      "journal": "Diabetes, obesity & metabolism",
+      "doi": "10.1111/dom.71704",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Esienanwan Esien Efiong"
+    }
+  },
+  "status": "ready"
+}

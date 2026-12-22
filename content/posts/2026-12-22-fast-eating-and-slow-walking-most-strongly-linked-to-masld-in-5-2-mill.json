@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-22-fast-eating-and-slow-walking-most-strongly-linked-to-masld-in-5-2-mill",
+  "headline": "Fast eating and slow walking most strongly linked to MASLD in 5.2 million Japanese adults",
+  "seo_title": "Fast eating, slow walking linked to MASLD in 5.2m adults",
+  "dek": "A cross-sectional analysis of Japanese health-screening data found all six unhealthy behaviours studied were associated with MASLD, with eating speed and walking speed showing the strongest links.",
+  "body": "A cross-sectional study of 5,199,213 Japanese adults aged 18–75 years has examined which lifestyle behaviours are most strongly associated with metabolic dysfunction-associated steatotic liver disease (MASLD). The work, drawn from the Japan Medical Data Center health-screening database, was published in a Nature Portfolio journal.\n\nThe researchers evaluated six modifiable behaviours: regular exercise, daily physical activity, walking speed, eating speed, late-night eating and skipping breakfast. They used multivariable logistic regression and Bayesian network analysis, stratifying by sex and age group. MASLD was defined using steatotic liver disease based on the fatty liver index and/or a claims-based fatty liver diagnosis, together with cardiometabolic and alcohol criteria. It affected 771,294 individuals.\n\nAll six unhealthy behaviours were associated with MASLD. In the primary age- and sex-adjusted analysis, fast eating (odds ratio 1.71) and slow walking (odds ratio 1.51) showed the strongest associations.\n\nThe authors also ran model-based hypothetical simulations, which they stressed do not represent causal intervention effects. Setting individual unhealthy behaviours to healthy produced model-predicted changes of up to 12.8 percentage points. The largest point estimates were seen for eating speed in men and walking speed in women.\n\nThe authors said current guidelines recommend dietary modification and increased physical activity as first-line strategies for MASLD but offer limited guidance on which behaviours to prioritise when counselling individuals.",
+  "key_quote": "In model-based hypothetical simulations, which do not represent causal intervention effects, setting individual unhealthy behaviors to healthy yielded model-predicted changes, including decreases of up to 12.8 percentage points.",
+  "tags": [
+    "masld",
+    "liver",
+    "nutrition",
+    "ai",
+    "screening"
+  ],
+  "people": [],
+  "for_patients": "A large Japanese study found that eating quickly and walking slowly were the habits most strongly linked to fatty liver disease (MASLD). The study shows an association only and does not prove that changing these habits prevents the disease.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-22T14:29:11+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.nature.com/articles/s41746-026-03719-7"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:86ccb4216ecda940",
+    "source": "rss",
+    "url": "https://www.nature.com/articles/s41746-026-03719-7",
+    "title": "Profile-specific Bayesian network prioritization of lifestyle behaviors associated with MASLD in 5.2 million adults",
+    "author_name": "Nature",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-21T19:07:43+00:00",
+    "extra": {
+      "feed": "Google News — liver disease",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
