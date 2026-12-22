@@ -1,0 +1,55 @@
+{
+  "slug": "2026-12-22-liraglutide-lowers-hba1c-and-weight-in-type-2-diabetes-but-shows-no-cl",
+  "headline": "Liraglutide lowers HbA1c and weight in type 2 diabetes but shows no clear eGFR benefit, meta-analysis finds",
+  "seo_title": "Liraglutide in type 2 diabetes: HbA1c, weight and kidney outcomes",
+  "dek": "A meta-analysis of five randomised trials found liraglutide improved glycaemic control and body weight, with a preliminary albuminuria signal but no significant change in eGFR.",
+  "body": "A systematic review and meta-analysis published in Endocrinology, Diabetes & Metabolism has assessed the effects of liraglutide, a GLP-1 receptor agonist, on renal function, glycaemic control and cardiovascular risk factors in adults with type 2 diabetes. The authors, led by Vivyan Habib, Muhammad Saad Masaud and Muhammad Usama Waseem, examined liraglutide added to standard therapy.\n\nThe researchers searched PubMed, Embase and ClinicalTrials.gov from inception to April 2026 for randomised controlled trials comparing liraglutide with placebo or usual care. Five trials involving 430 participants (217 on liraglutide, 213 controls) were included. The primary outcomes were estimated glomerular filtration rate (eGFR) and urinary albumin-to-creatinine ratio (UACR).\n\nLiraglutide did not significantly affect eGFR (mean difference -2.66 mL/min/1.73 m2, 95% CI -7.06 to 1.73). UACR fell by a mean of 119.30 mg/g (95% CI -190.44 to -48.16), although this was based on a single trial. HbA1c fell by 0.66 percentage points (95% CI -1.19 to -0.14) and body weight by 1.61 kg (95% CI -2.93 to -0.30). Changes in BMI and systolic blood pressure were not significant.\n\nLiraglutide increased the likelihood of reaching an HbA1c below 7% (RR 2.68, 95% CI 1.85-3.89). It was also associated with more treatment discontinuations due to adverse events (RR 4.87, 95% CI 1.81-13.11). Hypoglycaemia risk was comparable between groups.\n\nThe authors concluded that liraglutide improves glycaemic control and reduces body weight, with a preliminary signal of reduced albuminuria but no significant improvement in eGFR or systolic blood pressure. They said larger, longer-term trials are needed to establish its renal benefits and safety.",
+  "key_quote": "Liraglutide improves glycaemic control and reduces body weight in T2DM, with a preliminary signal of reduced albuminuria but no significant improvement in eGFR or SBP.",
+  "tags": [
+    "type-2",
+    "diabetes",
+    "glp-1",
+    "kidney",
+    "trial"
+  ],
+  "people": [
+    "Vivyan Habib",
+    "Muhammad Saad Masaud",
+    "Muhammad Usama Waseem"
+  ],
+  "for_patients": "A pooled analysis of five trials in adults with type 2 diabetes found liraglutide lowered blood sugar and body weight. Kidney function did not clearly improve, and more people stopped treatment because of side effects. The authors say longer studies are needed.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-22T05:09:58+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43213322/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43213322",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43213322/",
+    "title": "Role of Liraglutide on Vascular Perfusion and Cardiac Function in Type 2 Diabetes Mellitus: A Systematic Review and Meta-Analysis.",
+    "author_name": "Vivyan Habib, Muhammad Saad Masaud, Muhammad Usama Waseem et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2027-01-01T00:00:00+00:00",
+    "extra": {
+      "journal": "Endocrinology, diabetes & metabolism",
+      "doi": "10.1002/edm2.70404",
+      "pub_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis",
+        "Review"
+      ],
+      "first_author": "Vivyan Habib"
+    }
+  },
+  "status": "ready"
+}

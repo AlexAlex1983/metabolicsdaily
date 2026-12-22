@@ -1,0 +1,53 @@
+{
+  "slug": "2026-12-22-review-proposes-phenotype-guided-framework-for-hfpef-in-type-2-diabete",
+  "headline": "Review proposes phenotype-guided framework for HFpEF in type 2 diabetes outpatient care",
+  "seo_title": "HFpEF in type 2 diabetes: Lancet review framework",
+  "dek": "A Lancet Diabetes & Endocrinology review sets out biological links between type 2 diabetes and HFpEF and proposes a framework for identifying and managing at-risk people in diabetes clinics.",
+  "body": "A Review in The Lancet Diabetes & Endocrinology by Angelo Avogaro, Marco Zuin, Giovanni Targher and colleagues examines heart failure with preserved ejection fraction (HFpEF) in people with type 2 diabetes, with a focus on management in the diabetes outpatient clinic.\n\nThe authors describe HFpEF as the cardiac manifestation of a broader cardiovascular-kidney-metabolic disorder. According to the review, chronic hyperglycaemia, insulin resistance, low-grade inflammation, coronary microvascular dysfunction, visceral and cardiac adiposity, kidney disease, metabolic dysfunction-associated steatotic liver disease and alterations in the gut microbiome interact across organs. Together, they promote myocardial stiffness, impaired relaxation and reduced functional reserve, even when left ventricular ejection fraction is preserved.\n\nThe review states that these processes can drive a continuum of long-term complications, from metabolic susceptibility and subclinical multisystem injury to overt, symptomatic HFpEF. Early diagnosis remains challenging, the authors write, because symptoms often overlap with those of obesity, kidney disease and pulmonary disease, and because conventional cardiac biomarkers and diagnostic algorithms have important limitations in people with type 2 diabetes.\n\nThe authors examine the biological pathways linking the two conditions and propose a clinically oriented framework for identifying at-risk individuals, defining dominant phenotypes and aligning treatment within diabetes outpatient management. They conclude that moving beyond a uniform, syndrome-based approach towards earlier, phenotype-guided care, with closer integration of diabetology and cardiology, could improve prevention and management across the cardiovascular-kidney-metabolic continuum.",
+  "key_quote": "Moving beyond a uniform syndrome-based approach toward earlier, phenotype-guided care and closer integration of diabetology and cardiology could improve prevention and management",
+  "tags": [
+    "type-2",
+    "cardiometabolic",
+    "kidney",
+    "masld",
+    "diagnostics"
+  ],
+  "people": [
+    "Angelo Avogaro",
+    "Marco Zuin",
+    "Giovanni Targher"
+  ],
+  "for_patients": "A review of the research explains how type 2 diabetes can lead to a form of heart failure in which the heart muscle becomes stiff. It argues that earlier detection and closer teamwork between diabetes and heart specialists could improve care.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-22T05:09:20+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43223209/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43223209",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43223209/",
+    "title": "Heart failure with preserved ejection fraction in type 2 diabetes: management in the diabetes outpatient clinic.",
+    "author_name": "Angelo Avogaro, Marco Zuin, Giovanni Targher et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-21T00:00:00+00:00",
+    "extra": {
+      "journal": "The lancet. Diabetes & endocrinology",
+      "doi": "10.1016/S2213-8587(26)00299-8",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "first_author": "Angelo Avogaro"
+    }
+  },
+  "status": "ready"
+}

@@ -1,0 +1,55 @@
+{
+  "slug": "2026-12-22-immune-checkpoint-inhibitors-linked-to-roughly-ninefold-higher-odds-of",
+  "headline": "Immune checkpoint inhibitors linked to roughly ninefold higher odds of immune-mediated diabetes in trial meta-analysis",
+  "seo_title": "Checkpoint inhibitors and immune-mediated diabetes: meta-analysis",
+  "dek": "A meta-analysis of randomised trials found immune checkpoint inhibitor regimens were associated with markedly higher odds of immune-mediated diabetes, with smaller increases in general hyperglycaemia.",
+  "body": "A systematic review and meta-analysis of randomised trials has found that regimens containing immune checkpoint inhibitors (ICIs) are associated with higher odds of immune-mediated diabetes than non-ICI controls. The study was published in Diabetes/Metabolism Research and Reviews.\n\nThe authors, led by Yanqiu Zhang, Qiao Ren and Ye Zhou, noted that ICIs can cause dysglycaemia ranging from nonspecific hyperglycaemia to rare insulin-deficient diabetes, and that inconsistent adverse event reporting makes these outcomes hard to tell apart. They searched PubMed/MEDLINE, Embase, CENTRAL and Web of Science through 1 September 2026 for parallel-group randomised trials comparing ICI-containing regimens with non-ICI controls.\n\nOf 169 randomised comparisons involving 91,773 participants, 71 contributed to the primary analysis of trial-reported ICI-associated type 1 or immune-mediated diabetes. ICI regimens were associated with increased odds of this outcome (OR 9.05, 95% CI 5.09-17.87), equivalent to 7.21 additional cases per 1000 participants (95% CI 5.45-9.11). Diabetic ketoacidosis was also more common (OR 9.12, 95% CI 3.24-38.09).\n\nRelative increases were smaller for all-grade hyperglycaemia (RR 1.26, 95% CI 1.07-1.48) and grade 3 or higher hyperglycaemia (RR 1.39, 95% CI 1.07-1.79). Alternative rare-event models gave lower point estimates for immune-mediated diabetes but showed the same direction of association.\n\nThe authors concluded that randomised evidence supports a distinct, uncommon ICI-associated insulin-deficient diabetes signal that should not be conflated with general hyperglycaemia. They noted that the magnitude of the association depended on the rare-event model used.",
+  "key_quote": "Randomised evidence supports a distinct, uncommon ICI-associated insulin-deficient diabetes signal that should not be conflated with general hyperglycaemia.",
+  "tags": [
+    "diabetes",
+    "type-1",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [
+    "Yanqiu Zhang",
+    "Qiao Ren",
+    "Ye Zhou"
+  ],
+  "for_patients": "",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-22T05:09:48+00:00",
+  "checker": {
+    "pass": true,
+    "issues": [],
+    "note": "patient box removed by fact-check"
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43216143/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43216143",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43216143/",
+    "title": "Dysglycemia With Immune Checkpoint Inhibitors: A Systematic Review and Meta-Analysis of Randomised Trials Differentiating Hyperglycemia and Immune-Mediated Diabetes.",
+    "author_name": "Yanqiu Zhang, Qiao Ren, Ye Zhou et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2027-01-01T00:00:00+00:00",
+    "extra": {
+      "journal": "Diabetes/metabolism research and reviews",
+      "doi": "10.1002/dmrr.70260",
+      "pub_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis",
+        "Review"
+      ],
+      "first_author": "Yanqiu Zhang"
+    }
+  },
+  "status": "ready"
+}

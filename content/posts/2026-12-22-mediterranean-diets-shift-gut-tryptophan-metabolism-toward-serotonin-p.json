@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-22-mediterranean-diets-shift-gut-tryptophan-metabolism-toward-serotonin-p",
+  "headline": "Mediterranean diets shift gut tryptophan metabolism toward serotonin pathway in DIRECT-PLUS trial",
+  "seo_title": "Mediterranean diet shifts gut tryptophan metabolism: DIRECT-PLUS",
+  "dek": "In an 18-month trial of 294 adults with abdominal obesity or dyslipidemia, Mediterranean diets shifted faecal tryptophan metabolism toward the serotonin pathway, with responses linked to gut microbiome composition.",
+  "body": "A Mediterranean diet and a green-Mediterranean diet shifted gastrointestinal tryptophan metabolism toward the serotonin pathway, according to an analysis of the DIRECT-PLUS randomised controlled trial published in Gut Microbes.\n\nThe 18-month trial randomised 294 participants with abdominal obesity or dyslipidemia to healthy dietary guidelines, a Mediterranean diet (MED) or a green-Mediterranean diet (Green-MED). The researchers measured three aromatic amino acids and 50 derived metabolites using liquid chromatography-mass spectrometry. They characterised the gut microbiome by shotgun metagenomics and assessed outcomes with MRI, serum biomarkers and body adiposity at baseline, 6 and 18 months.\n\nAt baseline, overall microbial composition was associated with 32 metabolites. The three amino acids correlated with intrahepatic fat, C-reactive protein and triglycerides. Within tryptophan metabolism, kynurenine was associated with a less favourable metabolic profile, whereas catabolism toward the serotonin pathway was related to a more favourable one.\n\nBoth Mediterranean interventions shifted tryptophan metabolism toward the serotonin pathway. Exploratory mediation analyses supported a potential mediating role in BMI improvement. The shifts were also seen among participants who reported, for example, increased fibre and walnut intake or frequent Mankai consumption at 6 months.\n\nMicrobial composition appeared to modify the metabolic response. Enrichment of Oscillospiraceae and Lachnospiraceae species, including SGB4964 and SGB15229, was linked to larger serotonin-pathway shifts that remained significant through 18 months. Several uncharacterised Bacillota species genome bins were negatively associated with amino acids and metabolites linked to a less favourable cardiometabolic profile.\n\nThe authors concluded that the findings suggest a microbiome-modified, serotonin-directed shift in gastrointestinal tryptophan metabolism after Mediterranean dietary interventions, and that this warrants mechanistic validation.",
+  "key_quote": "our findings suggest a microbiome-modified, serotonin-directed shift in gastrointestinal tryptophan metabolism following Mediterranean dietary interventions",
+  "tags": [
+    "obesity",
+    "cardiometabolic",
+    "nutrition",
+    "trial"
+  ],
+  "people": [
+    "Omer Kamer",
+    "Ehud Rinott",
+    "Danyue Dong"
+  ],
+  "for_patients": "In an 18-month trial of adults with abdominal obesity or dyslipidemia, Mediterranean-style diets changed how the gut processes the amino acid tryptophan, in a pattern linked to a healthier metabolic profile. The authors say the mechanisms still need to be confirmed.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-22T05:10:10+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43221860/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43221860",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43221860/",
+    "title": "Mediterranean diets shift gastrointestinal tryptophan metabolism toward the serotonin pathway with responses linked to gut microbiome composition; insights from the DIRECT-PLUS trial.",
+    "author_name": "Omer Kamer, Ehud Rinott, Danyue Dong et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-31T00:00:00+00:00",
+    "extra": {
+      "journal": "Gut microbes",
+      "doi": "10.1080/19490976.2026.2779946",
+      "pub_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "first_author": "Omer Kamer"
+    }
+  },
+  "status": "ready"
+}

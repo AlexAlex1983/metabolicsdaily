@@ -1,0 +1,54 @@
+{
+  "slug": "2026-12-22-telemedicine-modestly-eases-depressive-symptoms-and-distress-in-diabet",
+  "headline": "Telemedicine modestly eases depressive symptoms and distress in diabetes, network meta-analysis finds",
+  "seo_title": "Telemedicine eases depression in diabetes: meta-analysis",
+  "dek": "A network meta-analysis of 19 randomised trials found telemedicine improved depressive symptoms and diabetes-related distress in adults with diabetes, though prediction intervals showed uncertainty in future settings.",
+  "body": "A systematic review and network meta-analysis published in the Journal of Medical Internet Research compared telemedicine delivery modalities for psychological distress in adults with diabetes. The authors, led by Jingxian Fang, Fang Huang and Qing Gu, searched seven databases for randomised controlled trials reporting validated psychological outcomes.\n\nNineteen trials with 2,892 participants were included. The network meta-analysis covered 18 trials (2,848 participants), because the single video trial, with 44 participants, could not form a stable node. Interventions were grouped by main delivery mechanism: telephone, mobile app, online training and video.\n\nTelemedicine significantly improved depressive symptoms compared with control (standardised mean difference [SMD] -0.32, 95% CI -0.53 to -0.11; 95% prediction interval -0.58 to -0.06). For the subset assessed with the Beck Depression Inventory, HADS depression subscale or PHQ-9, the SMD was -0.25 (95% CI -0.41 to -0.08), but the prediction interval (-0.55 to 0.06) crossed the null.\n\nDiabetes-related distress also improved on average (SMD -0.32, 95% CI -0.50 to -0.14). The prediction interval (-0.77 to 0.14) crossed the null, which the authors said means the true effect in some future settings could be null or even harmful.\n\nIn the network analysis, all three active interventions were superior to control, although certainty of evidence differed by node. Online training had the largest pooled point estimate (SMD -0.58, 95% CI -0.73 to -0.43; two trials).\n\nThe authors concluded that telemedicine can be a supplementary option where face-to-face mental health services are limited, with the choice of modality tailored to digital literacy, depression severity, comorbidity burden and patient preference. They suggested telephone support may be the most broadly applicable first-line adjunct in resource-limited settings. The protocol was registered with PROSPERO (CRD420251233353).",
+  "key_quote": "telemedicine can serve as a supplementary option when face-to-face mental health services are limited",
+  "tags": [
+    "diabetes",
+    "digital-health",
+    "trial",
+    "access"
+  ],
+  "people": [
+    "Jingxian Fang",
+    "Fang Huang",
+    "Qing Gu"
+  ],
+  "for_patients": "A review of 19 trials found that remote psychological support, such as by phone, app or online training, on average reduced depressive symptoms and diabetes-related distress in adults with diabetes. Results may differ in other settings.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-22T05:09:35+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43222532/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43222532",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43222532/",
+    "title": "Telemedicine Intervention for Diabetes-Related Psychological Distress: Systematic Review and Network Meta-Analysis of Randomized Controlled Trials.",
+    "author_name": "Jingxian Fang, Fang Huang, Qing Gu et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-21T00:00:00+00:00",
+    "extra": {
+      "journal": "Journal of medical Internet research",
+      "doi": "10.2196/100881",
+      "pub_types": [
+        "Journal Article",
+        "Network Meta-Analysis",
+        "Systematic Review",
+        "Review"
+      ],
+      "first_author": "Jingxian Fang"
+    }
+  },
+  "status": "ready"
+}
