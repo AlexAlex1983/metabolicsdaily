@@ -53,7 +53,7 @@ jobs:
           ACTION: ${{ github.event.inputs.action }}
           SLUG: ${{ github.event.inputs.slug }}
           CODE: ${{ github.event.inputs.code }}
-          ZERNIO_POST_KEY: ${{ secrets.ZERNIO_POST_KEY }}
+          ZERNIO_POST_KEY: ${{ secrets.ZERNIO_POST_KEY || secrets.ZERNIO_API_KEY }}   # one key does both here
           MAKE_LINKEDIN_READ_WEBHOOK: ${{ secrets.MAKE_LINKEDIN_READ_WEBHOOK }}
         run: |
           case "$ACTION" in
