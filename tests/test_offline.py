@@ -332,6 +332,10 @@ import time as _tm; _slp = _tm.sleep; _tm.sleep = lambda s: None
 _answer[0] = "published"
 _sd["author_tags"]["zernio_posts"] = False; _sp.write_text(_y.safe_dump(_sd))
 assert _at.post_new_people(dict(_r5), *_args) is None and not _zposts, "switched off: Make posts"
+_at.write_json(_at.APPROVED, {"headline": "Asthma study", "text": "Approved words\\n\\nRead more: {url}", "people": [], "new": []})
+assert _at.post_new_people(dict(_r5), *_args) == "zernio" and _zposts.pop()["content"] == "Approved words\\n\\nRead more: " + _args[0]
+assert _at.post_new_people(dict(_r5, headline="Other"), *_args) is None, "only the approved article"
+_at.APPROVED.unlink()
 _sd["author_tags"]["zernio_posts"] = True; _sp.write_text(_y.safe_dump(_sd))
 assert _at.post_new_people(dict(_r5), *_args) == "zernio"
 _n = len(_calls); _seen = []

@@ -35,6 +35,7 @@ STATE = DATA / "author_tags.json"            # daily job
 AFFILS = DATA / "author_affils.json"         # daily job: {urn: {"affils": [...]}} or {"checked": true}
 ZPEOPLE = DATA / "zernio_people.json"       # pipeline: people already tagged through Zernio (ids valid only there)
 SISTER = DATA / "author_sister.json"        # daily job: people the sister site can already tag
+APPROVED = DATA / "zernio_approved.json"      # one supervised post, see _approved()
 AUTO = DATA / "author_tags_auto.json"        # pipeline (Zernio posts)
 ACTOR = os.environ.get("APIFY_NAME_ACTOR", "harvestapi~linkedin-profile-search-by-name")
 ZERNIO = "https://zernio.com/api/v1"
@@ -520,10 +521,20 @@ def on_page(rec: dict) -> bool | None:
     return flat(rec["headline"])[:60] in flat(raw)
 
 
+def _approved(rec: dict, url: str) -> dict | None:
+    """A post the editor approved word for word (data/zernio_approved.json), used when that article goes out.
+    Only its own link may differ, because a waiting article gets its final address on publication."""
+    a = read_json(APPROVED, {})
+    if not a.get("text") or a.get("headline") != rec.get("headline"):
+        return None
+    return {"text": a["text"].replace("{url}", url), "people": a["people"], "new": a["new"]}
+
+
 def post_new_people(rec: dict, url: str, image_url: str, hashtags: list[str], limit: int) -> str | None:
     """'zernio' = posted there; 'wait' = unclear, look again next run; None = Make should post.
     One post per person is enough: the tag reader then learns the id Make can use."""
-    if not (_cfg().get("enabled") and _cfg().get("zernio_posts") and (os.environ.get("ZERNIO_API_KEY") or "").strip()
+    ok = _approved(rec, url)
+    if not (_cfg().get("enabled") and (_cfg().get("zernio_posts") or ok or rec.get("zernio_unclear")) and (os.environ.get("ZERNIO_API_KEY") or "").strip()
             and (os.environ.get("ZERNIO_POST_KEY") or "").strip()):
         return None
     if rec.get("zernio_unclear"):
@@ -531,7 +542,9 @@ def post_new_people(rec: dict, url: str, image_url: str, hashtags: list[str], li
     else:
         state = {**read_json(AUTO, {}), "role": "auto"}
         try:
-            pl = plan(rec, url, hashtags, limit, state)
+            pl = {**ok, "account": _account()} if ok else plan(rec, url, hashtags, limit, state)
+            if ok and not pl["account"]:
+                pl = None
         except Exception as e:      # nothing sent yet, so Make can safely post
             log.warning("Author tags: no Zernio post (%s)", type(e).__name__)
             pl = None
@@ -583,6 +596,10 @@ def test_prepare(slug: str = "", tries: int = 8) -> bool:
     log.info("Zernio test post: %d papers never shared on LinkedIn, Apify spend this month $%s", len(recs), apify_spent())
     if slug:
         recs = [r for r in recs if r["slug"] == slug]
+    if not recs:        # everything published is on LinkedIn already: use an article waiting for its slot
+        recs = [r for r in (read_json(p, {}) for p in POSTS.glob("*.json")) if r.get("status") == "ready" and (not slug or r["slug"] == slug)]
+        recs.sort(key=lambda r: ((r.get("source") or {}).get("source") != "pubmed", r.get("created_at") or ""))
+        log.info("Zernio test post: %d article(s) waiting to be published", len(recs))
     for rec in recs[:tries]:
         pl, image = _test_plan(rec, cfg_all)
         if not pl:
