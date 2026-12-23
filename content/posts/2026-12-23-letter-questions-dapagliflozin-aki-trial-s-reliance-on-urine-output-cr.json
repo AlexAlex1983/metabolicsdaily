@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-23-letter-questions-dapagliflozin-aki-trial-s-reliance-on-urine-output-cr",
+  "headline": "Letter questions dapagliflozin AKI trial's reliance on urine output criterion",
+  "seo_title": "Dapagliflozin AKI trial questioned over urine output criterion",
+  "dek": "A letter to the editor in JAMA challenges the conclusion that perioperative dapagliflozin protects the kidneys after cardiac surgery, citing the trial's dependence on one part of the KDIGO definition.",
+  "body": "A letter to the editor published in JAMA has raised concerns about a recent trial of perioperative dapagliflozin in people undergoing elective cardiac surgery.\n\nThe letter's author notes that the trial reported a reduction in acute kidney injury (AKI), at 28% versus 52%, with a relative risk of 0.54. The author wrote that they are concerned about the conclusion, and about the recommendation to prescribe dapagliflozin for renoprotection.\n\nAccording to the letter, both rest entirely on the urine output component of the Kidney Disease: Improving Global Outcomes (KDIGO) definition of AKI. The author argues that this finding is unsupported by any measure of parenchymal injury, meaning damage to the kidney tissue itself.",
+  "key_quote": "rests entirely on the urine output component of the Kidney Disease: Improving Global Outcomes (KDIGO) definition, unsupported by any measure of parenchymal injury",
+  "tags": [
+    "kidney",
+    "cardiometabolic",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [],
+  "for_patients": "A letter in JAMA questions whether a trial showing less acute kidney injury with dapagliflozin after heart surgery proves real kidney protection, because the result relied on urine output measurements.",
+  "category": "voices",
+  "score": 6.0,
+  "created_at": "2026-12-23T14:29:36+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://jamanetwork.com/journals/jama/fullarticle/2857211"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:51d404a77563d749",
+    "source": "rss",
+    "url": "https://jamanetwork.com/journals/jama/fullarticle/2857211",
+    "title": "Dapagliflozin and Acute Kidney Injury After Cardiac Surgery",
+    "author_name": "JAMA",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-22T00:00:00+00:00",
+    "extra": {
+      "feed": "JAMA",
+      "long_feed_text": true,
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

@@ -1,0 +1,88 @@
+{
+  "slug": "2026-12-23-hydroxybutyrate-shifts-human-beta-cells-towards-alpha-cell-identity-an",
+  "headline": "β-Hydroxybutyrate shifts human beta cells towards alpha cell identity and impairs glucose-stimulated insulin secretion",
+  "seo_title": "β-Hydroxybutyrate alters beta cell identity in human islets",
+  "dek": "In cultured human islets, the ketone R-β-hydroxybutyrate increased bihormonal cells and alpha cell identity gene expression in beta cells, alongside altered insulin secretion.",
+  "body": "Exposure to the ketone body β-hydroxybutyrate (BHB) altered beta cell identity and function in primary human islets, according to a study published in Diabetologia by Yun Suk Chae, Mandala Ajie, Twan J J de Winter and colleagues.\n\nThe researchers noted that fasting alters insulin secretion in humans and islet cell composition in mice, and induces ketogenesis in both, raising BHB levels. They cultured primary human islets for 48 hours with 5 mmol/l of R-BHB or its non-metabolisable enantiomer, S-BHB. Effects were assessed using immunostaining, single-cell transcriptomics and glucose-stimulated insulin secretion tests.\n\nIslets cultured with R-BHB, but not S-BHB, showed an increased ratio of C-peptide-glucagon+ to C-peptide+glucagon- cells, and more C-peptide+glucagon+ bihormonal cells and NKX6.1+glucagon+ cells. Single-cell transcriptomics showed upregulation of alpha cell identity genes in R-BHB-treated beta cells. These changes were accompanied by increased basal insulin secretion and a reduced insulin stimulation index in response to high glucose.\n\nThe difference between the two enantiomers indicated that ketone metabolism is involved in the identity change. A subpopulation of R-BHB-treated beta cells with low expression of the ketolysis genes OXCT1 and ACAT1 did not show altered alpha and beta cell identity genes. Islets from donors with type 2 diabetes, which had lower OXCT1 and ACAT1 expression than islets from donors without diabetes, also showed no altered islet cell composition after R-BHB treatment.\n\nThe authors concluded that the findings reveal a novel role for BHB in modulating beta cell identity, with potential implications for islet function in states of chronically elevated ketone concentrations.",
+  "key_quote": "Our findings uncover a novel role of BHB in modulating beta cell identity, with potential implications for islet function in states with chronically elevated ketone concentrations.",
+  "tags": [
+    "diabetes",
+    "type-2",
+    "trial"
+  ],
+  "people": [
+    "Yun Suk Chae",
+    "Mandala Ajie",
+    "Twan J J de Winter"
+  ],
+  "for_patients": "In laboratory experiments on human pancreatic islets, a ketone called β-hydroxybutyrate changed how insulin-producing beta cells behaved and how they released insulin. This was a cell-based study, not a test in people.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-23T14:29:22+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43226810/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43226810",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43226810/",
+    "title": "β-Hydroxybutyrate alters beta cell identity and function in human islets.",
+    "author_name": "Yun Suk Chae, Mandala Ajie, Twan J J de Winter et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-22T00:00:00+00:00",
+    "extra": {
+      "journal": "Diabetologia",
+      "doi": "10.1007/s00125-026-06924-x",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Yun Suk Chae",
+      "authors": [
+        {
+          "name": "Yun Suk Chae",
+          "affil": "Cure One - T1D Research Center, Department of Internal Medicine, Leiden University Medical Center, Leiden, Netherlands"
+        },
+        {
+          "name": "Mandala Ajie",
+          "affil": "Cure One - T1D Research Center, Department of Internal Medicine, Leiden University Medical Center, Leiden, Netherlands"
+        },
+        {
+          "name": "Twan J J de Winter",
+          "affil": "Cure One - T1D Research Center, Department of Internal Medicine, Leiden University Medical Center, Leiden, Netherlands"
+        },
+        {
+          "name": "Esmay J Hammink",
+          "affil": "Cure One - T1D Research Center, Department of Internal Medicine, Leiden University Medical Center, Leiden, Netherlands"
+        },
+        {
+          "name": "Ezra J van der Wel",
+          "affil": "Cure One - T1D Research Center, Department of Internal Medicine, Leiden University Medical Center, Leiden, Netherlands"
+        },
+        {
+          "name": "Maaike J Roodzant",
+          "affil": "Cure One - T1D Research Center, Department of Internal Medicine, Leiden University Medical Center, Leiden, Netherlands"
+        },
+        {
+          "name": "Françoise Carlotti",
+          "affil": "Cure One - T1D Research Center, Department of Internal Medicine, Leiden University Medical Center, Leiden, Netherlands"
+        },
+        {
+          "name": "Marten A Engelse",
+          "affil": "Cure One - T1D Research Center, Department of Internal Medicine, Leiden University Medical Center, Leiden, Netherlands"
+        },
+        {
+          "name": "Eelco J P de Koning",
+          "affil": "Cure One - T1D Research Center, Department of Internal Medicine, Leiden University Medical Center, Leiden, Netherlands"
+        }
+      ]
+    }
+  },
+  "status": "ready"
+}

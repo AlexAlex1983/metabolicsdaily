@@ -1,0 +1,69 @@
+{
+  "slug": "2026-12-23-overweight-and-obesity-linked-to-one-in-five-ischaemic-strokes-in-engl",
+  "headline": "Overweight and obesity linked to one in five ischaemic strokes in England, costing £632m a year",
+  "seo_title": "Obesity linked to one in five ischaemic strokes in England",
+  "dek": "A modelling study estimates 21% of ischaemic strokes in England in 2024-2025 were excess cases associated with overweight and obesity, at a healthcare cost of £632 million.",
+  "body": "Overweight and obesity are associated with about one in five ischaemic strokes in England, according to a modelling study by M Kerr, D Wild, C Hambling and colleagues, published in Diabetes, Obesity & Metabolism.\n\nThe researchers estimated the number of ischaemic strokes in adults for each year from 1998 to 2025 using national hospital admissions data. They calculated excess incidence linked to overweight and obesity, with and without Type 2 diabetes, using national registry, audit and survey data, together with incidence rate ratios from a UK Biobank study. Survival to 2024-2025 was estimated from South London Stroke Register data. Costs were derived from the NHS National Cost Collection and a peer-reviewed cost of illness model.\n\nThe model estimated that 729,764 adults in England at the end of 2024-2025 had experienced an ischaemic stroke in that year or previously. Of these, 150,984 (21%) were estimated to be excess strokes associated with overweight or obesity. Among the prevalent excess cases, 43% were in people with Type 2 diabetes.\n\nThe healthcare cost of ischaemic stroke in 2024-2025 was estimated at £2.95bn, equivalent to 1.6% of the NHS budget in England. Of this, £632 million (21%) was attributed to excess strokes associated with overweight and obesity.\n\nThe authors concluded that the burden involves substantial human and financial costs, and that there is an urgent need for preventive and therapeutic measures to reduce overweight and obesity and the associated comorbidities that contribute to stroke risk.",
+  "key_quote": "overweight and obesity are associated with one in five ischaemic strokes in England, entailing substantial human and financial costs",
+  "tags": [
+    "obesity",
+    "type-2",
+    "cardiometabolic",
+    "policy"
+  ],
+  "people": [
+    "M Kerr",
+    "D Wild",
+    "C Hambling"
+  ],
+  "for_patients": "A modelling study estimates that overweight and obesity are linked to about one in five ischaemic strokes (strokes caused by a blocked blood vessel in the brain) in England. Many of these cases were in people with Type 2 diabetes.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-23T14:29:11+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43228606/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43228606",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43228606/",
+    "title": "The Cost of Ischaemic Stroke Associated With Overweight and Obesity in England.",
+    "author_name": "M Kerr, D Wild, C Hambling et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-22T00:00:00+00:00",
+    "extra": {
+      "journal": "Diabetes, obesity & metabolism",
+      "doi": "10.1111/dom.71482",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "M Kerr",
+      "authors": [
+        {
+          "name": "M Kerr",
+          "affil": "Insight Health Improvement Ltd., London, UK"
+        },
+        {
+          "name": "D Wild",
+          "affil": "Insight Health Improvement Ltd., London, UK"
+        },
+        {
+          "name": "C Hambling",
+          "affil": "NHS England, London, UK"
+        },
+        {
+          "name": "D Hargroves",
+          "affil": "NHS England, London, UK"
+        }
+      ]
+    }
+  },
+  "status": "ready"
+}

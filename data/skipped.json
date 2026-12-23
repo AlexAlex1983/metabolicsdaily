@@ -1,82 +1,5 @@
 [
   {
-    "at": "2026-12-09T05:09:32+00:00",
-    "id": "rss:ff365a0aa5f35d3c",
-    "kind": "thin",
-    "score": 7.0,
-    "source": "rss",
-    "author": "New India Abroad",
-    "title": "Sandeep Mallipattu appointed Chair of Medicine at Stony Brook University",
-    "url": "https://www.newindiaabroad.com/english/people/sandeep-mallipattu-appointed-chair-of-medicine-at-stony-brook-university",
-    "why": "source too thin (13 words of text)"
-  },
-  {
-    "at": "2026-12-09T05:09:33+00:00",
-    "id": "rss:d646935d9e292b29",
-    "kind": "thin",
-    "score": 6.0,
-    "source": "rss",
-    "author": "TradingView",
-    "title": "Inventiva Provides Update On Phase 3 NATiV3 Clinical Trial Of Lanifibranor In MASH",
-    "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_TUA3TYSP:0-inventiva-provides-update-on-phase-3-nativ3-clinical-trial-of-lanifibranor-in-mash/",
-    "why": "source too thin (14 words of text)"
-  },
-  {
-    "at": "2026-12-09T05:09:42+00:00",
-    "id": "rss:fbf23d8cbaad489e",
-    "kind": "writer",
-    "score": 7.0,
-    "source": "rss",
-    "author": "STAT",
-    "title": "French biotech Inventiva says data on closely watched MASH treatment ‘cannot be reliably interpreted’",
-    "url": "https://www.statnews.com/2026/12/08/inventiva-mash-lanifibranor-clinical-trial-failure/",
-    "why": "writer: Paywalled teaser; lacks trial details needed for a useful article"
-  },
-  {
-    "at": "2026-12-09T11:08:39+00:00",
-    "id": "rss:815ab58ffb0dd1d8",
-    "kind": "thin",
-    "score": 8.0,
-    "source": "rss",
-    "author": "Fierce Biotech",
-    "title": "Inventiva delays phase 3 MASH readout over uninterpretable biopsy readings",
-    "url": "https://www.fiercebiotech.com/biotech/inventiva-delays-phase-3-mash-readout-over-uninterpretable-biopsy-readings",
-    "why": "source too thin (12 words of text)"
-  },
-  {
-    "at": "2026-12-09T14:28:37+00:00",
-    "id": "rss:d121abfbbce4f764",
-    "kind": "thin",
-    "score": 6.0,
-    "source": "rss",
-    "author": "Benzinga",
-    "title": "MBX Biosciences Says Once-Monthly Obesity Drug Shows Up to 10.6% Weight Loss in Early Trial",
-    "url": "https://www.benzinga.com/markets/biotech/26/12/63989628/mbx-biosciences-says-once-monthly-obesity-drug-shows-up-to-10-6-weight-loss-in-early-trial",
-    "why": "source too thin (18 words of text)"
-  },
-  {
-    "at": "2026-12-09T14:28:37+00:00",
-    "id": "rss:e024869713365225",
-    "kind": "thin",
-    "score": 7.0,
-    "source": "rss",
-    "author": "Diabetologia",
-    "title": "The longitudinal effect of long-term exposure to altitude on the risk of incident diabetes in over 5.6 million community dwellers in China",
-    "url": "https://link.springer.com/article/10.1007/s00125-026-06949-2",
-    "why": "source too thin (2 words of text)"
-  },
-  {
-    "at": "2026-12-09T14:28:39+00:00",
-    "id": "rss:5880054ea7fc72e0",
-    "kind": "thin",
-    "score": 6.0,
-    "source": "rss",
-    "author": "www.marketscreener.com",
-    "title": "Inventiva Delays Lanifibranor Topline Results for Fatty Liver Disease",
-    "url": "https://www.marketscreener.com/news/inventiva-delays-lanifibranor-topline-results-for-fatty-liver-disease-ce7850dade8bf223",
-    "why": "source too thin (12 words of text)"
-  },
-  {
     "at": "2026-12-09T20:08:37+00:00",
     "id": "rss:f8b0d05c7b14c1dd",
     "kind": "thin",
@@ -1219,5 +1142,16 @@
     "title": "Adjustment of body composition measurements identifies differences in fat mass and fat-free mass across diabetes types and novel subtypes",
     "url": "https://link.springer.com/article/10.1007/s00125-026-06937-6",
     "why": "source too thin (2 words of text)"
+  },
+  {
+    "at": "2026-12-23T14:29:01+00:00",
+    "id": "rss:1a82eb9a51626b26",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "Investing.com Canada",
+    "title": "Jade Biosciences starts Phase 3 trial for kidney disease drug By Investing.com",
+    "url": "https://ca.investing.com/news/stock-market-news/jade-biosciences-starts-phase-3-trial-for-kidney-disease-drug-93CH-5027564",
+    "why": "source too thin (16 words of text)"
   }
 ]
