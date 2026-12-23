@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-23-bariatric-surgery-linked-to-greater-weight-loss-than-glp-1-drugs-in-ad",
+  "headline": "Bariatric surgery linked to greater weight loss than GLP-1 drugs in adults with class II or III obesity",
+  "seo_title": "Bariatric surgery vs GLP-1 drugs: greater weight loss",
+  "dek": "A retrospective cohort study of more than 2.3 million adults with class II or III obesity and no diabetes found greater 24-month weight loss after surgery than with any GLP-1 receptor agonist class.",
+  "body": "For adults with class II or III obesity without diabetes, metabolic and bariatric surgery (MBS) is associated with greater weight loss than glucagon-like peptide-1 receptor agonists (GLP-1 RAs), according to a study published online on 16 December in JAMA Surgery.\n\nNicholas C. Neel, M.D., from the University of California in San Diego, and colleagues carried out a retrospective cohort study comparing percent total body weight loss (TBWL) over 24 months. They included adults aged 18 years or older. Data covered 2,350,768 patients: 230,467 underwent MBS (9.8 percent) and 2,120,301 initiated GLP-1 RA therapy (90.2 percent).\n\nAmong those receiving GLP-1 RAs, semaglutide was most commonly prescribed (61.6 percent), followed by combination therapy (20.4 percent), tirzepatide (10.7 percent) and liraglutide (7.3 percent). Among surgical patients, sleeve gastrectomy was more common (68.2 percent) than Roux-en-Y gastric bypass (31.8 percent).\n\nMBS was associated with significantly greater percent TBWL at all time points compared with every GLP-1 RA drug class. At 24 months, TBWL was 30.8 percent after Roux-en-Y gastric bypass and 24.9 percent after sleeve gastrectomy. Tirzepatide produced the greatest weight loss among the GLP-1 RAs, at 14.7 percent, compared with 9.0 percent for combination therapy, 7.0 percent for semaglutide and 3.2 percent for liraglutide.\n\n\"This study provides a clearer picture of what patients can expect from surgery and medications outside highly controlled clinical trials,\" Neel said in a statement.\n\nOne author disclosed ties to the biopharmaceutical industry and another to the medical device industry.",
+  "key_quote": "This study provides a clearer picture of what patients can expect from surgery and medications outside highly controlled clinical trials",
+  "tags": [
+    "obesity",
+    "glp-1",
+    "therapeutics",
+    "trial"
+  ],
+  "people": [
+    "Nicholas C. Neel"
+  ],
+  "for_patients": "In a large study of adults with severe obesity and no diabetes, weight loss after two years was greater with bariatric surgery than with any GLP-1 medicine. Among the drugs, tirzepatide led to the most weight loss.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-23T17:09:41+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.infectiousdiseaseadvisor.com/news/metabolic-bariatric-surgery-tied-to-greater-weight-loss-than-glp-1-receptor-agonists-for-obesity/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:2b25b248f760f07f",
+    "source": "rss",
+    "url": "https://www.infectiousdiseaseadvisor.com/news/metabolic-bariatric-surgery-tied-to-greater-weight-loss-than-glp-1-receptor-agonists-for-obesity/",
+    "title": "Metabolic, Bariatric Surgery Tied to Greater Weight Loss Than GLP-1 Receptor Agonists for Obesity",
+    "author_name": "Infectious Disease Advisor",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-23T05:00:00+00:00",
+    "extra": {
+      "feed": "Google News — obesity",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
