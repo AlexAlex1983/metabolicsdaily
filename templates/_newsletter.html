@@ -1,13 +1,13 @@
 {# Newsletter sign-up (beehiiv). Set nl_id before including to use it twice on a page; nl_compact for the in-article box.
    settings.yaml -> newsletter.beehiiv_embed = the embed code copied from beehiiv (Audience -> Subscribe forms -> Embed),
-   which carries the one sign-up question (role and specialty) and the optional area choice.
+   which carries only the email field (no questions, Alex 23 Dec 2026).
    Until it is pasted, a button links to the beehiiv sign-up page (newsletter.beehiiv_url). #}
 {% if newsletter.beehiiv_embed or newsletter.beehiiv_url %}
 {% set _id = nl_id|default('nl') %}
 <section class="newsletter{% if nl_compact %} nl-compact{% endif %}" id="{{ _id }}" aria-labelledby="{{ _id }}-h">
   <div>
     <h2 id="{{ _id }}-h">{% if nl_compact %}Get the week's metabolic-health news by email{% else %}{{ newsletter.name or "The Week in Metabolic Health" }}{% endif %}</h2>
-    <p>{% if nl_compact %}The most important diabetes, obesity, kidney and liver stories in one short email, every Friday. Free; unsubscribe any time.{% else %}The week's most important diabetes, obesity, kidney and liver stories in one short email, every Friday, plus an optional short post for each area you choose. Free; unsubscribe any time.{% endif %}</p>
+    <p>{% if nl_compact %}The most important diabetes, obesity, kidney and liver stories in one short email, every Friday. Free; unsubscribe any time.{% else %}The week's most important diabetes, obesity, kidney and liver stories in one short email, every Friday. Free; unsubscribe any time.{% endif %}</p>
   </div>
   <div class="nl-form">
   {% if newsletter.beehiiv_embed %}
