@@ -38,6 +38,7 @@ SISTER = DATA / "author_sister.json"        # daily job: people the sister site 
 APPROVED = DATA / "zernio_approved.json"      # one supervised post, see _approved()
 AUTO = DATA / "author_tags_auto.json"        # pipeline (Zernio posts)
 ACTOR = os.environ.get("APIFY_NAME_ACTOR", "harvestapi~linkedin-profile-search-by-name")
+BRAVE = "https://api.search.brave.com/res/v1/web/search"
 ZERNIO = "https://zernio.com/api/v1"
 
 _TITLES = {"dr", "prof", "professor", "mr", "mrs", "ms", "mx", "sir", "dame"}
@@ -83,6 +84,21 @@ def same_name(a: str, b: str) -> bool:
     return all(any(p.startswith(q) or q.startswith(p) for q in it) for p in m)
 
 
+def initials(full: str) -> str:
+    """'M Kerr' or 'M. J. Kerr' -> 'm'; '' when the first name is written out."""
+    w = [x for x in full.split(",")[0].replace(".", " ").split() if _fold(x) not in _TITLES]
+    if len(w) < 2 or not (w[0].isalpha() and w[0].isupper() and len(w[0]) <= 3):
+        return ""
+    return _fold(w[0])[0]
+
+
+def initial_name(a: str, b: str) -> bool:
+    """'M Kerr' could be 'Mark Kerr' (same surname, the full first name starts with the initial).
+    Weak on its own: use only together with a matching institution."""
+    i, x, y = initials(a), name_parts(a), name_parts(b)
+    return bool(i) and len(x) >= 2 and len(y) >= 2 and x[-1] == y[-1] and len(y[0]) >= 2 and y[0][0] == i
+
+
 def place_words(s: str) -> set[str]:
     return {w for w in re.findall(r"[a-z]+", _fold(s)) if len(w) > 2 and w not in _GENERIC}
 
@@ -95,6 +111,12 @@ def same_place(org: str, evidence: str) -> bool:
 
 def affil_overlap(a: str, b: str) -> bool:
     return bool(place_words(a) & place_words(b))
+
+
+def strong_overlap(affil: str, text: str) -> bool:
+    """The institution in the paper shows up in the text: two of its telling words (or its only one)."""
+    w = place_words(affil)
+    return bool(w) and len(w & place_words(text)) >= min(2, len(w))
 
 
 def clean_affil(s: str) -> str:
@@ -166,7 +188,8 @@ def judge(person: dict, rows: list[dict]) -> list[dict]:
     """Profiles whose name and institution both fit the person."""
     out = []
     for c in filter(None, (candidate(r) for r in rows if isinstance(r, dict))):
-        if same_name(person["name"], c["name"]) and any(same_place(o, person["evidence"]) for o in c["orgs"]):
+        if (same_name(person["name"], c["name"]) or initial_name(person["name"], c["name"])) and any(
+                same_place(o, person["evidence"]) for o in c["orgs"]):
             if c["url"].lower() not in {o["url"].lower() for o in out}:
                 out.append(c)
     return out
@@ -232,7 +255,10 @@ def _money_left() -> bool:
 
 
 def search(person: dict, state: dict) -> list[dict] | None:
-    """Matching profiles, or None when no search was made (no token, no budget, error)."""
+    """Matching profiles, or None when no search was made (no token, no budget, error).
+    With the secret BRAVE_API_KEY the web search is used (free monthly credit), otherwise Apify."""
+    if (os.environ.get("BRAVE_API_KEY") or "").strip():
+        return brave_search(person, state)
     if not os.environ.get("APIFY_TOKEN") or _budget(state) <= 0 or not _money_left():
         return None
     w = [x for x in person["name"].split(",")[0].split() if _fold(x).strip(".") not in _TITLES]
@@ -253,6 +279,97 @@ def search(person: dict, state: dict) -> list[dict] | None:
     log.info("Author tags: search returned %d profile(s), %d with an institution", len(rows),
              sum(bool(c and c["orgs"]) for c in (candidate(x) for x in rows if isinstance(x, dict))))
     return judge(person, rows)
+
+
+# --- LinkedIn search via Brave's web search (public search results; LinkedIn itself is not touched) --------
+
+def _brave_used(state: dict) -> tuple[int, bool]:
+    """(searches made this month by both jobs, paused because the credit ran out)."""
+    month = now().strftime("%Y-%m")
+    if state.get("brave_month") != month:
+        state.update(brave_month=month, brave=0, brave_paused=False)
+    others = [s for s in (read_json(STATE, {}), read_json(AUTO, {}))
+              if s.get("brave_month") == month and s.get("role") != state.get("role")]
+    return (int(state.get("brave", 0)) + sum(int(s.get("brave", 0)) for s in others),
+            bool(state.get("brave_paused")) or any(s.get("brave_paused") for s in others))
+
+
+def brave_query(person: dict) -> str:
+    w = name_parts(person["name"])
+    who = f'"{w[-1]}"' if initials(person["name"]) else f'"{w[0]} {w[-1]}"'
+    affil = person.get("affil") or ""
+    place = " ".join([x for x in dict.fromkeys(re.findall(r"[a-z]+", _fold(affil))) if x in place_words(affil)][:4])
+    return " ".join(x for x in (who, place, "site:linkedin.com/in") if x)
+
+
+def brave_candidate(row: dict) -> dict | None:
+    """A search result for a profile: 'Jane Doe - Professor - University of Leeds | LinkedIn'."""
+    url = str(row.get("url") or "")
+    m = re.match(r"https?://(?:[a-z]{2,3}\.)?linkedin\.com/in/([^/?#]+)", url)
+    title = _html.unescape(re.sub(r"<[^>]+>", "", str(row.get("title") or "")))
+    if not m or not title:
+        return None
+    parts = [x.strip() for x in re.split(r"\s+[-–—|·]\s+", title) if x.strip() and x.strip().lower() != "linkedin"]
+    if not parts:
+        return None
+    text = " ".join([title, str(row.get("description") or "")] + [str(x) for x in row.get("extra_snippets") or []])
+    return {"name": parts[0], "url": f"https://www.linkedin.com/in/{m.group(1)}/", "headline": " - ".join(parts[1:]),
+            "orgs": parts[1:], "text": _html.unescape(re.sub(r"<[^>]+>", "", text))}
+
+
+def brave_judge(person: dict, rows: list[dict]) -> list[dict]:
+    """Profiles whose name fits and whose search result shows the paper's institution
+    (for a news story: an organisation in the title that the article also names). Initials need the institution."""
+    out = []
+    for c in filter(None, (brave_candidate(r) for r in rows if isinstance(r, dict))):
+        full, ini = same_name(person["name"], c["name"]), initial_name(person["name"], c["name"])
+        if not (full or ini):
+            continue
+        if person.get("affil"):
+            ok = strong_overlap(person["affil"], c["text"])
+        else:
+            ok = full and any(same_place(o, person["evidence"]) for o in c["orgs"])
+        if ok and c["url"].lower() not in {o["url"].lower() for o in out}:
+            out.append(c)
+    return out
+
+
+def brave_search(person: dict, state: dict) -> list[dict] | None:
+    """Like search(), through Brave. Stops for the month at author_tags.brave_max_per_month or when Brave
+    says the credit is used up, so posting simply goes on without new tags."""
+    used, paused = _brave_used(state)
+    if paused or used >= int(_cfg().get("brave_max_per_month", 900)):
+        return None
+    if len(name_parts(person["name"])) < 2 or (initials(person["name"]) and not place_words(person.get("affil") or "")):
+        return []
+    state["brave"] = int(state.get("brave", 0)) + 1
+    import time
+    for attempt in range(2):
+        try:
+            r = requests.get(BRAVE, params={"q": brave_query(person), "count": 10}, timeout=30,
+                             headers={"X-Subscription-Token": os.environ["BRAVE_API_KEY"].strip(), "Accept": "application/json"})
+        except requests.RequestException as e:
+            log.warning("Author tags: Brave search failed (%s)", type(e).__name__)
+            return None
+        if r.status_code == 429 and attempt == 0:
+            time.sleep(2)       # more than one search a second
+            continue
+        break
+    if r.status_code in (401, 402, 403, 429):
+        if r.status_code != 429 or any(w in r.text.lower() for w in ("quota", "credit", "balance")):
+            state["brave_paused"] = True        # credit used up (or key refused): no more searches this month
+        log.warning("Author tags: Brave search refused (%s), searches paused: %s", r.status_code, bool(state.get("brave_paused")))
+        return None
+    try:
+        r.raise_for_status()
+        rows = ((r.json() or {}).get("web") or {}).get("results") or []
+    except (requests.RequestException, ValueError, AttributeError) as e:
+        log.warning("Author tags: Brave search failed (%s)", getattr(getattr(e, "response", None), "status_code", type(e).__name__))
+        return None
+    time.sleep(1.1)
+    found = brave_judge(person, rows)
+    log.info("Author tags: Brave returned %d result(s), %d fitting", len(rows), len(found))
+    return found
 
 
 # --- people already known ---------------------------------------------------------------------------
@@ -279,7 +396,16 @@ def known(name: str, affil: str = "") -> str:
             if fits(v, affil):
                 return "yes"
             res = "elsewhere"
+        elif any(initial_name(name, n) for n in [v["name"], v.get("linkedin_name", "")] + list(v.get("aliases") or []) if n) \
+                and any(strong_overlap(affil, a) for a in v.get("affils") or []):
+            return "yes"
     return res
+
+
+def same_person(name: str, affil: str, other: str, voice: dict) -> bool:
+    """A saved person fits an author: same name (no clash of institutions), or initials plus the same institution."""
+    return (same_name(name, other) and fits(voice, affil)) or (
+        initial_name(name, other) and any(strong_overlap(affil, a) for a in voice.get("affils") or []))
 
 
 def fits(voice: dict, affil: str) -> bool:
@@ -446,9 +572,10 @@ def plan(rec: dict, url: str, hashtags: list[str], limit: int, state: dict) -> d
     new, tags, missed, tagged = [], [], [], []
     for p in people:
         is_new = p in fresh
-        link = next((u for v, u in links if not is_new and same_name(p["name"], v["name"]) and fits(v, p["affil"])), "")
+        link = next((u for v, u in links if not is_new and any(same_person(p["name"], p["affil"], n, v)
+                                                                for n in (v["name"], v.get("linkedin_name") or "") if n)), "")
         prof = {"name": p["name"], "url": link, "headline": ""} if link else None
-        m = next(((e["linkedin_name"], u) for u, e in had.items() if same_name(p["name"], e["linkedin_name"]) and fits(e, p["affil"])), None)
+        m = next(((e["linkedin_name"], u) for u, e in had.items() if same_person(p["name"], p["affil"], e["linkedin_name"], e)), None)
         if m:
             prof = {"name": m[0], "url": "", "headline": "tagged before"}
         elif not prof and not _missed_lately(p, state):

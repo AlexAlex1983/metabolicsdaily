@@ -286,6 +286,21 @@ for _a, _b, _want in [("Guy G Brusselle", "Guy Brusselle", True), ("Juan C. Cele
                       ("J Smith", "John Smith", False), ("Wei Wang", "Wei Zhang", False)]:
     assert _at.same_name(_a, _b) is _want, (_a, _b)
 assert _at.same_place("University of Leeds", "School of Medicine, University of Leeds, Leeds, UK.")
+assert _at.initial_name("M Kerr", "Mark Kerr") and _at.initial_name("M. J. Kerr", "Mary Kerr") and not _at.initial_name("M Kerr", "Paul Kerr")
+assert not _at.initial_name("Mark Kerr", "Mark Kerr") and not _at.initial_name("M Kerr", "Mark Kerrigan")
+assert _at.strong_overlap("Karolinska Institutet, Stockholm, Sweden", "Professor at Karolinska Institutet")
+assert not _at.strong_overlap("Harvard Medical School, Boston, MA", "Boston University")
+# Brave web search: profile results, institution in the snippet, initials only with the institution
+_bv = [{"title": "Mark Kerr - Consultant - Leeds Teaching Hospitals | LinkedIn", "url": "https://uk.linkedin.com/in/mark-kerr-1?trk=x",
+        "description": "Experience: <strong>University of Leeds</strong> · Location: Leeds"},
+       {"title": "Mike Kerr - Engineer | LinkedIn", "url": "https://www.linkedin.com/in/mike-kerr", "description": "Acme Ltd, Glasgow"},
+       {"title": "Mark Kerr | Leeds", "url": "https://example.com/mark", "description": "Leeds"}]
+_pk = {"name": "M Kerr", "affil": "School of Medicine, University of Leeds, Leeds, UK", "evidence": "School of Medicine, University of Leeds"}
+_fk = _at.brave_judge(_pk, _bv)
+assert [c["url"] for c in _fk] == ["https://www.linkedin.com/in/mark-kerr-1/"] and _fk[0]["name"] == "Mark Kerr", _fk
+assert _at.brave_query(_pk) == '"kerr" leeds site:linkedin.com/in', _at.brave_query(_pk)
+assert _at.brave_query({"name": "Ada First", "affil": "Karolinska Institutet, Stockholm"}) == '"ada first" karolinska institutet stockholm site:linkedin.com/in'
+assert not _at.brave_judge({"name": "M Kerr", "affil": "", "evidence": "Leeds"}, _bv), "initials need an institution"
 assert not _at.same_place("University of Leeds", "University of Oxford, UK")
 assert not _at.same_place("University Hospital", "University Hospital, Ghent, Belgium"), "generic words prove nothing"
 assert _at.clean_affil("Dept, Leeds, UK. Electronic address: a.b@leeds.ac.uk.") == "Dept, Leeds, UK"
@@ -369,6 +384,25 @@ assert [p["name"] for p in _at.involved(_r5, 20, everyone=True)] == ["Ada First"
 _ms = _at.apify_spent; _at.apify_spent = lambda: 4.2; _at._spend.clear()
 assert _at.search({"name": "Ada First", "evidence": "University of Leeds"}, {}) is None, "stops at the spending limit"
 _at.apify_spent = _ms; _at._spend.clear()
+# with BRAVE_API_KEY the search goes to Brave, stops at the monthly cap and pauses when the credit is used up
+_os.environ["BRAVE_API_KEY"] = "test"; _rg1 = _at.requests.get; _bq = []
+def _brave(url, params=None, **k):
+    _bq.append(params["q"]); r = _Resp({"web": {"results": _bv}}); r.status_code = _bcode[0]; r.ok = r.status_code < 400; r.text = "credit balance exhausted"
+    return r
+_bcode = [200]; _at.requests.get = _brave; _tsl = _tm.sleep; _tm.sleep = lambda s: None
+_st = {"role": "auto"}
+assert len(_at.search(_pk, _st)) == 1 and _st["brave"] == 1 and len(_bq) == 1
+_bcode[0] = 402
+assert _at.search(_pk, _st) is None and _st["brave_paused"]
+_bcode[0] = 200
+assert _at.search(_pk, _st) is None and len(_bq) == 2, "paused for the month"
+_st = {"role": "auto"}; _sd["author_tags"]["brave_max_per_month"] = 0; _sp.write_text(_y.safe_dump(_sd))
+assert _at.search(_pk, _st) is None and len(_bq) == 2, "monthly cap"
+_sd["author_tags"]["brave_max_per_month"] = 900; _sp.write_text(_y.safe_dump(_sd))
+_at.requests.get = _rg1; _tm.sleep = _tsl; _os.environ.pop("BRAVE_API_KEY")
+# a saved person is found again from initials only with the same institution
+_v = {"name": "Mark Kerr", "linkedin_name": "Mark Kerr", "affils": ["Leeds Institute of Medical Research, University of Leeds"]}
+assert _at.same_person("M Kerr", _pk["affil"], "Mark Kerr", _v) and not _at.same_person("M Kerr", "University of Oxford", "Mark Kerr", _v)
 assert "Featuring: @[Ada First](urn:li:person:Ada_9)" in _zposts[0]["content"] and "Js_1" not in _zposts[0]["content"], _zposts[0]
 assert "Ada_9" not in (DATA / "linkedin_people.json").read_text(), "Zernio's ids must never reach Make"
 assert _at.post_new_people(dict(_r5), *_args) is None and len(_zposts) == 1, "one try per person and article"
