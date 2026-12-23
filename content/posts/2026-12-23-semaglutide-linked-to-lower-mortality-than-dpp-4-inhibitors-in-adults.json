@@ -1,5 +1,5 @@
 {
-  "slug": "2026-12-22-semaglutide-linked-to-lower-mortality-than-dpp-4-inhibitors-in-adults",
+  "slug": "2026-12-23-semaglutide-linked-to-lower-mortality-than-dpp-4-inhibitors-in-adults",
   "headline": "Semaglutide linked to lower mortality than DPP-4 inhibitors in adults with congenital heart disease and type 2 diabetes",
   "seo_title": "Semaglutide and lower mortality in adult congenital heart disease",
   "dek": "A retrospective study found semaglutide initiation was associated with fewer deaths, hospitalisations and emergency visits than DPP-4 inhibitors in adults with congenital heart disease and type 2 diabetes.",
@@ -40,5 +40,7 @@
       "page_fetched": true
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-23T14:32:57+00:00",
+  "shared": {}
 }
