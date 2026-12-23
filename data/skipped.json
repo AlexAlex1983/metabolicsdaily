@@ -1,16 +1,5 @@
 [
   {
-    "at": "2026-12-09T20:08:37+00:00",
-    "id": "rss:f8b0d05c7b14c1dd",
-    "kind": "thin",
-    "score": 7.0,
-    "source": "rss",
-    "author": "Reuters",
-    "title": "MBX Biosciences shares soar after promising data for once-monthly weight-loss drug",
-    "url": "https://www.reuters.com/legal/litigation/mbx-biosciences-shares-soar-after-promising-data-once-monthly-weight-loss-drug-2026-12-09/",
-    "why": "source too thin (14 words of text)"
-  },
-  {
     "at": "2026-12-10T08:10:13+00:00",
     "id": "rss:85dc24cd932d1598",
     "kind": "thin",
@@ -1153,5 +1142,16 @@
     "title": "Jade Biosciences starts Phase 3 trial for kidney disease drug By Investing.com",
     "url": "https://ca.investing.com/news/stock-market-news/jade-biosciences-starts-phase-3-trial-for-kidney-disease-drug-93CH-5027564",
     "why": "source too thin (16 words of text)"
+  },
+  {
+    "at": "2026-12-23T20:08:58+00:00",
+    "id": "rss:49ad0e09a7998e9b",
+    "kind": "thin",
+    "score": 7.0,
+    "source": "rss",
+    "author": "News-Medical",
+    "title": "Study links GLP-1 drugs to lower heart attack risks in adults with steatotic liver disease",
+    "url": "https://www.news-medical.net/news/20261223/Study-links-GLP-1-drugs-to-lower-heart-attack-risks-in-adults-with-steatotic-liver-disease.aspx",
+    "why": "source too thin (18 words of text)"
   }
 ]

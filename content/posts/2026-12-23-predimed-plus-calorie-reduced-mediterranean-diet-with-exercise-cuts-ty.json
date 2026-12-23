@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-23-predimed-plus-calorie-reduced-mediterranean-diet-with-exercise-cuts-ty",
+  "headline": "PREDIMED-Plus: calorie-reduced Mediterranean diet with exercise cuts type 2 diabetes risk by 31%",
+  "seo_title": "Energy-reduced Mediterranean diet cuts type 2 diabetes 31%",
+  "dek": "A six-year Spanish trial of 4,746 adults found an energy-reduced Mediterranean diet with exercise and weight support lowered relative diabetes risk versus a traditional Mediterranean diet alone.",
+  "body": "A Mediterranean diet combined with moderate calorie reduction, physical activity and professional weight management support lowered the relative risk of type 2 diabetes by 31%, compared with a traditional Mediterranean diet alone. The findings come from the PREDIMED-Plus trial and were published in Annals of Internal Medicine.\n\nThe study followed 4,746 adults aged 55 to 75 for six years. All had overweight or obesity and metabolic syndrome, but none had a prior diagnosis of cardiovascular disease or diabetes. Participants were randomly assigned to one of two groups. The intervention group followed a Mediterranean diet with a planned reduction of about 600 kcal per day, a programme of moderate physical activity (brisk walking, strength and balance training) and ongoing professional guidance on weight management. The comparison group received advice on a traditional Mediterranean diet without calorie restriction or specific exercise recommendations.\n\nAfter six years, the estimated absolute risk of type 2 diabetes was 9.5% in the intervention group and 12% in the comparison group. This corresponds to approximately three cases prevented per 100 participants. The intervention group lost an average of 3.3 kg and reduced waist circumference by 3.6 cm, against 0.6 kg and 0.3 cm in the comparison group.\n\nPREDIMED-Plus involved the University of Navarra and more than 200 researchers from 22 other Spanish universities, hospitals and research institutions, across more than 100 primary care centres in Spain's National Health System. The trial began in 2013 with an Advanced Grant of more than €2 million from the European Research Council, and total funding later exceeded €15 million, mostly from the Carlos III Health Institute and the CIBER network.",
+  "key_quote": "",
+  "tags": [
+    "type-2",
+    "diabetes",
+    "nutrition",
+    "trial",
+    "primary-care"
+  ],
+  "people": [],
+  "for_patients": "In a six-year Spanish trial, older adults with overweight and metabolic syndrome who followed a calorie-reduced Mediterranean diet with exercise and weight support developed type 2 diabetes less often than those following a traditional Mediterranean diet alone.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-23T20:09:09+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261222034052.htm"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:6437dace929123d4",
+    "source": "rss",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261222034052.htm",
+    "title": "This simple upgrade to the Mediterranean diet cuts diabetes risk by 31%",
+    "author_name": "Science Daily",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-23T11:53:44+00:00",
+    "extra": {
+      "feed": "Google News — diabetes",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
