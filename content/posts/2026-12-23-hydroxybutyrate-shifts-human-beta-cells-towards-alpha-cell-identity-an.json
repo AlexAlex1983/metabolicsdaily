@@ -86,5 +86,8 @@
   },
   "status": "published",
   "published_at": "2026-12-23T17:00:17+00:00",
-  "shared": {}
+  "shared": {
+    "linkedin": "make",
+    "linkedin_at": "2026-12-23T17:02:58+00:00"
+  }
 }
