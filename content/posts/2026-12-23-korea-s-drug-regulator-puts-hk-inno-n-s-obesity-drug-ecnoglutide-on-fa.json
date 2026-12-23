@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-23-korea-s-drug-regulator-puts-hk-inno-n-s-obesity-drug-ecnoglutide-on-fa",
+  "headline": "Korea's drug regulator puts HK inno.N's obesity drug ecnoglutide on fast-track programme",
+  "seo_title": "Korea fast-tracks HK inno.N obesity drug ecnoglutide",
+  "dek": "South Korea's Ministry of Food and Drug Safety has designated the once-weekly GLP-1 drug for its GIFT programme, and HK inno.N plans to apply for marketing authorisation next year.",
+  "body": "HK inno.N said on 23 December that the Ministry of Food and Drug Safety designated its obesity treatment ecnoglutide for the Global Innovative Products on Fast Track (GIFT) programme on the 10th. The company aims to apply for marketing authorisation next year.\n\nGIFT supports the rapid development and approval of highly innovative drugs. Designated products can receive agency support, including product-specific and supplementary information sessions, expert regulatory consulting and the establishment of review schedules. Ecnoglutide was selected because it is a new drug developed by an innovative pharmaceutical company, a status HK inno.N has held for 14 years since certification by the Ministry of Health and Welfare in 2012.\n\nEcnoglutide is a once-weekly injectable GLP-1 receptor agonist that HK inno.N licensed from China's Sciwind Biosciences in 2024. The company describes it as the world's first \"cAMP-biased\" GLP-1 drug, designed to selectively activate the receptor's signalling pathways.\n\nIn the phase 3 SLIMMER trial in 664 Chinese adults who were overweight or had obesity, released by Sciwind in June last year, the highest-dose group (2.4 mg) lost an average of 15.4% of body weight over 48 weeks. Interim phase 2 results from 163 Chinese adults with obesity, presented at the American Diabetes Association meeting in June this year, compared ecnoglutide directly with semaglutide. The ecnoglutide group lost an average of 12.8% at week 20, which the company said was about 35% more than the semaglutide group on the same 2.4 mg maintenance dose.\n\nHK inno.N is running a phase 3 trial in patients with obesity in Korea. It completed enrolment of 313 people four months after registering the first patient in September last year, and plans to use the Korean data in its marketing authorisation application.",
+  "key_quote": "GIFT supports the rapid development and approval of highly innovative drugs.",
+  "tags": [
+    "obesity",
+    "glp-1",
+    "policy",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [],
+  "for_patients": "Korea's drug regulator has chosen a once-weekly obesity injection, ecnoglutide, for fast-track support. The company plans to apply for approval next year after a Korean trial in people with obesity.",
+  "category": "approvals",
+  "score": 6.0,
+  "created_at": "2026-12-23T11:09:46+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://biz.chosun.com/en/en-science/2026/12/23/ECPIW65BW5EAFBIBLNHI63PYFI/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:87d459b3da903857",
+    "source": "rss",
+    "url": "https://biz.chosun.com/en/en-science/2026/12/23/ECPIW65BW5EAFBIBLNHI63PYFI/",
+    "title": "Korea designates HK inno.N's obesity drug for fast-track review",
+    "author_name": "Chosunbiz",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-23T04:25:00+00:00",
+    "extra": {
+      "feed": "Google News — metabolic trial results",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

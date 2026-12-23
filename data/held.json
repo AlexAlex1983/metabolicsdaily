@@ -2228,5 +2228,102 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-23-umbrella-review-links-air-pollution-noise-and-heat-to-higher-diabetes",
+    "headline": "Umbrella review links air pollution, noise and heat to higher diabetes risk; walking and vegan diets show benefits",
+    "seo_title": "Air pollution, noise, heat and diabetes: umbrella review",
+    "dek": "An umbrella review of 50 articles reporting 142 meta-analyses found moderate-certainty links between PM2.5, road traffic noise and heat and diabetes outcomes, and benefits from walking and vegan diets.",
+    "body": "An umbrella review published in Diabetologia has summarised evidence on how climate change-related and environmental exposures, and mitigation strategies, influence the onset, management and progression of type 1, type 2 and gestational diabetes. The authors also aimed to assess the environmental impact of diabetes care.\n\nThe researchers searched MEDLINE, Web of Science and Epistemonikos up to 27 March 2026. They included 50 articles reporting 142 meta-analyses: 14 on air pollution, seven on noise pollution, six on extreme temperatures and weather events, 13 on sustainable diet, eight on non-motorised transportation and two on green spaces and walkability. Methodological quality was assessed with AMSTAR-2 and certainty of evidence with GRADE.\n\nHigher fine particulate matter (PM2.5) was associated with increased risk of type 2 diabetes (summary risk ratio 1.09 per 10 µg/m3, 95% CI 1.02 to 1.17) and gestational diabetes (1.09, 95% CI 1.05 to 1.14, assessed at the second trimester), with moderate certainty. Road traffic noise was linked to higher type 2 diabetes risk (1.07 per 10 dB), and heat to higher risk of hospitalisation in people with diabetes (1.01 per 1°C); both were rated moderate certainty.\n\nFor mitigation, walking was associated with lower type 2 diabetes incidence (0.92 per 2 hours a week) and with improved management, including a reduction in HbA1c of 5.5 mmol/mol (0.5%). Vegan diets reduced BMI by 1.0 kg/m2 and LDL-cholesterol by 0.2 mmol/l. All were rated moderate certainty.\n\nThe evidence came mainly from meta-analyses of observational studies, with risk of bias the main factor limiting certainty. The methodological quality of the included reviews was mostly low or critically low, and findings from low- and middle-income countries were scarce. The authors concluded that early evidence is available but further studies are needed. The project was partly funded by the German Diabetes Foundation and registered in PROSPERO (CRD42024570980).",
+    "key_quote": "Our findings indicate that climate change-related and environmental exposures adversely influence diabetes risk and progression, whereas mitigation strategies offer measurable benefits.",
+    "tags": [
+      "diabetes",
+      "type-2",
+      "pregnancy",
+      "nutrition",
+      "global-health"
+    ],
+    "people": [
+      "Alexander Lang",
+      "Janett Barbaresko",
+      "Maria-Inti Metzendorf"
+    ],
+    "for_patients": "A review of many studies found that air pollution, traffic noise and heat were linked to higher diabetes risk or hospital admissions, while walking and vegan diets were linked to better outcomes. Most evidence came from observational studies, so it shows associations, not proof of cause.",
+    "category": "research",
+    "score": 7.0,
+    "created_at": "2026-12-23T11:09:02+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The article says of walking and vegan diets that \"All were rated moderate certainty.\" The source gives moderate certainty of evidence only for walking (lower type 2 diabetes incidence and improved HbA1c). It gives no certainty rating for the vegan diet findings on BMI and LDL-cholesterol, so this claim is unsupported."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43226806/"
+    },
+    "mentions": [],
+    "source": {
+      "id": "pubmed:43226806",
+      "source": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43226806/",
+      "title": "Climate change- and environment-related factors and diabetes: an umbrella review of systematic reviews and meta-analyses.",
+      "author_name": "Alexander Lang, Janett Barbaresko, Maria-Inti Metzendorf et al.",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "extra": {
+        "journal": "Diabetologia",
+        "doi": "10.1007/s00125-026-06951-8",
+        "pub_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "first_author": "Alexander Lang",
+        "authors": [
+          {
+            "name": "Alexander Lang",
+            "affil": "Institute for Biometrics and Epidemiology, German Diabetes Center, Leibniz Center for Diabetes Research at Heinrich Heine University, Düsseldorf, Germany"
+          },
+          {
+            "name": "Janett Barbaresko",
+            "affil": "Institute for Biometrics and Epidemiology, German Diabetes Center, Leibniz Center for Diabetes Research at Heinrich Heine University, Düsseldorf, Germany"
+          },
+          {
+            "name": "Maria-Inti Metzendorf",
+            "affil": "Institute of General Practice, Medical Faculty of the Heinrich Heine University Düsseldorf, Düsseldorf, Germany"
+          },
+          {
+            "name": "Thaddäus Tönnies",
+            "affil": "Institute for Biometrics and Epidemiology, German Diabetes Center, Leibniz Center for Diabetes Research at Heinrich Heine University, Düsseldorf, Germany"
+          },
+          {
+            "name": "Christian Herder",
+            "affil": "German Center for Diabetes Research (DZD), Partner Düsseldorf, München-Neuherberg, Germany"
+          },
+          {
+            "name": "Manfred Krüger",
+            "affil": "Working Group Diabetes, Environment & Climate of the German Diabetes Association (DDG), Berlin, Germany"
+          },
+          {
+            "name": "Lutz Heinemann",
+            "affil": "Working Group Diabetes, Environment & Climate of the German Diabetes Association (DDG), Berlin, Germany"
+          },
+          {
+            "name": "Rüdiger Landgraf",
+            "affil": "Working Group Diabetes, Environment & Climate of the German Diabetes Association (DDG), Berlin, Germany"
+          },
+          {
+            "name": "Sebastian Friedrich Petry",
+            "affil": "Working Group Diabetes, Environment & Climate of the German Diabetes Association (DDG), Berlin, Germany"
+          },
+          {
+            "name": "Sabrina Schlesinger",
+            "affil": "Institute for Biometrics and Epidemiology, German Diabetes Center, Leibniz Center for Diabetes Research at Heinrich Heine University, Düsseldorf, Germany"
+          }
+        ]
+      }
+    },
+    "status": "held"
   }
 ]

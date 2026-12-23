@@ -1,0 +1,90 @@
+{
+  "slug": "2026-12-23-tirzepatide-s-mash-resolution-effect-greater-in-pnpla3-cc-carriers-tha",
+  "headline": "Tirzepatide's MASH resolution effect greater in PNPLA3 CC carriers than G-risk allele carriers",
+  "seo_title": "Tirzepatide in MASH: greater response with PNPLA3 CC genotype",
+  "dek": "A post-hoc analysis of SYNERGY-NASH found tirzepatide improved MASH resolution across PNPLA3 genotypes, with a significantly larger effect in CC carriers.",
+  "body": "A post-hoc analysis of the SYNERGY-NASH trial has examined whether common genetic variants influence how patients with MASH respond to tirzepatide. The findings were published in the Journal of Hepatology by Arun J Sanyal, Mark L Hartman, Naga Chalasani and colleagues.\n\nThe analysis looked at PNPLA3 rs738409 C>G, HSD17B13 rs72613567 T>TA and TM6SF2 rs58542926 C>T. Patients with biopsy-confirmed MASH and significant fibrosis had been randomised to tirzepatide (5, 10 or 15mg) or placebo for 52 weeks. Genotype data were available for 131 of 190 randomised participants, of whom 106 completed the study on treatment.\n\nAmong participants with the PNPLA3 CC genotype, significantly more achieved MASH resolution without worsening of fibrosis with pooled tirzepatide doses than with placebo (estimated difference 94%, 95% CI 84-100; p<0.001). The same was true for G-risk allele carriers (45%, 95% CI 24-66; p=0.002). The treatment effect was significantly greater in CC carriers than in G-risk allele carriers (p=0.033 for interaction).\n\nThere were no significant interactions between PNPLA3 genotype and tirzepatide effects on fibrosis improvement of at least one stage without worsening of MASH, liver fat or body weight. Nor were there significant interactions between HSD17B13 or TM6SF2 genotypes and treatment effects for MASH resolution or fibrosis improvement. Participants with protective alleles of the three genes were more likely to achieve MASH resolution with tirzepatide than those with risk alleles.\n\nThe authors noted that the study was not powered for these assessments. They wrote that larger, longer studies are needed to determine whether PNPLA3 rs738409 modulates the effect of tirzepatide on clinical outcomes, which will be evaluated in the SYNERGY-Outcomes trial (NCT07165028).",
+  "key_quote": "tirzepatide was consistently associated with improved MASH resolution without worsening of fibrosis across PNPLA3 genotypes",
+  "tags": [
+    "masld",
+    "glp-1",
+    "trial",
+    "therapeutics",
+    "liver"
+  ],
+  "people": [
+    "Arun J Sanyal",
+    "Mark L Hartman",
+    "Naga Chalasani"
+  ],
+  "for_patients": "In a trial of adults with MASH (a fatty liver disease) and scarring, tirzepatide improved the disease across genetic types of the PNPLA3 gene, with a bigger effect in people with the CC type. The study was small and not designed to test this firmly.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-23T11:09:13+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43228328/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43228328",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43228328/",
+    "title": "PNPLA3, HSD17B13, and TM6SF2 variants and the response to tirzepatide in patients with MASH: Post-hoc analysis from SYNERGY-NASH.",
+    "author_name": "Arun J Sanyal, Mark L Hartman, Naga Chalasani et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-22T00:00:00+00:00",
+    "extra": {
+      "journal": "Journal of hepatology",
+      "doi": "10.1016/j.jhep.2026.12.014",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Arun J Sanyal",
+      "authors": [
+        {
+          "name": "Arun J Sanyal",
+          "affil": "Virginia Commonwealth University School of Medicine, Richmond, VA, USA"
+        },
+        {
+          "name": "Mark L Hartman",
+          "affil": "Eli Lilly and Company, Indianapolis, IN, USA"
+        },
+        {
+          "name": "Naga Chalasani",
+          "affil": "Indiana University School of Medicine, Indianapolis, IN, USA"
+        },
+        {
+          "name": "Elisabetta Bugianesi",
+          "affil": "Dept. of Medical Sciences, University of Torino, Torino, Italy"
+        },
+        {
+          "name": "YoSon Park",
+          "affil": "Eli Lilly and Company, Indianapolis, IN, USA"
+        },
+        {
+          "name": "Yuanyuan Tang",
+          "affil": "Eli Lilly and Company, Indianapolis, IN, USA"
+        },
+        {
+          "name": "James W Perfield",
+          "affil": "Eli Lilly and Company, Indianapolis, IN, USA"
+        },
+        {
+          "name": "Axel Haupt",
+          "affil": "Eli Lilly and Company, Indianapolis, IN, USA"
+        },
+        {
+          "name": "Rohit Loomba",
+          "affil": "MASLD Research Center, Division of Gastroenterology and Hepatology, University of California San Diego, San Diego, CA, USA"
+        }
+      ]
+    }
+  },
+  "status": "ready"
+}

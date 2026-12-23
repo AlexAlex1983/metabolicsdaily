@@ -1,310 +1,5 @@
 [
   {
-    "id": "pubmed:43226806",
-    "source": "pubmed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43226806/",
-    "title": "Climate change- and environment-related factors and diabetes: an umbrella review of systematic reviews and meta-analyses.",
-    "text": "AIMS/HYPOTHESIS: The objective of this umbrella review was to systematically summarise and evaluate the existing evidence on how climate change-related and environmental exposures and mitigation strategies influence diabetes onset, management and progression. We also aimed to assess the environmental impact of diabetes care, focusing on type 1 diabetes, type 2 diabetes or gestational diabetes. METHODS: Systematic literature searches were performed in MEDLINE, Web of Science and Epistemonikos up to 27 March 2026. Systematic reviews with meta-analyses were included if they examined the effects of environmental and climate-related exposures, including air and noise pollution, extreme temperatures, extreme weather events and mitigation strategies (including non-motorised transportation, sustainable diets and green spaces or walkability) on the incidence, prevalence, management or progression of type 1 diabetes, type 2 diabetes or gestational diabetes. For each exposure-outcome pair, only one meta-analysis was selected, prioritising the most recent and comprehensive review if several met the inclusion criteria. The methodological quality of the included reviews was assessed by MeaSurement Tool to Assess Systematic Review (AMSTAR)-2 tool. The certainty of evidence (CoE) was assessed using the Grades of Recommendation, Assessment, Development and Evaluation (GRADE) approach. RESULTS: In total, 50 articles reporting 142 meta-analyses were included. Of these articles, 14 focused on air pollution, seven on noise pollution, six on extreme temperatures and weather events, 13 on sustainable diet, eight on non-motorised transportation and two on green spaces and walkability. Higher fine particulate matter (PM2.5) concentrations were associated with increased risk of type 2 diabetes (summary risk ratio [SRR] per 10 µg/m3 1.09 [95% CI 1.02, 1.17], n=15) and gestational diabetes (SRR [95% CI], assessed at the second trimester, 1.09 [1.05, 1.14], n=21); moderate CoE. Road traffic noise was linked to higher risk of type 2 diabetes (SRR [95% CI] per 10 dB: 1.07 [1.05, 1.09], n=10), and heat with higher risk of hospitalisation in people with diabetes (SRR [95% CI per 1°C: 1.01 [1.01, 1.01], n=4); both moderate CoE. For sustainable lifestyles, CoE was moderate for walking associated with lower type 2 diabetes incidence (SRR [95% CI per 2 h/week: 0.92 [0.85, 0.99], n=4) and improved type 2 diabetes management, including reduced HbA1c (mean difference [MD] [95% CI] -5.5 mmol/mol (-0.5%)[-8.5, -2.3], n=16), while vegan diets reduced BMI (MD [95% CI] -1.0 kg/m2 [-1.7, -0.4], n=5) and LDL-cholesterol (MD [95% CI] -0.2 mmol/l [-0.3, -0.0], n=5). The evidence was mainly based on meta-analyses of observational studies, with risk of bias being the main factor limiting the certainty of evidence. The methodological quality of the included reviews was mostly low or critically low, and findings from low- and middle-income countries were scarce. CONCLUSIONS/INTERPRETATION: Our findings indicate that climate change-related and environmental exposures adversely influence diabetes risk and progression, whereas mitigation strategies offer measurable benefits. Early evidence is available but further studies are needed. TRIAL REGISTRATION: PROSPERO registration no. CRD42024570980. FUNDING: This project was partly funded by the German Diabetes Foundation (DDS), project no. FP-0459-2024.",
-    "author_name": "Alexander Lang, Janett Barbaresko, Maria-Inti Metzendorf et al.",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-22T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "journal": "Diabetologia",
-      "doi": "10.1007/s00125-026-06951-8",
-      "pub_types": [
-        "Journal Article",
-        "Systematic Review"
-      ],
-      "first_author": "Alexander Lang",
-      "authors": [
-        {
-          "name": "Alexander Lang",
-          "affil": "Institute for Biometrics and Epidemiology, German Diabetes Center, Leibniz Center for Diabetes Research at Heinrich Heine University, Düsseldorf, Germany"
-        },
-        {
-          "name": "Janett Barbaresko",
-          "affil": "Institute for Biometrics and Epidemiology, German Diabetes Center, Leibniz Center for Diabetes Research at Heinrich Heine University, Düsseldorf, Germany"
-        },
-        {
-          "name": "Maria-Inti Metzendorf",
-          "affil": "Institute of General Practice, Medical Faculty of the Heinrich Heine University Düsseldorf, Düsseldorf, Germany"
-        },
-        {
-          "name": "Thaddäus Tönnies",
-          "affil": "Institute for Biometrics and Epidemiology, German Diabetes Center, Leibniz Center for Diabetes Research at Heinrich Heine University, Düsseldorf, Germany"
-        },
-        {
-          "name": "Christian Herder",
-          "affil": "German Center for Diabetes Research (DZD), Partner Düsseldorf, München-Neuherberg, Germany"
-        },
-        {
-          "name": "Manfred Krüger",
-          "affil": "Working Group Diabetes, Environment & Climate of the German Diabetes Association (DDG), Berlin, Germany"
-        },
-        {
-          "name": "Lutz Heinemann",
-          "affil": "Working Group Diabetes, Environment & Climate of the German Diabetes Association (DDG), Berlin, Germany"
-        },
-        {
-          "name": "Rüdiger Landgraf",
-          "affil": "Working Group Diabetes, Environment & Climate of the German Diabetes Association (DDG), Berlin, Germany"
-        },
-        {
-          "name": "Sebastian Friedrich Petry",
-          "affil": "Working Group Diabetes, Environment & Climate of the German Diabetes Association (DDG), Berlin, Germany"
-        },
-        {
-          "name": "Sabrina Schlesinger",
-          "affil": "Institute for Biometrics and Epidemiology, German Diabetes Center, Leibniz Center for Diabetes Research at Heinrich Heine University, Düsseldorf, Germany"
-        }
-      ]
-    },
-    "collected_at": "2026-12-23T05:09:39+00:00",
-    "triage": {
-      "score": 7.0,
-      "category": "research",
-      "author_type": "person",
-      "duplicate": false,
-      "reason": "Umbrella review of climate and environmental factors in diabetes",
-      "at": "2026-12-23T08:08:48+00:00"
-    }
-  },
-  {
-    "id": "pubmed:43228641",
-    "source": "pubmed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43228641/",
-    "title": "Obesity management in individuals with MASLD.",
-    "text": "Obesity and the underlying adipose tissue dysfunction are major determinants of metabolic dysfunction-associated steatotic liver disease (MASLD). Metabolic dysfunction-associated steatohepatitis (MASH) is a distinctive feature of clinical obesity. The main goal of obesity treatment is remission of obesity and reversal of its clinical features, including metabolic liver disease. Because MASH is an independent cardiovascular risk enhancer, effective obesity management may also lower cardiovascular mortality. In this review, we consider the pharmacological and non-pharmacological (lifestyle intervention and bariatric surgery) treatment of obesity in patients with MASLD. We discuss drugs that produce substantial weight loss, in particular glucagon-like peptide-1 (GLP-1) receptor agonists and dual and multi-receptor agonists. Most of these drugs have shown, or are expected to have, beneficial effects on liver disease. Addressing adipose tissue dysfunction, the main trigger of MASLD/MASH, is a fundamental prerequisite for long-lasting disease remission. However, in patients with advanced liver disease, including cirrhosis, weight-loss approaches may exacerbate the underlying catabolic state and lead to sarcopenia. Obesity treatment must therefore aim to reduce weight while preserving muscle mass. Finally, to maintain the clinical benefits of therapy for both obesity and MASLD, long-term adherence and personalised treatment based on each patient's history of obesity and liver disease are essential. To this end, a dedicated clinical setting and an interdisciplinary team are crucial.",
-    "author_name": "Roberto Vettor, Silvia Bettini, Gema Frühbeck et al.",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-22T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "journal": "Journal of hepatology",
-      "doi": "10.1016/j.jhep.2026.11.005",
-      "pub_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "first_author": "Roberto Vettor",
-      "authors": [
-        {
-          "name": "Roberto Vettor",
-          "affil": "Centre of Metabolic and Nutrition related Diseases, Department of Gastroenterology IRCCS Humanitas Research Hospital, Rozzano, Italy"
-        },
-        {
-          "name": "Silvia Bettini",
-          "affil": "Centre for the Study and the Integrated Treatment of Obesity, Department of Medicine, Padova University Hospital, 35128 Padova, Italy"
-        },
-        {
-          "name": "Gema Frühbeck",
-          "affil": "Department of Endocrinology and Nutrition, Clínica Universidad de Navarra, Institute for Nutrition & Health, University of Navarra, CIBEROBN - Instituto de Salud Carlos III, IdiSNA Obesity and Adipobiology Group, 31008 P"
-        },
-        {
-          "name": "Elisabetta Bugianesi",
-          "affil": "Department of Medical Sciences, Division of Gastroenterology, A.O.U. Città della Salute e della Scienza di Torino, University of Turin, Turin, Italy"
-        },
-        {
-          "name": "Alessio Aghemo",
-          "affil": "Department of Biomedical Sciences, Humanitas University, Pieve Emanuele, Italy; Division of Internal Medicine and Hepatology, Department of Gastroenterology, IRCCS Humanitas Research Hospital, Rozzano, Italy"
-        },
-        {
-          "name": "Paolo Angeli",
-          "affil": "Clinical Network for Liver Disease (REPAV), Veneto Region, Italy, EF CLIF Consortium, Barcelona, Spain"
-        },
-        {
-          "name": "Karine Clément",
-          "affil": "Sorbonne Université, Inserm, Nutrition and obesities, systemic approach research unit, NutriOmics, 75013 Paris, France; Assistance Publique-hôpitaux de Paris, Nutrition department, Pitie-Salpêtrière hospital, 75013 Paris"
-        },
-        {
-          "name": "Volkan Yumuk",
-          "affil": "Istanbul University-Cerrahpaşa, Cerrahpaşa Medical Faculty Division of Endocrinology, Metabolism and Diabetes, Istanbul, Turkey"
-        }
-      ]
-    },
-    "collected_at": "2026-12-23T05:09:39+00:00",
-    "triage": {
-      "score": 7.0,
-      "category": "research",
-      "author_type": "person",
-      "duplicate": false,
-      "reason": "Review of obesity treatment options in MASLD, including GLP-1 drugs",
-      "at": "2026-12-23T08:08:48+00:00"
-    }
-  },
-  {
-    "id": "pubmed:43228328",
-    "source": "pubmed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43228328/",
-    "title": "PNPLA3, HSD17B13, and TM6SF2 variants and the response to tirzepatide in patients with MASH: Post-hoc analysis from SYNERGY-NASH.",
-    "text": "BACKGROUND & AIMS: How genetic variants affect MASH treatment responses requires further investigation. This post-hoc analysis of the SYNERGY-NASH trial (NCT04166773) explored the potential impact of PNPLA3 rs738409 C>G, HSD17B13 rs72613567 T>TA and TM6SF2 rs58542926 C>T on tirzepatide treatment responses for histological endpoints, liver fat, body weight and other biomarkers. METHODS: Patients with biopsy-confirmed MASH and significant fibrosis were randomized to receive tirzepatide (5, 10 or 15mg) or placebo for 52 weeks. Changes in endpoints were analyzed within genotype subgroups; interactions between treatment responses and genotypes were assessed in statistical models. RESULTS: Genotype data were available for 131 of 190 randomized participants, of whom 106 completed the study on treatment. Significantly more participants achieved MASH resolution without fibrosis worsening with tirzepatide (pooled doses) versus placebo among participants with the PNPLA3 CC genotype (estimate difference [95% CI], 94% [84-100; p<0.001) and those carrying G-risk alleles (45% [24-66]; p=0.002); the tirzepatide treatment effect was significantly greater in CC than in G-risk allele carriers (p=0.033 for interaction). There were no significant interactions between PNPLA3 genotypes and tirzepatide treatment effects for fibrosis improvement by ≥1 stage without worsening of MASH, reductions in liver fat or body weight. There were no significant interactions between HSD17B13 and TM6SF2 genotypes and tirzepatide treatment effects for MASH resolution or fibrosis improvement. Participants with protective alleles of these three genes were more likely to achieve MASH resolution with tirzepatide than those with risk alleles. CONCLUSIONS: Tirzepatide was associated with improved MASH resolution more in PNPLA3 CC carriers than in G-risk allele carriers with no genotype differences for improvements in fibrosis, weight, or liver fat, though the study was not powered for these assessments. IMPACT AND IMPLICATIONS: The PNPLA3 rs738409, HSD17B13 rs72613567 and TM6SF2 rs58542926 gene variants are associated with disease severity in MASH, but little is known about the impact of these variants on pharmacological treatment responses in patients with MASH. In these post-hoc analyses of the SYNERGY-NASH trial, tirzepatide was consistently associated with improved MASH resolution without worsening of fibrosis across PNPLA3 genotypes, but the treatment effect was significantly greater among those with the PNPLA3 CC genotype compared to those with the G-risk allele. There were no significant interactions between PNPLA3 genotypes and tirzepatide treatment effects on fibrosis improvement or changes in liver fat or body weight. There were no significant interactions between HSD17B13 and TM6SF2 genotypes and tirzepatide treatment effects on histological endpoints. Larger studies with longer duration are needed to determine if PNPLA3 rs738409 will modulate the effect of tirzepatide on clinical outcomes, which will be evaluated in the SYNERGY-Outcomes trial (NCT07165028). CLINICAL TRIAL NUMBER: NCT04166773.",
-    "author_name": "Arun J Sanyal, Mark L Hartman, Naga Chalasani et al.",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-22T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "journal": "Journal of hepatology",
-      "doi": "10.1016/j.jhep.2026.12.014",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "first_author": "Arun J Sanyal",
-      "authors": [
-        {
-          "name": "Arun J Sanyal",
-          "affil": "Virginia Commonwealth University School of Medicine, Richmond, VA, USA"
-        },
-        {
-          "name": "Mark L Hartman",
-          "affil": "Eli Lilly and Company, Indianapolis, IN, USA"
-        },
-        {
-          "name": "Naga Chalasani",
-          "affil": "Indiana University School of Medicine, Indianapolis, IN, USA"
-        },
-        {
-          "name": "Elisabetta Bugianesi",
-          "affil": "Dept. of Medical Sciences, University of Torino, Torino, Italy"
-        },
-        {
-          "name": "YoSon Park",
-          "affil": "Eli Lilly and Company, Indianapolis, IN, USA"
-        },
-        {
-          "name": "Yuanyuan Tang",
-          "affil": "Eli Lilly and Company, Indianapolis, IN, USA"
-        },
-        {
-          "name": "James W Perfield",
-          "affil": "Eli Lilly and Company, Indianapolis, IN, USA"
-        },
-        {
-          "name": "Axel Haupt",
-          "affil": "Eli Lilly and Company, Indianapolis, IN, USA"
-        },
-        {
-          "name": "Rohit Loomba",
-          "affil": "MASLD Research Center, Division of Gastroenterology and Hepatology, University of California San Diego, San Diego, CA, USA"
-        }
-      ]
-    },
-    "collected_at": "2026-12-23T05:09:39+00:00",
-    "triage": {
-      "score": 7.0,
-      "category": "research",
-      "author_type": "person",
-      "duplicate": false,
-      "reason": "Post-hoc SYNERGY-NASH analysis of genetic variants and tirzepatide response",
-      "at": "2026-12-23T08:08:48+00:00"
-    }
-  },
-  {
-    "id": "rss:51d404a77563d749",
-    "source": "rss",
-    "url": "https://jamanetwork.com/journals/jama/fullarticle/2857211",
-    "title": "Dapagliflozin and Acute Kidney Injury After Cardiac Surgery",
-    "text": "To the Editor A recent trial reported that perioperative dapagliflozin reduced acute kidney injury (AKI) after elective cardiac surgery (28% vs 52%; relative risk, 0.54). I am concerned that this conclusion, and the recommendation to prescribe dapagliflozin for renoprotection, rests entirely on the urine output component of the Kidney Disease: Improving Global Outcomes (KDIGO) definition, unsupported by any measure of parenchymal injury.",
-    "author_name": "JAMA",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-22T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "JAMA"
-    },
-    "collected_at": "2026-12-22T20:08:37+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "voices",
-      "author_type": "person",
-      "duplicate": false,
-      "reason": "Expert letter critiquing dapagliflozin AKI trial's outcome definition",
-      "at": "2026-12-23T08:08:48+00:00"
-    }
-  },
-  {
-    "id": "rss:af5c712f91fc3bfb",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBWX2xUSVBIUW1zbVEzVGJPb01wT3R6MC1wengyMzJOa1ZnWkF4ZTdsOVFBUzYwSEVwNER4UG1Zd3Z6RFdadUJ2UG1jUWJMVmNTNnRTY2lOLWt3WUFpVVl3?oc=5",
-    "title": "Computer vision quantification of tumour-adipocyte architecture across obesity-associated cancers reveals a prognostic association in breast cancer",
-    "text": "Computer vision quantification of tumour-adipocyte architecture across obesity-associated cancers reveals a prognostic association in breast cancer Nature",
-    "author_name": "Nature",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-23T00:34:42+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — obesity"
-    },
-    "collected_at": "2026-12-23T05:09:39+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "research",
-      "author_type": "person",
-      "duplicate": false,
-      "reason": "Computer vision study linking tumour-adipocyte architecture to breast cancer prognosis",
-      "at": "2026-12-23T08:08:48+00:00"
-    }
-  },
-  {
-    "id": "rss:87d459b3da903857",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWURYWWdDY1NrSHpKeDBXdWJ1dG1UVkpNbGVzd0RVTDdsVDcxSWNRemVRRGtfVVU5TndzdjhCYVZzVXNPbVV5aTZjZHpQOUMwMFd1YWRkMGN5RnQ5TlhhcFplTG5kalJLelFRa1ZZdzlSaUs0RlkyTHhvVHpDSnRCZdIBlAFBVV95cUxPOVVUb2dBVTl0ejlmQmZuRnRBS00zaEFXYUstTTZVOTRMeGxTSzgta2t5cm9hTHBNVXY4aW1jU3ZQWlFwWUNkZ1hWUmkyQ3FOT2FjaDdROWpHaVVmY0dvVUdsXzJVU2h2YmF6RTl6MEJSaEwxQUFsQzNXQ0p2RUdoS0dwek9NaUxJUHIyODRFNDJoZE9V?oc=5",
-    "title": "Korea designates HK inno.N's obesity drug for fast-track review",
-    "text": "Korea designates HK inno.N's obesity drug for fast-track review Chosunbiz",
-    "author_name": "Chosunbiz",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-23T04:25:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — metabolic trial results"
-    },
-    "collected_at": "2026-12-23T05:09:39+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "approvals",
-      "author_type": "media",
-      "duplicate": false,
-      "reason": "Korean fast-track regulatory designation for an obesity drug",
-      "at": "2026-12-23T08:08:48+00:00"
-    }
-  },
-  {
     "id": "pubmed:43228606",
     "source": "pubmed",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43228606/",
@@ -352,8 +47,8 @@
       "category": "research",
       "author_type": "person",
       "duplicate": false,
-      "reason": "Costing study of ischaemic stroke linked to obesity and diabetes in England",
-      "at": "2026-12-23T08:08:48+00:00"
+      "reason": "England cost model of stroke attributable to overweight and obesity",
+      "at": "2026-12-23T11:08:40+00:00"
     }
   },
   {
@@ -424,37 +119,177 @@
       "category": "research",
       "author_type": "person",
       "duplicate": false,
-      "reason": "Human islet study on beta-hydroxybutyrate effects on beta cell identity",
-      "at": "2026-12-23T08:08:48+00:00"
+      "reason": "Beta-hydroxybutyrate effects on human islet cell identity and function",
+      "at": "2026-12-23T11:08:40+00:00"
     }
   },
   {
-    "id": "rss:fea300823efb47ee",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPd091V1RnNk40UUg4bFFTY01KMkFmRVZIelp3SmFwd0hwaVB0MlctZ0hhSFNrR0dCTW13SG1XUktYOUdLYUNsUEZVTjF2QzBVUjlWaUE2VTJldWVSLTZoQ19nMVNxWTFmdURqWUR6ZTEtLWFkOFY3T0NfM0xRaG9EbU9hQm8zbTRSYl9QMWE4TGdpS3RiZlUzSkMxM1JydmZV?oc=5",
-    "title": "£10 million programme will fast-track cardiometabolic innovation",
-    "text": "£10 million programme will fast-track cardiometabolic innovation Healthcare Today",
-    "author_name": "Healthcare Today",
+    "id": "pubmed:43229459",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43229459/",
+    "title": "Efficacy of Virtual Reality in Managing Symptoms for Hemodialysis Patients: A Meta-Analysis.",
+    "text": "INTRODUCTION: Patients with end-stage renal disease undergoing maintenance hemodialysis experience a persistent and disabling burden of physical and psychological symptoms that severely compromise their health-related quality of life. Although virtual reality has emerged as an innovative non-pharmacological digital therapeutic, comprehensive quantitative evidence evaluating its therapeutic efficacy across multidimensional symptom domains in this population remains scarce, representing a critical gap in global nephrology nursing knowledge. DESIGN: A systematic review and meta-analysis of randomized controlled trials. METHODS: We systematically searched PubMed, Embase, Web of Science, the Cochrane Library, EBSCO, CNKI, and Wanfang Data from their inception through February 2026. RCTs investigating the therapeutic effects of VR interventions compared with routine standard care among adult hemodialysis patients were included. Methodological quality and risk of bias were independently evaluated using the Revised Cochrane Risk of Bias Tool for Randomized Trials. Effect sizes for continuous clinical outcomes were pooled as standardized mean differences with 95% confidence intervals using random-effects model.  RESULTS: Nineteen trials involving 975 participants were included. Compared with control interventions, VR was associated with lower overall symptom burden (SMD = -1.84, 95% CI -3.53 to -0.16), less vascular access cannulation pain (-1.80, 95% CI -2.51 to -1.08), lower overall anxiety (-1.18, 95% CI -2.35 to -0.01) and depressive symptoms (-1.30, 95% CI -2.49 to -0.12), and higher quality of life (1.02, 95% CI 0.66 to 1.37). Heterogeneity was substantial for several pooled outcomes. Evidence on sleep quality and fatigue was limited and was synthesized narratively. CONCLUSION: Virtual reality is a viable and clinically effective non-pharmacological intervention that can alleviate the symptom burden, acute procedural pain, psychological distress, and improve the quality of life in hemodialysis patients. Nephrology nursing programs should incorporate virtual reality into standard dialysis care to facilitate the transition of virtual reality interventions from evidence-based research to routine clinical practice. CLINICAL RELEVANCE: Virtual reality equips nephrology nurses with an evidence-based digital therapeutic to alleviate procedural distress and chronic psychological burden during routine hemodialysis care. Incorporating personalized VR protocols into nephrology units provides scalable non-pharmacological symptom management that optimizes patient comfort and clinical outcomes. TRIAL REGISTRATION: PROSPERO ID: CRD420261339525.",
+    "author_name": "Lu Shen, Yawei Chang, Wenxue Wan et al.",
     "author_handle": "",
     "author_url": "",
     "author_headline": "",
-    "published_at": "2026-12-23T06:15:13+00:00",
+    "published_at": "2027-01-01T00:00:00+00:00",
     "metrics": {
       "likes": 0,
       "reposts": 0,
       "comments": 0
     },
     "extra": {
-      "feed": "Google News — cardiometabolic"
+      "journal": "Journal of nursing scholarship : an official publication of Sigma Theta Tau International Honor Society of Nursing",
+      "doi": "10.1111/jnu.70167",
+      "pub_types": [
+        "Journal Article",
+        "Meta-Analysis",
+        "Systematic Review",
+        "Review"
+      ],
+      "first_author": "Lu Shen",
+      "authors": [
+        {
+          "name": "Lu Shen",
+          "affil": "School of Nursing, China Medical University, Shenyang, China"
+        },
+        {
+          "name": "Yawei Chang",
+          "affil": "School of Nursing, China Medical University, Shenyang, China"
+        },
+        {
+          "name": "Wenxue Wan",
+          "affil": "School of Nursing, China Medical University, Shenyang, China"
+        },
+        {
+          "name": "Siyun Wang",
+          "affil": "School of Nursing, China Medical University, Shenyang, China"
+        },
+        {
+          "name": "Hui Shen",
+          "affil": "School of Nursing, China Medical University, Shenyang, China"
+        },
+        {
+          "name": "Lanxin Li",
+          "affil": "School of Nursing, China Medical University, Shenyang, China"
+        },
+        {
+          "name": "Xueqin Jin",
+          "affil": "School of Nursing, China Medical University, Shenyang, China"
+        }
+      ]
     },
-    "collected_at": "2026-12-23T08:08:33+00:00",
+    "collected_at": "2026-12-23T11:08:30+00:00",
     "triage": {
-      "score": 7.0,
-      "category": "policy",
-      "author_type": "media",
+      "score": 6.0,
+      "category": "research",
+      "author_type": "person",
       "duplicate": false,
-      "reason": "£10m UK funding programme for cardiometabolic innovation; substantive policy news",
-      "at": "2026-12-23T08:08:54+00:00"
+      "reason": "Meta-analysis of virtual reality for symptoms in haemodialysis patients",
+      "at": "2026-12-23T11:08:40+00:00"
+    }
+  },
+  {
+    "id": "pubmed:43229690",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43229690/",
+    "title": "Beyond a Glucose-Centric Approach: A Clinical Perspective on Multianalyte Sensing with Minimally Invasive Devices in the Management of Diabetes.",
+    "text": "AIM: To perform a narrative review from a clinical perspective of the continuous measurement of analytes in addition to glucose in people living with diabetes. METHODS: We focus on minimally invasive approaches, first discussing the measurement of single analytes and then addressing their multiplexed measurement. Noninvasive and highly invasive approaches were excluded because of limited clinical translation due to technical challenges and likely user acceptability issues, respectively. RESULTS: We discuss the determinants of analyte selection based on clinical need, the physiological relevance of analyte concentrations in the interstitial space, their relationship to levels in the blood, and the technical feasibility of measuring the analyte continuously. Potential candidate analytes proposed range from pH and electrolytes, and small- and intermediate-sized molecules (e.g., oxygen, ketones, and lactate), to large molecules (glucagon, insulin, and C-peptide). We propose that combining the continuous measurement of multiple analytes onto a single insertion platform could reduce cost, physical burden, and the environmental impact while simplifying implementation, data collection, and the cognitive burden placed on the user. We list and discuss several requirements before multianalyte devices may be incorporated into research and clinical practice including, standardization of analyte measurement metrics, optimization of the user interface, implementation strategies, an evidence base, ensuring equity in access, and regulatory considerations. CONCLUSION: Multianalyte sensing is evolving rapidly and has the potential to enhance diabetes research and clinical management.",
+    "author_name": "Dale Morrison, Yee Wen Kong, Melissa H Lee et al.",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-22T00:00:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "journal": "Diabetes technology & therapeutics",
+      "doi": "10.1177/15209156261515793",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "first_author": "Dale Morrison",
+      "authors": [
+        {
+          "name": "Dale Morrison",
+          "affil": "The Australian Centre for Accelerating Diabetes Innovations, Parkville, Australia"
+        },
+        {
+          "name": "Yee Wen Kong",
+          "affil": "The Australian Centre for Accelerating Diabetes Innovations, Parkville, Australia"
+        },
+        {
+          "name": "Melissa H Lee",
+          "affil": "The Australian Centre for Accelerating Diabetes Innovations, Parkville, Australia"
+        },
+        {
+          "name": "Humphrey Walker",
+          "affil": "Department of Critical Care, St Vincent's Hospital, Melbourne, Australia"
+        },
+        {
+          "name": "Giang Dao",
+          "affil": "Department of Medicine at St Vincent's Hospital, University of Melbourne, Fitzroy, Australia"
+        },
+        {
+          "name": "Blake Morrow",
+          "affil": "PercuSense, Valencia, California, USA"
+        },
+        {
+          "name": "Alicia Jenkins",
+          "affil": "The Australian Centre for Accelerating Diabetes Innovations, Parkville, Australia"
+        },
+        {
+          "name": "Elliot Botvinick",
+          "affil": "University of California Irvine, Samueli School of Engineering, Irvine, California, USA"
+        },
+        {
+          "name": "David N O'Neal",
+          "affil": "The Australian Centre for Accelerating Diabetes Innovations, Parkville, Australia"
+        }
+      ]
+    },
+    "collected_at": "2026-12-23T11:08:30+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "person",
+      "duplicate": false,
+      "reason": "Clinical review of multianalyte minimally invasive sensing beyond glucose",
+      "at": "2026-12-23T11:08:40+00:00"
+    }
+  },
+  {
+    "id": "rss:51d404a77563d749",
+    "source": "rss",
+    "url": "https://jamanetwork.com/journals/jama/fullarticle/2857211",
+    "title": "Dapagliflozin and Acute Kidney Injury After Cardiac Surgery",
+    "text": "To the Editor A recent trial reported that perioperative dapagliflozin reduced acute kidney injury (AKI) after elective cardiac surgery (28% vs 52%; relative risk, 0.54). I am concerned that this conclusion, and the recommendation to prescribe dapagliflozin for renoprotection, rests entirely on the urine output component of the Kidney Disease: Improving Global Outcomes (KDIGO) definition, unsupported by any measure of parenchymal injury.",
+    "author_name": "JAMA",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-22T00:00:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "JAMA"
+    },
+    "collected_at": "2026-12-22T20:08:37+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "JAMA letter challenging dapagliflozin AKI endpoint after cardiac surgery",
+      "at": "2026-12-23T11:08:40+00:00"
     }
   },
   {
@@ -482,8 +317,37 @@
       "category": "research",
       "author_type": "media",
       "duplicate": false,
-      "reason": "Low-calorie diet and exercise remission study; headline-only teaser",
-      "at": "2026-12-23T08:08:48+00:00"
+      "reason": "Low-calorie diet and exercise remission study; secondary news coverage",
+      "at": "2026-12-23T11:08:40+00:00"
+    }
+  },
+  {
+    "id": "rss:1442dcda3426349e",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWUVLNzRsTEstWlVTRF8zZHFQNGJVRUdBcmR5b2JDQ3BhQjc3VlF6aDN0bXdJdXlsSmVVYllQWEIyb1d1ZmV6Z0FtU2ZHQVpaOGNrc0lvbnh6UFg0ZWcyRlJaTkU5UTQ2aHdKMUgwaUlLWkFnT1dyTWZCVDdlUUtDcVFyMkI1LXJCNHdTWnVHZUI?oc=5",
+    "title": "Missouri weight-loss drug provider faces FDA and Iowa enforcement",
+    "text": "Missouri weight-loss drug provider faces FDA and Iowa enforcement KTTN",
+    "author_name": "KTTN",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-23T10:28:55+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — obesity"
+    },
+    "collected_at": "2026-12-23T11:08:30+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "policy",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "Enforcement action against compounded GLP-1 provider by FDA and Iowa",
+      "at": "2026-12-23T11:08:50+00:00"
     }
   }
 ]

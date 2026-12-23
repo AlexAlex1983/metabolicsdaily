@@ -1,0 +1,87 @@
+{
+  "slug": "2026-12-23-review-sets-out-obesity-management-in-masld-from-glp-1-drugs-to-bariat",
+  "headline": "Review sets out obesity management in MASLD, from GLP-1 drugs to bariatric surgery",
+  "seo_title": "Obesity management in MASLD: review in J Hepatology",
+  "dek": "A review in the Journal of Hepatology examines drug, lifestyle and surgical obesity treatment in MASLD, and cautions that weight loss in advanced liver disease may worsen sarcopenia.",
+  "body": "A review published in the Journal of Hepatology examines how obesity should be managed in people with metabolic dysfunction-associated steatotic liver disease (MASLD). The authors, led by Roberto Vettor, Silvia Bettini and Gema Frühbeck, describe obesity and the underlying adipose tissue dysfunction as major determinants of MASLD.\n\nThe review notes that metabolic dysfunction-associated steatohepatitis (MASH) is a distinctive feature of clinical obesity. It states that the main goal of obesity treatment is remission of obesity and reversal of its clinical features, including metabolic liver disease. Because MASH is an independent cardiovascular risk enhancer, the authors say effective obesity management may also lower cardiovascular mortality.\n\nThe authors consider pharmacological and non-pharmacological treatment, covering lifestyle intervention and bariatric surgery. They discuss drugs that produce substantial weight loss, in particular glucagon-like peptide-1 (GLP-1) receptor agonists and dual and multi-receptor agonists. According to the review, most of these drugs have shown, or are expected to have, beneficial effects on liver disease. They describe addressing adipose tissue dysfunction, the main trigger of MASLD/MASH, as a fundamental prerequisite for long-lasting disease remission.\n\nThe review also raises a caution. In patients with advanced liver disease, including cirrhosis, weight-loss approaches may exacerbate the underlying catabolic state and lead to sarcopenia, so treatment must aim to reduce weight while preserving muscle mass. To maintain benefits for both obesity and MASLD, the authors say long-term adherence and personalised treatment based on each patient's history of obesity and liver disease are essential, supported by a dedicated clinical setting and an interdisciplinary team.",
+  "key_quote": "Obesity treatment must therefore aim to reduce weight while preserving muscle mass.",
+  "tags": [
+    "masld",
+    "obesity",
+    "glp-1",
+    "liver",
+    "cirrhosis"
+  ],
+  "people": [
+    "Roberto Vettor",
+    "Silvia Bettini",
+    "Gema Frühbeck"
+  ],
+  "for_patients": "A review of the evidence says treating obesity is central to managing fatty liver disease (MASLD), and weight-loss drugs such as GLP-1 medicines may benefit the liver. In advanced liver disease, weight loss may cause muscle loss, so preserving muscle matters.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-23T11:09:32+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43228641/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43228641",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43228641/",
+    "title": "Obesity management in individuals with MASLD.",
+    "author_name": "Roberto Vettor, Silvia Bettini, Gema Frühbeck et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-22T00:00:00+00:00",
+    "extra": {
+      "journal": "Journal of hepatology",
+      "doi": "10.1016/j.jhep.2026.11.005",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "first_author": "Roberto Vettor",
+      "authors": [
+        {
+          "name": "Roberto Vettor",
+          "affil": "Centre of Metabolic and Nutrition related Diseases, Department of Gastroenterology IRCCS Humanitas Research Hospital, Rozzano, Italy"
+        },
+        {
+          "name": "Silvia Bettini",
+          "affil": "Centre for the Study and the Integrated Treatment of Obesity, Department of Medicine, Padova University Hospital, 35128 Padova, Italy"
+        },
+        {
+          "name": "Gema Frühbeck",
+          "affil": "Department of Endocrinology and Nutrition, Clínica Universidad de Navarra, Institute for Nutrition & Health, University of Navarra, CIBEROBN - Instituto de Salud Carlos III, IdiSNA Obesity and Adipobiology Group, 31008 P"
+        },
+        {
+          "name": "Elisabetta Bugianesi",
+          "affil": "Department of Medical Sciences, Division of Gastroenterology, A.O.U. Città della Salute e della Scienza di Torino, University of Turin, Turin, Italy"
+        },
+        {
+          "name": "Alessio Aghemo",
+          "affil": "Department of Biomedical Sciences, Humanitas University, Pieve Emanuele, Italy; Division of Internal Medicine and Hepatology, Department of Gastroenterology, IRCCS Humanitas Research Hospital, Rozzano, Italy"
+        },
+        {
+          "name": "Paolo Angeli",
+          "affil": "Clinical Network for Liver Disease (REPAV), Veneto Region, Italy, EF CLIF Consortium, Barcelona, Spain"
+        },
+        {
+          "name": "Karine Clément",
+          "affil": "Sorbonne Université, Inserm, Nutrition and obesities, systemic approach research unit, NutriOmics, 75013 Paris, France; Assistance Publique-hôpitaux de Paris, Nutrition department, Pitie-Salpêtrière hospital, 75013 Paris"
+        },
+        {
+          "name": "Volkan Yumuk",
+          "affil": "Istanbul University-Cerrahpaşa, Cerrahpaşa Medical Faculty Division of Endocrinology, Metabolism and Diabetes, Istanbul, Turkey"
+        }
+      ]
+    }
+  },
+  "status": "ready"
+}

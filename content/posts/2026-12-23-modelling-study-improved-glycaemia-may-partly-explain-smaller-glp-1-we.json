@@ -1,0 +1,56 @@
+{
+  "slug": "2026-12-23-modelling-study-improved-glycaemia-may-partly-explain-smaller-glp-1-we",
+  "headline": "Modelling study: improved glycaemia may partly explain smaller GLP-1 weight loss in type 2 diabetes",
+  "seo_title": "Why semaglutide weight loss is smaller in type 2 diabetes",
+  "dek": "A mathematical model suggests changes in energy expenditure and urinary glucose excretion may partly account for attenuated semaglutide-induced weight loss in type 2 diabetes, especially alongside SGLT2 inhibitors.",
+  "body": "A modelling study by Kevin D Hall, published in Obesity (Silver Spring, Md.), examined why patients with type 2 diabetes (T2D) lose less weight on semaglutide than those without the condition.\n\nThe researchers used a mathematical model of human energy balance dynamics to simulate semaglutide-induced weight loss and the effects of T2D on energy balance. The model included the effects of hyperglycaemia on energy expenditure and on urinary glucose excretion (UGE). These were based on estimated glomerular filtration rate, the renal threshold for glucose reabsorption, and estimated plasma glucose derived from measured glycated haemoglobin. Sodium glucose co-transporter 2 inhibition (SGLT2i) was simulated by lowering the renal threshold, which increased UGE.\n\nAssuming no differences in appetite-related parameters compared with patients without T2D, the model indicated that the attenuated weight loss with semaglutide in T2D may be partially explained by changes in UGE and energy expenditure. Patients with T2D on stable background SGLT2i therapy were predicted to have the greatest attenuation of weight loss.\n\nThe author concluded that changes in energy expenditure and UGE accompanying glycaemic improvement have the potential to substantially offset the negative energy balance in patients with T2D treated with semaglutide, especially those on stable background SGLT2i therapy.",
+  "key_quote": "Changes in energy expenditure and UGE with glycemic improvements have the potential to result in substantial offsetting of negative energy balance in patients with T2D treated with semaglutide",
+  "tags": [
+    "type-2",
+    "glp-1",
+    "obesity",
+    "diabetes",
+    "therapeutics"
+  ],
+  "people": [
+    "Kevin D Hall"
+  ],
+  "for_patients": "A computer modelling study suggests people with type 2 diabetes may lose less weight on semaglutide partly because better blood sugar control changes how the body uses and loses energy. The effect was predicted to be largest in people also taking SGLT2 inhibitors.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-23T11:09:22+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43230512/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43230512",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43230512/",
+    "title": "Why Do Patients With Type 2 Diabetes Lose Less Weight on GLP-1s? Quantifying the Potential Effects of Improved Glycemia.",
+    "author_name": "Kevin D Hall",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-23T00:00:00+00:00",
+    "extra": {
+      "journal": "Obesity (Silver Spring, Md.)",
+      "doi": "10.1002/oby.70353",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Kevin D Hall",
+      "authors": [
+        {
+          "name": "Kevin D Hall",
+          "affil": "Translational Sciences and Clinical Development, Research and Early Development, Cardiovascular, Renal, and Metabolism (CVRM), Biopharmaceuticals R&D, AstraZeneca, Gaithersburg, Maryland, USA"
+        }
+      ]
+    }
+  },
+  "status": "ready"
+}
