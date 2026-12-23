@@ -476,7 +476,12 @@ def enrich(item: dict) -> None:
     """News-feed items are often just a headline, and many posts only announce a report with a link
     (e.g. "The GOLD 2027 Report is out: <link>"): add the linked page's own text before writing."""
     ex = item.get("extra", {})
-    if ex.get("page_fetched") or len(item.get("text") or "") >= 400:
+    if ex.get("page_fetched"):
+        return
+    if len(item.get("text") or "") >= 400:
+        if item["source"] == "rss":      # text is enough, but a journal page still has the author list
+            ex["long_feed_text"] = True
+            _page(item)
         return
     from .sources.page import fetch_text
     if item["source"] in ("x", "linkedin"):
@@ -493,8 +498,27 @@ def enrich(item: dict) -> None:
         return
     if item["source"] != "rss":
         return
-    url, text = fetch_text(item.get("url", ""))
+    _page(item)
+
+
+def _page(item: dict) -> None:
+    """Read a news-feed item's own page once: its author list (journal articles) and, when the feed gave
+    only a few lines, its text."""
+    from .sources.page import citation_authors, extract_text, fetch_page
+    url, page_html = fetch_page(item.get("url", ""))
     item.setdefault("extra", {})["page_fetched"] = True
+    authors = citation_authors(page_html)
+    if authors:
+        # same shape as PubMed items: the first 20 and the last (senior) author, for LinkedIn tags,
+        # and the Source line names the authors instead of the journal feed's "Published online" text
+        item["extra"]["authors"] = authors if len(authors) <= 21 else authors[:20] + authors[-1:]
+        item["extra"].setdefault("journal", item["extra"].get("feed", ""))
+        names = [a["name"] for a in authors]
+        item["author_name"] = ", ".join(names[:3]) + (" et al." if len(names) > 3 else "")
+        log.info("Page authors found (%d): %s", len(authors), item.get("title", "")[:80])
+    if item.get("extra", {}).get("long_feed_text"):
+        return
+    text = extract_text(page_html) if page_html else ""
     if url and url != item.get("url") and any(h in (item.get("url") or "") for h in ("bing.com", "news.google.")):
         item["url"] = url          # link the original article, not the aggregator redirect
     if word_count(text) >= 60:
