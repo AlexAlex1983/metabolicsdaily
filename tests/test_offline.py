@@ -259,6 +259,26 @@ _m4 = linkedin_share.linkedin_mentions(_r4)
 assert _m4 == [("Kim Park, MD", "urn:li:person:KP_5", True), ("Prof. John Smith, PhD", "urn:li:person:Js_1", False)], _m4
 assert "Featuring: @[Prof. John Smith, PhD](urn:li:person:Js\\_1)" in linkedin_share.little_text(_r4, "u", [], _m4)
 
+# journal pages: authors from citation_author meta tags (journal-feed articles had no author list)
+from metabolicsdaily.sources.page import citation_authors as _ca
+_html = ('<meta name="citation_title" content="X"><meta name="citation_author" content="Alceste, Daniela">'
+         '<meta name="citation_author_institution" content="University Hospital Zurich, Zurich, Switzerland">'
+         '<meta name="citation_author_institution" content="Second place">'
+         "<meta content='Serra, Michele' name='citation_author'><meta name=\"citation_author\" content=\"WHO Group\">")
+assert [a["name"] for a in _ca(_html)] == ["Daniela Alceste", "Michele Serra", "WHO Group"], _ca(_html)
+assert "Zurich" in _ca(_html)[0]["affil"] and _ca(_html)[1]["affil"] == "", _ca(_html)
+assert _ca("<p>no meta</p>") == []
+from metabolicsdaily import process as _pr
+from metabolicsdaily.sources import page as _pg
+_orig = _pg.fetch_page
+_pg.fetch_page = lambda u: (u, _html + "<p>" + "word " * 80 + "</p>")
+_it = {"source": "rss", "url": "https://journal.example/a", "title": "T", "text": "x" * 500,
+       "author_name": "Journal, Published online", "extra": {"feed": "Journal"}}
+_pr.enrich(_it)
+assert _it["author_name"] == "Daniela Alceste, Michele Serra, WHO Group" and len(_it["extra"]["authors"]) == 3, _it
+assert "ARTICLE PAGE TEXT" not in _it["text"], "long feed text is kept as is"
+_pg.fetch_page = _orig
+
 # author tags: names, institutions, namesakes, the daily email and the optional Zernio route
 from metabolicsdaily import author_tags as _at, featured as _ft
 for _a, _b, _want in [("Guy G Brusselle", "Guy Brusselle", True), ("Juan C. Celedón", "Juan Carlos Celedon, MD, DrPH", True),
