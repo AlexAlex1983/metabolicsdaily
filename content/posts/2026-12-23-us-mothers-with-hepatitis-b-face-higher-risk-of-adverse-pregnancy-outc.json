@@ -1,5 +1,5 @@
 {
-  "slug": "2026-12-22-us-mothers-with-hepatitis-b-face-higher-risk-of-adverse-pregnancy-outc",
+  "slug": "2026-12-23-us-mothers-with-hepatitis-b-face-higher-risk-of-adverse-pregnancy-outc",
   "headline": "US mothers with hepatitis B face higher risk of adverse pregnancy outcomes, meta-analysis finds",
   "seo_title": "Hepatitis B in US pregnancy linked to more adverse outcomes",
   "dek": "A systematic review of seven US studies found HBV-infected mothers had higher odds of gestational diabetes, intrauterine growth restriction and any adverse pregnancy outcome than non-infected mothers.",
@@ -49,5 +49,10 @@
       "first_author": "Marcia Lange"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-23T09:30:20+00:00",
+  "shared": {
+    "x": "2135669868640768333",
+    "x_at": "2026-12-23T09:32:30+00:00"
+  }
 }
