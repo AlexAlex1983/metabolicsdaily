@@ -210,6 +210,9 @@ a.thumb:hover img{transform:scale(1.03)}
 /* in-article sign-up, language choice */
 .nl-compact{margin:28px 0;padding:16px 18px}
 .nl-compact h2{font-size:1.1rem}
+.nl-compact{gap:10px 20px}
+.nl-compact .nl-line{flex:1 1 300px;max-width:none;margin:0;color:var(--muted);line-height:1.45}
+.nl-compact .nl-line strong{font-family:var(--serif);font-weight:600;font-size:1.05rem;color:var(--ink)}
 .nl-form select{font:inherit;padding:10px 8px;border:1px solid var(--line-2);border-radius:4px;background:#fff}
 /* hubs: awareness days, reports, badge page */
 .hub-hero{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;align-items:start;margin-bottom:28px}
@@ -599,7 +602,7 @@ body{font-size:16.5px}
 .digital-band .band-head .more{color:#ffb59c}
 .digital-band .band-eyebrow{margin:0 0 2px;font:700 .72rem var(--sans);letter-spacing:.14em;text-transform:uppercase;color:#ffb59c}
 .digital-band .sun-dot{width:40px;height:40px;border-radius:50%;background:var(--accent);flex:none;box-shadow:0 0 0 7px rgba(228,87,46,.25)}
-.digital-band .card.tile h3 a{color:var(--ink,#10242B)}
+.digital-band .card.tile h3 a{color:var(--ink)}
 .digital-band .empty{color:#d3dde0}
 /* archive lists (SEO, 10 Dec 2026) */
 .archive-list{list-style:none;margin:0 0 2rem;padding:0;max-width:52rem}

@@ -5,10 +5,14 @@
 {% if newsletter.beehiiv_embed or newsletter.beehiiv_url %}
 {% set _id = nl_id|default('nl') %}
 <section class="newsletter{% if nl_compact %} nl-compact{% endif %}" id="{{ _id }}" aria-labelledby="{{ _id }}-h">
+  {% if nl_compact %}
+  <p class="nl-line"><strong id="{{ _id }}-h">The week's metabolic-health news by email,</strong> every Friday. Free.</p>
+  {% else %}
   <div>
-    <h2 id="{{ _id }}-h">{% if nl_compact %}Get the week's metabolic-health news by email{% else %}{{ newsletter.name or "The Week in Metabolic Health" }}{% endif %}</h2>
-    <p>{% if nl_compact %}The most important diabetes, obesity, kidney and liver stories in one short email, every Friday. Free; unsubscribe any time.{% else %}The week's most important diabetes, obesity, kidney and liver stories in one short email, every Friday. Free; unsubscribe any time.{% endif %}</p>
+    <h2 id="{{ _id }}-h">{{ newsletter.name or "The Week in Metabolic Health" }}</h2>
+    <p>The week's most important diabetes, obesity, kidney and liver stories in one short email, every Friday. Free; unsubscribe any time.</p>
   </div>
+  {% endif %}
   <div class="nl-form">
   {% if newsletter.beehiiv_embed %}
     {{ newsletter.beehiiv_embed|safe }}
