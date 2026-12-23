@@ -613,5 +613,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-23T10:45:26+00:00"
+  },
+  "2026-12-23-korea-s-drug-regulator-puts-hk-inno-n-s-obesity-drug-ecnoglutide-on-fa": {
+    "kind": "approval",
+    "body": "Ministry of Food and Drug Safety",
+    "subject": "",
+    "condition": "obesity",
+    "country": "South Korea",
+    "outcome": "priority review / designation",
+    "date": "2026-12-23",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-23T15:45:21+00:00"
   }
 }
