@@ -7,7 +7,7 @@
 <section class="newsletter{% if nl_compact %} nl-compact{% endif %}" id="{{ _id }}" aria-labelledby="{{ _id }}-h">
   <div>
     <h2 id="{{ _id }}-h">{% if nl_compact %}Get the week's metabolic-health news by email{% else %}{{ newsletter.name or "The Week in Metabolic Health" }}{% endif %}</h2>
-    <p>{% if nl_compact %}The most important diabetes, obesity, kidney and liver stories in one short email, every Friday. Free; unsubscribe any time.{% else %}The week's most important diabetes, obesity, kidney and liver stories in one short email every Friday, plus a short email on one area each Monday to Thursday. Free; unsubscribe any time.{% endif %}</p>
+    <p>{% if nl_compact %}The most important diabetes, obesity, kidney and liver stories in one short email, every Friday. Free; unsubscribe any time.{% else %}The week's most important diabetes, obesity, kidney and liver stories in one short email, every Friday. Free; unsubscribe any time.{% endif %}</p>
   </div>
   <div class="nl-form">
   {% if newsletter.beehiiv_embed %}
