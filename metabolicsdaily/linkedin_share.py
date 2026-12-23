@@ -246,7 +246,7 @@ def linkedin_mentions(rec: dict, limit: int = 3) -> list[tuple[str, str, bool]]:
     text = " ".join([rec.get("headline", ""), rec.get("body", ""), " ".join(rec.get("people") or [])])
     # People first (authors in paper order: first, last, then the rest), then organisations.
     # A person at a different institution from the paper's author of that name is a namesake: no tag.
-    from .author_tags import fits, paper_authors, same_name
+    from .author_tags import fits, paper_authors, same_name, same_person
     authors = paper_authors(rec)
     order = authors[:1] + (authors[-1:] if len(authors) > 1 else []) + authors[1:-1]
     named = [{"name": p} for p in rec.get("people") or []]
@@ -259,6 +259,8 @@ def linkedin_mentions(rec: dict, limit: int = 3) -> list[tuple[str, str, bool]]:
                 ranked.append((1, 0, v))
             continue
         hits = [i for i, a in enumerate(order) if any(same_name(a["name"], n) for n in names(v))]
+        # 'M Kerr' on the paper: only with the same institution on file
+        hits += [i for i, a in enumerate(order) if i not in hits and any(same_person(a["name"], a.get("affil", ""), n, v) for n in names(v))]
         if hits:
             ok = [i for i in hits if fits(v, order[i].get("affil", ""))]
             if ok:
