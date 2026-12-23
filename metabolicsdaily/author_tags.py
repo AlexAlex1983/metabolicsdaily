@@ -150,11 +150,13 @@ def involved(rec: dict, limit: int = 2, fetch: bool = False, everyone: bool = Fa
         picked = authors[:1] + (authors[-1:] if len(authors) > 1 else [])
         if everyone:        # first and last author first, so they win if a limit is reached
             picked += authors[1:-1]
-        return [{"name": a["name"], "affil": a.get("affil", ""), "evidence": a.get("affil", "")} for a in picked][:limit]
+        lead = {id(a) for a in picked[:2]}
+        return [{"name": a["name"], "affil": a.get("affil", ""), "evidence": a.get("affil", ""), "lead": id(a) in lead}
+                for a in picked][:limit]
     if (rec.get("source") or {}).get("source") == "pubmed":
         return []
     body = " ".join([rec.get("headline", ""), rec.get("dek", ""), rec.get("body", "")])
-    return [{"name": p, "affil": "", "evidence": body} for p in rec.get("people") or [] if len(name_parts(p)) > 1][:limit]
+    return [{"name": p, "affil": "", "evidence": body, "lead": True} for p in rec.get("people") or [] if len(name_parts(p)) > 1][:limit]
 
 
 # --- LinkedIn search via Apify ----------------------------------------------------------------------
@@ -294,6 +296,13 @@ def _brave_used(state: dict) -> tuple[int, bool]:
             bool(state.get("brave_paused")) or any(s.get("brave_paused") for s in others))
 
 
+def _month_part() -> float:
+    """Share of the month gone by (0-1), counted in days from the 1st."""
+    t = now()
+    nxt = (t.replace(day=28) + dt.timedelta(days=4)).replace(day=1)
+    return min(1.0, t.day / (nxt - dt.timedelta(days=1)).day)
+
+
 def brave_query(person: dict) -> str:
     w = name_parts(person["name"])
     who = f'"{w[-1]}"' if initials(person["name"]) else f'"{w[0]} {w[-1]}"'
@@ -338,8 +347,11 @@ def brave_search(person: dict, state: dict) -> list[dict] | None:
     """Like search(), through Brave. Stops for the month at author_tags.brave_max_per_month or when Brave
     says the credit is used up, so posting simply goes on without new tags."""
     used, paused = _brave_used(state)
-    if paused or used >= int(_cfg().get("brave_max_per_month", 900)):
+    cap = int(_cfg().get("brave_max_per_month", 900))
+    if paused or used >= cap:
         return None
+    if not person.get("lead", True) and used >= cap * _month_part():
+        return None     # other authors only while the month's searches are on pace, so first and last authors never run short
     if len(name_parts(person["name"])) < 2 or (initials(person["name"]) and not place_words(person.get("affil") or "")):
         return []
     state["brave"] = int(state.get("brave", 0)) + 1
@@ -538,8 +550,15 @@ def _missed(p: dict) -> str:
 
 
 def _missed_lately(p: dict, state: dict) -> bool:
-    d = parse_date((state.get("missed") or {}).get(_missed(p)))
+    """Searched lately without a sure profile, by this job or the other one (so no name is searched twice)."""
+    k = _missed(p)
+    d = max(filter(None, (parse_date((s.get("missed") or {}).get(k)) for s in (state, read_json(STATE, {}), read_json(AUTO, {})))),
+            default=None)
     return bool(d and now() - d < dt.timedelta(days=float(_cfg().get("search_again_days", 90))))
+
+
+def _mark_missed(p: dict, state: dict) -> None:
+    state["missed"] = dict(list({**(state.get("missed") or {}), _missed(p): now().isoformat(timespec="seconds")}.items())[-3000:])
 
 
 def remember_zernio(pl: dict) -> None:
@@ -584,7 +603,7 @@ def plan(rec: dict, url: str, hashtags: list[str], limit: int, state: dict) -> d
             if found and len(found) == 1 and not is_blocked(found[0]["name"], found[0]["url"]):
                 prof = found[0]
             elif found is not None:
-                state["missed"] = dict(list({**(state.get("missed") or {}), _missed(p): now().isoformat(timespec="seconds")}.items())[-3000:])
+                _mark_missed(p, state)
         if prof and not m:
             m = zernio_mention(account, prof["url"], prof["name"])
         if m and not is_blocked(m[0]) and m[1] not in {u for _, u in tags}:
@@ -805,17 +824,21 @@ def run(force: bool = False) -> bool:
     # papers first: their affiliations make the match reliable
     shared.sort(key=lambda r: ((r.get("source") or {}).get("source") != "pubmed", -float(r.get("score") or 0)))
     room = int(cfg.get("max_searches_per_day", 12))
+    had = {**(read_json(SISTER, {}).get("zernio") or {}), **read_json(ZPEOPLE, {})}
     blocks, n_found, n_people = [], 0, 0
     for rec in shared:
         rows = []
         for p in involved(rec, int(cfg.get("people_per_article", 2)), fetch=True):
             k = known(p["name"], p["affil"])
-            if k == "yes" or is_blocked(p["name"]):
+            if k == "yes" or is_blocked(p["name"]) or _missed_lately(p, state) or any(
+                    same_person(p["name"], p["affil"], e.get("linkedin_name", ""), e) for e in had.values()):
                 continue
             found = None
             if room > 0:
                 room -= 1
                 found = search(p, state)
+                if found == [] or (found and len(found) > 1 and p["affil"]):
+                    _mark_missed(p, state)
             found = [c for c in found or [] if not is_blocked(c["name"], c["url"])]
             if not found and not p["affil"]:
                 continue        # a name from a news story with no fitting profile: nothing useful to say
@@ -825,7 +848,7 @@ def run(force: bool = False) -> bool:
         if rows:
             blocks.append((rec, rows))
     log.info("Author tags: %d article(s) shared, %d new people, %d with a fitting profile, %d searches this month",
-             len(shared), n_people, n_found, state.get("searches", 0))
+             len(shared), n_people, n_found, state.get("brave") or state.get("searches", 0))
     sent = False
     if blocks:
         from . import featured

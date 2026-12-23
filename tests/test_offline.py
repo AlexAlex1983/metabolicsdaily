@@ -381,6 +381,7 @@ _at.search = _rs
 assert "Ada" not in _at.AUTO.read_text(), "missed people are kept only as anonymous marks"
 _at.ZPEOPLE.unlink()
 assert [p["name"] for p in _at.involved(_r5, 20, everyone=True)] == ["Ada First", "John Q Smith", "Bo Mid", "Cy Two", "Di Three"]
+assert [p["lead"] for p in _at.involved(_r5, 20, everyone=True)] == [True, True, False, False, False]
 _ms = _at.apify_spent; _at.apify_spent = lambda: 4.2; _at._spend.clear()
 assert _at.search({"name": "Ada First", "evidence": "University of Leeds"}, {}) is None, "stops at the spending limit"
 _at.apify_spent = _ms; _at._spend.clear()
@@ -396,8 +397,13 @@ _bcode[0] = 402
 assert _at.search(_pk, _st) is None and _st["brave_paused"]
 _bcode[0] = 200
 assert _at.search(_pk, _st) is None and len(_bq) == 2, "paused for the month"
+_st = {"role": "auto", "brave_month": _at.now().strftime("%Y-%m"), "brave": 899}; _sd["author_tags"]["brave_max_per_month"] = 900; _sp.write_text(_y.safe_dump(_sd))
+_n = len(_bq); _mp = _at._month_part; _at._month_part = lambda: 0.5
+assert _at.search(dict(_pk, lead=False), _st) is None and len(_bq) == _n, "middle authors wait when the month is ahead of pace"
+assert _at.search(dict(_pk, lead=True), _st) is not None and len(_bq) == _n + 1, "first and last authors still searched"
+_at._month_part = _mp
 _st = {"role": "auto"}; _sd["author_tags"]["brave_max_per_month"] = 0; _sp.write_text(_y.safe_dump(_sd))
-assert _at.search(_pk, _st) is None and len(_bq) == 2, "monthly cap"
+assert _at.search(_pk, _st) is None and len(_bq) == _n + 1, "monthly cap"
 _sd["author_tags"]["brave_max_per_month"] = 900; _sp.write_text(_y.safe_dump(_sd))
 _at.requests.get = _rg1; _tm.sleep = _tsl; _os.environ.pop("BRAVE_API_KEY")
 # a saved person is found again from initials only with the same institution

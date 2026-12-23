@@ -294,6 +294,6 @@ author_tags:
   zernio_test_profile: "https://www.linkedin.com/in/jose-luis-castro/"   # only for the zernio-test check
   zernio_people_per_article: 20   # Zernio posts: look up all authors of a paper, up to this many
   profiles_per_search: 5
-  brave_max_per_month: 900        # with secret BRAVE_API_KEY, names are looked up through Brave's web search instead of Apify ($5 free credit a month = about 1,000 searches); searching also pauses when Brave says the credit is used up
+  brave_max_per_month: 900        # with secret BRAVE_API_KEY, names are looked up through Brave's web search instead of Apify ($5 free credit a month = about 1,000 searches); searching also pauses when Brave says the credit is used up. Authors other than the first and last are searched only while the month's searches are on pace (day of month / days in month x this), so first and last authors never run short
   to: ""                          # "" = editor@metabolicsdaily.com
   zernio_posts: true              # true = an article with a new, clearly matched person is posted once via Zernio (tagged); all others via Make
