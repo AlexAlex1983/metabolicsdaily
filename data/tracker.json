@@ -601,5 +601,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-22T16:30:20+00:00"
+  },
+  "2026-12-23-oral-orforglipron-reduces-sleep-apnoea-severity-in-adults-with-obesity": {
+    "kind": "readout",
+    "body": "JAMA",
+    "subject": "ATTAIN-OSA",
+    "condition": "obstructive sleep apnoea",
+    "country": "",
+    "outcome": "met primary endpoint",
+    "date": "2026-12-23",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-23T10:45:26+00:00"
   }
 }

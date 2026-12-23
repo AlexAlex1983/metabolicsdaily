@@ -1,5 +1,5 @@
 {
-  "slug": "2026-12-22-oral-orforglipron-reduces-sleep-apnoea-severity-in-adults-with-obesity",
+  "slug": "2026-12-23-oral-orforglipron-reduces-sleep-apnoea-severity-in-adults-with-obesity",
   "headline": "Oral orforglipron reduces sleep apnoea severity in adults with obesity in two phase 3 trials",
   "seo_title": "Orforglipron cuts sleep apnoea severity in phase 3 trials",
   "dek": "Two 52-week ATTAIN-OSA trials in JAMA found once-daily oral orforglipron lowered the apnoea-hypopnoea index versus placebo, with or without positive airway pressure therapy.",
@@ -41,5 +41,10 @@
       "page_fetched": true
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-23T10:45:22+00:00",
+  "shared": {
+    "x": "2135688759136141526",
+    "x_at": "2026-12-23T10:47:34+00:00"
+  }
 }
