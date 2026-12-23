@@ -1,5 +1,5 @@
 {
-  "slug": "2026-12-22-gastric-bypass-cut-energy-intake-by-60-in-first-year-without-changing",
+  "slug": "2026-12-23-gastric-bypass-cut-energy-intake-by-60-in-first-year-without-changing",
   "headline": "Gastric bypass cut energy intake by 60% in first year without changing macronutrient mix, study finds",
   "seo_title": "Gastric bypass cuts energy intake 60% without diet shift",
   "dek": "A multi-centre observational study of 23 women found Roux-en-Y gastric bypass reduced preprandial appetite and total energy intake, while relative macronutrient intake stayed unchanged.",
@@ -45,5 +45,10 @@
     "licence": "CC BY 4.0",
     "source_url": "https://www.nature.com/articles/s41366-026-02197-x"
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-23T10:00:17+00:00",
+  "shared": {
+    "x": "2135677273458028915",
+    "x_at": "2026-12-23T10:01:55+00:00"
+  }
 }
