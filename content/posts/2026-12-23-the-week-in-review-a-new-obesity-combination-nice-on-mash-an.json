@@ -1,0 +1,96 @@
+{
+  "slug": "2026-12-23-the-week-in-review-a-new-obesity-combination-nice-on-mash-an",
+  "headline": "The Week in Review: a new obesity combination, NICE on MASH and an EU kidney opinion",
+  "seo_title": "The Week in Review, 16–23 December 2026",
+  "dek": "Regulators and NICE moved new treatments closer to patients across obesity, liver, kidney and diabetes care, while a Nature study questioned how obesity itself is defined.",
+  "body": "The FDA approved a semaglutide and cagrilintide combination for obesity, and NICE recommended semaglutide for MASH with moderate to advanced fibrosis. A European committee also backed a first-line option in a rare kidney disease, and a large Nature study challenged BMI-only diagnosis.\n\n**1. Glemway approval**\n\nNovo Nordisk announced on 17 December 2026 that the FDA has approved Glemway, a once-weekly semaglutide and cagrilintide combination, for adults with obesity. Approval rests on the 68-week phase 3 REDEFINE 1 trial in 3,417 adults without diabetes, where average weight loss was 22.7% versus 2.3% with placebo assuming all participants stayed on treatment, and 20.4% versus 2.8% regardless of adherence. This adds a GLP-1 and amylin analog combination to the options for adults with obesity or overweight with a weight-related comorbidity. The figures come from the company's announcement and from a trial that excluded people with diabetes; common adverse reactions were nausea, constipation, fatigue, vomiting and diarrhoea.\n\n[Read the full story](https://metabolicsdaily.com/news/2026-12-18-fda-approves-novo-nordisk-s-glemway-a-semaglutide-and-cagrilintide-com/) · via Morningstar\n\n**2. NICE and MASH**\n\nNICE has recommended semaglutide for adults with non-cirrhotic MASH and fibrosis stages F2 to F3, to be funded by the NHS in England within 90 days of final guidance. The recommendation draws on the ongoing phase 3 ESSENCE trial, in which MASH resolution without worsening of fibrosis at 72 weeks was 62.9% with semaglutide versus 34.3% with placebo. A health technology body judging semaglutide cost-effective gives this guidance wide reach for NHS liver services. NICE acknowledged uncertainty over long-term benefits, with advanced liver complications and mortality results expected around 2029, and NHS England flagged geographical variation in access to specialist services.\n\n[Read the full story](https://metabolicsdaily.com/news/2026-12-16-nice-recommends-semaglutide-for-adults-with-mash-and-moderate-to-advan/) · via The Diabetes Times\n\n**3. Gazyvaro in pMN**\n\nRoche announced that the EMA's CHMP has issued a positive opinion for Gazyvaro (obinutuzumab) in adults with primary membranous nephropathy at moderate to high risk of progressive kidney function loss. In the MAJESTY study, 37% of patients on the drug achieved complete remission of proteinuria at two years versus 6% on tacrolimus. The disease is rare but can cause kidney failure in as many as 30% of untreated patients within 10 years, so a new option matters to nephrologists. This is a recommendation only, and the European Commission's final decision is still awaited.\n\n[Read the full story](https://metabolicsdaily.com/news/2026-12-16-chmp-recommends-roche-s-gazyvaro-for-adults-with-primary-membranous-ne/) · via Yahoo Finance\n\n**4. Rethinking obesity diagnosis**\n\nA Nature study of almost 850,000 adults in China, the UK, the US and Spain found that only 25-33% of people diagnosed with obesity by BMI alone had weight-related health problems. It proposes splitting obesity into preclinical and clinical forms, with around 27% of people with obesity meeting the clinical definition. The work bears on who is treated, and how urgently, as obesity drugs expand. It is a proposed framework rather than an adopted standard, and progression from preclinical to clinical obesity was higher in China and Spain, with 82% of preclinical cases overall not progressing.\n\n[Read the full story](https://metabolicsdaily.com/news/2026-12-17-obesity-diagnosis-by-bmi-alone-misses-health-status-nature-study-of-ne/) · via Новости GxP\n\n**5. Oral semaglutide 25 mg**\n\nThe FDA has approved a 25 mg dose of oral semaglutide for type 2 diabetes, according to HCPLive. In the phase 3b PIONEER PLUS trial of 1,606 adults, HbA1c fell by 1.9 percentage points with 25 mg versus 1.5 with 14 mg at week 52, and body weight fell by 7.0 kg versus 4.5 kg. It offers prescribers a higher oral option when more glycaemic control is needed, with launch expected in January 2027. The gains are incremental over today's highest available oral dose, and gastrointestinal adverse events were more frequent at higher doses.\n\n[Read the full story](https://metabolicsdaily.com/news/2026-12-16-fda-approves-25-mg-oral-semaglutide-for-type-2-diabetes/) · via HCPLive\n\n**The bigger picture**\n\nSeveral of this week's decisions rest on trial results with longer-term outcomes still to come, such as the ESSENCE data expected around 2029 and the awaited European Commission decision on Gazyvaro. The Nature study adds a separate question about how patients are identified for treatment in the first place.\n\n*Every story of the week is in [All stories](https://metabolicsdaily.com/news/). For the top story in each area, get [our free newsletter](https://metabolicsdaily.com/newsletter/) on Fridays.*",
+  "key_quote": "",
+  "tags": [
+    "obesity",
+    "glp-1",
+    "therapeutics",
+    "trial",
+    "masld"
+  ],
+  "people": [],
+  "category": "week-in-review",
+  "kind": "review",
+  "score": 9.9,
+  "created_at": "2026-12-23T05:07:41+00:00",
+  "checker": {
+    "pass": true,
+    "issues": [],
+    "note": "Week in Review: every figure checked against our articles"
+  },
+  "embed": {},
+  "mentions": [],
+  "review": {
+    "period": "16–23 December 2026",
+    "items": [
+      {
+        "slug": "2026-12-18-fda-approves-novo-nordisk-s-glemway-a-semaglutide-and-cagrilintide-com",
+        "label": "Glemway approval",
+        "headline": "FDA approves Novo Nordisk's Glemway, a semaglutide and cagrilintide combination, for adults with obesity",
+        "area": "obesity",
+        "area_name": "Obesity",
+        "colour": "#5B2A5E",
+        "via": "Morningstar",
+        "source_url": "https://www.morningstar.com/news/pr-newswire/20261217ny20996/fda-approves-novos-glemway-the-first-combination-glp-1-ra-and-amylin-analog-treatment-for-adults-with-obesity"
+      },
+      {
+        "slug": "2026-12-16-nice-recommends-semaglutide-for-adults-with-mash-and-moderate-to-advan",
+        "label": "NICE and MASH",
+        "headline": "NICE recommends semaglutide for adults with MASH and moderate to advanced liver fibrosis",
+        "area": "liver",
+        "area_name": "Liver",
+        "colour": "#9A5A9E",
+        "via": "The Diabetes Times",
+        "source_url": "https://diabetestimes.co.uk/nice-recommends-semaglutide-for-people-with-liver-disease-associated-with-type-2-diabetes/"
+      },
+      {
+        "slug": "2026-12-16-chmp-recommends-roche-s-gazyvaro-for-adults-with-primary-membranous-ne",
+        "label": "Gazyvaro in pMN",
+        "headline": "CHMP recommends Roche's Gazyvaro for adults with primary membranous nephropathy in the EU",
+        "area": "kidney",
+        "area_name": "Kidney",
+        "colour": "#3FA3A6",
+        "via": "Yahoo Finance",
+        "source_url": "https://finance.yahoo.com/healthcare/articles/roches-gazyva-gazyvaro-wins-chmp-152100457.html"
+      },
+      {
+        "slug": "2026-12-17-obesity-diagnosis-by-bmi-alone-misses-health-status-nature-study-of-ne",
+        "label": "Rethinking obesity diagnosis",
+        "headline": "Obesity diagnosis by BMI alone misses health status, Nature study of nearly 850,000 adults finds",
+        "area": "obesity",
+        "area_name": "Obesity",
+        "colour": "#5B2A5E",
+        "via": "Новости GxP",
+        "source_url": "https://gxpnews.net/en/2026/12/obesity-diagnosed-by-bmi-alone-misses-true-health-risks-nature-study-finds/"
+      },
+      {
+        "slug": "2026-12-16-fda-approves-25-mg-oral-semaglutide-for-type-2-diabetes",
+        "label": "Oral semaglutide 25 mg",
+        "headline": "FDA approves 25 mg oral semaglutide for type 2 diabetes",
+        "area": "diabetes",
+        "area_name": "Diabetes",
+        "colour": "#0B6E73",
+        "via": "HCPLive",
+        "source_url": "https://www.hcplive.com/view/oral-semaglutide-25-mg-approved-for-type-2-diabetes"
+      }
+    ]
+  },
+  "source": {
+    "id": "review:2026-12-23",
+    "source": "review",
+    "url": "https://metabolicsdaily.com/week-in-review/",
+    "title": "The Week in Review, 16–23 December 2026",
+    "author_name": "",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-23T05:07:41+00:00",
+    "extra": {
+      "feed": "Week in Review"
+    }
+  },
+  "status": "ready"
+}

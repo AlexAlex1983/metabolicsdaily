@@ -1,32 +1,135 @@
 [
   {
-    "id": "rss:6fbdd8e4ff86af8a",
-    "source": "rss",
-    "url": "https://www.nature.com/articles/s41598-026-84483-2",
-    "title": "Association of the EASO extended anthropometric criterion and waist-to-height ratio with incident cardiometabolic disease in Spanish adults",
-    "text": "Association of the EASO extended anthropometric criterion and waist-to-height ratio with incident cardiometabolic disease in Spanish adults Nature\n\nARTICLE PAGE TEXT:\nThank you for visiting nature.com. You are using a browser version with limited support for CSS. To obtain the best experience, we recommend you use a more up to date browser (or turn off compatibility mode in Internet Explorer). In the meantime, to ensure continued support, we are displaying the site without styles and JavaScript.\nThe European Association for the Study of Obesity (EASO) has proposed a diagnostic framework that extends the anthropometric definition of obesity to individuals with a body mass index (BMI) of 25–29.9 kg/m2 and a waist-to-height ratio (WHtR) of 0.50 or above. How this criterion behaves in a Southern European population, how many people it actually reclassifies, and whether the conventional WHtR threshold is the most informative value, remain undescribed. We analysed the di@bet.es study, a nationwide population-based cohort of Spanish adults aged 18 years or over, examined in 2008–2010 ( n = 5,057 with complete anthropometry) and re-examined in 2016–2017 (mean follow-up 7.5 (SD 0.6) years). Participants were classified according to the anthropometric component of the EASO framework as BMI-defined obesity (BMI 30 kg/m2 or above), extended criterion (BMI 25–29.9 kg/m2 with WHtR 0.50 or above) or no EASO-defined adiposity. Associations with incident diabetes, hypertension, metabolic syndrome and cardiovascular disease (CVD) were estimated by logistic regression (odds ratios, OR) and, because all outcomes were common, by Poisson regression with robust variance (relative risks, RR). Discrimination of BMI and WHtR was compared by the DeLong test; data-driven WHtR cut-offs were derived with the Youden index. Of 5,057 participants, 36.8% met the extended criterion and 30.6% had BMI-defined obesity. Two boundary findings dominate. Among the 2,011 individuals with overweight only 151 (7.5%) had a WHtR under 0.50, so the criterion reclassifies 92.5% of the overweight population; and 629 of the 1,500 participants with a BMI under 25 kg/m2 (41.9%) had a WHtR of 0.50 or above and are not captured by the framework. Individuals meeting the extended criterion showed an intermediate risk profile (adjusted OR 1.9 for diabetes, 2.0 for hypertension, 2.9 for metabolic syndrome and 1.7 for CVD), with adjusted relative risks consistently closer to the null. In nested models, WHtR added information to BMI for diabetes ( p = 0.020), metabolic syndrome ( p = 0.025) and CVD ( p = 0.004) but not for hypertension ( p = 0.90). Modelled with splines, the association between WHtR and every outcome was smooth and monotonic with no evidence of a threshold effect (all p for non-linearity > 0.06). The EASO extended anthropometric criterion orders cardiometabolic risk correctly, but risk increases continuously with central adiposity with no evidence of a threshold effect, so the conventional 0.50 value should be retained because it favours sensitivity. In this Southern European population the practical limits of the criterion lie at its boundaries: it reclassifies almost everyone with overweight, while leaving unclassified many individuals with a healthy BMI and elevated central adiposity.\nObesity is increasingly recognized as a complex, multifactorial, chronic, and relapsing disease characterized by abnormal or excessive accumulation of body fat that poses a risk to health 1 . The prevalence of obesity has increased dramatically worldwide over recent decades, making it one of the most important global public health challenges 2 . This condition is associated with a wide range of comorbidities, including type 2 diabetes, metabolic dysfunction–associated steatotic liver disease, hypertension, metabolic syndrome, cardiovascular disease, osteoarthritis, obstructive sleep apnoea, several cancers, and reduced quality of life 3 .\nTraditionally, obesity has been diagnosed based on body mass index (BMI) thresholds 1 . However, increasing evidence indicates that BMI alone is insufficient to adequately capture adipose tissue distribution and",
-    "author_name": "Nature",
+    "id": "pubmed:43226807",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43226807/",
+    "title": "Change in haematocrit following institution of SGLT2 inhibitors in patients with type 2 diabetes and its relationship with cardiovascular outcomes and mid-term prognosis.",
+    "text": "AIMS/HYPOTHESIS: Evidence suggests that early haematocrit rises induced by sodium-glucose cotransporter 2 inhibitors (SGLT2is) might be associated with a lower risk of CVD and mortality, yet data supporting this are scarce. METHODS: We conducted a series of cohort studies in people aged ≥ 40 years with type 2 diabetes who were prescribed SGLT2is, dipeptidyl peptidase 4 inhibitors (DPP-4is) or glucagon-like peptide-1 receptor agonists (GLP-1 RAs) and had at least two measurements of haematocrit before and after medication initiation. In each cohort, non-linear analyses were applied to identify optimal cut-off points for absolute haematocrit change. The primary outcome was a composite endpoint comprising all-cause mortality, myocardial infarction, ischaemic heart disease and stroke. Secondary outcomes included all-cause mortality, myocardial infarction, ischaemic heart disease, stroke, heart failure, transient ischaemic attack, peripheral arterial disease, atrial fibrillation, chronic kidney disease (stage 3-5), ischaemic stroke and venous thromboembolism. For each outcome, participants with prior events at baseline were excluded. After inverse propensity weighting, logistic regression models were used to calculate adjusted ORs with 95% CIs during up to 10 years of follow-up. RESULTS: Following SGLT2i initiation and over a median observation period of ~2.5 years, the median rise in haematocrit was 1.3%, whereas no significant change was observed with DPP-4is or GLP-1 RAs. Non-linear analysis identified cut-off points approximately corresponding to the 25th and 75th quartiles for each cohort. In the SGLT2i cohort, during the follow-up period of up to 10 years people in the lower quartile of haematocrit rises (<-0.05%) were found to have a 17% higher adjusted OR (aOR 1.17 [95% CI 1.05, 1.31]) for the primary outcome, compared with the reference group (median change -0.05-2.8%). On the other hand, no association was observed in the upper quartile of haematocrit rises ( ≥ 2.8%) (aOR 0.95 [95% CI 0.85, 1.07]). Similarly, in both the DPP-4i and GLP-1 RAs cohorts, people in the lower-quartile group (DPP-4i: <-1.45%; GLP-1 RAs: <-1.37%) were found to have a 14% (1.14 [95% CI 1.06, 1.22]) and a 19% (1.19 [95% CI 1.06, 1.33]) higher aOR for the primary outcome during the follow-up of up to 10 years, respectively, compared with their reference groups. CONCLUSIONS/INTERPRETATION: In people with type 2 diabetes, a decrease in haematocrit following SGLT2i initiation was associated with an increased odds of the primary outcome in comparison with the reference. Haematocrit change following SGLT2i institution might be a significant predictor of future cardiovascular events and mid-term prognosis in the setting of individuals with type 2 diabetes at average risk for cardiovascular events.",
+    "author_name": "Konstantinos A Toulis, Luyuan Tan, Krishnarajah Nirantharakumar et al.",
     "author_handle": "",
     "author_url": "",
     "author_headline": "",
-    "published_at": "2026-12-22T15:18:32+00:00",
+    "published_at": "2026-12-22T00:00:00+00:00",
     "metrics": {
       "likes": 0,
       "reposts": 0,
       "comments": 0
     },
     "extra": {
-      "feed": "Google News — cardiometabolic",
-      "page_fetched": true
+      "journal": "Diabetologia",
+      "doi": "10.1007/s00125-026-06932-x",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Konstantinos A Toulis",
+      "authors": [
+        {
+          "name": "Konstantinos A Toulis",
+          "affil": "Institute of Applied Health Research, University of Birmingham, Birmingham, UK"
+        },
+        {
+          "name": "Luyuan Tan",
+          "affil": "Institute of Applied Health Research, University of Birmingham, Birmingham, UK"
+        },
+        {
+          "name": "Krishnarajah Nirantharakumar",
+          "affil": "Department of Population Health Science, King's College London, London, UK"
+        },
+        {
+          "name": "Jingya Wang",
+          "affil": "Institute of Applied Health Research, University of Birmingham, Birmingham, UK"
+        },
+        {
+          "name": "Michael A Nauck",
+          "affil": "St Josef-Hospital (Ruhr-University Bochum), Bochum, Germany"
+        }
+      ]
     },
-    "collected_at": "2026-12-22T17:09:18+00:00",
+    "collected_at": "2026-12-23T05:09:39+00:00",
     "triage": {
-      "score": 6.0,
+      "score": 7.0,
       "category": "research",
-      "author_type": "organisation",
+      "author_type": "person",
       "duplicate": false,
-      "reason": "Nature cohort on anthropometric criteria and cardiometabolic disease incidence",
-      "at": "2026-12-22T20:08:47+00:00"
+      "reason": "Cohort study linking haematocrit rise on SGLT2is to CV outcomes",
+      "at": "2026-12-23T05:09:59+00:00"
+    }
+  },
+  {
+    "id": "pubmed:43226806",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43226806/",
+    "title": "Climate change- and environment-related factors and diabetes: an umbrella review of systematic reviews and meta-analyses.",
+    "text": "AIMS/HYPOTHESIS: The objective of this umbrella review was to systematically summarise and evaluate the existing evidence on how climate change-related and environmental exposures and mitigation strategies influence diabetes onset, management and progression. We also aimed to assess the environmental impact of diabetes care, focusing on type 1 diabetes, type 2 diabetes or gestational diabetes. METHODS: Systematic literature searches were performed in MEDLINE, Web of Science and Epistemonikos up to 27 March 2026. Systematic reviews with meta-analyses were included if they examined the effects of environmental and climate-related exposures, including air and noise pollution, extreme temperatures, extreme weather events and mitigation strategies (including non-motorised transportation, sustainable diets and green spaces or walkability) on the incidence, prevalence, management or progression of type 1 diabetes, type 2 diabetes or gestational diabetes. For each exposure-outcome pair, only one meta-analysis was selected, prioritising the most recent and comprehensive review if several met the inclusion criteria. The methodological quality of the included reviews was assessed by MeaSurement Tool to Assess Systematic Review (AMSTAR)-2 tool. The certainty of evidence (CoE) was assessed using the Grades of Recommendation, Assessment, Development and Evaluation (GRADE) approach. RESULTS: In total, 50 articles reporting 142 meta-analyses were included. Of these articles, 14 focused on air pollution, seven on noise pollution, six on extreme temperatures and weather events, 13 on sustainable diet, eight on non-motorised transportation and two on green spaces and walkability. Higher fine particulate matter (PM2.5) concentrations were associated with increased risk of type 2 diabetes (summary risk ratio [SRR] per 10 µg/m3 1.09 [95% CI 1.02, 1.17], n=15) and gestational diabetes (SRR [95% CI], assessed at the second trimester, 1.09 [1.05, 1.14], n=21); moderate CoE. Road traffic noise was linked to higher risk of type 2 diabetes (SRR [95% CI] per 10 dB: 1.07 [1.05, 1.09], n=10), and heat with higher risk of hospitalisation in people with diabetes (SRR [95% CI per 1°C: 1.01 [1.01, 1.01], n=4); both moderate CoE. For sustainable lifestyles, CoE was moderate for walking associated with lower type 2 diabetes incidence (SRR [95% CI per 2 h/week: 0.92 [0.85, 0.99], n=4) and improved type 2 diabetes management, including reduced HbA1c (mean difference [MD] [95% CI] -5.5 mmol/mol (-0.5%)[-8.5, -2.3], n=16), while vegan diets reduced BMI (MD [95% CI] -1.0 kg/m2 [-1.7, -0.4], n=5) and LDL-cholesterol (MD [95% CI] -0.2 mmol/l [-0.3, -0.0], n=5). The evidence was mainly based on meta-analyses of observational studies, with risk of bias being the main factor limiting the certainty of evidence. The methodological quality of the included reviews was mostly low or critically low, and findings from low- and middle-income countries were scarce. CONCLUSIONS/INTERPRETATION: Our findings indicate that climate change-related and environmental exposures adversely influence diabetes risk and progression, whereas mitigation strategies offer measurable benefits. Early evidence is available but further studies are needed. TRIAL REGISTRATION: PROSPERO registration no. CRD42024570980. FUNDING: This project was partly funded by the German Diabetes Foundation (DDS), project no. FP-0459-2024.",
+    "author_name": "Alexander Lang, Janett Barbaresko, Maria-Inti Metzendorf et al.",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-22T00:00:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "journal": "Diabetologia",
+      "doi": "10.1007/s00125-026-06951-8",
+      "pub_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "first_author": "Alexander Lang",
+      "authors": [
+        {
+          "name": "Alexander Lang",
+          "affil": "Institute for Biometrics and Epidemiology, German Diabetes Center, Leibniz Center for Diabetes Research at Heinrich Heine University, Düsseldorf, Germany"
+        },
+        {
+          "name": "Janett Barbaresko",
+          "affil": "Institute for Biometrics and Epidemiology, German Diabetes Center, Leibniz Center for Diabetes Research at Heinrich Heine University, Düsseldorf, Germany"
+        },
+        {
+          "name": "Maria-Inti Metzendorf",
+          "affil": "Institute of General Practice, Medical Faculty of the Heinrich Heine University Düsseldorf, Düsseldorf, Germany"
+        },
+        {
+          "name": "Thaddäus Tönnies",
+          "affil": "Institute for Biometrics and Epidemiology, German Diabetes Center, Leibniz Center for Diabetes Research at Heinrich Heine University, Düsseldorf, Germany"
+        },
+        {
+          "name": "Christian Herder",
+          "affil": "German Center for Diabetes Research (DZD), Partner Düsseldorf, München-Neuherberg, Germany"
+        },
+        {
+          "name": "Manfred Krüger",
+          "affil": "Working Group Diabetes, Environment & Climate of the German Diabetes Association (DDG), Berlin, Germany"
+        },
+        {
+          "name": "Lutz Heinemann",
+          "affil": "Working Group Diabetes, Environment & Climate of the German Diabetes Association (DDG), Berlin, Germany"
+        },
+        {
+          "name": "Rüdiger Landgraf",
+          "affil": "Working Group Diabetes, Environment & Climate of the German Diabetes Association (DDG), Berlin, Germany"
+        },
+        {
+          "name": "Sebastian Friedrich Petry",
+          "affil": "Working Group Diabetes, Environment & Climate of the German Diabetes Association (DDG), Berlin, Germany"
+        },
+        {
+          "name": "Sabrina Schlesinger",
+          "affil": "Institute for Biometrics and Epidemiology, German Diabetes Center, Leibniz Center for Diabetes Research at Heinrich Heine University, Düsseldorf, Germany"
+        }
+      ]
+    },
+    "collected_at": "2026-12-23T05:09:39+00:00",
+    "triage": {
+      "score": 7.0,
+      "category": "research",
+      "author_type": "person",
+      "duplicate": false,
+      "reason": "Umbrella review of climate and environment factors in diabetes",
+      "at": "2026-12-23T05:09:59+00:00"
     }
   },
   {
@@ -51,11 +154,69 @@
     "collected_at": "2026-12-22T20:08:37+00:00",
     "triage": {
       "score": 6.0,
-      "category": "research",
+      "category": "voices",
       "author_type": "person",
       "duplicate": false,
-      "reason": "Expert letter questioning SGLT2 kidney-protection claims after cardiac surgery",
-      "at": "2026-12-22T20:08:56+00:00"
+      "reason": "Letter challenging dapagliflozin AKI trial endpoint; kidney and SGLT2 angle",
+      "at": "2026-12-23T05:09:47+00:00"
+    }
+  },
+  {
+    "id": "rss:af5c712f91fc3bfb",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBWX2xUSVBIUW1zbVEzVGJPb01wT3R6MC1wengyMzJOa1ZnWkF4ZTdsOVFBUzYwSEVwNER4UG1Zd3Z6RFdadUJ2UG1jUWJMVmNTNnRTY2lOLWt3WUFpVVl3?oc=5",
+    "title": "Computer vision quantification of tumour-adipocyte architecture across obesity-associated cancers reveals a prognostic association in breast cancer",
+    "text": "Computer vision quantification of tumour-adipocyte architecture across obesity-associated cancers reveals a prognostic association in breast cancer Nature",
+    "author_name": "Nature",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-23T00:34:42+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — obesity"
+    },
+    "collected_at": "2026-12-23T05:09:39+00:00",
+    "triage": {
+      "score": 7.0,
+      "category": "research",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "Nature study on adipocyte architecture in obesity-associated cancers",
+      "at": "2026-12-23T05:09:59+00:00"
+    }
+  },
+  {
+    "id": "rss:87d459b3da903857",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWURYWWdDY1NrSHpKeDBXdWJ1dG1UVkpNbGVzd0RVTDdsVDcxSWNRemVRRGtfVVU5TndzdjhCYVZzVXNPbVV5aTZjZHpQOUMwMFd1YWRkMGN5RnQ5TlhhcFplTG5kalJLelFRa1ZZdzlSaUs0RlkyTHhvVHpDSnRCZdIBlAFBVV95cUxPOVVUb2dBVTl0ejlmQmZuRnRBS00zaEFXYUstTTZVOTRMeGxTSzgta2t5cm9hTHBNVXY4aW1jU3ZQWlFwWUNkZ1hWUmkyQ3FOT2FjaDdROWpHaVVmY0dvVUdsXzJVU2h2YmF6RTl6MEJSaEwxQUFsQzNXQ0p2RUdoS0dwek9NaUxJUHIyODRFNDJoZE9V?oc=5",
+    "title": "Korea designates HK inno.N's obesity drug for fast-track review",
+    "text": "Korea designates HK inno.N's obesity drug for fast-track review Chosunbiz",
+    "author_name": "Chosunbiz",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-23T04:25:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — metabolic trial results"
+    },
+    "collected_at": "2026-12-23T05:09:39+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "approvals",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "Korean fast-track designation for obesity drug; regulatory step",
+      "at": "2026-12-23T05:10:05+00:00"
     }
   },
   {
@@ -83,37 +244,331 @@
       "category": "research",
       "author_type": "organisation",
       "duplicate": false,
-      "reason": "Diabetologia umbrella review of climate and diabetes links",
-      "at": "2026-12-22T20:08:47+00:00"
+      "reason": "Umbrella review of climate and environment factors for diabetes",
+      "at": "2026-12-23T05:09:47+00:00"
     }
   },
   {
-    "id": "rss:d8457fcce4705341",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQY3lXYy1vdTgtZFdNZnRhZnNkdHMyQ2VFY3BQVTVzeV95aUNkeGRsME1OcEJPaDlxUGRmZHhmdjM2eVhvR2tKV2RBYVJZUncxR2JaSVJtQUNldVpiam8zbFJINVZXWXNINnBFMjQwSHVCcnpuc09rdXJfQjJTbkcycC05VjZ6aFZQNHlOS2lHSlU?oc=5",
-    "title": "Obesity May Be Linked to Worse Outcomes With LA CAB/RPV in HIV-1",
-    "text": "Obesity May Be Linked to Worse Outcomes With LA CAB/RPV in HIV-1 Infectious Disease Advisor",
-    "author_name": "Infectious Disease Advisor",
+    "id": "pubmed:43228641",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43228641/",
+    "title": "Obesity management in individuals with MASLD.",
+    "text": "Obesity and the underlying adipose tissue dysfunction are major determinants of metabolic dysfunction-associated steatotic liver disease (MASLD). Metabolic dysfunction-associated steatohepatitis (MASH) is a distinctive feature of clinical obesity. The main goal of obesity treatment is remission of obesity and reversal of its clinical features, including metabolic liver disease. Because MASH is an independent cardiovascular risk enhancer, effective obesity management may also lower cardiovascular mortality. In this review, we consider the pharmacological and non-pharmacological (lifestyle intervention and bariatric surgery) treatment of obesity in patients with MASLD. We discuss drugs that produce substantial weight loss, in particular glucagon-like peptide-1 (GLP-1) receptor agonists and dual and multi-receptor agonists. Most of these drugs have shown, or are expected to have, beneficial effects on liver disease. Addressing adipose tissue dysfunction, the main trigger of MASLD/MASH, is a fundamental prerequisite for long-lasting disease remission. However, in patients with advanced liver disease, including cirrhosis, weight-loss approaches may exacerbate the underlying catabolic state and lead to sarcopenia. Obesity treatment must therefore aim to reduce weight while preserving muscle mass. Finally, to maintain the clinical benefits of therapy for both obesity and MASLD, long-term adherence and personalised treatment based on each patient's history of obesity and liver disease are essential. To this end, a dedicated clinical setting and an interdisciplinary team are crucial.",
+    "author_name": "Roberto Vettor, Silvia Bettini, Gema Frühbeck et al.",
     "author_handle": "",
     "author_url": "",
     "author_headline": "",
-    "published_at": "2026-12-22T05:00:00+00:00",
+    "published_at": "2026-12-22T00:00:00+00:00",
     "metrics": {
       "likes": 0,
       "reposts": 0,
       "comments": 0
     },
     "extra": {
-      "feed": "Google News — obesity"
+      "journal": "Journal of hepatology",
+      "doi": "10.1016/j.jhep.2026.11.005",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "first_author": "Roberto Vettor",
+      "authors": [
+        {
+          "name": "Roberto Vettor",
+          "affil": "Centre of Metabolic and Nutrition related Diseases, Department of Gastroenterology IRCCS Humanitas Research Hospital, Rozzano, Italy"
+        },
+        {
+          "name": "Silvia Bettini",
+          "affil": "Centre for the Study and the Integrated Treatment of Obesity, Department of Medicine, Padova University Hospital, 35128 Padova, Italy"
+        },
+        {
+          "name": "Gema Frühbeck",
+          "affil": "Department of Endocrinology and Nutrition, Clínica Universidad de Navarra, Institute for Nutrition & Health, University of Navarra, CIBEROBN - Instituto de Salud Carlos III, IdiSNA Obesity and Adipobiology Group, 31008 P"
+        },
+        {
+          "name": "Elisabetta Bugianesi",
+          "affil": "Department of Medical Sciences, Division of Gastroenterology, A.O.U. Città della Salute e della Scienza di Torino, University of Turin, Turin, Italy"
+        },
+        {
+          "name": "Alessio Aghemo",
+          "affil": "Department of Biomedical Sciences, Humanitas University, Pieve Emanuele, Italy; Division of Internal Medicine and Hepatology, Department of Gastroenterology, IRCCS Humanitas Research Hospital, Rozzano, Italy"
+        },
+        {
+          "name": "Paolo Angeli",
+          "affil": "Clinical Network for Liver Disease (REPAV), Veneto Region, Italy, EF CLIF Consortium, Barcelona, Spain"
+        },
+        {
+          "name": "Karine Clément",
+          "affil": "Sorbonne Université, Inserm, Nutrition and obesities, systemic approach research unit, NutriOmics, 75013 Paris, France; Assistance Publique-hôpitaux de Paris, Nutrition department, Pitie-Salpêtrière hospital, 75013 Paris"
+        },
+        {
+          "name": "Volkan Yumuk",
+          "affil": "Istanbul University-Cerrahpaşa, Cerrahpaşa Medical Faculty Division of Endocrinology, Metabolism and Diabetes, Istanbul, Turkey"
+        }
+      ]
     },
-    "collected_at": "2026-12-22T20:08:37+00:00",
+    "collected_at": "2026-12-23T05:09:39+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "Review of obesity management in MASLD, incl. GLP-1 and bariatric options",
+      "at": "2026-12-23T05:09:47+00:00"
+    }
+  },
+  {
+    "id": "pubmed:43228606",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43228606/",
+    "title": "The Cost of Ischaemic Stroke Associated With Overweight and Obesity in England.",
+    "text": "AIMS: To estimate incident and prevalent ischaemic strokes (ISs) in adults in England in 2024-2025, proportions associated with overweight and obesity with and without Type 2 diabetes, and the cost of related healthcare. MATERIALS AND METHODS: The number of patients experiencing IS was estimated for each year 1998-2025, using national hospital admissions data. Excess incidence associated with overweight and obesity, with and without Type 2 diabetes, was estimated using national registry, audit and survey data, and incidence rate ratios from a UK Biobank study. Survival to 2024-2025 was estimated, based on South London Stroke Register data. IS-related healthcare costs were estimated using the NHS National Cost Collection and a peer-reviewed cost of illness model. RESULTS: The model estimates that at the end of 2024-2025 there were 729 764 adults in England who had experienced IS in that year or previously. Of these, 150 984 (21%) were estimated excess strokes associated with overweight or obesity. Of the estimated prevalent excess, 43% were in people with Type 2 diabetes. The healthcare cost of IS in 2024-2025 is estimated at £2.95bn., equivalent to 1.6% of the National Health Service budget in England. Of this, £632 million (21%) is estimated to be for excess strokes associated with overweight and obesity. CONCLUSIONS: The model estimates that overweight and obesity are associated with one in five ischaemic strokes in England, entailing substantial human and financial costs. There is an urgent need for preventive and therapeutic measures to reduce overweight and obesity, and associated comorbidities contributing to stroke risk.",
+    "author_name": "M Kerr, D Wild, C Hambling et al.",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-22T00:00:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "journal": "Diabetes, obesity & metabolism",
+      "doi": "10.1111/dom.71482",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "M Kerr",
+      "authors": [
+        {
+          "name": "M Kerr",
+          "affil": "Insight Health Improvement Ltd., London, UK"
+        },
+        {
+          "name": "D Wild",
+          "affil": "Insight Health Improvement Ltd., London, UK"
+        },
+        {
+          "name": "C Hambling",
+          "affil": "NHS England, London, UK"
+        },
+        {
+          "name": "D Hargroves",
+          "affil": "NHS England, London, UK"
+        }
+      ]
+    },
+    "collected_at": "2026-12-23T05:09:39+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "Cost of obesity and diabetes-linked ischaemic stroke in England",
+      "at": "2026-12-23T05:09:47+00:00"
+    }
+  },
+  {
+    "id": "pubmed:43228328",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43228328/",
+    "title": "PNPLA3, HSD17B13, and TM6SF2 variants and the response to tirzepatide in patients with MASH: Post-hoc analysis from SYNERGY-NASH.",
+    "text": "BACKGROUND & AIMS: How genetic variants affect MASH treatment responses requires further investigation. This post-hoc analysis of the SYNERGY-NASH trial (NCT04166773) explored the potential impact of PNPLA3 rs738409 C>G, HSD17B13 rs72613567 T>TA and TM6SF2 rs58542926 C>T on tirzepatide treatment responses for histological endpoints, liver fat, body weight and other biomarkers. METHODS: Patients with biopsy-confirmed MASH and significant fibrosis were randomized to receive tirzepatide (5, 10 or 15mg) or placebo for 52 weeks. Changes in endpoints were analyzed within genotype subgroups; interactions between treatment responses and genotypes were assessed in statistical models. RESULTS: Genotype data were available for 131 of 190 randomized participants, of whom 106 completed the study on treatment. Significantly more participants achieved MASH resolution without fibrosis worsening with tirzepatide (pooled doses) versus placebo among participants with the PNPLA3 CC genotype (estimate difference [95% CI], 94% [84-100; p<0.001) and those carrying G-risk alleles (45% [24-66]; p=0.002); the tirzepatide treatment effect was significantly greater in CC than in G-risk allele carriers (p=0.033 for interaction). There were no significant interactions between PNPLA3 genotypes and tirzepatide treatment effects for fibrosis improvement by ≥1 stage without worsening of MASH, reductions in liver fat or body weight. There were no significant interactions between HSD17B13 and TM6SF2 genotypes and tirzepatide treatment effects for MASH resolution or fibrosis improvement. Participants with protective alleles of these three genes were more likely to achieve MASH resolution with tirzepatide than those with risk alleles. CONCLUSIONS: Tirzepatide was associated with improved MASH resolution more in PNPLA3 CC carriers than in G-risk allele carriers with no genotype differences for improvements in fibrosis, weight, or liver fat, though the study was not powered for these assessments. IMPACT AND IMPLICATIONS: The PNPLA3 rs738409, HSD17B13 rs72613567 and TM6SF2 rs58542926 gene variants are associated with disease severity in MASH, but little is known about the impact of these variants on pharmacological treatment responses in patients with MASH. In these post-hoc analyses of the SYNERGY-NASH trial, tirzepatide was consistently associated with improved MASH resolution without worsening of fibrosis across PNPLA3 genotypes, but the treatment effect was significantly greater among those with the PNPLA3 CC genotype compared to those with the G-risk allele. There were no significant interactions between PNPLA3 genotypes and tirzepatide treatment effects on fibrosis improvement or changes in liver fat or body weight. There were no significant interactions between HSD17B13 and TM6SF2 genotypes and tirzepatide treatment effects on histological endpoints. Larger studies with longer duration are needed to determine if PNPLA3 rs738409 will modulate the effect of tirzepatide on clinical outcomes, which will be evaluated in the SYNERGY-Outcomes trial (NCT07165028). CLINICAL TRIAL NUMBER: NCT04166773.",
+    "author_name": "Arun J Sanyal, Mark L Hartman, Naga Chalasani et al.",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-22T00:00:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "journal": "Journal of hepatology",
+      "doi": "10.1016/j.jhep.2026.12.014",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Arun J Sanyal",
+      "authors": [
+        {
+          "name": "Arun J Sanyal",
+          "affil": "Virginia Commonwealth University School of Medicine, Richmond, VA, USA"
+        },
+        {
+          "name": "Mark L Hartman",
+          "affil": "Eli Lilly and Company, Indianapolis, IN, USA"
+        },
+        {
+          "name": "Naga Chalasani",
+          "affil": "Indiana University School of Medicine, Indianapolis, IN, USA"
+        },
+        {
+          "name": "Elisabetta Bugianesi",
+          "affil": "Dept. of Medical Sciences, University of Torino, Torino, Italy"
+        },
+        {
+          "name": "YoSon Park",
+          "affil": "Eli Lilly and Company, Indianapolis, IN, USA"
+        },
+        {
+          "name": "Yuanyuan Tang",
+          "affil": "Eli Lilly and Company, Indianapolis, IN, USA"
+        },
+        {
+          "name": "James W Perfield",
+          "affil": "Eli Lilly and Company, Indianapolis, IN, USA"
+        },
+        {
+          "name": "Axel Haupt",
+          "affil": "Eli Lilly and Company, Indianapolis, IN, USA"
+        },
+        {
+          "name": "Rohit Loomba",
+          "affil": "MASLD Research Center, Division of Gastroenterology and Hepatology, University of California San Diego, San Diego, CA, USA"
+        }
+      ]
+    },
+    "collected_at": "2026-12-23T05:09:39+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "Genetic variants and tirzepatide response in MASH, SYNERGY-NASH post-hoc",
+      "at": "2026-12-23T05:09:47+00:00"
+    }
+  },
+  {
+    "id": "pubmed:43226810",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43226810/",
+    "title": "β-Hydroxybutyrate alters beta cell identity and function in human islets.",
+    "text": "AIMS/HYPOTHESIS: Fasting alters insulin secretion in humans and islet cell composition in mice, and induces ketogenesis in both, which increases β-hydroxybutyrate (BHB) levels. BHB is a signalling molecule that alters insulin secretion in primary islets. We investigated the potential role of BHB in human islet cell plasticity. METHODS: Primary human islets were cultured with 5 mmol/l of R-BHB or its non-metabolisable enantiomer, S-BHB, for 48 h. Immunostaining, single-cell transcriptomics and glucose-stimulated insulin secretion tests were performed to characterise the effects of BHB treatment. The protein and gene expression of key enzymes involved in ketone metabolism were examined in primary islets and pancreases from donors with and without type 2 diabetes. RESULTS: Human islets cultured with R-BHB, but not S-BHB, resulted in an increased C-peptide-glucagon+ to C-peptide+glucagon- cell ratio and an increased frequency of C-peptide+glucagon+ bihormonal cells and NKX6.1+glucagon+ cells. Single-cell transcriptomics revealed the upregulation of alpha cell identity genes in R-BHB-treated islet beta cells. Alterations in beta cell identity were accompanied by increased basal insulin secretion, as well as a reduced insulin stimulation index in response to high glucose. The differential effects of the two BHB enantiomers on islet cell composition indicated that ketone metabolism is involved in islet cell identity change. Supporting this hypothesis, a subpopulation of beta cells in islets treated with R-BHB characterised by the low expression of genes involved in ketolysis, namely OXCT1 and ACAT1, did not show altered alpha and beta cell identity genes. Additionally, primary islets from donors with type 2 diabetes, which exhibited reduced OXCT1 and ACAT1 gene expression relative to donors without diabetes, did not display altered islet cell composition from R-BHB treatment. CONCLUSIONS/INTERPRETATION: Our findings uncover a novel role of BHB in modulating beta cell identity, with potential implications for islet function in states with chronically elevated ketone concentrations.",
+    "author_name": "Yun Suk Chae, Mandala Ajie, Twan J J de Winter et al.",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-22T00:00:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "journal": "Diabetologia",
+      "doi": "10.1007/s00125-026-06924-x",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Yun Suk Chae",
+      "authors": [
+        {
+          "name": "Yun Suk Chae",
+          "affil": "Cure One - T1D Research Center, Department of Internal Medicine, Leiden University Medical Center, Leiden, Netherlands"
+        },
+        {
+          "name": "Mandala Ajie",
+          "affil": "Cure One - T1D Research Center, Department of Internal Medicine, Leiden University Medical Center, Leiden, Netherlands"
+        },
+        {
+          "name": "Twan J J de Winter",
+          "affil": "Cure One - T1D Research Center, Department of Internal Medicine, Leiden University Medical Center, Leiden, Netherlands"
+        },
+        {
+          "name": "Esmay J Hammink",
+          "affil": "Cure One - T1D Research Center, Department of Internal Medicine, Leiden University Medical Center, Leiden, Netherlands"
+        },
+        {
+          "name": "Ezra J van der Wel",
+          "affil": "Cure One - T1D Research Center, Department of Internal Medicine, Leiden University Medical Center, Leiden, Netherlands"
+        },
+        {
+          "name": "Maaike J Roodzant",
+          "affil": "Cure One - T1D Research Center, Department of Internal Medicine, Leiden University Medical Center, Leiden, Netherlands"
+        },
+        {
+          "name": "Françoise Carlotti",
+          "affil": "Cure One - T1D Research Center, Department of Internal Medicine, Leiden University Medical Center, Leiden, Netherlands"
+        },
+        {
+          "name": "Marten A Engelse",
+          "affil": "Cure One - T1D Research Center, Department of Internal Medicine, Leiden University Medical Center, Leiden, Netherlands"
+        },
+        {
+          "name": "Eelco J P de Koning",
+          "affil": "Cure One - T1D Research Center, Department of Internal Medicine, Leiden University Medical Center, Leiden, Netherlands"
+        }
+      ]
+    },
+    "collected_at": "2026-12-23T05:09:39+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "β-hydroxybutyrate effects on human islet cell identity, incl. T2D donors",
+      "at": "2026-12-23T05:09:47+00:00"
+    }
+  },
+  {
+    "id": "rss:3c950edb940c19d8",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPQjhva2ZXT3p1a2s4eXZ1cXA5elFGX3dHdFNsYzVSd2p1VWZhVVpJOE9yYXBvUEhRT2VIcXlLbEFqOW9Za2tNaXNOMm5TazdXbkdHRnBPeFpzM291b1ZfN0stcFpjanhJc1hDVEFaYnVxWXRqMnVHcDU5MWVoY2NfZDUwRHNsaHNHa1hCVkhJMWlBY3psU2xUcVAzU3djLUxqUFVwd1piZ1huTVczZHpsMGo4WE5Ka0hSanVZazlfZ2o3VXlNdFVvalZRRFVVcHUzNnVreEV2Y25BbTU0dnZKdG14OHhfVU1VZUloN0JId2VfZGhMYjZ4RzlDREZlMEE0dUk5OWNZcExsc1hVSWx4Y2V30gGXAkFVX3lxTE5ucUdQNlg4bVpwekRKS0M3R2tRUWI1bXpwZjlDc2ZRUENOMnVnSm5oLVJUWHg5a3R0WFlkT1NwTnpRYzBGTjQxcnpsV3ZhdVVCa2pVTFFYeGlZZzVScjRWdDZuWGxuYjN5dkJCVlgyN1QzQVgyMHpneTR2SHcxVTJ0THZSMnFBN1JrenFNNWxycVVjS29Fd0ZGUklkVHlQaFlDVjZKa1c2WFlWZFlVQ1FrOUN6aVBqQUxpRV9vQ292bDVuNnVKQy1hclRWYjhMSG52OTkzSTQ3U0dJd1NqWUVFd3c3ZUgwRTNuMFA1Vmh3TzAtM2VlQVMyNlVfYVZTWllPZHlxWGtwbVRqOFV5ZUJ3NXltTGl3Zw?oc=5",
+    "title": "Low-Calorie Diet Combined With Structured Exercise Achieves Type 2 Diabetes Remission in 54 Percent of...",
+    "text": "Low-Calorie Diet Combined With Structured Exercise Achieves Type 2 Diabetes Remission in 54 Percent of... Medical Dialogues",
+    "author_name": "Medical Dialogues",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-23T02:30:19+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — diabetes"
+    },
+    "collected_at": "2026-12-23T05:09:39+00:00",
     "triage": {
       "score": 6.0,
       "category": "research",
       "author_type": "media",
       "duplicate": false,
-      "reason": "Obesity linked to worse LA CAB/RPV outcomes in HIV; relevant obesity angle",
-      "at": "2026-12-22T20:08:47+00:00"
+      "reason": "Low-calorie diet and exercise remission study, reported by outlet",
+      "at": "2026-12-23T05:09:59+00:00"
+    }
+  },
+  {
+    "id": "rss:2f0250d8b4a96eea",
+    "source": "rss",
+    "url": "https://www.journal-of-hepatology.eu/article/S0168-8278(26)03044-8/fulltext?rss=yes",
+    "title": "Obesity management in individuals with MASLD",
+    "text": "Obesity and the underlying adipose tissue dysfunction are major determinants of metabolic dysfunction-associated steatotic liver disease (MASLD). Metabolic dysfunction-associated steatohepatitis (MASH) is a distinctive feature of clinical obesity. The main goal of obesity treatment is remission of obesity and reversal of its clinical features, including metabolic liver disease. Because MASH is an independent cardiovascular risk enhancer, effective obesity management may also lower cardiovascular mortality.",
+    "author_name": "Journal of Hepatology (2026)",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-22T00:00:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Journal of Hepatology"
+    },
+    "collected_at": "2026-12-23T05:09:39+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "Journal review on obesity management and MASLD cardiovascular risk",
+      "at": "2026-12-23T05:09:59+00:00"
     }
   }
 ]
