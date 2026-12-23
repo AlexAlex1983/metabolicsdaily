@@ -1,61 +1,5 @@
 [
   {
-    "id": "pubmed:43226807",
-    "source": "pubmed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43226807/",
-    "title": "Change in haematocrit following institution of SGLT2 inhibitors in patients with type 2 diabetes and its relationship with cardiovascular outcomes and mid-term prognosis.",
-    "text": "AIMS/HYPOTHESIS: Evidence suggests that early haematocrit rises induced by sodium-glucose cotransporter 2 inhibitors (SGLT2is) might be associated with a lower risk of CVD and mortality, yet data supporting this are scarce. METHODS: We conducted a series of cohort studies in people aged ≥ 40 years with type 2 diabetes who were prescribed SGLT2is, dipeptidyl peptidase 4 inhibitors (DPP-4is) or glucagon-like peptide-1 receptor agonists (GLP-1 RAs) and had at least two measurements of haematocrit before and after medication initiation. In each cohort, non-linear analyses were applied to identify optimal cut-off points for absolute haematocrit change. The primary outcome was a composite endpoint comprising all-cause mortality, myocardial infarction, ischaemic heart disease and stroke. Secondary outcomes included all-cause mortality, myocardial infarction, ischaemic heart disease, stroke, heart failure, transient ischaemic attack, peripheral arterial disease, atrial fibrillation, chronic kidney disease (stage 3-5), ischaemic stroke and venous thromboembolism. For each outcome, participants with prior events at baseline were excluded. After inverse propensity weighting, logistic regression models were used to calculate adjusted ORs with 95% CIs during up to 10 years of follow-up. RESULTS: Following SGLT2i initiation and over a median observation period of ~2.5 years, the median rise in haematocrit was 1.3%, whereas no significant change was observed with DPP-4is or GLP-1 RAs. Non-linear analysis identified cut-off points approximately corresponding to the 25th and 75th quartiles for each cohort. In the SGLT2i cohort, during the follow-up period of up to 10 years people in the lower quartile of haematocrit rises (<-0.05%) were found to have a 17% higher adjusted OR (aOR 1.17 [95% CI 1.05, 1.31]) for the primary outcome, compared with the reference group (median change -0.05-2.8%). On the other hand, no association was observed in the upper quartile of haematocrit rises ( ≥ 2.8%) (aOR 0.95 [95% CI 0.85, 1.07]). Similarly, in both the DPP-4i and GLP-1 RAs cohorts, people in the lower-quartile group (DPP-4i: <-1.45%; GLP-1 RAs: <-1.37%) were found to have a 14% (1.14 [95% CI 1.06, 1.22]) and a 19% (1.19 [95% CI 1.06, 1.33]) higher aOR for the primary outcome during the follow-up of up to 10 years, respectively, compared with their reference groups. CONCLUSIONS/INTERPRETATION: In people with type 2 diabetes, a decrease in haematocrit following SGLT2i initiation was associated with an increased odds of the primary outcome in comparison with the reference. Haematocrit change following SGLT2i institution might be a significant predictor of future cardiovascular events and mid-term prognosis in the setting of individuals with type 2 diabetes at average risk for cardiovascular events.",
-    "author_name": "Konstantinos A Toulis, Luyuan Tan, Krishnarajah Nirantharakumar et al.",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-22T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "journal": "Diabetologia",
-      "doi": "10.1007/s00125-026-06932-x",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "first_author": "Konstantinos A Toulis",
-      "authors": [
-        {
-          "name": "Konstantinos A Toulis",
-          "affil": "Institute of Applied Health Research, University of Birmingham, Birmingham, UK"
-        },
-        {
-          "name": "Luyuan Tan",
-          "affil": "Institute of Applied Health Research, University of Birmingham, Birmingham, UK"
-        },
-        {
-          "name": "Krishnarajah Nirantharakumar",
-          "affil": "Department of Population Health Science, King's College London, London, UK"
-        },
-        {
-          "name": "Jingya Wang",
-          "affil": "Institute of Applied Health Research, University of Birmingham, Birmingham, UK"
-        },
-        {
-          "name": "Michael A Nauck",
-          "affil": "St Josef-Hospital (Ruhr-University Bochum), Bochum, Germany"
-        }
-      ]
-    },
-    "collected_at": "2026-12-23T05:09:39+00:00",
-    "triage": {
-      "score": 7.0,
-      "category": "research",
-      "author_type": "person",
-      "duplicate": false,
-      "reason": "Cohort study linking haematocrit rise on SGLT2is to CV outcomes",
-      "at": "2026-12-23T05:09:59+00:00"
-    }
-  },
-  {
     "id": "pubmed:43226806",
     "source": "pubmed",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43226806/",
@@ -128,124 +72,8 @@
       "category": "research",
       "author_type": "person",
       "duplicate": false,
-      "reason": "Umbrella review of climate and environment factors in diabetes",
-      "at": "2026-12-23T05:09:59+00:00"
-    }
-  },
-  {
-    "id": "rss:51d404a77563d749",
-    "source": "rss",
-    "url": "https://jamanetwork.com/journals/jama/fullarticle/2857211",
-    "title": "Dapagliflozin and Acute Kidney Injury After Cardiac Surgery",
-    "text": "To the Editor A recent trial reported that perioperative dapagliflozin reduced acute kidney injury (AKI) after elective cardiac surgery (28% vs 52%; relative risk, 0.54). I am concerned that this conclusion, and the recommendation to prescribe dapagliflozin for renoprotection, rests entirely on the urine output component of the Kidney Disease: Improving Global Outcomes (KDIGO) definition, unsupported by any measure of parenchymal injury.",
-    "author_name": "JAMA",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-22T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "JAMA"
-    },
-    "collected_at": "2026-12-22T20:08:37+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "voices",
-      "author_type": "person",
-      "duplicate": false,
-      "reason": "Letter challenging dapagliflozin AKI trial endpoint; kidney and SGLT2 angle",
-      "at": "2026-12-23T05:09:47+00:00"
-    }
-  },
-  {
-    "id": "rss:af5c712f91fc3bfb",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBWX2xUSVBIUW1zbVEzVGJPb01wT3R6MC1wengyMzJOa1ZnWkF4ZTdsOVFBUzYwSEVwNER4UG1Zd3Z6RFdadUJ2UG1jUWJMVmNTNnRTY2lOLWt3WUFpVVl3?oc=5",
-    "title": "Computer vision quantification of tumour-adipocyte architecture across obesity-associated cancers reveals a prognostic association in breast cancer",
-    "text": "Computer vision quantification of tumour-adipocyte architecture across obesity-associated cancers reveals a prognostic association in breast cancer Nature",
-    "author_name": "Nature",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-23T00:34:42+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — obesity"
-    },
-    "collected_at": "2026-12-23T05:09:39+00:00",
-    "triage": {
-      "score": 7.0,
-      "category": "research",
-      "author_type": "organisation",
-      "duplicate": false,
-      "reason": "Nature study on adipocyte architecture in obesity-associated cancers",
-      "at": "2026-12-23T05:09:59+00:00"
-    }
-  },
-  {
-    "id": "rss:87d459b3da903857",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWURYWWdDY1NrSHpKeDBXdWJ1dG1UVkpNbGVzd0RVTDdsVDcxSWNRemVRRGtfVVU5TndzdjhCYVZzVXNPbVV5aTZjZHpQOUMwMFd1YWRkMGN5RnQ5TlhhcFplTG5kalJLelFRa1ZZdzlSaUs0RlkyTHhvVHpDSnRCZdIBlAFBVV95cUxPOVVUb2dBVTl0ejlmQmZuRnRBS00zaEFXYUstTTZVOTRMeGxTSzgta2t5cm9hTHBNVXY4aW1jU3ZQWlFwWUNkZ1hWUmkyQ3FOT2FjaDdROWpHaVVmY0dvVUdsXzJVU2h2YmF6RTl6MEJSaEwxQUFsQzNXQ0p2RUdoS0dwek9NaUxJUHIyODRFNDJoZE9V?oc=5",
-    "title": "Korea designates HK inno.N's obesity drug for fast-track review",
-    "text": "Korea designates HK inno.N's obesity drug for fast-track review Chosunbiz",
-    "author_name": "Chosunbiz",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-23T04:25:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — metabolic trial results"
-    },
-    "collected_at": "2026-12-23T05:09:39+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "approvals",
-      "author_type": "media",
-      "duplicate": false,
-      "reason": "Korean fast-track designation for obesity drug; regulatory step",
-      "at": "2026-12-23T05:10:05+00:00"
-    }
-  },
-  {
-    "id": "rss:c673e2b75e4814c2",
-    "source": "rss",
-    "url": "https://link.springer.com/article/10.1007/s00125-026-06951-8",
-    "title": "Climate change- and environment-related factors and diabetes: an umbrella review of systematic reviews and meta-analyses",
-    "text": "Aims/hypothesis",
-    "author_name": "Diabetologia",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-22T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Diabetologia"
-    },
-    "collected_at": "2026-12-22T17:09:18+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "research",
-      "author_type": "organisation",
-      "duplicate": false,
-      "reason": "Umbrella review of climate and environment factors for diabetes",
-      "at": "2026-12-23T05:09:47+00:00"
+      "reason": "Umbrella review of climate and environmental factors in diabetes",
+      "at": "2026-12-23T08:08:48+00:00"
     }
   },
   {
@@ -309,64 +137,12 @@
     },
     "collected_at": "2026-12-23T05:09:39+00:00",
     "triage": {
-      "score": 6.0,
+      "score": 7.0,
       "category": "research",
-      "author_type": "organisation",
+      "author_type": "person",
       "duplicate": false,
-      "reason": "Review of obesity management in MASLD, incl. GLP-1 and bariatric options",
-      "at": "2026-12-23T05:09:47+00:00"
-    }
-  },
-  {
-    "id": "pubmed:43228606",
-    "source": "pubmed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43228606/",
-    "title": "The Cost of Ischaemic Stroke Associated With Overweight and Obesity in England.",
-    "text": "AIMS: To estimate incident and prevalent ischaemic strokes (ISs) in adults in England in 2024-2025, proportions associated with overweight and obesity with and without Type 2 diabetes, and the cost of related healthcare. MATERIALS AND METHODS: The number of patients experiencing IS was estimated for each year 1998-2025, using national hospital admissions data. Excess incidence associated with overweight and obesity, with and without Type 2 diabetes, was estimated using national registry, audit and survey data, and incidence rate ratios from a UK Biobank study. Survival to 2024-2025 was estimated, based on South London Stroke Register data. IS-related healthcare costs were estimated using the NHS National Cost Collection and a peer-reviewed cost of illness model. RESULTS: The model estimates that at the end of 2024-2025 there were 729 764 adults in England who had experienced IS in that year or previously. Of these, 150 984 (21%) were estimated excess strokes associated with overweight or obesity. Of the estimated prevalent excess, 43% were in people with Type 2 diabetes. The healthcare cost of IS in 2024-2025 is estimated at £2.95bn., equivalent to 1.6% of the National Health Service budget in England. Of this, £632 million (21%) is estimated to be for excess strokes associated with overweight and obesity. CONCLUSIONS: The model estimates that overweight and obesity are associated with one in five ischaemic strokes in England, entailing substantial human and financial costs. There is an urgent need for preventive and therapeutic measures to reduce overweight and obesity, and associated comorbidities contributing to stroke risk.",
-    "author_name": "M Kerr, D Wild, C Hambling et al.",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-22T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "journal": "Diabetes, obesity & metabolism",
-      "doi": "10.1111/dom.71482",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "first_author": "M Kerr",
-      "authors": [
-        {
-          "name": "M Kerr",
-          "affil": "Insight Health Improvement Ltd., London, UK"
-        },
-        {
-          "name": "D Wild",
-          "affil": "Insight Health Improvement Ltd., London, UK"
-        },
-        {
-          "name": "C Hambling",
-          "affil": "NHS England, London, UK"
-        },
-        {
-          "name": "D Hargroves",
-          "affil": "NHS England, London, UK"
-        }
-      ]
-    },
-    "collected_at": "2026-12-23T05:09:39+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "research",
-      "author_type": "organisation",
-      "duplicate": false,
-      "reason": "Cost of obesity and diabetes-linked ischaemic stroke in England",
-      "at": "2026-12-23T05:09:47+00:00"
+      "reason": "Review of obesity treatment options in MASLD, including GLP-1 drugs",
+      "at": "2026-12-23T08:08:48+00:00"
     }
   },
   {
@@ -433,12 +209,151 @@
     },
     "collected_at": "2026-12-23T05:09:39+00:00",
     "triage": {
+      "score": 7.0,
+      "category": "research",
+      "author_type": "person",
+      "duplicate": false,
+      "reason": "Post-hoc SYNERGY-NASH analysis of genetic variants and tirzepatide response",
+      "at": "2026-12-23T08:08:48+00:00"
+    }
+  },
+  {
+    "id": "rss:51d404a77563d749",
+    "source": "rss",
+    "url": "https://jamanetwork.com/journals/jama/fullarticle/2857211",
+    "title": "Dapagliflozin and Acute Kidney Injury After Cardiac Surgery",
+    "text": "To the Editor A recent trial reported that perioperative dapagliflozin reduced acute kidney injury (AKI) after elective cardiac surgery (28% vs 52%; relative risk, 0.54). I am concerned that this conclusion, and the recommendation to prescribe dapagliflozin for renoprotection, rests entirely on the urine output component of the Kidney Disease: Improving Global Outcomes (KDIGO) definition, unsupported by any measure of parenchymal injury.",
+    "author_name": "JAMA",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-22T00:00:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "JAMA"
+    },
+    "collected_at": "2026-12-22T20:08:37+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "voices",
+      "author_type": "person",
+      "duplicate": false,
+      "reason": "Expert letter critiquing dapagliflozin AKI trial's outcome definition",
+      "at": "2026-12-23T08:08:48+00:00"
+    }
+  },
+  {
+    "id": "rss:af5c712f91fc3bfb",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBWX2xUSVBIUW1zbVEzVGJPb01wT3R6MC1wengyMzJOa1ZnWkF4ZTdsOVFBUzYwSEVwNER4UG1Zd3Z6RFdadUJ2UG1jUWJMVmNTNnRTY2lOLWt3WUFpVVl3?oc=5",
+    "title": "Computer vision quantification of tumour-adipocyte architecture across obesity-associated cancers reveals a prognostic association in breast cancer",
+    "text": "Computer vision quantification of tumour-adipocyte architecture across obesity-associated cancers reveals a prognostic association in breast cancer Nature",
+    "author_name": "Nature",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-23T00:34:42+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — obesity"
+    },
+    "collected_at": "2026-12-23T05:09:39+00:00",
+    "triage": {
       "score": 6.0,
       "category": "research",
-      "author_type": "organisation",
+      "author_type": "person",
       "duplicate": false,
-      "reason": "Genetic variants and tirzepatide response in MASH, SYNERGY-NASH post-hoc",
-      "at": "2026-12-23T05:09:47+00:00"
+      "reason": "Computer vision study linking tumour-adipocyte architecture to breast cancer prognosis",
+      "at": "2026-12-23T08:08:48+00:00"
+    }
+  },
+  {
+    "id": "rss:87d459b3da903857",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWURYWWdDY1NrSHpKeDBXdWJ1dG1UVkpNbGVzd0RVTDdsVDcxSWNRemVRRGtfVVU5TndzdjhCYVZzVXNPbVV5aTZjZHpQOUMwMFd1YWRkMGN5RnQ5TlhhcFplTG5kalJLelFRa1ZZdzlSaUs0RlkyTHhvVHpDSnRCZdIBlAFBVV95cUxPOVVUb2dBVTl0ejlmQmZuRnRBS00zaEFXYUstTTZVOTRMeGxTSzgta2t5cm9hTHBNVXY4aW1jU3ZQWlFwWUNkZ1hWUmkyQ3FOT2FjaDdROWpHaVVmY0dvVUdsXzJVU2h2YmF6RTl6MEJSaEwxQUFsQzNXQ0p2RUdoS0dwek9NaUxJUHIyODRFNDJoZE9V?oc=5",
+    "title": "Korea designates HK inno.N's obesity drug for fast-track review",
+    "text": "Korea designates HK inno.N's obesity drug for fast-track review Chosunbiz",
+    "author_name": "Chosunbiz",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-23T04:25:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — metabolic trial results"
+    },
+    "collected_at": "2026-12-23T05:09:39+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "approvals",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "Korean fast-track regulatory designation for an obesity drug",
+      "at": "2026-12-23T08:08:48+00:00"
+    }
+  },
+  {
+    "id": "pubmed:43228606",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43228606/",
+    "title": "The Cost of Ischaemic Stroke Associated With Overweight and Obesity in England.",
+    "text": "AIMS: To estimate incident and prevalent ischaemic strokes (ISs) in adults in England in 2024-2025, proportions associated with overweight and obesity with and without Type 2 diabetes, and the cost of related healthcare. MATERIALS AND METHODS: The number of patients experiencing IS was estimated for each year 1998-2025, using national hospital admissions data. Excess incidence associated with overweight and obesity, with and without Type 2 diabetes, was estimated using national registry, audit and survey data, and incidence rate ratios from a UK Biobank study. Survival to 2024-2025 was estimated, based on South London Stroke Register data. IS-related healthcare costs were estimated using the NHS National Cost Collection and a peer-reviewed cost of illness model. RESULTS: The model estimates that at the end of 2024-2025 there were 729 764 adults in England who had experienced IS in that year or previously. Of these, 150 984 (21%) were estimated excess strokes associated with overweight or obesity. Of the estimated prevalent excess, 43% were in people with Type 2 diabetes. The healthcare cost of IS in 2024-2025 is estimated at £2.95bn., equivalent to 1.6% of the National Health Service budget in England. Of this, £632 million (21%) is estimated to be for excess strokes associated with overweight and obesity. CONCLUSIONS: The model estimates that overweight and obesity are associated with one in five ischaemic strokes in England, entailing substantial human and financial costs. There is an urgent need for preventive and therapeutic measures to reduce overweight and obesity, and associated comorbidities contributing to stroke risk.",
+    "author_name": "M Kerr, D Wild, C Hambling et al.",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-22T00:00:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "journal": "Diabetes, obesity & metabolism",
+      "doi": "10.1111/dom.71482",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "M Kerr",
+      "authors": [
+        {
+          "name": "M Kerr",
+          "affil": "Insight Health Improvement Ltd., London, UK"
+        },
+        {
+          "name": "D Wild",
+          "affil": "Insight Health Improvement Ltd., London, UK"
+        },
+        {
+          "name": "C Hambling",
+          "affil": "NHS England, London, UK"
+        },
+        {
+          "name": "D Hargroves",
+          "affil": "NHS England, London, UK"
+        }
+      ]
+    },
+    "collected_at": "2026-12-23T05:09:39+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "person",
+      "duplicate": false,
+      "reason": "Costing study of ischaemic stroke linked to obesity and diabetes in England",
+      "at": "2026-12-23T08:08:48+00:00"
     }
   },
   {
@@ -507,10 +422,39 @@
     "triage": {
       "score": 6.0,
       "category": "research",
-      "author_type": "organisation",
+      "author_type": "person",
       "duplicate": false,
-      "reason": "β-hydroxybutyrate effects on human islet cell identity, incl. T2D donors",
-      "at": "2026-12-23T05:09:47+00:00"
+      "reason": "Human islet study on beta-hydroxybutyrate effects on beta cell identity",
+      "at": "2026-12-23T08:08:48+00:00"
+    }
+  },
+  {
+    "id": "rss:fea300823efb47ee",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPd091V1RnNk40UUg4bFFTY01KMkFmRVZIelp3SmFwd0hwaVB0MlctZ0hhSFNrR0dCTW13SG1XUktYOUdLYUNsUEZVTjF2QzBVUjlWaUE2VTJldWVSLTZoQ19nMVNxWTFmdURqWUR6ZTEtLWFkOFY3T0NfM0xRaG9EbU9hQm8zbTRSYl9QMWE4TGdpS3RiZlUzSkMxM1JydmZV?oc=5",
+    "title": "£10 million programme will fast-track cardiometabolic innovation",
+    "text": "£10 million programme will fast-track cardiometabolic innovation Healthcare Today",
+    "author_name": "Healthcare Today",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-23T06:15:13+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — cardiometabolic"
+    },
+    "collected_at": "2026-12-23T08:08:33+00:00",
+    "triage": {
+      "score": 7.0,
+      "category": "policy",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "£10m UK funding programme for cardiometabolic innovation; substantive policy news",
+      "at": "2026-12-23T08:08:54+00:00"
     }
   },
   {
@@ -538,37 +482,8 @@
       "category": "research",
       "author_type": "media",
       "duplicate": false,
-      "reason": "Low-calorie diet and exercise remission study, reported by outlet",
-      "at": "2026-12-23T05:09:59+00:00"
-    }
-  },
-  {
-    "id": "rss:2f0250d8b4a96eea",
-    "source": "rss",
-    "url": "https://www.journal-of-hepatology.eu/article/S0168-8278(26)03044-8/fulltext?rss=yes",
-    "title": "Obesity management in individuals with MASLD",
-    "text": "Obesity and the underlying adipose tissue dysfunction are major determinants of metabolic dysfunction-associated steatotic liver disease (MASLD). Metabolic dysfunction-associated steatohepatitis (MASH) is a distinctive feature of clinical obesity. The main goal of obesity treatment is remission of obesity and reversal of its clinical features, including metabolic liver disease. Because MASH is an independent cardiovascular risk enhancer, effective obesity management may also lower cardiovascular mortality.",
-    "author_name": "Journal of Hepatology (2026)",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-22T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Journal of Hepatology"
-    },
-    "collected_at": "2026-12-23T05:09:39+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "research",
-      "author_type": "organisation",
-      "duplicate": false,
-      "reason": "Journal review on obesity management and MASLD cardiovascular risk",
-      "at": "2026-12-23T05:09:59+00:00"
+      "reason": "Low-calorie diet and exercise remission study; headline-only teaser",
+      "at": "2026-12-23T08:08:48+00:00"
     }
   }
 ]

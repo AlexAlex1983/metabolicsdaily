@@ -1,0 +1,73 @@
+{
+  "slug": "2026-12-23-fall-in-haematocrit-after-starting-sglt2-inhibitors-linked-to-higher-c",
+  "headline": "Fall in haematocrit after starting SGLT2 inhibitors linked to higher cardiovascular risk in type 2 diabetes",
+  "seo_title": "Haematocrit fall after SGLT2 inhibitors linked to CV risk",
+  "dek": "A cohort study in Diabetologia found that people whose haematocrit fell after starting an SGLT2 inhibitor had higher odds of death, heart attack, ischaemic heart disease or stroke.",
+  "body": "A series of cohort studies published in Diabetologia has examined how haematocrit changes after people with type 2 diabetes start an SGLT2 inhibitor, and how this relates to later cardiovascular outcomes. The authors, led by Konstantinos A Toulis, noted that earlier evidence suggested early haematocrit rises with these drugs might be linked to lower risk of cardiovascular disease and death, but that supporting data were scarce.\n\nThe cohorts included people aged 40 or over with type 2 diabetes who were prescribed SGLT2 inhibitors, DPP-4 inhibitors or GLP-1 receptor agonists, and who had at least two haematocrit measurements before and after starting treatment. The primary outcome was a composite of all-cause mortality, myocardial infarction, ischaemic heart disease and stroke. Follow-up lasted up to 10 years, and results were adjusted using inverse propensity weighting.\n\nOver a median observation period of about 2.5 years, median haematocrit rose by 1.3% with SGLT2 inhibitors, while no significant change was seen with DPP-4 inhibitors or GLP-1 receptor agonists. In the SGLT2 inhibitor cohort, people in the lowest quartile of haematocrit change (below -0.05%) had a 17% higher adjusted odds ratio for the primary outcome than the reference group (aOR 1.17, 95% CI 1.05 to 1.31). No association was seen in the upper quartile, with rises of 2.8% or more (aOR 0.95, 95% CI 0.85 to 1.07).\n\nIn the DPP-4 inhibitor and GLP-1 receptor agonist cohorts, those in the lower-quartile groups also had higher adjusted odds of the primary outcome: 14% (aOR 1.14, 95% CI 1.06 to 1.22) and 19% (aOR 1.19, 95% CI 1.06 to 1.33) respectively.\n\nThe authors concluded that haematocrit change after starting an SGLT2 inhibitor might be a significant predictor of future cardiovascular events and mid-term prognosis in people with type 2 diabetes at average cardiovascular risk.",
+  "key_quote": "Haematocrit change following SGLT2i institution might be a significant predictor of future cardiovascular events and mid-term prognosis",
+  "tags": [
+    "type-2",
+    "diabetes",
+    "cardiometabolic",
+    "therapeutics"
+  ],
+  "people": [
+    "Konstantinos A Toulis",
+    "Luyuan Tan",
+    "Krishnarajah Nirantharakumar"
+  ],
+  "for_patients": "A study of people with type 2 diabetes found that those whose haematocrit (the proportion of red cells in the blood) fell after starting an SGLT2 inhibitor had higher odds of heart attack, stroke or death. It shows an association, not cause and effect.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-23T08:09:07+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43226807/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43226807",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43226807/",
+    "title": "Change in haematocrit following institution of SGLT2 inhibitors in patients with type 2 diabetes and its relationship with cardiovascular outcomes and mid-term prognosis.",
+    "author_name": "Konstantinos A Toulis, Luyuan Tan, Krishnarajah Nirantharakumar et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-22T00:00:00+00:00",
+    "extra": {
+      "journal": "Diabetologia",
+      "doi": "10.1007/s00125-026-06932-x",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Konstantinos A Toulis",
+      "authors": [
+        {
+          "name": "Konstantinos A Toulis",
+          "affil": "Institute of Applied Health Research, University of Birmingham, Birmingham, UK"
+        },
+        {
+          "name": "Luyuan Tan",
+          "affil": "Institute of Applied Health Research, University of Birmingham, Birmingham, UK"
+        },
+        {
+          "name": "Krishnarajah Nirantharakumar",
+          "affil": "Department of Population Health Science, King's College London, London, UK"
+        },
+        {
+          "name": "Jingya Wang",
+          "affil": "Institute of Applied Health Research, University of Birmingham, Birmingham, UK"
+        },
+        {
+          "name": "Michael A Nauck",
+          "affil": "St Josef-Hospital (Ruhr-University Bochum), Bochum, Germany"
+        }
+      ]
+    }
+  },
+  "status": "ready"
+}
