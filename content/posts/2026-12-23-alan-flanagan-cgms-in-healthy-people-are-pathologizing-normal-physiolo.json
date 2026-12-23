@@ -1,0 +1,48 @@
+{
+  "slug": "2026-12-23-alan-flanagan-cgms-in-healthy-people-are-pathologizing-normal-physiolo",
+  "headline": "Alan Flanagan: CGMs in healthy people are 'pathologizing normal physiology'",
+  "seo_title": "Alan Flanagan: CGMs in healthy people are 'largely noise'",
+  "dek": "The University of Surrey nutrition scientist said continuous glucose monitors are valuable in diabetes but mostly noise in healthy users, and argued that sugar's harms depend on energy surplus.",
+  "body": "Alan Flanagan, a nutrition scientist and postdoctoral research fellow at the University of Surrey, said continuous glucose monitors (CGMs) are \"largely noise\" in otherwise healthy people. He was speaking on the \"Your Brain On\" podcast from The Brain Docs.\n\nFlanagan said he has used CGMs in his own research alongside standard plasma glucose measurements. He described the technology as valuable for managing diabetes and for clinical research, but not a general health-tracking tool. In his view, the commercialisation of that idea is \"pathologizing normal physiology\".\n\nHe also made a broader argument about sugar. Citing controlled trials on fatty liver disease at energy-maintenance and energy-surplus levels, he said \"most of the adverse added effects of sugar are only observed in the context of energy surplus\". He described type 2 diabetes as \"a calorically-mediated disease\", in which chronic energy excess raises liver fat, spills fat into visceral depots and eventually increases intrapancreatic fat. That process, rather than sugar specifically, drives the loss of beta-cell capacity to secrete insulin, he said. \"I think overall, we can't really say that there is an isolated adverse effect of sugar that is separable from the interaction of energy excess,\" he said.\n\nHost Ayesha Sherzai, a neurologist, added that this is not a claim that sugar is harmless. She said harm depends on dose, the food it comes in, the total energy around it and the person, with diabetes, hypertension and high cholesterol raising susceptibility.\n\nOn carbohydrates, Flanagan said it is technically true that carbohydrate reaches the blood mostly as glucose, but called the conclusion drawn from it absurd. \"The idea that that unifies and means that oats are the same as Pop-Tarts is absurd,\" he said. He said the low-carb case against fruit rests on isolated fructose studies using \"pretty enormous doses\", and called excluding fruit on those grounds \"nutritional nonsense\".",
+  "key_quote": "The idea that that unifies and means that oats are the same as Pop-Tarts is absurd,",
+  "tags": [
+    "diabetes",
+    "type-2",
+    "nutrition",
+    "technology",
+    "masld"
+  ],
+  "people": [
+    "Alan Flanagan",
+    "Dean Sherzai",
+    "Ayesha Sherzai"
+  ],
+  "for_patients": "",
+  "category": "voices",
+  "score": 7.0,
+  "created_at": "2026-12-23T14:55:04+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://finance.biggo.com/news/0a6ec57961b557f4"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:febd1cc1ccda9207",
+    "source": "rss",
+    "url": "https://finance.biggo.com/news/0a6ec57961b557f4",
+    "title": "Alan Flanagan: Continuous Glucose Monitors Are \"Pathologizing Normal Physiology\" in Healthy People",
+    "author_name": "BigGo Finance",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-23T11:08:00+00:00",
+    "extra": {
+      "feed": "Google News — diabetes devices",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
