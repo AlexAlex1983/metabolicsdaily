@@ -38,5 +38,7 @@
       "feed": "Newsletter"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-24T14:33:26+00:00",
+  "shared": {}
 }
