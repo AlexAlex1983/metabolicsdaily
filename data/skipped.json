@@ -1,16 +1,5 @@
 [
   {
-    "at": "2026-12-10T17:20:03+00:00",
-    "id": "rss:ea39ebfa283226f1",
-    "kind": "writer",
-    "score": 6.0,
-    "source": "rss",
-    "author": "STAT",
-    "title": "Health AI regulatory confusion continues, and FDA warns telehealth GLP-1 marketers",
-    "url": "https://www.statnews.com/2026/12/10/ai-regulation-jared-seehafer-interview-glp1-marketing-health-tech/",
-    "why": "writer: Paywalled newsletter teaser; no substantive facts on AI regulation or FDA GLP-1 warnings."
-  },
-  {
     "at": "2026-12-10T20:09:37+00:00",
     "id": "rss:d3034f1ac86df7dd",
     "kind": "thin",
@@ -1164,5 +1153,16 @@
     "title": "Lilly’s obesity drug Foundayo approved in Japan",
     "url": "https://www.thepharmaletter.com/pharma-news/lillys-obesity-drug-foundayo-approved-in-japan",
     "why": "source too thin (11 words of text)"
+  },
+  {
+    "at": "2026-12-24T20:08:55+00:00",
+    "id": "rss:02ecc57de53561e7",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "Sahyadri Startups",
+    "title": "Lord's Mark Targets US With First Shipment Of Its Renalyx RX-T-21 AI Dialysis Machines",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9lNEVMZ2w2Rks0STBhV0Mya3F6ZkdtTWNWai1lUEVhWUR0eEpMS0o4TG16cndzaENOR190bmFqWVVIYlRRNGtXZFpxSnI4ZzNrb0RyY3BCb3Z1UWxLNmRBeDdnV3lwSGxmWC1GVHp4MEtidVBkNWcwdjhYZw?oc=5",
+    "why": "source too thin (19 words of text)"
   }
 ]
