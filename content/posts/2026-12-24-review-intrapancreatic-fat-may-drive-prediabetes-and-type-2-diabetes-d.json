@@ -1,0 +1,82 @@
+{
+  "slug": "2026-12-24-review-intrapancreatic-fat-may-drive-prediabetes-and-type-2-diabetes-d",
+  "headline": "Review: intrapancreatic fat may drive prediabetes and type 2 diabetes depending on β-cell reserve",
+  "seo_title": "Pancreatic fat and glucose metabolism: Lancet review",
+  "dek": "A Lancet Diabetes & Endocrinology review examines where fat accumulates in the pancreas, how it arises and why its metabolic effects may differ between individuals.",
+  "body": "A Review in The Lancet Diabetes & Endocrinology by Róbert Wagner, Sabrina Wangler, Hajime Yamazaki and colleagues examines the relationship between fat in the pancreas and human glucose metabolism.\n\nAccording to the authors, fat accumulation in the pancreas is common, but its metabolic relevance remains incompletely understood. They describe intrapancreatic fat as a heterogeneous phenotype arising from distinct biological processes: adipocyte infiltration, intracellular lipid accumulation, and fatty replacement after parenchymal loss.\n\nThe Review discusses where fat is located within the pancreas, its possible origins and the current methods used to detect it. It also highlights the contribution of fatty pancreas to the pathogenesis of prediabetes and type 2 diabetes.\n\nThe authors stress that the metabolic relevance of intrapancreatic fat is likely context-dependent. In people with a large β-cell mass and functional reserve, compensatory mechanisms might buffer its adverse effects. In contrast, genetic susceptibility and pre-existing β-cell stress can make intrapancreatic fat a key tipping factor that exacerbates endocrine dysfunction.\n\nThe Review also summarises accumulating evidence on possible interventions to reduce fat in the pancreas.",
+  "key_quote": "genetic susceptibility and pre-existing β-cell stress can render intrapancreatic fat a key tipping factor that exacerbates endocrine dysfunction",
+  "tags": [
+    "type-2",
+    "diabetes",
+    "diagnostics",
+    "cardiometabolic"
+  ],
+  "people": [
+    "Róbert Wagner",
+    "Sabrina Wangler",
+    "Hajime Yamazaki"
+  ],
+  "for_patients": "A review of the evidence suggests fat in the pancreas may contribute to prediabetes and type 2 diabetes, but its effect probably differs between people depending on how well their insulin-producing cells are working.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-24T05:09:49+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43233993/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43233993",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43233993/",
+    "title": "Intrapancreatic fat deposition and human glucose metabolism.",
+    "author_name": "Róbert Wagner, Sabrina Wangler, Hajime Yamazaki et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-23T00:00:00+00:00",
+    "extra": {
+      "journal": "The lancet. Diabetes & endocrinology",
+      "doi": "10.1016/S2213-8587(26)00300-1",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "first_author": "Róbert Wagner",
+      "authors": [
+        {
+          "name": "Róbert Wagner",
+          "affil": "Institute for Clinical Diabetology, German Diabetes Center, Leibniz Center for Diabetes Research at Heinrich-Heine University, Düsseldorf, Germany; Department of Endocrinology and Diabetology, Medical Faculty, Heinrich-H"
+        },
+        {
+          "name": "Sabrina Wangler",
+          "affil": "Division of Endocrinology and Diabetology, Department of Internal Medicine I, Ulm University Hospital, Ulm, Germany"
+        },
+        {
+          "name": "Hajime Yamazaki",
+          "affil": "Section of Clinical Epidemiology, Department of Community Medicine, Graduate School of Medicine, Kyoto University, Yoshida-Konoe-cho, Sakyo-ku, Kyoto, Japan; Center for Innovative Research for Communities and Clinical Ex"
+        },
+        {
+          "name": "Felicia Gerst",
+          "affil": "German Center for Diabetes Research, Neuherberg, Germany; Institute for Diabetes Research and Metabolic Diseases of Helmholtz Munich at the University of Tübingen, Tübingen, Germany; Internal Medicine IV, Department of D"
+        },
+        {
+          "name": "Mark M Smits",
+          "affil": "Department of Internal Medicine, Radboud University Medical Center, Nijmegen, Netherlands"
+        },
+        {
+          "name": "Roy Taylor",
+          "affil": "Magnetic Resonance Centre, Newcastle University Clinical and Research Institute, Newcastle upon Tyne, UK"
+        },
+        {
+          "name": "Martin Heni",
+          "affil": "Division of Endocrinology and Diabetology, Department of Internal Medicine I, Ulm University Hospital, Ulm, Germany; Institute for Clinical Chemistry and Pathobiochemistry, Department for Diagnostic Laboratory Medicine, "
+        }
+      ]
+    }
+  },
+  "status": "ready"
+}

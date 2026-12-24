@@ -1,0 +1,66 @@
+{
+  "slug": "2026-12-24-review-gene-and-cell-therapies-could-move-liver-fibrosis-treatment-tow",
+  "headline": "Review: gene and cell therapies could move liver fibrosis treatment towards reversing scarring",
+  "seo_title": "Gene and cell therapies for liver fibrosis: review",
+  "dek": "A review in the Journal of Hepatology examines gene- and cell-based strategies that aim to resolve liver fibrosis rather than merely slow scar accumulation, most still preclinical or early clinical.",
+  "body": "A review published in the Journal of Hepatology examines emerging gene- and cell-based strategies for treating liver fibrosis. The authors are Scott L Friedman, Stuart J Forbes and Verena Keitel.\n\nAccording to the review, fibrosis is the principal determinant of adverse outcomes in chronic liver diseases, yet no approved therapy directly reverses established fibrosis by targeting fibrogenic cells, namely activated hepatic stellate cells and myofibroblasts. The authors note that fibrosis regresses after the underlying insult is removed, which indicates that the fibrotic liver retains endogenous mechanisms of matrix remodelling and regeneration that could be promoted therapeutically.\n\nThe review describes advances in genetic medicine and cell engineering that go beyond conventional inhibition of single fibrogenic pathways. These include RNA interference, antisense oligonucleotides, mRNA therapeutics, genome and epigenome editing, and cell-selective delivery platforms, which can modulate pathogenic programmes in hepatocytes, hepatic stellate cells and macrophages. Cell-based approaches include restorative macrophages and engineered immune cells such as chimeric antigen receptor (CAR) T cells and CAR macrophages, which may remodel the fibrotic niche, eliminate fibrogenic cells and enhance repair.\n\nThe authors say cell-specific targeting strategies such as lipid nanoparticles may deliver therapeutic payloads to particular hepatic cell populations, improving efficacy while preserving normal liver functions. Most of these approaches remain preclinical or in early clinical development, and initial studies show both promise and remaining challenges. The review considers how precision targeting and cellular reprogramming could shift antifibrotic therapy from slowing scar accumulation towards actively inducing fibrosis resolution and liver regeneration.",
+  "key_quote": "no approved therapy directly reverses established fibrosis by targeting fibrogenic cells",
+  "tags": [
+    "liver",
+    "therapeutics",
+    "cirrhosis",
+    "masld"
+  ],
+  "people": [
+    "Scott L Friedman",
+    "Stuart J Forbes",
+    "Verena Keitel"
+  ],
+  "for_patients": "A review of early-stage research describes gene and cell therapies that aim to reverse scarring (fibrosis) in the liver. Most are still in laboratory or early clinical testing, so they are not yet established treatments.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-24T05:09:58+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43234692/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43234692",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43234692/",
+    "title": "The next frontier of treatment for hepatic fibrosis: Gene and cell therapies.",
+    "author_name": "Scott L Friedman, Stuart J Forbes, Verena Keitel",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-23T00:00:00+00:00",
+    "extra": {
+      "journal": "Journal of hepatology",
+      "doi": "10.1016/j.jhep.2026.11.014",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "first_author": "Scott L Friedman",
+      "authors": [
+        {
+          "name": "Scott L Friedman",
+          "affil": "Division of Liver Diseases, Icahn School of Medicine at Mount Sinai, United States"
+        },
+        {
+          "name": "Stuart J Forbes",
+          "affil": "Centre for Regenerative Medicine, Institute for Regeneration and Repair, The University of Edinburgh, UK"
+        },
+        {
+          "name": "Verena Keitel",
+          "affil": "Clinic for Gastroenterology, Metabolic Disorders, and Internal Intensive Medicine, Aachen University, Germany"
+        }
+      ]
+    }
+  },
+  "status": "ready"
+}

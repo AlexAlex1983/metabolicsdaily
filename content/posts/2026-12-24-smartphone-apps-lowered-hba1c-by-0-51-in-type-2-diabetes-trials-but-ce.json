@@ -1,0 +1,68 @@
+{
+  "slug": "2026-12-24-smartphone-apps-lowered-hba1c-by-0-51-in-type-2-diabetes-trials-but-ce",
+  "headline": "Smartphone apps lowered HbA1c by 0.51% in type 2 diabetes trials, but certainty of evidence is low",
+  "seo_title": "Smartphone apps linked to lower HbA1c in type 2 diabetes",
+  "dek": "A meta-analysis of 29 randomised trials found a pooled HbA1c reduction of 0.51% with smartphone apps, with high variability and inconsistent reporting of medication adherence.",
+  "body": "Smartphone apps were associated with a statistically significant reduction in HbA1c in adults with type 2 diabetes, according to a systematic review and meta-analysis published in JMIR mHealth and uHealth. The authors are Mohammad Tarique Imam, Nehad Jaser Ahmed and Naiyer Shahzad.\n\nThe analysis included 29 randomised controlled trials with 25,441 adults. The researchers searched 8 databases and registers and pooled results with a random-effects model. The pooled mean difference in HbA1c was -0.51% (95% CI -0.68 to -0.35). Results varied considerably between studies (I2=90%), and the prediction interval of -1.35 to 0.29 indicated that the intervention may have no effect in some settings and may be harmful in others.\n\nThe effect was comparable against standard care (-0.59; 11 studies) and usual care (-0.51; 14 studies). Tests for small-study effects suggested some bias, but the adjusted pooled effect remained significant at -0.39% (95% CI -0.56 to -0.21). Greater reductions were seen in participants with higher baseline HbA1c (P=.01). GRADE analysis rated the certainty of evidence for HbA1c as low.\n\nThe review also assessed how trials reported medication adherence. Eleven of the 29 studies (37.9%) reported an adherence-associated outcome, and only 6 measured genuine medication adherence. Six different tools were used, and none predefined an adherence threshold. The authors said self-care or engagement was often conflated with adherence, and called for consensus on standards for measuring and reporting adherence in digital-health trials.",
+  "key_quote": "Adults with T2D who used smartphone apps had a statistically significant and clinically meaningful decrease in HbA1c, but the certainty of evidence was low.",
+  "tags": [
+    "type-2",
+    "diabetes",
+    "digital-health",
+    "trial"
+  ],
+  "people": [
+    "Mohammad Tarique Imam",
+    "Nehad Jaser Ahmed",
+    "Naiyer Shahzad"
+  ],
+  "for_patients": "A review of 29 trials in adults with type 2 diabetes found that people using smartphone apps had lower HbA1c, a measure of blood sugar control, on average. Results varied between studies, and the certainty of the evidence was low.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-24T05:10:12+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43233487/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43233487",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43233487/",
+    "title": "Glycemic Control in Adults With Type 2 Diabetes Using Smartphone Apps: Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
+    "author_name": "Mohammad Tarique Imam, Nehad Jaser Ahmed, Naiyer Shahzad",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-23T00:00:00+00:00",
+    "extra": {
+      "journal": "JMIR mHealth and uHealth",
+      "doi": "10.2196/104053",
+      "pub_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis",
+        "Review"
+      ],
+      "first_author": "Mohammad Tarique Imam",
+      "authors": [
+        {
+          "name": "Mohammad Tarique Imam",
+          "affil": "Department of Clinical Pharmacy, College of Pharmacy, Prince Sattam bin Abdulaziz University, Al Kharj, Saudi Arabia"
+        },
+        {
+          "name": "Nehad Jaser Ahmed",
+          "affil": "Department of Clinical Pharmacy, College of Pharmacy, Prince Sattam bin Abdulaziz University, Al Kharj, Saudi Arabia"
+        },
+        {
+          "name": "Naiyer Shahzad",
+          "affil": "Department of Pharmacology and Toxicology, Faculty of Medicine, Umm Al-Qura University, Makkah, Saudi Arabia"
+        }
+      ]
+    }
+  },
+  "status": "ready"
+}

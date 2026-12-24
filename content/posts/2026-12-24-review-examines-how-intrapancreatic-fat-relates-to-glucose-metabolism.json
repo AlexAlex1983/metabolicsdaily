@@ -1,0 +1,43 @@
+{
+  "slug": "2026-12-24-review-examines-how-intrapancreatic-fat-relates-to-glucose-metabolism",
+  "headline": "Review examines how intrapancreatic fat relates to glucose metabolism and type 2 diabetes",
+  "seo_title": "Intrapancreatic fat and glucose metabolism: Lancet review",
+  "dek": "A Review in The Lancet Diabetes & Endocrinology discusses the origins, localisation and detection of fat in the pancreas, and its contribution to prediabetes and type 2 diabetes.",
+  "body": "A Review in The Lancet Diabetes & Endocrinology examines intrapancreatic fat deposition and its role in human glucose metabolism. According to the authors, fat accumulation in the pancreas is a frequent phenomenon, yet its metabolic relevance remains incompletely understood.\n\nThe Review describes intrapancreatic fat as a heterogeneous phenotype that arises from distinct biological processes. These include adipocyte infiltration, intracellular lipid accumulation, and fatty replacement after parenchymal loss.\n\nThe authors discuss where fat is localised within the pancreas, its possible origins, and current methods for detecting it. They also highlight the contribution of fatty pancreas to the pathogenesis of prediabetes and type 2 diabetes.",
+  "key_quote": "Intrapancreatic fat represents a heterogeneous phenotype arising from distinct biological processes",
+  "tags": [
+    "type-2",
+    "diabetes",
+    "diagnostics"
+  ],
+  "people": [],
+  "for_patients": "A review article discusses how fat in the pancreas may contribute to prediabetes and type 2 diabetes, and how it can be detected. It is a summary of current knowledge, not a new trial.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-24T05:10:25+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.thelancet.com/journals/landia/article/PIIS2213-8587(26)00300-1/fulltext?rss=yes"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:2db1cac9fd794359",
+    "source": "rss",
+    "url": "https://www.thelancet.com/journals/landia/article/PIIS2213-8587(26)00300-1/fulltext?rss=yes",
+    "title": "[Review] Intrapancreatic fat deposition and human glucose metabolism",
+    "author_name": "The Lancet Diabetes & Endocrinology (2026)",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-23T23:30:01+00:00",
+    "extra": {
+      "feed": "Lancet Diabetes & Endocrinology",
+      "long_feed_text": true,
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

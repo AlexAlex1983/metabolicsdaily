@@ -1,1 +1,33 @@
-[]
+[
+  {
+    "id": "rss:1409d0b3c010cba8",
+    "source": "rss",
+    "url": "https://www.journal-of-hepatology.eu/article/S0168-8278(26)03056-4/fulltext?rss=yes",
+    "title": "The next frontier of treatment for hepatic fibrosis: Gene and cell therapies",
+    "text": "Fibrosis is the principal determinant of adverse outcomes in chronic liver diseases, yet no approved therapy directly reverses established fibrosis by targeting fibrogenic cells (i.e., activated hepatic stellate cells [HSCs]/myofibroblasts). The regression of fibrosis observed following removal of the underlying insult demonstrates that the fibrotic liver retains endogenous mechanisms of matrix remodelling and regeneration, creating opportunities to therapeutically promote fibrosis resolution. Rapid advances in genetic medicine and cell engineering now offer approaches that extend beyond conventional inhibition of individual fibrogenic pathways.",
+    "author_name": "Journal of Hepatology (2026)",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-23T00:00:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Journal of Hepatology",
+      "long_feed_text": true,
+      "page_fetched": true
+    },
+    "collected_at": "2026-12-24T05:09:16+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "Journal of Hepatology review on fibrosis-reversing gene and cell therapies",
+      "at": "2026-12-24T05:09:35+00:00"
+    }
+  }
+]
