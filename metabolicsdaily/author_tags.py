@@ -42,7 +42,7 @@ BRAVE = "https://api.search.brave.com/res/v1/web/search"
 ZERNIO = "https://zernio.com/api/v1"
 
 _TITLES = {"dr", "prof", "professor", "mr", "mrs", "ms", "mx", "sir", "dame"}
-_DEGREES = {"md", "phd", "mph", "msc", "mbbs", "mbchb", "frcp", "drph", "mba", "facp", "fccp", "ms", "mha", "rn"}
+_DEGREES = {"md", "phd", "dsc", "dphil", "pharmd", "bpharm", "mpharm", "msc", "bsc", "mrcp", "frcpc", "facc", "faha", "cde", "rd", "mph", "msc", "mbbs", "mbchb", "frcp", "drph", "mba", "facp", "fccp", "ms", "mha", "rn"}
 # words that say nothing about WHICH institution it is
 _GENERIC = set("""university universite universitaet universitat universidad universita universidade universitario
 universitaria hospital hospitals hospitalier clinic clinics clinical college school faculty institute institut instituto
@@ -65,7 +65,9 @@ def _fold(s: str) -> str:
 
 def name_parts(full: str) -> list[str]:
     """'Prof. Juan C. Celedón, MD' -> ['juan', 'c', 'celedon']."""
-    w = re.findall(r"[a-z]+", _fold(full.split(",")[0]).replace("'", "").replace(".", " "))
+    head = re.sub(r"\b(ph|m|d)\.\s?(d|sc|phil)\b\.?", lambda m: m.group(1) + m.group(2), _fold(full.split(",")[0]))   # Ph.D, M.D
+    head = re.sub(r"[(\[|].*$", "", head)          # 'Jane Doe (she/her)', 'Jane Doe | Professor'
+    w = re.findall(r"[a-z]+", head.replace("'", "").replace(".", " "))
     while w and w[0] in _TITLES:
         w.pop(0)
     while len(w) > 2 and w[-1] in _DEGREES:
@@ -528,16 +530,36 @@ def _account() -> str | None:
     return next((a.get("_id") or a.get("id") for a in rows if str(a.get("platform", "")).lower() == "linkedin"), None)
 
 
-def zernio_mention(account: str, url: str, expect: str) -> tuple[str, str] | None:
-    """(exact LinkedIn name, Zernio's id) for a profile, or None. Only valid in posts sent by Zernio."""
-    try:
-        d = _zernio(f"/accounts/{account}/linkedin-mentions", url=url)
-    except (requests.RequestException, ValueError):
+def zernio_mention(account: str, url: str, expect: str, author: str = "") -> tuple[str, str] | None:
+    """(exact LinkedIn name, Zernio's id) for a profile, or None. Only valid in posts sent by Zernio.
+    The profile already fits the author by name and institution, so Zernio's name only has to agree with it
+    (titles, degrees and initials allowed); the reason for a miss is logged without names."""
+    slug = re.sub(r"^.*/in/", "", url).strip("/")
+    d, why = None, ""
+    for ref in dict.fromkeys([url, url.rstrip("/"), slug]):      # some profiles answer only to one form
+        try:
+            d = _zernio(f"/accounts/{account}/linkedin-mentions", url=ref)
+            break
+        except (requests.RequestException, ValueError) as e:
+            why = str(getattr(getattr(e, "response", None), "status_code", "") or type(e).__name__)
+            d = None
+    if d is None:
+        log.info("Author tags: Zernio could not look up the profile (%s)", why)
         return None
     urn, name = str(d.get("urn") or ""), str(d.get("displayName") or "")
-    if not urn.startswith("urn:li:person:") or d.get("warning") or not same_name(name, expect):
+    if not urn.startswith("urn:li:person:") or d.get("warning"):
+        log.info("Author tags: Zernio gave no person id (warning: %s)", bool(d.get("warning")))
+        return None
+    if not any(same_name(name, n) or loose_name(n, name) for n in (expect, author) if n):
+        log.info("Author tags: Zernio's profile name does not match (%d vs %d words)", len(name_parts(name)), len(name_parts(expect)))
         return None
     return name, urn
+
+
+def loose_name(author: str, shown: str) -> bool:
+    """'Naiyer Shahzad' and 'Dr. Naiyer Shahzad Ph.D' or 'Shahzad Naiyer': same surname and first letter, in any order."""
+    x, y = name_parts(author), set(name_parts(shown))
+    return len(x) >= 2 and x[-1] in y and len(x[-1]) > 2 and any(w != x[-1] and w[:1] == x[0][:1] for w in y)
 
 
 def _key(rec: dict, name: str) -> str:
@@ -605,7 +627,7 @@ def plan(rec: dict, url: str, hashtags: list[str], limit: int, state: dict) -> d
             elif found is not None:
                 _mark_missed(p, state)
         if prof and not m:
-            m = zernio_mention(account, prof["url"], prof["name"])
+            m = zernio_mention(account, prof["url"], prof["name"], p["name"])
         if m and not is_blocked(m[0]) and m[1] not in {u for _, u in tags}:
             tags.append(m)
             tagged.append((*m, p["affil"]))

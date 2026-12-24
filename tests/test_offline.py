@@ -310,6 +310,8 @@ for _a, _b, _want in [("Guy G Brusselle", "Guy Brusselle", True), ("Juan C. Cele
                       ("J Smith", "John Smith", False), ("Wei Wang", "Wei Zhang", False)]:
     assert _at.same_name(_a, _b) is _want, (_a, _b)
 assert _at.same_place("University of Leeds", "School of Medicine, University of Leeds, Leeds, UK.")
+assert _at.same_name("Naiyer Shahzad", "Dr. Naiyer Shahzad Ph.D") and _at.same_name("Jane Doe", "Jane Doe (she/her)")
+assert _at.loose_name("Naiyer Shahzad", "Shahzad Naiyer") and not _at.loose_name("Naiyer Shahzad", "Ali Shahzad")
 assert _at.initial_name("M Kerr", "Mark Kerr") and _at.initial_name("M. J. Kerr", "Mary Kerr") and not _at.initial_name("M Kerr", "Paul Kerr")
 assert not _at.initial_name("Mark Kerr", "Mark Kerr") and not _at.initial_name("M Kerr", "Mark Kerrigan")
 assert _at.strong_overlap("Karolinska Institutet, Stockholm, Sweden", "Professor at Karolinska Institutet")
