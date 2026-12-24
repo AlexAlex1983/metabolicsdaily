@@ -1222,5 +1222,17 @@
   "urn:li:person:R_l-ZSL4dT": {
     "linkedin_name": "Mark Smits",
     "learned_at": "2026-12-24T09:04:03+00:00"
+  },
+  "urn:li:person:9v_d5pboYr": {
+    "linkedin_name": "shlomit shalitin",
+    "learned_at": "2026-12-24T15:33:01+00:00"
+  },
+  "urn:li:person:YMh-SqIXdr": {
+    "linkedin_name": "Moshe Phillip",
+    "learned_at": "2026-12-24T15:33:01+00:00"
+  },
+  "urn:li:person:Kxo-b0SLE2": {
+    "linkedin_name": "Scott Friedman",
+    "learned_at": "2026-12-24T15:33:01+00:00"
   }
 }
