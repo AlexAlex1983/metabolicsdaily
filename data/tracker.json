@@ -637,5 +637,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-24T10:45:37+00:00"
+  },
+  "2026-12-24-davita-welcomes-cmmi-s-k-lead-kidney-model-due-to-launch-in-january-20": {
+    "kind": "policy",
+    "body": "Center for Medicare & Medicaid Innovation (CMMI)",
+    "subject": "Kidney Disease Track of the Long-Term Enhanced ACO Design (K-LEAD) model",
+    "condition": "chronic kidney disease",
+    "country": "",
+    "outcome": "announced",
+    "date": "2026-12-24",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-24T15:30:21+00:00"
   }
 }
