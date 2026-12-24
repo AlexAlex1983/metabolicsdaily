@@ -625,5 +625,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-23T15:45:21+00:00"
+  },
+  "2026-12-24-fda-finalises-class-ii-orders-for-four-devices-including-senseonics-ev": {
+    "kind": "approval",
+    "body": "FDA",
+    "subject": "Eversense AP CGM System",
+    "condition": "",
+    "country": "",
+    "outcome": "other",
+    "date": "2026-12-24",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-24T10:45:37+00:00"
   }
 }
