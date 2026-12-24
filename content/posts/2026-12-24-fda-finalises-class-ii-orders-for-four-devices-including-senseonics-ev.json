@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-24-fda-finalises-class-ii-orders-for-four-devices-including-senseonics-ev",
+  "headline": "FDA finalises Class II orders for four devices, including Senseonics' Eversense AP CGM",
+  "seo_title": "FDA finalises Class II status for Senseonics Eversense AP CGM",
+  "dek": "Orders published in the Federal Register between 17 and 23 December codify four De Novo classifications, opening the 510(k) route for similar devices.",
+  "body": "The US Food and Drug Administration has codified four additional device classifications, according to Medtech Insight. The orders, published in the Federal Register between 17 and 23 December, are the final step in moving devices originally authorised through the De Novo pathway into Class II.\n\nThe change allows similar future devices to be cleared through the less rigorous 510(k) process. The FDA originally granted the classifications between February and July 2024.\n\nThe four devices in the latest batch are:\n\n- **Technoclone's Technozym ADAMTS13 Activity**, an in vitro diagnostic test that detects ADAMTS13 activity in blood from patients being evaluated for thrombotic microangiopathy, to aid in diagnosing thrombotic thrombocytopenic purpura.\n- **Signum Surgical's BioHealx Anal Fistula Device**, a surgical implant that closes anal fistulas.\n- **Dental Monitoring's DentalMonitoring**, a prescription home-use device with software that analyses intraoral camera images for dental healthcare professionals.\n- **Senseonics' Eversense AP CGM System**, an integrated continuous glucose monitoring (iCGM) system whose sensor contains dexamethasone to reduce inflammation.\n\nFor the glucose monitoring system, the Class II classification means that comparable products can now seek clearance through the 510(k) route.",
+  "key_quote": "allow similar future devices to be cleared through the less rigorous 510(k) process.",
+  "tags": [
+    "diabetes",
+    "technology",
+    "digital-health",
+    "policy",
+    "diagnostics"
+  ],
+  "people": [],
+  "for_patients": "The US regulator has finalised the device category for Senseonics' Eversense AP continuous glucose monitoring system. Similar future devices can now be cleared through the 510(k) route, which the source describes as less rigorous.",
+  "category": "approvals",
+  "score": 6.0,
+  "created_at": "2026-12-24T08:10:06+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://insights.citeline.com/medtech-insight/policy-and-regulation/approvals/fda-finalizes-classification-orders-for-adamts13-test-dental-image-analyzer-senseonics-cgm-A3STI7PFXBBWTISUDW3BMYQB7U/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:b975bab2cd43e79f",
+    "source": "rss",
+    "url": "https://insights.citeline.com/medtech-insight/policy-and-regulation/approvals/fda-finalizes-classification-orders-for-adamts13-test-dental-image-analyzer-senseonics-cgm-A3STI7PFXBBWTISUDW3BMYQB7U/",
+    "title": "FDA Finalizes Classification Orders For ADAMTS13 Test, Dental Image Analyzer, Senseonics’ CGM",
+    "author_name": "insights.citeline.com",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-24T07:55:34+00:00",
+    "extra": {
+      "feed": "Google News — diabetes devices",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

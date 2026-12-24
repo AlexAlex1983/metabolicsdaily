@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-24-bmi-misses-70-of-children-with-obesity-in-eight-african-countries-anal",
+  "headline": "BMI misses 70% of children with obesity in eight African countries, analysis finds",
+  "seo_title": "BMI misses 70% of childhood obesity in African study",
+  "dek": "A BMJ Global Health analysis of 1516 urban schoolchildren found BMI-for-age identified 131 of 441 children with excess body fat, with costs and lost healthy life years going undetected.",
+  "body": "Body mass index (BMI), the current standard for monitoring obesity, misclassifies 70% of urban schoolchildren living with obesity in certain low and middle income African countries, according to a data analysis published in the open access journal BMJ Global Health.\n\nThe researchers analysed paired weight-based and adiposity-based obesity measurements for 1516 urban schoolchildren aged 8-11 from a previously published multicentre study in Ghana, Kenya, Mauritius, Morocco, Namibia, Senegal, Tunisia and Tanzania. They assessed the diagnostic accuracy of the World Health Organization's BMI-for-age threshold in each country. They also estimated the excess disability-adjusted life years (DALYs), direct medical costs and out-of-pocket expenses linked with undetected cases.\n\nPooled across the eight countries, obesity prevalence was 9% by BMI but 29% by excess body fat, defined as more than 25% in boys and more than 30% in girls. Of 441 children classified as obese by excess body fat, the BMI threshold identified 131. Obesity went undetected in 310 children, a misclassification prevalence of 20%. Sensitivity of BMI ranged from around 7% in Kenya to around 47% in Tanzania. It was 33% pooled across the five sub-Saharan mainland countries, 15% in the two North African countries and 41% in Mauritius.\n\nScaled to national urban populations, the undetected cases correspond to around 3100 DALYs a year among 5-14 year olds, with the burden highest in Tanzania, Kenya and Morocco. Annual direct medical costs were estimated at 9 million international dollars (around US$3.2 million) for 7-12 year olds, with Tunisia, Morocco and Kenya bearing the largest share. Families were estimated to cover over a third of this cost.\n\nThe authors noted that the sample was urban, drawn from public schools in one district or state per country, so results might not be representative of larger populations. They concluded that incorporating an excess adiposity assessment into surveillance systems would reduce under-detection.",
+  "key_quote": "planning anchored on BMI-for-age understates the population with excess adiposity by a factor of about three in these settings.",
+  "tags": [
+    "obesity",
+    "paediatrics",
+    "global-health",
+    "diagnostics",
+    "screening"
+  ],
+  "people": [],
+  "for_patients": "A study in eight African countries found that BMI, the usual weight-based measure, missed about 70% of schoolchildren who had excess body fat. The researchers say measuring body fat as well could help identify more children.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-24T08:10:18+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://bmjgroup.com/widespread-misclassification-of-childhood-obesity-in-africa-costing-millions-and-thousands-of-healthy-life-years/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:0ef5bbfe3a91a277",
+    "source": "rss",
+    "url": "https://bmjgroup.com/widespread-misclassification-of-childhood-obesity-in-africa-costing-millions-and-thousands-of-healthy-life-years/",
+    "title": "Widespread misclassification of childhood obesity in Africa costing millions and thousands of healthy life years",
+    "author_name": "BMJ Group",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-22T09:36:00+00:00",
+    "extra": {
+      "feed": "Google News — obesity",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
