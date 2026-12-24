@@ -501,13 +501,32 @@ def enrich(item: dict) -> None:
     _page(item)
 
 
+def _journal_feed(item: dict) -> bool:
+    """A journal's own feed (not news): its articles are papers with authors to tag."""
+    feed = ((item.get("extra") or {}).get("feed") or "").lower()
+    return "google" not in feed and any(w in feed for w in ("journal", "lancet", "nature", "bmj", "jama", "diabetes care", "diabetologia", "cell", "nejm",
+                                   "endocrinology", "hepatology", "kidney", "obesity", "nephrology", "metabolism", "annals"))
+
+
 def _page(item: dict) -> None:
     """Read a news-feed item's own page once: its author list (journal articles) and, when the feed gave
     only a few lines, its text."""
-    from .sources.page import citation_authors, extract_text, fetch_page
+    from .sources.page import article_doi, citation_authors, extract_text, fetch_page
     url, page_html = fetch_page(item.get("url", ""))
     item.setdefault("extra", {})["page_fetched"] = True
     authors = citation_authors(page_html)
+    doi = article_doi(item.get("url", ""), page_html)
+    if doi:
+        item["extra"]["doi"] = doi
+    if not authors and (doi or _journal_feed(item)):
+        # some journals (The Lancet) show bots no page: take the author list from PubMed
+        from .sources import pubmed
+        pmid = pubmed.find_pmid(doi, item.get("title", ""))
+        rec = pubmed.fetch_one(pmid) if pmid else None
+        authors = ((rec or {}).get("extra") or {}).get("authors") or []
+        if pmid:
+            item["extra"]["pmid"] = pmid
+        log.info("PubMed authors for a journal page (%d): %s", len(authors), item.get("title", "")[:80])
     if authors:
         # same shape as PubMed items: the first 20 and the last (senior) author, for LinkedIn tags,
         # and the Source line names the authors instead of the journal feed's "Published online" text
@@ -572,8 +591,16 @@ def run() -> dict:
         room = min(lim["max_articles_per_run"], max(0, lim["max_articles_per_day"] - published_today()))
     to_write, leftover = pick(candidates, room + 3, sel)   # a few spare in case some are too thin
     thin = []
+    posted = _recent_papers()
     for item in to_write:
         enrich(item)
+        ex = item.get("extra") or {}
+        if (ex.get("doi") or "").lower() in posted or (ex.get("pmid") or "") in posted:
+            thin.append(item)          # the same paper is already an article (e.g. from PubMed): not twice
+            log.info("Skipped (same paper as an earlier article): %s", (item.get("title") or "")[:90])
+            note_skipped(item, "same paper as an earlier article")
+            continue
+        posted |= {x for x in ((ex.get("doi") or "").lower(), ex.get("pmid") or "") if x}
         if too_thin(item):
             thin.append(item)
             log.info("Skipped (too thin to write up, %d words): %s", substance_words(item),
@@ -599,6 +626,20 @@ def run() -> dict:
     log.info("Process stats: %s", stats)
     return stats
 
+
+
+def _recent_papers(days: int = 30) -> set[str]:
+    """DOIs (lower case) and PubMed ids of the papers behind recent articles."""
+    out, since = set(), now() - dt.timedelta(days=days)
+    for p in POSTS.glob("*.json"):
+        r = read_json(p, {})
+        if (parse_date(r.get("created_at") or r.get("published_at")) or since) < since:
+            continue
+        src = r.get("source") or {}
+        ex = src.get("extra") or {}
+        out |= {x for x in ((ex.get("doi") or "").lower(), str(ex.get("pmid") or ""),
+                            str(src.get("id") or "").removeprefix("pubmed:") if src.get("source") == "pubmed" else "") if x}
+    return out
 
 
 def produce(item: dict, held: list, stats: dict):

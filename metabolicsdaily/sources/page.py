@@ -10,7 +10,7 @@ import base64
 import html
 import json
 import re
-from urllib.parse import parse_qs, quote, urlparse
+from urllib.parse import parse_qs, quote, unquote, urlparse
 
 import requests
 
@@ -141,6 +141,22 @@ def fetch_text(url: str) -> tuple[str, str]:
 
 _META = re.compile(r"(?is)<meta\s+[^>]*>")
 _ATTR = re.compile(r"""(?is)(name|property|content)\s*=\s*(?:"([^"]*)"|'([^']*)')""")
+
+
+def article_doi(url: str, page_html: str = "") -> str:
+    """DOI of a journal article: the page's citation_doi tag, a DOI in the link, or an Elsevier PII
+    (The Lancet, Cell Press: .../PIIS2213-8587(26)00300-1/fulltext -> 10.1016/S2213-8587(26)00300-1)."""
+    for m in _META.finditer(page_html or ""):
+        attrs = {a.group(1).lower(): html.unescape(a.group(2) if a.group(2) is not None else a.group(3) or "")
+                 for a in _ATTR.finditer(m.group(0))}
+        if (attrs.get("name") or "").lower() in ("citation_doi", "dc.identifier") and attrs.get("content", "").strip().startswith(("10.", "doi:10.")):
+            return attrs["content"].strip().removeprefix("doi:")
+    u = unquote(url or "")
+    m = re.search(r"\b(10\.\d{4,9}/[^\s?#&]+)", u)
+    if m:
+        return re.sub(r"/(full|abstract|fulltext|pdf|epdf)$", "", m.group(1).rstrip("/"))
+    m = re.search(r"PII(S\d{4}-\d{3}[\dX]\(\d{2}\)\d{5}-[\dX])", u, re.I)
+    return f"10.1016/{m.group(1).upper()}" if m else ""
 
 
 def citation_authors(page_html: str) -> list[dict]:

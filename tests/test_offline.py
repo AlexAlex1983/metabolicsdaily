@@ -277,7 +277,31 @@ _it = {"source": "rss", "url": "https://journal.example/a", "title": "T", "text"
 _pr.enrich(_it)
 assert _it["author_name"] == "Daniela Alceste, Michele Serra, WHO Group" and len(_it["extra"]["authors"]) == 3, _it
 assert "ARTICLE PAGE TEXT" not in _it["text"], "long feed text is kept as is"
+# The Lancet shows bots no page: the DOI comes from the link and the authors from PubMed
+assert _pg.article_doi("https://www.thelancet.com/journals/landia/article/PIIS2213-8587(26)00300-1/fulltext?rss=yes") == "10.1016/S2213-8587(26)00300-1"
+assert _pg.article_doi("https://doi.org/10.2337/dc26-1234") == "10.2337/dc26-1234"
+assert _pg.article_doi("u", '<meta name="citation_doi" content="10.1/abc">') == "10.1/abc"
+from metabolicsdaily.sources import pubmed as _pm
+_fp, _fo = _pm.find_pmid, _pm.fetch_one
+_asked = []
+_pm.find_pmid = lambda doi="", title="": (_asked.append((doi, title)), "43233993")[1]
+_pm.fetch_one = lambda pmid: {"extra": {"authors": [{"name": "Róbert Wagner", "affil": "Düsseldorf"}, {"name": "Sabrina Wangler", "affil": ""}]}}
+_pg.fetch_page = lambda u: (u, "")
+_it = {"source": "rss", "url": "https://www.thelancet.com/journals/landia/article/PIIS2213-8587(26)00300-1/fulltext?rss=yes",
+       "title": "[Review] Intrapancreatic fat deposition and human glucose metabolism", "text": "x" * 500,
+       "extra": {"feed": "Lancet Diabetes & Endocrinology"}}
+_pr.enrich(_it)
+assert _asked[0][0] == "10.1016/S2213-8587(26)00300-1" and len(_it["extra"]["authors"]) == 2 and _it["extra"]["pmid"] == "43233993", _it
+assert _it["author_name"] == "Róbert Wagner, Sabrina Wangler"
+_n = len(_asked)
+_pr.enrich({"source": "rss", "url": "https://news.google.com/x", "title": "Some news story about fat", "text": "x" * 500, "extra": {"feed": "Google News — obesity"}})
+assert len(_asked) == _n, "news feeds are not looked up in PubMed"
+_pm.find_pmid, _pm.fetch_one = _fp, _fo
 _pg.fetch_page = _orig
+(_pr.POSTS / "zz-paper.json").write_text(json.dumps({"created_at": _pr.now().isoformat(), "source": {"source": "pubmed", "id": "pubmed:43233993",
+                                                                     "extra": {"doi": "10.1016/S2213-8587(26)00300-1"}}}))
+assert {"43233993", "10.1016/s2213-8587(26)00300-1"} <= _pr._recent_papers(), "the same paper from a journal feed is skipped"
+(_pr.POSTS / "zz-paper.json").unlink()
 
 # author tags: names, institutions, namesakes, the daily email and the optional Zernio route
 from metabolicsdaily import author_tags as _at, featured as _ft
