@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import os
+import re
 import time
 import xml.etree.ElementTree as ET
 
@@ -54,6 +55,26 @@ def fetch_one(pmid: str) -> dict | None:
         log.warning("PubMed %s failed: %s", pmid, e)
         return None
     return items[0] if items else None
+
+
+def find_pmid(doi: str = "", title: str = "") -> str:
+    """PubMed id of a journal article, by DOI or else by exact title ('' if not found or not unique)."""
+    params = {"db": "pubmed", "tool": "metabolicsdaily", "retmode": "json", "retmax": 2}
+    if os.environ.get("NCBI_API_KEY"):
+        params["api_key"] = os.environ["NCBI_API_KEY"]
+    title = " ".join(re.sub(r"^\s*\[[^\]]{1,30}\]\s*", "", title or "").replace('"', " ").split()).rstrip(".")
+    for term in ([f"{doi}[doi]"] if doi else []) + ([f'"{title}"[ti]'] if len(title.split()) >= 4 else []):
+        try:
+            time.sleep(0.4)
+            r = requests.get(f"{EUTILS}/esearch.fcgi", params={**params, "term": term}, timeout=30)
+            r.raise_for_status()
+            ids = r.json()["esearchresult"]["idlist"]
+        except (requests.RequestException, KeyError, ValueError) as e:
+            log.warning("PubMed search failed: %s", type(e).__name__)
+            return ""
+        if len(ids) == 1:
+            return ids[0]
+    return ""
 
 
 def parse_efetch(xml_text: str) -> list[dict]:
