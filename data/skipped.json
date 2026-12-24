@@ -1,49 +1,5 @@
 [
   {
-    "at": "2026-12-10T11:09:21+00:00",
-    "id": "rss:ef229fbdcb487fdd",
-    "kind": "writer",
-    "score": 6.0,
-    "source": "rss",
-    "author": "Medical Daily",
-    "title": "Lilly says 750,000 Medicare patients have accessed its GLP-1 drugs through the new $50-a-month pilot—but the figure excludes Wegovy users",
-    "url": "https://www.medicaldaily.com/lilly-medicare-glp1-bridge-750000-patients-482215",
-    "why": "writer: Only a headline is usable; the page text is unrelated teasers."
-  },
-  {
-    "at": "2026-12-10T14:29:25+00:00",
-    "id": "rss:84076eabbfe71d0b",
-    "kind": "thin",
-    "score": 7.0,
-    "source": "rss",
-    "author": "Nasdaq",
-    "title": "Beta Bionics Initiates Pivotal Study of Fully Closed-Loop iLet System",
-    "url": "https://www.nasdaq.com/articles/beta-bionics-initiates-pivotal-study-fully-closed-loop-ilet-system",
-    "why": "source too thin (12 words of text)"
-  },
-  {
-    "at": "2026-12-10T14:29:26+00:00",
-    "id": "rss:ed5595e901d6cf6e",
-    "kind": "thin",
-    "score": 6.0,
-    "source": "rss",
-    "author": "Reuters",
-    "title": "Novo Nordisk and US NIH to study semaglutide for long COVID",
-    "url": "https://www.reuters.com/legal/litigation/novo-nordisk-us-nih-study-semaglutide-long-covid-2026-12-10/",
-    "why": "source too thin (12 words of text)"
-  },
-  {
-    "at": "2026-12-10T14:29:26+00:00",
-    "id": "rss:3ce8c019931b80aa",
-    "kind": "thin",
-    "score": 7.0,
-    "source": "rss",
-    "author": "Medscape",
-    "title": "Pregnant With T2D: CGM Use Tied to Neonatal Hypoglycemia",
-    "url": "https://www.medscape.com/viewarticle/continuous-glucose-monitoring-pregnant-individuals-type-2-2026a1001bup",
-    "why": "source too thin (10 words of text)"
-  },
-  {
     "at": "2026-12-10T15:02:36+00:00",
     "id": "rss:dce34f0bbd44c1e9",
     "kind": "thin",
@@ -1186,5 +1142,27 @@
     "title": "Long-term efficacy and safety of odevixibat in patients with Alagille syndrome: Pooled phase III ASSERT and ASSERT-EXT results",
     "url": "https://www.journal-of-hepatology.eu/article/S0168-8278(26)03161-2/fulltext?rss=yes",
     "why": "source too thin (49 words of text)"
+  },
+  {
+    "at": "2026-12-24T14:29:27+00:00",
+    "id": "rss:d04839b50762ed58",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "Investing.com",
+    "title": "Jade Biosciences starts Phase 3 trial for kidney disease drug",
+    "url": "https://www.investing.com/news/company-news/jade-biosciences-starts-phase-3-trial-for-kidney-disease-drug-93CH-5102223",
+    "why": "source too thin (12 words of text)"
+  },
+  {
+    "at": "2026-12-24T14:29:28+00:00",
+    "id": "rss:2ecfc9d5cfb60914",
+    "kind": "writer",
+    "score": 7.0,
+    "source": "rss",
+    "author": "Medical Daily",
+    "title": "Novo Nordisk asks U.S. trade officials to block semaglutide imports from 32 companies",
+    "url": "https://www.medicaldaily.com/novo-nordisk-semaglutide-import-ban-32-companies-482799",
+    "why": "writer: Only a headline; page text is unrelated teasers with no facts on the story."
   }
 ]
