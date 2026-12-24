@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-24-davita-welcomes-cmmi-s-k-lead-kidney-model-due-to-launch-in-january-20",
+  "headline": "DaVita welcomes CMMI's K-LEAD kidney model, due to launch in January 2028",
+  "seo_title": "DaVita welcomes CMMI's K-LEAD kidney care model",
+  "dek": "The dialysis provider said the new Medicare model, which extends eligibility to Stage 3b CKD, builds on its experience in the Comprehensive Kidney Care Contracting model.",
+  "body": "DaVita said on 22 December 2026 that it welcomes the announcement by the Center for Medicare & Medicaid Innovation (CMMI) of the Kidney Disease Track of the Long-Term Enhanced ACO Design (K-LEAD) model.\n\nAccording to the company, K-LEAD is scheduled to launch in January 2028. It builds on lessons from previous kidney care models and extends opportunities for intervention earlier in the progression of kidney disease. The model expands eligibility to patients with Stage 3b chronic kidney disease and recognises the central role of nephrologists in coordinating patient care.\n\nDaVita said that, through value-based care initiatives including the Comprehensive Kidney Care Contracting (CKCC) model, it and its physician partners have improved care coordination, supported better clinical outcomes and generated more than $200 million in shared savings.\n\n\"Kidney care is demonstrating what's possible for the future of American healthcare,\" said Misha Palecek, chief transformation officer for DaVita. She said the company and its physician partners had shown that more proactive, coordinated care can improve patients' lives while reducing costs across the healthcare system.\n\nDaVita said it welcomes CMMI's emphasis on earlier intervention, physician-led care and building on existing models, and described sustained federal commitment as critical to improving patient outcomes and affordability. Ahead of the launch, it said it would work with its physician partners to explore how K-LEAD can build on progress made under CKCC.",
+  "key_quote": "Kidney care is demonstrating what’s possible for the future of American healthcare",
+  "tags": [
+    "ckd",
+    "policy",
+    "dialysis",
+    "access"
+  ],
+  "people": [
+    "Misha Palecek"
+  ],
+  "for_patients": "A new US Medicare model called K-LEAD, due to start in January 2028, will extend eligibility to people with Stage 3b chronic kidney disease and aims to bring care earlier in the course of the disease.",
+  "category": "policy",
+  "score": 6.0,
+  "created_at": "2026-12-24T11:09:19+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://davita.com/newsroom/press-releases/2026-12-22-davita-welcomes-k-lead-calls-for-continued-progress-in-improving-kidney-care-outcomes-and-affordability/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:92f013f1b81b711a",
+    "source": "rss",
+    "url": "https://davita.com/newsroom/press-releases/2026-12-22-davita-welcomes-k-lead-calls-for-continued-progress-in-improving-kidney-care-outcomes-and-affordability/",
+    "title": "DaVita Welcomes K-LEAD, Calls for Continued Progress in Improving Kidney Care Outcomes and Affordability",
+    "author_name": "DaVita Kidney Care",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-22T15:54:00+00:00",
+    "extra": {
+      "feed": "Google News — kidney disease",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

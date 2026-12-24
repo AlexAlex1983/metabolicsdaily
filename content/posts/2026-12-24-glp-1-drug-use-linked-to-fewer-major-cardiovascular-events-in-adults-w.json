@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-24-glp-1-drug-use-linked-to-fewer-major-cardiovascular-events-in-adults-w",
+  "headline": "GLP-1 drug use linked to fewer major cardiovascular events in adults with fatty liver disease",
+  "seo_title": "GLP-1 drugs linked to fewer heart events in fatty liver",
+  "dek": "An observational analysis of more than 440,000 adults with steatotic liver disease and excess weight found lower cardiovascular event, hospitalisation and mortality rates among those who started GLP-1 drugs.",
+  "body": "Researchers at the Penn State College of Medicine have linked the initiation of GLP-1 drugs to a lower likelihood of major cardiovascular events in adults with steatotic liver disease, also known as fatty liver disease. The findings were published in the European Journal of Internal Medicine, as reported by News-Medical.\n\nThe team analysed electronic medical records of more than 440,000 adults with steatotic liver disease and excess weight who had not previously experienced a major cardiovascular event. Participants were divided into those prescribed GLP-1 drugs and those who did not start taking them, and outcomes were compared over one year.\n\nAmong people who began GLP-1 drugs, the likelihood of a major cardiovascular event, including a heart attack or stroke, was 28% lower. The likelihood of hospitalisation was 56% lower, and the likelihood of death after one year was 83% lower. Analyses at three and five years were consistent with the one-year results.\n\nThe researchers also examined a subgroup whose weight changed by less than 5% over one year. These participants showed similar reductions in hospitalisation and major cardiovascular events. Separately, lower rates of such events, hospitalisations and mortality were seen among people with alcohol-associated liver disease who started GLP-1 drugs.\n\nThe authors stressed that the study was observational. The associations do not prove that the drugs themselves caused improvements in cardiovascular health, and the results require further confirmation.",
+  "key_quote": "",
+  "tags": [
+    "glp-1",
+    "masld",
+    "liver",
+    "cardiometabolic",
+    "obesity"
+  ],
+  "people": [],
+  "for_patients": "A large records-based study found that adults with fatty liver disease and excess weight who started GLP-1 drugs had fewer heart attacks, strokes and hospital stays. It cannot prove the drugs caused this, so more research is needed.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-24T11:08:59+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://ua.news/en/dovkolo-svitu/preparati-klasu-glp-1-poviazali-zi-znizhenniam-riziku-infarktu-pri-zhirovii-khvorobi-pechinki-news-medical"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:b37ab1d646c63490",
+    "source": "rss",
+    "url": "https://ua.news/en/dovkolo-svitu/preparati-klasu-glp-1-poviazali-zi-znizhenniam-riziku-infarktu-pri-zhirovii-khvorobi-pechinki-news-medical",
+    "title": "GLP-1 drugs linked to lower heart attack risk in fatty liver disease — News-Medical",
+    "author_name": "UA.NEWS",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-23T20:03:15+00:00",
+    "extra": {
+      "feed": "Google News — liver disease",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

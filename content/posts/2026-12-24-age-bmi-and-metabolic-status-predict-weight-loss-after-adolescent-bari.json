@@ -1,0 +1,66 @@
+{
+  "slug": "2026-12-24-age-bmi-and-metabolic-status-predict-weight-loss-after-adolescent-bari",
+  "headline": "Age, BMI and metabolic status predict weight loss after adolescent bariatric surgery, cohort study finds",
+  "seo_title": "Predictors of weight loss after adolescent bariatric surgery",
+  "dek": "A retrospective cohort of 500 adolescents found that age, preoperative BMI, metabolic status and procedure type were linked to weight loss, while female sex and younger age were linked to regain.",
+  "body": "A retrospective, population-based cohort study has identified factors associated with insufficient weight loss and weight regain after bariatric surgery in adolescents with severe obesity. The findings were published in the journal Obesity.\n\nThe researchers, Shlomit Shalitin, Moshe Phillip and Michal Yackobovitch-Gavan, included adolescents aged 10 to 20 years who underwent bariatric surgery between 2010 and 2024. Demographic and clinical data were taken from electronic health records. Insufficient weight loss was defined as a BMI reduction of less than 30% within two years of surgery. Weight regain was defined as regaining at least 25% of maximal BMI loss more than two years after surgery.\n\nAmong 500 adolescents (73% female) with at least two years of follow-up, mean BMI reduction was 30.0% ± 15.5%. Older age at surgery (odds ratio 1.35, 95% CI 1.14-1.60) and higher preoperative BMI (OR 1.10, 95% CI 1.07-1.14) were independently associated with achieving a BMI reduction of at least 30%. Impaired fasting glucose, type 2 diabetes and metabolic dysfunction-associated steatotic liver disease were associated with lower odds of successful weight loss. Roux-en-Y gastric bypass produced greater weight loss than sleeve gastrectomy.\n\nOf 341 adolescents evaluated for weight regain, female sex and younger age were associated with a higher risk. The authors concluded that age, preoperative BMI, metabolic status and procedure type independently predict weight loss outcomes after adolescent bariatric surgery and may inform postoperative risk stratification.",
+  "key_quote": "Age, preoperative BMI, metabolic status, and procedure type independently predict weight loss outcomes after adolescent BS and may inform postoperative risk stratification.",
+  "tags": [
+    "obesity",
+    "paediatrics",
+    "type-2",
+    "masld",
+    "trial"
+  ],
+  "people": [
+    "Shlomit Shalitin",
+    "Moshe Phillip",
+    "Michal Yackobovitch-Gavan"
+  ],
+  "for_patients": "A study of 500 teenagers who had weight loss surgery found that age, starting BMI, blood sugar and liver health, and the type of operation were linked to how much weight they lost. Girls and younger patients were more likely to regain weight.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-24T11:09:09+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43235766/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43235766",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43235766/",
+    "title": "Predictors of Weight Loss and Weight Regain After Bariatric Surgery in Adolescents With Obesity-Real-World Data.",
+    "author_name": "Shlomit Shalitin, Moshe Phillip, Michal Yackobovitch-Gavan",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-23T00:00:00+00:00",
+    "extra": {
+      "journal": "Obesity (Silver Spring, Md.)",
+      "doi": "10.1002/oby.70354",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Shlomit Shalitin",
+      "authors": [
+        {
+          "name": "Shlomit Shalitin",
+          "affil": "The Jesse Z. and Sara Lea Shafer Institute of Endocrinology and Diabetes, National Center for Childhood Diabetes, Schneider Children's Medical Center of Israel, Petah Tikva, Israel"
+        },
+        {
+          "name": "Moshe Phillip",
+          "affil": "The Jesse Z. and Sara Lea Shafer Institute of Endocrinology and Diabetes, National Center for Childhood Diabetes, Schneider Children's Medical Center of Israel, Petah Tikva, Israel"
+        },
+        {
+          "name": "Michal Yackobovitch-Gavan",
+          "affil": "The Jesse Z. and Sara Lea Shafer Institute of Endocrinology and Diabetes, National Center for Childhood Diabetes, Schneider Children's Medical Center of Israel, Petah Tikva, Israel"
+        }
+      ]
+    }
+  },
+  "status": "ready"
+}

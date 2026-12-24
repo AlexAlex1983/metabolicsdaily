@@ -1,27 +1,5 @@
 [
   {
-    "at": "2026-12-10T08:10:13+00:00",
-    "id": "rss:85dc24cd932d1598",
-    "kind": "thin",
-    "score": 6.0,
-    "source": "rss",
-    "author": "U.S. Medicine",
-    "title": "Presence of Autoantibodies Can Predict Adult-Onset Type 1 Diabetes Years Before Diagnosis",
-    "url": "https://www.usmedicine.com/clinical-topics/diabetes/presence-of-autoantibodies-can-predict-adult-onset-type-1-diabetes-years-before-diagnosis/",
-    "why": "source too thin (16 words of text)"
-  },
-  {
-    "at": "2026-12-10T11:08:37+00:00",
-    "id": "rss:7436e8728daaae97",
-    "kind": "thin",
-    "score": 6.0,
-    "source": "rss",
-    "author": "AllSci",
-    "title": "Source Bio exits stealth with $38M to develop fat-cell AAV gene therapy for MASH and chronic disease",
-    "url": "https://allsci.com/news/biotech/mash-gene-therapy-source-bio-raises-38m-series-to/",
-    "why": "source too thin (19 words of text)"
-  },
-  {
     "at": "2026-12-10T11:09:21+00:00",
     "id": "rss:ef229fbdcb487fdd",
     "kind": "writer",
@@ -1175,5 +1153,38 @@
     "title": "Haryana clears free travel for CKD patients undergoing dialysis",
     "url": "https://timesofindia.indiatimes.com/city/chandigarh/haryana-clears-free-travel-for-ckd-patients-undergoing-dialysis/articleshow/136994822.cms",
     "why": "source too thin (13 words of text)"
+  },
+  {
+    "at": "2026-12-24T11:08:51+00:00",
+    "id": "rss:77ab1563c071ce48",
+    "kind": "thin",
+    "score": 7.0,
+    "source": "rss",
+    "author": "Ying Zhang, Zhiping Huang, Chaoqian Liu et al.",
+    "title": "Extent and Predictors of Weight Regain After Obesity Medication Discontinuation: A Systematic Review and Meta‐Analysis",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1002/oby.70352?af=R",
+    "why": "source too thin (2 words of text)"
+  },
+  {
+    "at": "2026-12-24T11:08:52+00:00",
+    "id": "rss:6b8b5733b31c320e",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "Cureus",
+    "title": "Bridging the Cardiometabolic Gap: Recombinant DNA Semaglutide as a Case Study for Sustainable Chronic Disease Care in India’s Public Healthcare System",
+    "url": "https://www.cureus.com/articles/554059-bridging-the-cardiometabolic-gap-recombinant-dna-semaglutide-as-a-case-study-for-sustainable-chronic-disease-care-in-indias-public-healthcare-system?score_article=true",
+    "why": "source too thin (23 words of text)"
+  },
+  {
+    "at": "2026-12-24T11:08:52+00:00",
+    "id": "rss:358dda35ddcb5a28",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "Journal of Hepatology (2026)",
+    "title": "Long-term efficacy and safety of odevixibat in patients with Alagille syndrome: Pooled phase III ASSERT and ASSERT-EXT results",
+    "url": "https://www.journal-of-hepatology.eu/article/S0168-8278(26)03161-2/fulltext?rss=yes",
+    "why": "source too thin (49 words of text)"
   }
 ]
