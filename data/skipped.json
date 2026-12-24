@@ -1,16 +1,5 @@
 [
   {
-    "at": "2026-12-10T15:02:36+00:00",
-    "id": "rss:dce34f0bbd44c1e9",
-    "kind": "thin",
-    "score": 7.0,
-    "source": "rss",
-    "author": "Diabetologia",
-    "title": "Long non-coding RNAs as a novel source of beta cell autoantigens in type 1 diabetes",
-    "url": "https://link.springer.com/article/10.1007/s00125-026-06941-w",
-    "why": "source too thin (2 words of text)"
-  },
-  {
     "at": "2026-12-10T17:20:03+00:00",
     "id": "rss:ea39ebfa283226f1",
     "kind": "writer",
@@ -1164,5 +1153,16 @@
     "title": "Novo Nordisk asks U.S. trade officials to block semaglutide imports from 32 companies",
     "url": "https://www.medicaldaily.com/novo-nordisk-semaglutide-import-ban-32-companies-482799",
     "why": "writer: Only a headline; page text is unrelated teasers with no facts on the story."
+  },
+  {
+    "at": "2026-12-24T17:09:42+00:00",
+    "id": "rss:718fe8498b3d56b1",
+    "kind": "thin",
+    "score": 8.0,
+    "source": "rss",
+    "author": "The Pharma Letter",
+    "title": "Lilly’s obesity drug Foundayo approved in Japan",
+    "url": "https://www.thepharmaletter.com/pharma-news/lillys-obesity-drug-foundayo-approved-in-japan",
+    "why": "source too thin (11 words of text)"
   }
 ]

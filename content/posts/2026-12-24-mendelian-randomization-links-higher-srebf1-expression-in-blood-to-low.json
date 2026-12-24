@@ -1,0 +1,136 @@
+{
+  "slug": "2026-12-24-mendelian-randomization-links-higher-srebf1-expression-in-blood-to-low",
+  "headline": "Mendelian randomization links higher SREBF1 expression in blood to lower type 2 diabetes risk",
+  "seo_title": "SREBF1 expression linked to lower type 2 diabetes risk",
+  "dek": "A two-sample Mendelian randomization study of 45 differentially expressed genes found a causal association between SREBF1 expression in blood and reduced type 2 diabetes risk.",
+  "body": "A study published in Diabetes has used two-sample Mendelian randomization (TSMR) to look for genes whose expression has a causal relationship with type 2 diabetes (T2D) risk. The authors, led by Afshin Jamshidi, examined gene expression in human blood, pancreas and pancreatic islets.\n\nThe researchers combined published differential expression data from the Innovative Medicines Initiative for Diabetes (IMIDIA) consortium with three Trans-Omics for Precision Medicine (TOPMed) cohorts to identify genes differentially expressed in people with T2D. They then applied expression quantitative trait loci (eQTL) results from the Genotype-Tissue Expression (GTEx) project and the Translational human pancreatic Islet Genotype tissue-Expression (TIGER) resource. T2D associations came from DIAMANTE-EUR, the European-population arm of the Diabetes Meta-Analysis of Trans-Ethnic association studies.\n\nOf 45 genes identified as differentially expressed in T2D-related tissues, the TSMR analysis found a novel significant causal relationship between SREBF1 and T2D risk. According to the authors, this extends beyond previously reported genetic associations at the locus. A 1-SD increase in SREBF1 expression in blood was associated with a 6.8-14.8% reduction in T2D risk (weighted median P = 2.9 × 10-4) in European-ancestry populations.\n\nThe authors noted that SREBF1 has a known role in lipid metabolism and insulin signalling. They concluded that the findings suggest SREBF1 is a promising therapeutic target for T2D and highlight the usefulness of TSMR for uncovering causal gene-disease relationships.",
+  "key_quote": "a 1-SD unit increase of SREBF1 expression levels in blood is associated with 6.8-14.8% reduction in T2D risk",
+  "tags": [
+    "type-2",
+    "diabetes",
+    "therapeutics"
+  ],
+  "people": [
+    "Afshin Jamshidi",
+    "Yixin Zhang",
+    "Kaavya Ashok"
+  ],
+  "for_patients": "A genetic study found that people whose genes lead to higher SREBF1 activity in the blood had a lower risk of type 2 diabetes. The authors say it may point to a future treatment target; it is early research.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-24T17:10:02+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43237613/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43237613",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43237613/",
+    "title": "Exploring Gene Expression Determinants of Type 2 Diabetes: The Causal Impact of SREBF1 Expression Revealed by Two-Sample Mendelian Randomization.",
+    "author_name": "Afshin Jamshidi, Yixin Zhang, Kaavya Ashok et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-24T00:00:00+00:00",
+    "extra": {
+      "journal": "Diabetes",
+      "doi": "10.2337/db25-0932",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Afshin Jamshidi",
+      "authors": [
+        {
+          "name": "Afshin Jamshidi",
+          "affil": "Department of Epidemiology, Biostatistics and Occupational Health, McGill University, Montreal, Quebec, Canada"
+        },
+        {
+          "name": "Yixin Zhang",
+          "affil": "Department of Biostatistics, Boston University School of Public Health, Boston, MA"
+        },
+        {
+          "name": "Kaavya Ashok",
+          "affil": "Metabolism Program, Broad Institute of MIT and Harvard, Cambridge, MA"
+        },
+        {
+          "name": "Magdalena Sevilla-Gonzalez",
+          "affil": "Metabolism Program, Broad Institute of MIT and Harvard, Cambridge, MA"
+        },
+        {
+          "name": "Lorena Alonso-Parrilla",
+          "affil": "Life Sciences Department, Barcelona Supercomputing Center (BSC), Barcelona, Spain"
+        },
+        {
+          "name": "Ching-Ti Liu",
+          "affil": "Department of Biostatistics, Boston University School of Public Health, Boston, MA"
+        },
+        {
+          "name": "Josep M Mercader",
+          "affil": "Metabolism Program, Broad Institute of MIT and Harvard, Cambridge, MA"
+        },
+        {
+          "name": "Sridharan Raghavan",
+          "affil": "Department of Veterans Affairs Eastern Colorado Health Care System, Aurora, CO"
+        },
+        {
+          "name": "Jerome I Rotter",
+          "affil": "The Institute for Translational Genomics and Population Sciences, Department of Pediatrics, The Lundquist Institute for Biomedical Innovation at Harbor-UCLA Medical Center, Torrance, CA"
+        },
+        {
+          "name": "Stephen S Rich",
+          "affil": "Department of Genome Sciences, University of Virginia, Charlottesville, VA"
+        },
+        {
+          "name": "Kent Taylor",
+          "affil": "The Institute for Translational Genomics and Population Sciences, Department of Pediatrics, The Lundquist Institute for Biomedical Innovation at Harbor-UCLA Medical Center, Torrance, CA"
+        },
+        {
+          "name": "Mark O Goodarzi",
+          "affil": "Division of Endocrinology, Diabetes, and Metabolism, Cedars-Sinai Medical Center, Los Angeles, CA"
+        },
+        {
+          "name": "Alexis C Wood",
+          "affil": "USDA/ARS Children's Nutrition Research Center, Baylor College of Medicine, Houston, TX"
+        },
+        {
+          "name": "Honghuang Lin",
+          "affil": "Department of Medicine, University of Massachusetts Chan Medical School, Worcester, MA"
+        },
+        {
+          "name": "François Aguet",
+          "affil": "Broad Institute of MIT and Harvard, Cambridge, MA"
+        },
+        {
+          "name": "Kirsten Ardlie",
+          "affil": "Broad Institute of MIT and Harvard, Cambridge, MA"
+        },
+        {
+          "name": "Alex P Reiner",
+          "affil": "Public Health Sciences Division, Fred Hutchinson Cancer Center, Seattle, WA"
+        },
+        {
+          "name": "Charles Kooperberg",
+          "affil": "Public Health Sciences Division, Fred Hutchinson Cancer Center, Seattle, WA"
+        },
+        {
+          "name": "James B Meigs",
+          "affil": "Department of Medicine, Harvard Medical School, Boston, MA"
+        },
+        {
+          "name": "Josée Dupuis",
+          "affil": "Department of Epidemiology, Biostatistics and Occupational Health, McGill University, Montreal, Quebec, Canada"
+        },
+        {
+          "name": "Alisa K Manning",
+          "affil": "Metabolism Program, Broad Institute of MIT and Harvard, Cambridge, MA"
+        }
+      ]
+    }
+  },
+  "status": "ready"
+}

@@ -1,0 +1,133 @@
+{
+  "slug": "2026-12-24-neonatal-l-reuteri-probiotic-linked-to-lower-risk-of-first-appearing-i",
+  "headline": "Neonatal L. reuteri probiotic linked to lower risk of first-appearing insulin autoantibodies in at-risk children",
+  "seo_title": "Neonatal L. reuteri linked to lower insulin autoimmunity risk",
+  "dek": "A cohort study of 7,881 genetically at-risk children found that introducing Limosilactobacillus reuteri before age one month was associated with a lower risk of insulin autoantibodies appearing first.",
+  "body": "Giving the probiotic Limosilactobacillus reuteri in the first month of life was associated with a lower risk of insulin autoantibodies as the first islet autoantibodies to appear in children genetically at risk for type 1 diabetes, according to a study published in Diabetes Care.\n\nThe researchers followed a cohort of 7,881 children until age 14 years. Islet autoimmunity (IA) developed in 908 children and type 1 diabetes in 431. Probiotic use before age 6 months was reported for 1,338 children (17.0%), and L. reuteri was the predominant species, used by 910 of them (68%).\n\nNeonatal introduction of L. reuteri, before age one month, was associated with a decreased risk of insulin autoantibodies as first-appearing autoantibodies (hazard ratio 0.48, 95% CI 0.26-0.86, P = 0.01). The association was particularly evident among children born between August and October. Stool detection of L. reuteri stayed high until age 9 months, but only when the probiotic was introduced in the neonatal period.\n\nA nested, matched case-control analysis of the earliest incident IA cases and controls (324 pairs) used whole-genome sequencing of 2,610 monthly stool samples collected from age 3 to 9 months. L. reuteri was inversely associated with stool enteroviruses up to age 6 months (odds ratio 0.46, 95% CI 0.25-0.82, P = 0.009). Seasonal enteroviruses detected from August to December in the same age period were associated with increased risk of insulin autoantibodies appearing first (OR 2.92, 95% CI 1.52-5.64, P = 0.001).\n\nThe authors concluded that probiotics such as L. reuteri may interact with type 1 diabetes-associated enteroviruses in relation to first-appearing insulin autoantibodies. They said the findings support further studies of probiotic-based strategies for preventing early islet autoimmunity.",
+  "key_quote": "Probiotics, such as L. reuteri, may interact with type 1 diabetes-associated enteroviruses in relation to IAA-first.",
+  "tags": [
+    "type-1",
+    "paediatrics",
+    "nutrition",
+    "diabetes"
+  ],
+  "people": [
+    "Ulla Uusitalo",
+    "Kristian F Lynch",
+    "Hemang M Parikh"
+  ],
+  "for_patients": "In a large study of children at genetic risk of type 1 diabetes, those given the probiotic L. reuteri in their first month were less likely to develop insulin autoantibodies first. The authors say more research is needed.",
+  "category": "research",
+  "score": 8.0,
+  "created_at": "2026-12-24T17:09:52+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43237658/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43237658",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43237658/",
+    "title": "Neonatal Probiotic Limosilactobacillus reuteri Is Inversely Associated With Gut Enteroviruses and First-Appearing Insulin Autoantibodies in Children Genetically At Risk for Type 1 Diabetes.",
+    "author_name": "Ulla Uusitalo, Kristian F Lynch, Hemang M Parikh et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-24T00:00:00+00:00",
+    "extra": {
+      "journal": "Diabetes care",
+      "doi": "10.2337/dc26-1463",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Ulla Uusitalo",
+      "authors": [
+        {
+          "name": "Ulla Uusitalo",
+          "affil": "Health Informatics Institute, Morsani College of Medicine, University of South Florida, Tampa, FL"
+        },
+        {
+          "name": "Kristian F Lynch",
+          "affil": "Health Informatics Institute, Morsani College of Medicine, University of South Florida, Tampa, FL"
+        },
+        {
+          "name": "Hemang M Parikh",
+          "affil": "Health Informatics Institute, Morsani College of Medicine, University of South Florida, Tampa, FL"
+        },
+        {
+          "name": "Kendra Vehik",
+          "affil": "Health Informatics Institute, Morsani College of Medicine, University of South Florida, Tampa, FL"
+        },
+        {
+          "name": "Carin Andrén Aronsson",
+          "affil": "Department of Clinical Sciences, Lund University, Malmö, Sweden"
+        },
+        {
+          "name": "Jimin Yang",
+          "affil": "Health Informatics Institute, Morsani College of Medicine, University of South Florida, Tampa, FL"
+        },
+        {
+          "name": "Åke Lernmark",
+          "affil": "Department of Clinical Sciences, Lund University, Malmö, Sweden"
+        },
+        {
+          "name": "Marian Rewers",
+          "affil": "Barbara Davis Center for Childhood Diabetes, University of Colorado School of Medicine, Aurora, CO"
+        },
+        {
+          "name": "William Hagopian",
+          "affil": "Pacific Northwest Diabetes Research Institute, Seattle, WA"
+        },
+        {
+          "name": "Richard McIndoe",
+          "affil": "Center for Biotechnology and Genomic Medicine, Medical College of Georgia, Augusta University, Augusta, GA"
+        },
+        {
+          "name": "Jorma Toppari",
+          "affil": "Research Centre for Integrative Physiology and Pharmacology, Institute of Biomedicine, and Centre for Population Health Research, University of Turku, Turku, Finland"
+        },
+        {
+          "name": "Anette G Ziegler",
+          "affil": "Institute of Diabetes Research, Helmholtz Zentrum München and Forschergruppe Diabetes, Klinikum rechts der Isar, Technische Universität München and Forschergruppe Diabetes e.V., Munich, Germany"
+        },
+        {
+          "name": "Beena Akolkar",
+          "affil": "National Institute of Diabetes and Digestive and Kidney Diseases, National Institutes of Health, Bethesda, MD"
+        },
+        {
+          "name": "Joseph F Petrosino",
+          "affil": "Alkek Center for Metagenomics and Microbiome Research, Department of Molecular Virology and Microbiology, Baylor College of Medicine, Houston, TX"
+        },
+        {
+          "name": "Richard E Lloyd",
+          "affil": "Alkek Center for Metagenomics and Microbiome Research, Department of Molecular Virology and Microbiology, Baylor College of Medicine, Houston, TX"
+        },
+        {
+          "name": "Heikki Hyöty",
+          "affil": "Department of Virology, Faculty of Medicine and Health Technology, and Fimlab Laboratories, Tampere University and Tampere University Hospital, Tampere, Finland"
+        },
+        {
+          "name": "Suvi M Virtanen",
+          "affil": "Faculty of Social Sciences/Health Sciences Unit, Tampere University, Tampere, Finland"
+        },
+        {
+          "name": "Jill M Norris",
+          "affil": "Department of Epidemiology, Colorado School of Public Health, University of Colorado Denver, Aurora, CO"
+        },
+        {
+          "name": "Eric Triplett",
+          "affil": "Department of Microbiology and Cell Science, University of Florida, Gainesville, FL"
+        },
+        {
+          "name": "Jeffrey Krischer",
+          "affil": "Health Informatics Institute, Morsani College of Medicine, University of South Florida, Tampa, FL"
+        }
+      ]
+    }
+  },
+  "status": "ready"
+}

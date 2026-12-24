@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-24-human-hindbrain-cell-atlas-maps-neurons-targeted-by-glp-1-and-gip-obes",
+  "headline": "Human hindbrain cell atlas maps neurons targeted by GLP-1 and GIP obesity drugs",
+  "seo_title": "Human hindbrain atlas maps neurons hit by obesity drugs",
+  "dek": "Researchers at the University of Pennsylvania profiled more than 370,000 human hindbrain cells to identify neurons carrying receptors targeted by GLP-1-type obesity drugs.",
+  "body": "A new atlas of cell populations in the human hindbrain identifies the neurons that carry the receptors targeted by modern obesity drugs, according to a study published in Molecular Metabolism. The work comes from a team at the Perelman School of Medicine at the University of Pennsylvania.\n\nThe researchers used single-cell profiling to record gene transcripts in more than 370,000 cells from the dorsal vagal complex (DVC), a brainstem region considered important for both the therapeutic effects and side effects, such as nausea, of these drugs. They profiled three major parts of the DVC and used the data to catalogue each cell's type and subtype, along with its metabolism-related surface receptors, including GLP-1 and GIP receptors. The tissue came from deceased organ donors.\n\nThe team found that GLP-1 and GIP receptors tend to sit on different cell populations. They said this implies that dual-agonist compounds such as tirzepatide act on more than one neuronal type. A summary of the study also states that some GLP-1 receptor–expressing neurons lack transcripts for the nausea-linked GDF15 receptor, which identifies potential targets for drugs with fewer nausea-related side effects.\n\nMatthew R. Hayes, the senior author and the Albert J. Stunkard Professor in Psychiatry, said the study was in part an effort to understand how gastrointestinal effects of drugs such as semaglutide and tirzepatide are triggered. The authors said pharmaceutical developers could use the dataset to help predict which DVC neuron subtypes a given drug molecule would activate, and what side effects are likely.",
+  "key_quote": "This is the first work that fully disentangles the specific cell populations in the human hindbrain that have the receptors targeted by modern obesity drugs",
+  "tags": [
+    "obesity",
+    "glp-1",
+    "diabetes",
+    "therapeutics"
+  ],
+  "people": [
+    "Benjamin Reiner",
+    "Matthew R. Hayes"
+  ],
+  "for_patients": "Researchers mapped the brain cells in a region that responds to GLP-1-type weight-loss drugs. The findings may help in designing future drugs with fewer nausea-related side effects, but this is early laboratory work.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-24T17:10:17+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://medicalxpress.com/news/2026-12-brain-cell-obesity-drugs-nausea.html"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:e9173740a82f93ca",
+    "source": "rss",
+    "url": "https://medicalxpress.com/news/2026-12-brain-cell-obesity-drugs-nausea.html",
+    "title": "Brain cell map points to obesity drugs with fewer nausea-related side effects",
+    "author_name": "Medical Xpress",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-24T17:00:06+00:00",
+    "extra": {
+      "feed": "Google News — obesity",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
