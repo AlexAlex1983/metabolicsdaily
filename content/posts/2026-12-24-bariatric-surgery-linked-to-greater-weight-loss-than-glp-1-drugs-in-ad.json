@@ -1,5 +1,5 @@
 {
-  "slug": "2026-12-23-bariatric-surgery-linked-to-greater-weight-loss-than-glp-1-drugs-in-ad",
+  "slug": "2026-12-24-bariatric-surgery-linked-to-greater-weight-loss-than-glp-1-drugs-in-ad",
   "headline": "Bariatric surgery linked to greater weight loss than GLP-1 drugs in adults with class II or III obesity",
   "seo_title": "Bariatric surgery vs GLP-1 drugs: greater weight loss",
   "dek": "A retrospective cohort study of more than 2.3 million adults with class II or III obesity and no diabetes found greater 24-month weight loss after surgery than with any GLP-1 receptor agonist class.",
@@ -41,5 +41,10 @@
       "page_fetched": true
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-24T09:00:22+00:00",
+  "shared": {
+    "x": "2136024728917983594",
+    "x_at": "2026-12-24T09:02:35+00:00"
+  }
 }
