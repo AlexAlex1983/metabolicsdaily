@@ -130,6 +130,9 @@ def main(argv: list[str]) -> int:
     elif cmd == "author-tags" and argv[1:2] == ["zernio-test"]:
         from . import author_tags
         return 0 if author_tags.zernio_test() else 3
+    elif cmd == "author-tags" and argv[1:2] == ["week-lookup"]:
+        from . import author_tags
+        return 0 if author_tags.week_lookup(argv[2] if len(argv) > 2 else "", argv[3] if len(argv) > 3 else "") else 3
     elif cmd == "author-tags" and argv[1:2] == ["test-prepare"]:
         from . import author_tags
         return 0 if author_tags.test_prepare(argv[2] if len(argv) > 2 else "") else 3
