@@ -649,5 +649,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-24T15:30:21+00:00"
+  },
+  "2026-12-25-fda-grants-priority-review-to-vera-s-trutakna-sbla-for-iga-nephropathy": {
+    "kind": "approval",
+    "body": "FDA",
+    "subject": "Trutakna",
+    "condition": "IgA nephropathy",
+    "country": "US",
+    "outcome": "priority review / designation",
+    "date": "2026-12-25",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-25T09:30:21+00:00"
   }
 }
