@@ -1,0 +1,94 @@
+{
+  "slug": "2026-12-25-fib-4-best-predicts-liver-outcomes-in-metald-among-blood-based-tests-i",
+  "headline": "FIB-4 best predicts liver outcomes in MetALD among blood-based tests in large US veteran cohort",
+  "seo_title": "FIB-4 best predicts liver outcomes in MetALD",
+  "dek": "In a retrospective study of 114,833 US veterans with MetALD, FIB-4 outperformed APRI, NFS and SAFE for predicting major adverse liver outcomes, and its trajectory over three years added further information.",
+  "body": "FIB-4 gave the best prognostic discrimination among serum-based non-invasive liver disease assessments in metabolic dysfunction and alcohol-associated steatotic liver disease (MetALD), according to a retrospective cohort study in Clinical Gastroenterology and Hepatology.\n\nThe researchers, led by Binu V John, Dustin Bastaich and Ponni V Perumalswami, studied US veterans between January 2013 and June 2025. They assessed FIB-4, APRI, the NAFLD Fibrosis Score (NFS) and the SAFE score for predicting major adverse liver outcomes: decompensation, hepatocellular carcinoma, liver transplant and liver-related death. Standard MASLD cutoffs were used to sort patients into low-, intermediate- and high-risk categories, and data-driven MetALD-specific cutoffs were also derived. Longitudinal trajectories from baseline to a three-year landmark were also examined.\n\nAmong 114,833 participants, categorical FIB-4 had a C-statistic of 0.70 (95% CI 0.69-0.72), compared with 0.65 for APRI, 0.66 for NFS and 0.66 for SAFE (all p<0.001). In a subgroup with GGT data available, FIB-4 scored 0.74 (0.71-0.76), against 0.69 for the LiverRisk Score and 0.49 for the Cirrhosis Outcome Risk Estimator.\n\nCompared with the low-risk FIB-4 category, the intermediate category carried a hazard ratio of 2.21 (2.06-2.38) for major adverse liver outcomes, and the high-risk category 7.13 (6.64-7.66). The three-year FIB-4 trajectory (C-statistic 0.72) outperformed classification at year 3 alone (p<0.001). Relative to patients with persistently low FIB-4, risk was higher in all other trajectory subgroups and highest in those with persistently high FIB-4 (HR 12.48, 10.68-14.59).\n\nThe authors concluded that serum-based tests provided modest prognostic discrimination in this large national MetALD cohort, with FIB-4 performing best and longitudinal trajectories further stratifying risk.",
+  "key_quote": "FIB-4 performed best, and longitudinal FIB-4 trajectories further stratified risk.",
+  "tags": [
+    "masld",
+    "liver",
+    "diagnostics",
+    "cirrhosis",
+    "liver-cancer"
+  ],
+  "people": [
+    "Binu V John",
+    "Dustin Bastaich",
+    "Ponni V Perumalswami"
+  ],
+  "for_patients": "A large study of US veterans with liver disease linked to metabolic factors and alcohol found that FIB-4, a blood-based score, was the best of several tests at predicting serious liver outcomes. Tracking the score over three years gave additional information.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-25T05:09:12+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43240778/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43240778",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43240778/",
+    "title": "Blood-Based Non-Invasive Tests Predict Outcomes in Metabolic Dysfunction and Alcohol Associated Steatotic Liver Disease (MetALD).",
+    "author_name": "Binu V John, Dustin Bastaich, Ponni V Perumalswami et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-24T00:00:00+00:00",
+    "extra": {
+      "journal": "Clinical gastroenterology and hepatology : the official clinical practice journal of the American Gastroenterological Association",
+      "doi": "10.1016/j.cgh.2026.12.015",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Binu V John",
+      "authors": [
+        {
+          "name": "Binu V John",
+          "affil": "Section of Gastroenterology and Hepatology, Miami VA Medical System, Miami, FL; Division of Digestive Health and Liver Diseases, University of Miami Miller School of Medicine, Miami, FL"
+        },
+        {
+          "name": "Dustin Bastaich",
+          "affil": "Section of Gastroenterology and Hepatology, Miami VA Medical System, Miami, FL; Department of Health Policy, Virginia Commonwealth University, Richmond, VA"
+        },
+        {
+          "name": "Ponni V Perumalswami",
+          "affil": "Division of Gastroenterology and Hepatology, Department of Medicine, University of Michigan and Ann Arbor VA Medical center, Ann Arbor, MI"
+        },
+        {
+          "name": "Juan Pablo Arab",
+          "affil": "Division of Gastroenterology, Hepatology and Nutrition, Department of Medicine, Virginia Commonwealth University, Richmond, VA"
+        },
+        {
+          "name": "Tamar H Taddei",
+          "affil": "Section of Digestive Diseases, Department of Medicine, Yale School of Medicine, New Haven, CT, and VA Connecticut Health Care System, West Haven, CT"
+        },
+        {
+          "name": "Daniella Marchetti",
+          "affil": "Department of Psychology, Department of Mental Health and Behavioral Sciences, Miami VA Medical System, Miami, FL"
+        },
+        {
+          "name": "Suthat Liangpunsakul",
+          "affil": "Division of Gastroenterology and Hepatology, Department of Medicine, Indiana University School of Medicine, Indianapolis, IN"
+        },
+        {
+          "name": "Mixael Zirio Mustafa",
+          "affil": "Department of Psychiatry, Department of Mental Health and Behavioral Sciences, Miami VA Medical System, Miami, FL"
+        },
+        {
+          "name": "Aleksander Krag",
+          "affil": "Department of Gastroenterology and Hepatology Odense University Hospital, Odense, Denmark"
+        },
+        {
+          "name": "Bassam Dahman",
+          "affil": "Section of Gastroenterology and Hepatology, Miami VA Medical System, Miami, FL; Department of Health Policy, Virginia Commonwealth University, Richmond, VA; Division of Gastroenterology and Hepatology, Department of Medi"
+        }
+      ]
+    }
+  },
+  "status": "ready"
+}

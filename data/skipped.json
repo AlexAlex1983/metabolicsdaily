@@ -1,16 +1,5 @@
 [
   {
-    "at": "2026-12-10T20:09:37+00:00",
-    "id": "rss:d3034f1ac86df7dd",
-    "kind": "thin",
-    "score": 7.0,
-    "source": "rss",
-    "author": "Diabetologia",
-    "title": "Continuous glucose monitoring for the early detection of gestational diabetes, large-for-gestational-age birthweight and hypertensive disorders of pregnancy in ",
-    "url": "https://link.springer.com/article/10.1007/s00125-026-06945-6",
-    "why": "source too thin (2 words of text)"
-  },
-  {
     "at": "2026-12-11T05:09:38+00:00",
     "id": "rss:2cf2d8d725b69529",
     "kind": "thin",
@@ -1164,5 +1153,16 @@
     "title": "Lord's Mark Targets US With First Shipment Of Its Renalyx RX-T-21 AI Dialysis Machines",
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9lNEVMZ2w2Rks0STBhV0Mya3F6ZkdtTWNWai1lUEVhWUR0eEpMS0o4TG16cndzaENOR190bmFqWVVIYlRRNGtXZFpxSnI4ZzNrb0RyY3BCb3Z1UWxLNmRBeDdnV3lwSGxmWC1GVHp4MEtidVBkNWcwdjhYZw?oc=5",
     "why": "source too thin (19 words of text)"
+  },
+  {
+    "at": "2026-12-25T05:08:51+00:00",
+    "id": "rss:ae43ffb99a8b45e6",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "헬스조선",
+    "title": "Weak Grip Strength and Fatty Liver Linked to Muscle Loss in Older Adults, Study Finds",
+    "url": "https://health.chosun.com/english/site/data/html_dir/2026/12/25/2026122500339.html",
+    "why": "source too thin (16 words of text)"
   }
 ]
