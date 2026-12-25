@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-25-mice-on-intermittent-semaglutide-lost-progressively-less-weight-with-e",
+  "headline": "Mice on intermittent semaglutide lost progressively less weight with each restart, Penn study finds",
+  "seo_title": "Stop-start semaglutide cut weight loss in mice",
+  "dek": "A preclinical study in JCI Insight found overweight mice given semaglutide intermittently lost less weight after each interruption and still weighed 20 per cent more than continuously treated mice.",
+  "body": "Taking GLP-1 medications such as Ozempic and Wegovy inconsistently could make them substantially less effective over time, according to a preclinical study led by researchers at the Perelman School of Medicine at the University of Pennsylvania. The findings were published in JCI Insight.\n\nThe researchers monitored two groups of overweight mice over four months. One group received semaglutide, the active ingredient in Ozempic and Wegovy, continuously. The other underwent three rounds of a stop-and-start schedule of two weeks on and two weeks off the drug, followed by uninterrupted treatment for the final two months.\n\nBoth groups initially lost about the same amount of weight. The mice on intermittent treatment regained weight quickly when the drug was withdrawn, and each time treatment resumed they failed to reach the lowest weight of the previous cycle. After 62 consecutive days of semaglutide at the end of the experiment, the intermittent group still weighed 20 per cent more than the continuously treated group.\n\nThe researchers suggest changes in body composition may help explain this. They describe a typical pattern in which about 60 per cent of weight lost during GLP-1 treatment is fat and 40 per cent is lean mass, including muscle, whereas regained weight is almost entirely fat. Repeated cycles may therefore leave proportionally less muscle. Using MRI, the team identified what Thomas H. Leung, MD, PhD, described as a potential \"muscle floor\".\n\nLeung, the Herman Beerman, MD, II Professor in Dermatology at Penn, said the body may resist further weight loss once muscle percentage reaches a low point. The authors note that further studies, particularly in humans, are needed to confirm the findings.\n\nThe article cites figures that approximately 1 in 8 adults in the United States report having used GLP-1s for weight loss, and that more than half of users stop within 24 months, with many later resuming.",
+  "key_quote": "The effectiveness of these medications may depend heavily on consistency",
+  "tags": [
+    "glp-1",
+    "obesity",
+    "therapeutics"
+  ],
+  "people": [
+    "Thomas H. Leung"
+  ],
+  "for_patients": "In mice, stopping and restarting semaglutide led to less weight loss each time. The findings are preclinical, and the researchers say studies in people are needed to confirm them.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-25T11:08:50+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261218015849.htm"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:032e2b47ced560ca",
+    "source": "rss",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261218015849.htm",
+    "title": "Ozempic may become less effective every time you stop and restart it",
+    "author_name": "Science Daily",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-25T08:57:05+00:00",
+    "extra": {
+      "feed": "Google News — GLP-1",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
