@@ -1,38 +1,5 @@
 [
   {
-    "at": "2026-12-11T05:09:38+00:00",
-    "id": "rss:2cf2d8d725b69529",
-    "kind": "thin",
-    "score": 7.0,
-    "source": "rss",
-    "author": "Reuters",
-    "title": "Novo to invest over $260 million in UK obesity and diabetes research",
-    "url": "https://www.reuters.com/legal/litigation/novo-invest-over-260-million-uk-obesity-diabetes-research-2026-12-11/",
-    "why": "source too thin (13 words of text)"
-  },
-  {
-    "at": "2026-12-11T08:08:36+00:00",
-    "id": "rss:a0e4bac6fadcdd7b",
-    "kind": "thin",
-    "score": 8.0,
-    "source": "rss",
-    "author": "Pharmaceutical Technology",
-    "title": "FDA cracks down on telehealth companies selling compounded weight loss drugs",
-    "url": "https://www.pharmaceutical-technology.com/news/fda-warns-telehealth-companies-selling-compounded-weight-loss-drugs/",
-    "why": "source too thin (13 words of text)"
-  },
-  {
-    "at": "2026-12-11T11:08:50+00:00",
-    "id": "rss:8875462bc1c83f23",
-    "kind": "thin",
-    "score": 6.0,
-    "source": "rss",
-    "author": "The Pharma Letter",
-    "title": "Novo investing £200m to bring more obesity and diabetes clinical trials to UK",
-    "url": "https://www.thepharmaletter.com/pharma-news/novo-investing-200m-to-bring-more-obesity-and-diabetes-clinical-trials-to-uk",
-    "why": "source too thin (16 words of text)"
-  },
-  {
     "at": "2026-12-11T14:29:36+00:00",
     "id": "rss:3e3ab482a97dc4c0",
     "kind": "thin",
@@ -1164,5 +1131,16 @@
     "title": "Weak Grip Strength and Fatty Liver Linked to Muscle Loss in Older Adults, Study Finds",
     "url": "https://health.chosun.com/english/site/data/html_dir/2026/12/25/2026122500339.html",
     "why": "source too thin (16 words of text)"
+  },
+  {
+    "at": "2026-12-25T14:28:39+00:00",
+    "id": "rss:d080cbc3d0624d06",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "ET HealthWorld",
+    "title": "Metformin to remain a mainstay in India despite ADA's shift: Experts",
+    "url": "https://health.economictimes.indiatimes.com/news/industry/metformin-to-remain-a-mainstay-in-india-despite-adas-shift-experts/137009342",
+    "why": "source too thin (14 words of text)"
   }
 ]
