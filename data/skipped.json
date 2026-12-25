@@ -1,60 +1,5 @@
 [
   {
-    "at": "2026-12-11T14:29:36+00:00",
-    "id": "rss:3e3ab482a97dc4c0",
-    "kind": "thin",
-    "score": 8.0,
-    "source": "rss",
-    "author": "marketscreener.com",
-    "title": "CHMP recommends approval of Roche's Gazyvaro for kidney disease",
-    "url": "https://www.marketscreener.com/news/chmp-recommends-approval-of-roche-s-gazyvaro-for-kidney-disease-ce7850d8d181f126",
-    "why": "source too thin (12 words of text)"
-  },
-  {
-    "at": "2026-12-11T14:29:36+00:00",
-    "id": "rss:7b67cca9b1f5d8f0",
-    "kind": "thin",
-    "score": 6.0,
-    "source": "rss",
-    "author": "FirstWord Pharma",
-    "title": "Novo's £200M investment aims to increase number of UK patients in its obesity, diabetes studies",
-    "url": "https://firstwordpharma.com/story/8551825",
-    "why": "source too thin (18 words of text)"
-  },
-  {
-    "at": "2026-12-11T14:29:37+00:00",
-    "id": "rss:9938ee737162baa8",
-    "kind": "thin",
-    "score": 6.0,
-    "source": "rss",
-    "author": "Anthropocene Magazine",
-    "title": "GLP-1 Drugs Could Shrink Farmland and Spare Nature",
-    "url": "https://www.anthropocenemagazine.org/2026/12/glp-1-obesity-drugs-could-slim-down-agriculture-and-improve-our-planets-health/",
-    "why": "source too thin (11 words of text)"
-  },
-  {
-    "at": "2026-12-11T14:30:15+00:00",
-    "id": "rss:97f7173b867ee3c0",
-    "kind": "writer",
-    "score": 6.0,
-    "source": "rss",
-    "author": "Kidney International (2026)",
-    "title": "The Relationship of Urine Epidermal Growth Factor and Kidney Response to Treatment in Lupus Nephritis: Post Hoc Analysis of the REGENCY Trial of Obinutuzumab",
-    "url": "https://www.kidney-international.org/article/S0085-2538(26)01054-9/fulltext?rss=yes",
-    "why": "writer: Only background and methods are given; no findings are reported"
-  },
-  {
-    "at": "2026-12-11T20:08:44+00:00",
-    "id": "rss:9cd8f87b3b113f46",
-    "kind": "thin",
-    "score": 8.0,
-    "source": "rss",
-    "author": "TradingView",
-    "title": "FDA Approves Foundayo Tablets For Type 2 Diabetes Mellitus",
-    "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47M19M:0-fda-approves-foundayo-tablets-for-type-2-diabetes-mellitus/",
-    "why": "source too thin (10 words of text)"
-  },
-  {
     "at": "2026-12-12T05:09:07+00:00",
     "id": "rss:b13492c45a379750",
     "kind": "thin",
@@ -1142,5 +1087,16 @@
     "title": "Metformin to remain a mainstay in India despite ADA's shift: Experts",
     "url": "https://health.economictimes.indiatimes.com/news/industry/metformin-to-remain-a-mainstay-in-india-despite-adas-shift-experts/137009342",
     "why": "source too thin (14 words of text)"
+  },
+  {
+    "at": "2026-12-25T20:08:45+00:00",
+    "id": "rss:40f051297f1a1187",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "Medscape",
+    "title": "Liver Disease Stage at Diagnosis Tied to Later Complications",
+    "url": "https://www.medscape.com/viewarticle/baseline-cirrhosis-stage-linked-higher-risk-decompensation-2026a1001dtm",
+    "why": "source too thin (10 words of text)"
   }
 ]
