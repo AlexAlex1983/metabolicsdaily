@@ -925,8 +925,8 @@ def week_lookup(slug: str, orgs: str = "") -> bool:
     plus the company pages given as comma-separated LinkedIn vanity names (orgs). Same searches and matching
     checks as the pipeline, nothing is published. Names go only to the editor by email (this repo is public)."""
     from . import featured
-    rec = read_json(POSTS / f"{slug}.json", {}) if re.fullmatch(r"[0-9a-z-]+", slug or "") else {}
-    if not rec:
+    rec = {"body": ""} if slug == "-" else read_json(POSTS / f"{slug}.json", {}) if re.fullmatch(r"[0-9a-z-]+", slug or "") else {}
+    if not rec:        # slug "-" = organisations only
         log.warning("Week lookup: article not found")
         return False
     account = _account()
@@ -982,3 +982,25 @@ def week_lookup(slug: str, orgs: str = "") -> bool:
                                                    "<pre style='white-space:pre-wrap'>" + _html.escape(body) + "</pre>", fe)
     log.info("Week lookup: %d stories, %d people with a tag, %d without, email sent: %s", len(linked), found_n, missed_n, ok)
     return bool(ok)
+
+
+def week_post(name: str, slug: str) -> bool:
+    """Publish content/social/<name>.txt on the LinkedIn page through Zernio (tags in its @[Name](urn) form,
+    Zernio's own ids), with the card picture of article slug. Once only (data/social_posted.json)."""
+    from .linkedin_share import image_ready
+    path = POSTS.parent / "social" / f"{name}.txt"
+    done = read_json(DATA / "social_posted.json", {})
+    if not re.fullmatch(r"[0-9a-z-]+", name or "") or not path.exists() or name in done:
+        log.warning("Week post: text not found or already posted")
+        return False
+    account = _account()
+    image = f"{settings()['site']['base_url'].rstrip('/')}/cards/{slug}.png"
+    if not account or not image_ready(image):
+        log.warning("Week post: no Zernio account or picture not live")
+        return False
+    res = publish({"account": account, "text": path.read_text(encoding="utf-8").strip()}, image)
+    log.info("Week post: %s", res)
+    if res != "refused":
+        done[name] = {"at": now().isoformat(timespec="seconds"), "result": res}
+        write_json(DATA / "social_posted.json", done)
+    return res == "sent"
