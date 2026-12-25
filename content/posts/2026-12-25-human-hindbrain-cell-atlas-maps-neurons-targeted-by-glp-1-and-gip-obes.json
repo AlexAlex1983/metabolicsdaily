@@ -1,5 +1,5 @@
 {
-  "slug": "2026-12-24-human-hindbrain-cell-atlas-maps-neurons-targeted-by-glp-1-and-gip-obes",
+  "slug": "2026-12-25-human-hindbrain-cell-atlas-maps-neurons-targeted-by-glp-1-and-gip-obes",
   "headline": "Human hindbrain cell atlas maps neurons targeted by GLP-1 and GIP obesity drugs",
   "seo_title": "Human hindbrain atlas maps neurons hit by obesity drugs",
   "dek": "Researchers at the University of Pennsylvania profiled more than 370,000 human hindbrain cells to identify neurons carrying receptors targeted by GLP-1-type obesity drugs.",
@@ -42,5 +42,7 @@
       "page_fetched": true
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-25T06:00:23+00:00",
+  "shared": {}
 }
