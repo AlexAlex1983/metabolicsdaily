@@ -130,5 +130,17 @@
     "affils": [
       "Department of Medicine, Harvard Medical School, Boston, MA"
     ]
+  },
+  "urn:li:person:W_VCPYQPuL": {
+    "linkedin_name": "Akshay Kapoor",
+    "affils": [
+      "All India Institute of Medical Sciences (AIIMS), Rishikesh, Rishikesh, India"
+    ]
+  },
+  "urn:li:person:nkYpIOhWAB": {
+    "linkedin_name": "Kanhaiya Singh",
+    "affils": [
+      "McGowan Institute for Regenerative Medicine, University of Pittsburgh, Pittsburgh, Pennsylvania, USA"
+    ]
   }
 }
