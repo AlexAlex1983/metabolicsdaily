@@ -1,0 +1,99 @@
+{
+  "slug": "2026-12-26-inpatient-cgm-not-linked-to-lower-post-discharge-mortality-or-readmiss",
+  "headline": "Inpatient CGM not linked to lower post-discharge mortality or readmissions in type 2 diabetes",
+  "seo_title": "Inpatient CGM and post-discharge outcomes in type 2 diabetes",
+  "dek": "A secondary analysis of a randomised trial of 160 adults found no significant differences in post-discharge mortality or readmissions between CGM-guided and point-of-care glucose management.",
+  "body": "Continuous glucose monitoring (CGM) used during a hospital stay was not associated with lower mortality or fewer unplanned readmissions after discharge, compared with point-of-care (POC) glucose testing, according to a study in the Journal of Diabetes Science and Technology.\n\nThe authors, led by Mikkel Thor Olsen, Maya Jul-Hansen and Carina Kirstine Klarskov, carried out a secondary analysis of an inpatient randomised controlled trial. It compared CGM with POC testing for glucose management. The analysis included 160 adults with type 2 diabetes who were discharged from non-intensive care wards. The researchers compared mortality and unplanned readmissions at 30 days, 90 days and one year.\n\nMortality did not differ significantly between the POC and CGM groups at 30 days (12.7% vs 4.9%; P = .085), 90 days (19.0% vs 11.1%; P = .188) or one year (24.1% vs 22.2%; P = .932). Unplanned readmission rates were also comparable at 30 days (incidence rate ratio [IRR] 0.88; 95% CI, 0.60-1.28), 90 days (IRR 0.70; 95% CI, 0.44-1.12) and one year (IRR 0.54; 95% CI, 0.20-1.42).\n\nThe background section notes that CGM improves inpatient glycaemic outcomes compared with POC testing in non-intensive care settings, but that it was unknown whether this translates into better outcomes after discharge. The authors concluded that randomised trials powered to evaluate mortality and readmissions are needed to determine whether the established inpatient glycaemic benefits of CGM can be translated into improvements in patient-important clinical outcomes.",
+  "key_quote": "Inpatient CGM-guided glucose management was not associated with reduced short- or 1-year post-discharge mortality or unplanned hospital readmissions compared with POC-guided management.",
+  "tags": [
+    "type-2",
+    "diabetes",
+    "technology",
+    "digital-health",
+    "trial"
+  ],
+  "people": [
+    "Mikkel Thor Olsen",
+    "Maya Jul-Hansen",
+    "Carina Kirstine Klarskov"
+  ],
+  "for_patients": "",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-26T11:08:57+00:00",
+  "checker": {
+    "pass": true,
+    "issues": [],
+    "note": "patient box removed by fact-check"
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43242384/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43242384",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43242384/",
+    "title": "Post-Discharge Mortality and Readmissions Following Continuous Glucose Monitoring vs Point-of-Care Glucose Testing in Inpatients With Type 2 Diabetes.",
+    "author_name": "Mikkel Thor Olsen, Maya Jul-Hansen, Carina Kirstine Klarskov et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-26T00:00:00+00:00",
+    "extra": {
+      "journal": "Journal of diabetes science and technology",
+      "doi": "10.1177/19322968261518245",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Mikkel Thor Olsen",
+      "authors": [
+        {
+          "name": "Mikkel Thor Olsen",
+          "affil": "Steno Diabetes Center Copenhagen, Copenhagen University Hospital-Herlev and Gentofte Hospital, Denmark"
+        },
+        {
+          "name": "Maya Jul-Hansen",
+          "affil": "Steno Diabetes Center Copenhagen, Copenhagen University Hospital-Herlev and Gentofte Hospital, Denmark"
+        },
+        {
+          "name": "Carina Kirstine Klarskov",
+          "affil": "Department of Endocrinology and Nephrology, Copenhagen University Hospital-North Zealand, Hilleroed, Denmark"
+        },
+        {
+          "name": "Birgitte Lindegaard",
+          "affil": "Department of Clinical Medicine, Faculty of Health and Medical Sciences, University of Copenhagen, Denmark"
+        },
+        {
+          "name": "Jonas Askø Andersen",
+          "affil": "Department of Clinical Medicine, Faculty of Health and Medical Sciences, University of Copenhagen, Denmark"
+        },
+        {
+          "name": "Hans Gottlieb",
+          "affil": "Department of Orthopedic Surgery, Herlev and Gentofte Hospital, Denmark"
+        },
+        {
+          "name": "Suzanne Lunding",
+          "affil": "Department of Infectious Diseases, Herlev and Gentofte Hospital, Denmark"
+        },
+        {
+          "name": "Kirsten Nørgaard",
+          "affil": "Steno Diabetes Center Copenhagen, Copenhagen University Hospital-Herlev and Gentofte Hospital, Denmark"
+        },
+        {
+          "name": "Ulrik Pedersen-Bjergaard",
+          "affil": "Department of Endocrinology and Nephrology, Copenhagen University Hospital-North Zealand, Hilleroed, Denmark"
+        },
+        {
+          "name": "Katrine Bagge Hansen",
+          "affil": "Steno Diabetes Center Copenhagen, Copenhagen University Hospital-Herlev and Gentofte Hospital, Denmark"
+        },
+        {
+          "name": "Peter Lommer Kristensen",
+          "affil": "Department of Endocrinology and Nephrology, Copenhagen University Hospital-North Zealand, Hilleroed, Denmark"
+        }
+      ]
+    }
+  },
+  "status": "ready"
+}

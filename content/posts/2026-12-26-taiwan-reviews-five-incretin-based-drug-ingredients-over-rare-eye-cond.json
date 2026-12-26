@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-26-taiwan-reviews-five-incretin-based-drug-ingredients-over-rare-eye-cond",
+  "headline": "Taiwan reviews five incretin-based drug ingredients over rare eye condition risk",
+  "seo_title": "Taiwan reviews GLP-1 drugs over rare eye risk NAION",
+  "dek": "The Taiwan Food and Drug Administration is reviewing 42 marketing authorisations for five ingredients over concerns about nonarteritic anterior ischemic optic neuropathy, with completion expected by the end of March.",
+  "body": "The Taiwan Food and Drug Administration (TFDA) is reviewing five active ingredients used in incretin-based diabetes and weight-management drugs over concerns about a rare eye condition that can cause vision loss, according to a Central News Agency report published by Focus Taiwan on 26 December.\n\nThe recently launched review covers 42 marketing authorisations for drugs containing dulaglutide, liraglutide, lixisenatide, semaglutide or tirzepatide. The agency said it expects to finish by the end of March. It said the review will determine whether package inserts need revising or whether other measures are needed to reduce risks and ensure medication safety.\n\nThe concern centres on nonarteritic anterior ischemic optic neuropathy (NAION). In 2025, the European Medicines Agency concluded that semaglutide-containing medicines can, in very rare cases, cause the condition. In June 2026, the TFDA asked licence holders for semaglutide-containing drugs to add NAION information to the \"Warnings and Precautions\" and \"Adverse Reactions\" sections of their package inserts. The review also follows a requirement issued last month by the US Food and Drug Administration for manufacturers of GLP-1 receptor agonist drugs to add NAION warnings to their labelling.\n\nAs of Wednesday, Taiwan had received 14 reports of eye-related adverse reactions involving semaglutide- or tirzepatide-containing drugs, the TFDA said. One suspected NAION case is still under review by the Drug Injury Relief Review Committee. The agency said it remains unclear whether some active ingredients carry higher risks than others because research findings have been inconsistent.",
+  "key_quote": "It remains unclear whether some active ingredients carry higher risks than others because research findings have been inconsistent",
+  "tags": [
+    "glp-1",
+    "policy",
+    "diabetes",
+    "obesity",
+    "therapeutics"
+  ],
+  "people": [],
+  "for_patients": "Taiwan's drug regulator is reviewing five diabetes and weight-loss medicines because of a rare eye condition that can cause vision loss. The review is expected to finish by the end of March and will decide whether labelling or other measures need to change.",
+  "category": "policy",
+  "score": 7.0,
+  "created_at": "2026-12-26T11:09:06+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://focustaiwan.tw/society/202612260014"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:7d22ee88cd8cef50",
+    "source": "rss",
+    "url": "https://focustaiwan.tw/society/202612260014",
+    "title": "Taiwan reviews 5 weight-loss drug ingredients over rare eye condition risk",
+    "author_name": "Focus Taiwan",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-26T09:02:00+00:00",
+    "extra": {
+      "feed": "Google News — obesity",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

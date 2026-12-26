@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-26-deep-learning-model-predicts-multisystem-outcomes-in-masld-using-biops",
+  "headline": "Deep-learning model predicts multisystem outcomes in MASLD using biopsy images and lifestyle data",
+  "seo_title": "AI model predicts multisystem outcomes in MASLD",
+  "dek": "A multicentre study reports that an explainable deep-learning framework, AEGIS-MASLD, predicted 12 non-fatal MASLD-related outcomes in external validation, outperforming conventional histological and non-invasive fibrosis scores.",
+  "body": "Deep learning could improve the prediction of multisystem outcomes in metabolic dysfunction-associated steatotic liver disease (MASLD), according to a multicentre study by Yuan and colleagues published in Nature Communications.\n\nThe researchers developed AEGIS-MASLD, an explainable artificial intelligence framework designed to predict 13 MASLD-related multisystem outcomes. It combines dual-stain liver biopsy images with clinical data and longitudinal lifestyle records. The retrospective study included 814 adults with biopsy-confirmed MASLD who had no comorbidities at baseline and were followed for a median of 203 months.\n\nThe model was developed in 546 patients from three centres in China, using five-fold cross-validation. External validation was then carried out in 268 patients across six independent centres. In that validation, AEGIS-MASLD predicted 12 non-fatal outcomes, with areas under the receiver operating characteristic curve ranging from 0.766 to 0.867. Its performance exceeded that of conventional histological and non-invasive fibrosis scores. All-cause mortality was assessed separately using pathology and laboratory data.\n\nTissue analysis identified 24 distinct histopathological phenotype clusters. Fibrotic clusters were associated with cirrhosis and hepatocellular carcinoma, while inflammatory clusters were linked to cardiovascular events.\n\nUnlike conventional non-invasive assessments, which largely give cross-sectional estimates, the framework was designed to produce individualised predictions that can be updated annually as lifestyle exposures change. The authors suggest this could support ongoing monitoring rather than reliance on a single time point. Further investigation would be needed to establish its clinical application.",
+  "key_quote": "",
+  "tags": [
+    "masld",
+    "liver",
+    "ai",
+    "cardiometabolic",
+    "diagnostics"
+  ],
+  "people": [
+    "Yuan T"
+  ],
+  "for_patients": "A study in people with biopsy-confirmed fatty liver disease (MASLD) found that an AI tool using biopsy images, health data and lifestyle records predicted later liver and other complications. It needs further research before use in clinics.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-26T11:09:17+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.emjreviews.com/hepatology/news/ai-predicts-long-term-risks-in-masld/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:78190ccba56e405f",
+    "source": "rss",
+    "url": "https://www.emjreviews.com/hepatology/news/ai-predicts-long-term-risks-in-masld/",
+    "title": "AI Predicts Long-Term Risks in MASLD",
+    "author_name": "EMJ",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-26T10:05:09+00:00",
+    "extra": {
+      "feed": "Google News — liver disease",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
