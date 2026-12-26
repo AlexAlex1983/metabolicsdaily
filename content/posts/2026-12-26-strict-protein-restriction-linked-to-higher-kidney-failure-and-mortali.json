@@ -1,0 +1,54 @@
+{
+  "slug": "2026-12-26-strict-protein-restriction-linked-to-higher-kidney-failure-and-mortali",
+  "headline": "Strict protein restriction linked to higher kidney failure and mortality risk in CKD, cohort study finds",
+  "seo_title": "Strict protein restriction linked to worse CKD outcomes",
+  "dek": "A Korean cohort study published in JAMA Network Open reports that strict dietary protein restriction gave no added kidney protection in non-dialysis CKD and was linked to higher risks of kidney failure and death.",
+  "body": "Strict dietary protein restriction may be associated with poorer clinical outcomes in certain patients with chronic kidney disease (CKD), according to a study published in JAMA Network Open. The authors are listed as Suh SH, Choi HS, Kim CS and colleagues.\n\nThe researchers analysed prospective data from the Korean Cohort Study for Outcomes in Patients With Chronic Kidney Disease (KNOW-CKD). Patients with CKD stages 1 to predialysis 5 were recruited at nine tertiary academic centres in South Korea between 2011 and 2016, and were observed until 31 January 2024.\n\nDaily protein intake was measured objectively by 24-hour urinary nitrogen excretion at baseline. The 1,861 participants were grouped into five categories: below 0.6, 0.6 to under 0.8, 0.8 to under 1.0, 1.0 to under 1.2, and 1.2 g/kg/day or more. The primary endpoint was kidney failure requiring replacement therapy (KFRT). Secondary endpoints were all-cause mortality and major adverse cardiovascular events. Fine-Gray subdistribution hazard models were used to adjust for the competing risk of death over a median follow-up of 9.3 years.\n\nAccording to the report, the observational findings indicate that strict protein restriction offers no additional kidney protection and is associated with a greater risk of kidney failure and death in people with non-dialysis CKD. The report states that maintaining adequate protein intake, preserving nutritional status and preventing protein-energy wasting may be as important as reducing the kidneys' workload, and that nutritional management should be based on individual requirements.",
+  "key_quote": "Dietary protein restriction should therefore be individualized according to kidney function and nutritional status.",
+  "tags": [
+    "ckd",
+    "kidney",
+    "nutrition",
+    "trial"
+  ],
+  "people": [
+    "Suh SH",
+    "Choi HS",
+    "Kim CS"
+  ],
+  "for_patients": "A Korean study of people with chronic kidney disease not on dialysis linked very strict protein restriction to a higher risk of kidney failure and death. The researchers said protein intake should be tailored to each person's kidney function and nutritional status.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-26T05:18:39+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://medicaldialogues.in/nephrology/news/strict-protein-restriction-may-worsen-outcomes-in-chronic-kidney-disease-suggests-study-184510"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:5266467ed7439b63",
+    "source": "rss",
+    "url": "https://medicaldialogues.in/nephrology/news/strict-protein-restriction-may-worsen-outcomes-in-chronic-kidney-disease-suggests-study-184510",
+    "title": "Strict Protein Restriction May Worsen Outcomes in Chronic Kidney Disease, Suggests Study",
+    "author_name": "Dr Riya Dave",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-26T00:45:51+00:00",
+    "extra": {
+      "feed": "Google News — kidney disease",
+      "page_fetched": true,
+      "authors": [
+        {
+          "name": "Dr Riya Dave",
+          "affil": ""
+        }
+      ],
+      "journal": "Google News — kidney disease"
+    }
+  },
+  "status": "ready"
+}
