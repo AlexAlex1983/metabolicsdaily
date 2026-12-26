@@ -661,5 +661,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-25T09:30:21+00:00"
+  },
+  "2026-12-26-viking-s-obesity-drug-vk2735-now-in-phase-3-trials-in-injectable-and-o": {
+    "kind": "readout",
+    "body": "Viking Therapeutics",
+    "subject": "VK2735",
+    "condition": "obesity",
+    "country": "",
+    "outcome": "trial started",
+    "date": "2026-12-26",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-26T08:00:24+00:00"
   }
 }
