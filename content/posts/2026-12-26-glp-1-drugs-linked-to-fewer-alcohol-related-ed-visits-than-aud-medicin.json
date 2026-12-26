@@ -1,0 +1,110 @@
+{
+  "slug": "2026-12-26-glp-1-drugs-linked-to-fewer-alcohol-related-ed-visits-than-aud-medicin",
+  "headline": "GLP-1 drugs linked to fewer alcohol-related ED visits than AUD medicines, but confounding likely, study finds",
+  "seo_title": "GLP-1 RAs vs alcohol use disorder drugs: ED visits study",
+  "dek": "A target trial emulation in adults with alcohol use disorder and type 2 diabetes found a lower risk of acute alcohol-related ED visits or hospitalisations with GLP-1 RAs, which the authors attribute likely to confounding.",
+  "body": "GLP-1 receptor agonist initiation was associated with a lower risk of emergency department (ED) visits or hospitalisations for the acute effects of alcohol than FDA-approved alcohol use disorder medications, but the authors concluded that the association was likely due to confounding by indication. The study was published in JAMA Network Open.\n\nResearchers used target trial emulation methods and deidentified claims data from the Optum Labs Data Warehouse, covering January 2017 to December 2024 and including commercial insurance and Medicare Advantage enrollees. They studied 2692 adults with alcohol use disorder (AUD) and type 2 diabetes (mean age 59.1 years; 73.1% men). Of these, 1076 (40.0%) started a GLP-1 receptor agonist (dulaglutide, exenatide, liraglutide, lixisenatide, semaglutide or tirzepatide) and 1616 (60.0%) started naltrexone, acamprosate or disulfiram. Overlap weighting was used to balance sociodemographic and clinical factors.\n\nIn intention-to-treat analyses, GLP-1 RA initiation, compared with AUD medication plus second-line type 2 diabetes drugs, was associated with a lower 2-year risk of ED visits or hospitalisations for acute effects of alcohol (risk ratio 0.65, 95% CI 0.42-0.96). No significant difference was seen for alcohol-attributable diseases (RR 0.56, 95% CI 0.23-1.36). Results were consistent when second-line diabetes drugs were not included.\n\nIn a sensitivity analysis, second-line type 2 diabetes medications (DPP-4 inhibitors, SGLT2 inhibitors, thiazolidinediones and sulfonylureas) compared with AUD medications showed a similar reduction for acute alcohol effects (RR 0.53, 95% CI 0.41-0.68) and no difference for alcohol-attributable diseases (RR 1.03, 95% CI 0.62-1.70). The authors concluded the GLP-1 RA associations were likely due to confounding by indication.",
+  "key_quote": "these associations were likely due to confounding by indication",
+  "tags": [
+    "glp-1",
+    "type-2",
+    "diabetes",
+    "therapeutics"
+  ],
+  "people": [
+    "Joshua D Wallach",
+    "Kavya S Swarna",
+    "Luis C L Correia"
+  ],
+  "for_patients": "In adults with alcohol use disorder and type 2 diabetes, people starting GLP-1 drugs had fewer alcohol-related emergency visits or hospital stays than those on alcohol medicines. The researchers said this was likely explained by other factors, not the drugs themselves.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-26T05:09:48+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43231482/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43231482",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43231482/",
+    "title": "GLP-1 RAs vs Medications for Alcohol Use Disorder and Alcohol-Related ED Visits and Hospitalizations.",
+    "author_name": "Joshua D Wallach, Kavya S Swarna, Luis C L Correia et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "extra": {
+      "journal": "JAMA network open",
+      "doi": "10.1001/jamanetworkopen.2026.50639",
+      "pub_types": [
+        "Journal Article",
+        "Comparative Study"
+      ],
+      "first_author": "Joshua D Wallach",
+      "authors": [
+        {
+          "name": "Joshua D Wallach",
+          "affil": "Department of Epidemiology, Rollins School of Public Health, Emory University, Atlanta, Georgia"
+        },
+        {
+          "name": "Kavya S Swarna",
+          "affil": "Robert D. and Patricia E. Kern Center for the Science of Health Care Delivery, Mayo Clinic, Rochester, Minnesota"
+        },
+        {
+          "name": "Luis C L Correia",
+          "affil": "Department of Epidemiology, Rollins School of Public Health, Emory University, Atlanta, Georgia"
+        },
+        {
+          "name": "Kasia J Lipska",
+          "affil": "Section of Endocrinology, Yale School of Medicine, New Haven, Connecticut"
+        },
+        {
+          "name": "Maria A Stevens",
+          "affil": "Robert D. and Patricia E. Kern Center for the Science of Health Care Delivery, Mayo Clinic, Rochester, Minnesota"
+        },
+        {
+          "name": "Yihong Deng",
+          "affil": "Robert D. and Patricia E. Kern Center for the Science of Health Care Delivery, Mayo Clinic, Rochester, Minnesota"
+        },
+        {
+          "name": "Katie Witkiewitz",
+          "affil": "Center on Alcohol, Substance Use, and Addictions, Department of Psychology, University of New Mexico, Albuquerque"
+        },
+        {
+          "name": "Arnie Aldridge",
+          "affil": "Health Economics Program, RTI International, Durham, North Carolina"
+        },
+        {
+          "name": "Henry R Kranzler",
+          "affil": "Center for Studies of Addiction, University of Pennsylvania Perelman School of Medicine and Mental Illness Research, Education and Clinical Center, Corporal Michael J. Crescenz VA Medical Center, Philadelphia"
+        },
+        {
+          "name": "Molly M Jeffery",
+          "affil": "Robert D. and Patricia E. Kern Center for the Science of Health Care Delivery, Mayo Clinic, Rochester, Minnesota"
+        },
+        {
+          "name": "Ashley I Naimi",
+          "affil": "Department of Epidemiology, Rollins School of Public Health, Emory University, Atlanta, Georgia"
+        },
+        {
+          "name": "Joseph S Ross",
+          "affil": "Yale Collaboration for Regulatory Rigor, Integrity, and Transparency, Yale School of Medicine, New Haven, Connecticut"
+        },
+        {
+          "name": "Stephanie S O'Malley",
+          "affil": "Department of Psychiatry, Yale School of Medicine, New Haven, Connecticut"
+        },
+        {
+          "name": "Samuel T Savitz",
+          "affil": "Robert D. and Patricia E. Kern Center for the Science of Health Care Delivery, Mayo Clinic, Rochester, Minnesota"
+        }
+      ]
+    }
+  },
+  "status": "ready"
+}

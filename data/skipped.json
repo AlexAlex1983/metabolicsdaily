@@ -1,16 +1,5 @@
 [
   {
-    "at": "2026-12-12T05:09:07+00:00",
-    "id": "rss:b13492c45a379750",
-    "kind": "thin",
-    "score": 6.0,
-    "source": "rss",
-    "author": "Kidney International (2026)",
-    "title": "Clearance-adjusted two-pool vs. three-pool phosphate kinetic models and prediction of postdialysis serum phosphate during ultralong hemodialysis sessions",
-    "url": "https://www.kidney-international.org/article/S0085-2538(26)01057-4/fulltext?rss=yes",
-    "why": "source too thin (36 words of text)"
-  },
-  {
     "at": "2026-12-12T05:09:21+00:00",
     "id": "rss:7268992daf27c2f6",
     "kind": "writer",
@@ -1098,5 +1087,27 @@
     "title": "Liver Disease Stage at Diagnosis Tied to Later Complications",
     "url": "https://www.medscape.com/viewarticle/baseline-cirrhosis-stage-linked-higher-risk-decompensation-2026a1001dtm",
     "why": "source too thin (10 words of text)"
+  },
+  {
+    "at": "2026-12-26T05:09:13+00:00",
+    "id": "rss:ff29e85f30179b81",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "NewsNation",
+    "title": "Novo files US trade complaint to block semaglutide from China, India",
+    "url": "https://www.newsnationnow.com/business/novo-complaint-semaglutide-china-india/",
+    "why": "source too thin (12 words of text)"
+  },
+  {
+    "at": "2026-12-26T05:09:14+00:00",
+    "id": "rss:874322b5836d803c",
+    "kind": "writer",
+    "score": 8.0,
+    "source": "rss",
+    "author": "Endpoints News",
+    "title": "#EASD26: Lilly’s amylin-Zepbound combo posts best-ever weight loss in patients with obesity and diabetes",
+    "url": "https://endpoints.news/easd26-lillys-amylin-zepbound-combo-posts-best-ever-weight-loss-in-patients-with-obesity-and-diabetes/",
+    "why": "writer: Paywalled teaser with no data, figures or trial details"
   }
 ]

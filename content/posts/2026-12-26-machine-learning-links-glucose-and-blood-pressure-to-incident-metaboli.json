@@ -1,0 +1,101 @@
+{
+  "slug": "2026-12-26-machine-learning-links-glucose-and-blood-pressure-to-incident-metaboli",
+  "headline": "Machine learning links glucose and blood pressure to incident metabolic syndrome; metabolites add little",
+  "seo_title": "Machine learning predictors of incident metabolic syndrome",
+  "dek": "A study of 1,449 KORA participants found fasting glucose and diastolic blood pressure were prominent predictors of metabolic syndrome, while metabolites did not consistently improve prediction beyond six clinical variables.",
+  "body": "Researchers have used interpretable machine learning to identify baseline clinical and metabolomic predictors of incident metabolic syndrome (MetS), according to a study in Cardiovascular Diabetology. The authors describe MetS as a critical stage in the cardiovascular-kidney-metabolic continuum that raises the risk of type 2 diabetes and cardiovascular disease.\n\nThe team analysed baseline data from 1,449 MetS-free KORA F4 participants followed for a mean of 6.5 years. A three-step feature selection process evaluated 136 baseline features, comprising 121 metabolites and 15 clinical variables. In KORA, 248 participants (17.1%) developed MetS. Ten predictors were selected: fasting glucose, age, diastolic blood pressure, HDL cholesterol, triglycerides, HbA1c, acetylcarnitine (C2), lysoPC a C18:2, PC aa C38:3 and C5 acylcarnitine. Eight of these also ranked in the top 10 in a sensitivity analysis.\n\nModels using the selected predictors achieved AUROCs of 0.787-0.820. Using the same six clinical predictors alone gave 0.796-0.824, while five binary MetS components gave 0.651-0.780. Explainable AI identified fasting glucose and diastolic blood pressure as prominent predictors in neural network models.\n\nIn 9,394 MetS-free UK Biobank participants followed for approximately four years, 22.8% developed MetS. Eight available predictors showed significant, directionally consistent associations with incident MetS. Random glucose in UK Biobank corresponded to fasting glucose in KORA.\n\nThe authors concluded that metabolites did not consistently improve prediction beyond the six clinical variables. They noted that the UK Biobank results supported replication of associations rather than external model validation, and that external validation and evaluation of clinical utility are needed before individualised cardiometabolic risk stratification.",
+  "key_quote": "Selected-predictor models outperformed MetS-component models, but metabolites did not consistently improve prediction beyond the same six clinical variables.",
+  "tags": [
+    "cardiometabolic",
+    "ai",
+    "diabetes",
+    "diagnostics"
+  ],
+  "people": [
+    "Mengya Shi",
+    "Siyu Han",
+    "Jiaqi Zheng"
+  ],
+  "for_patients": "Researchers found that blood sugar and blood pressure measures were among the strongest predictors of who went on to develop metabolic syndrome. The authors say more testing is needed before such models are used to assess individual risk.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-26T05:09:36+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43229191/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43229191",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43229191/",
+    "title": "Interpretable machine learning identifies baseline predictors of incident metabolic syndrome in population-based cohorts.",
+    "author_name": "Mengya Shi, Siyu Han, Jiaqi Zheng et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-18T00:00:00+00:00",
+    "extra": {
+      "journal": "Cardiovascular diabetology",
+      "doi": "10.1186/s12933-026-03483-8",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Mengya Shi",
+      "authors": [
+        {
+          "name": "Mengya Shi",
+          "affil": "Institute of Translational Genomics, Helmholtz Zentrum München, German Research Center for Environmental Health, Neuherberg, Germany"
+        },
+        {
+          "name": "Siyu Han",
+          "affil": "Institute of Translational Genomics, Helmholtz Zentrum München, German Research Center for Environmental Health, Neuherberg, Germany"
+        },
+        {
+          "name": "Jiaqi Zheng",
+          "affil": "Institute of Translational Genomics, Helmholtz Zentrum München, German Research Center for Environmental Health, Neuherberg, Germany"
+        },
+        {
+          "name": "Jianhong Ge",
+          "affil": "Institute of Translational Genomics, Helmholtz Zentrum München, German Research Center for Environmental Health, Neuherberg, Germany"
+        },
+        {
+          "name": "Makoto Harada",
+          "affil": "Institute of Translational Genomics, Helmholtz Zentrum München, German Research Center for Environmental Health, Neuherberg, Germany"
+        },
+        {
+          "name": "Shixiang Yu",
+          "affil": "Institute of Translational Genomics, Helmholtz Zentrum München, German Research Center for Environmental Health, Neuherberg, Germany"
+        },
+        {
+          "name": "Cornelia Prehn",
+          "affil": "Metabolomics and Proteomics Core, Helmholtz Zentrum München, German Research Center for Environmental Health, Neuherberg, Germany"
+        },
+        {
+          "name": "Jerzy Adamski",
+          "affil": "Institute of Experimental Genetics, Helmholtz Zentrum München, German Research Center for Environmental Health, Neuherberg, Germany"
+        },
+        {
+          "name": "Karsten Suhre",
+          "affil": "Department of Physiology and Biophysics, Weill Cornell Medicine - Qatar, Education City - Qatar Foundation, Doha, Qatar"
+        },
+        {
+          "name": "Sabrina Schlesinger",
+          "affil": "German Center for Diabetes Research (DZD), Partner Neuherberg, München-Neuherberg, Germany"
+        },
+        {
+          "name": "Annette Peters",
+          "affil": "German Center for Diabetes Research (DZD), Partner Neuherberg, München-Neuherberg, Germany"
+        },
+        {
+          "name": "Rui Wang-Sattler",
+          "affil": "Institute of Translational Genomics, Helmholtz Zentrum München, German Research Center for Environmental Health, Neuherberg, Germany"
+        }
+      ]
+    }
+  },
+  "status": "ready"
+}

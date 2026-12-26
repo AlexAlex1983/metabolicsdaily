@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-26-overweight-or-obesity-at-dementia-diagnosis-linked-to-lower-risk-of-de",
+  "headline": "Overweight or obesity at dementia diagnosis linked to lower risk of death, US study finds",
+  "seo_title": "Overweight or obesity at dementia diagnosis and lower mortality",
+  "dek": "A study in the Journal of Alzheimer's Disease found that people who were overweight or obese when diagnosed with dementia had a lower mortality risk than those of normal weight.",
+  "body": "People who are overweight or obese when diagnosed with dementia are likely to live longer than those of normal weight, according to a study published in the Journal of Alzheimer's Disease.\n\nThe researchers used data from the Health and Retirement Study, an ongoing, nationally representative study of US adults aged 51 and older run by the University of Michigan. Covering 1998 to 2022, the analysis included 4,523 people who were dementia-free at entry and later developed dementia. This allowed the team to track weight before and at diagnosis, and survival afterwards.\n\nAfter adjusting for factors such as other chronic conditions, smoking and demographics, people who were overweight or obese at diagnosis had a significantly lower mortality risk than those of normal weight. Those who were overweight (BMI 25 to 29.9) had a 16 per cent lower risk of death. Those with class 1 obesity (BMI 30 to 34.9) had a 27 per cent lower risk, and those with class 2 and 3 obesity (BMI 35 or above) had a 22 per cent lower risk.\n\nThe authors examined several potential sources of bias, including weight loss before diagnosis, the inclusion of only people who developed dementia, and survivor bias. These analyses did not suggest that bias contributed significantly to the associations.\n\nVirginia Chang, associate professor of social and behavioural sciences at NYU School of Global Public Health and lead author, cautioned against drawing the wrong conclusion. \"This doesn't mean that patients with dementia should attempt to become overweight or obese, as our study was not designed to test that question,\" she said. She added that weight status may be a useful prognostic signal at diagnosis and that the findings support nutrition as a key factor in the health and survival of people with dementia.",
+  "key_quote": "weight status may serve as a useful prognostic signal for survival at the time of dementia diagnosis",
+  "tags": [
+    "obesity",
+    "nutrition",
+    "cardiometabolic"
+  ],
+  "people": [
+    "Virginia Chang",
+    "Yuan Zhang"
+  ],
+  "for_patients": "A US study found that people who were overweight or obese when diagnosed with dementia had a lower risk of death than those of normal weight. The researchers stressed this does not mean people with dementia should try to gain weight.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-26T05:10:00+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://medicaldialogues.in/neurology-neurosurgery/news/obesity-is-associated-with-lower-risk-of-death-in-dementia-study-finds-184787"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:d3d740f72dfc7ea2",
+    "source": "rss",
+    "url": "https://medicaldialogues.in/neurology-neurosurgery/news/obesity-is-associated-with-lower-risk-of-death-in-dementia-study-finds-184787",
+    "title": "Obesity is associated with lower risk of death in dementia: Study finds",
+    "author_name": "Dr. Kamal Kant Kohli",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-26T01:45:49+00:00",
+    "extra": {
+      "feed": "Google News — obesity",
+      "page_fetched": true,
+      "authors": [
+        {
+          "name": "Dr. Kamal Kant Kohli",
+          "affil": ""
+        }
+      ],
+      "journal": "Google News — obesity"
+    }
+  },
+  "status": "ready"
+}
