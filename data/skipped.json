@@ -1,16 +1,5 @@
 [
   {
-    "at": "2026-12-12T05:09:21+00:00",
-    "id": "rss:7268992daf27c2f6",
-    "kind": "writer",
-    "score": 9.0,
-    "source": "rss",
-    "author": "Medical Daily",
-    "title": "Lilly's Foundayo Pill Wins Type 2 Diabetes Approval After Topping Rybelsus and Farxiga in Blood Sugar Trials",
-    "url": "https://www.medicaldaily.com/foundayo-pill-type-2-diabetes-fda-approval-482345",
-    "why": "writer: Only a headline and one-sentence teaser; no usable detail on the approval."
-  },
-  {
     "at": "2026-12-12T11:08:36+00:00",
     "id": "rss:ae5d68eb4fc29844",
     "kind": "thin",
@@ -1109,5 +1098,16 @@
     "title": "#EASD26: Lilly’s amylin-Zepbound combo posts best-ever weight loss in patients with obesity and diabetes",
     "url": "https://endpoints.news/easd26-lillys-amylin-zepbound-combo-posts-best-ever-weight-loss-in-patients-with-obesity-and-diabetes/",
     "why": "writer: Paywalled teaser with no data, figures or trial details"
+  },
+  {
+    "at": "2026-12-26T08:08:40+00:00",
+    "id": "rss:e8819c9a8da750c3",
+    "kind": "writer",
+    "score": 6.0,
+    "source": "rss",
+    "author": "The Economic Times",
+    "title": "Baxter's imported peritoneal dialysis fluid fails sterility and description tests, J&K alerts CDSCO",
+    "url": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/baxters-imported-peritoneal-dialysis-fluid-fails-sterility-and-description-tests-jk-alerts-cdsco/articleshow/137055255.cms?from=mdr",
+    "why": "writer: Only a headline; page text contains unrelated teasers, no article facts."
   }
 ]
