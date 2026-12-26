@@ -760,6 +760,8 @@ def publish_slot() -> str | None:
             r["status"] = "expired"
             write_json(POSTS / f"{r['slug']}.json", r)
             log.info("Expired (not published in time): %s", r["headline"])
+        elif r.get("publish_after") and (parse_date(r["publish_after"]) or now()) > now():
+            log.info("Waiting for its set time (%s): %s", r["publish_after"], r["headline"])
         else:
             ready.append(r)
     if done >= due:
@@ -769,11 +771,13 @@ def publish_slot() -> str | None:
         log.info("Slot due at %s but no ready article", hhmm)
         return None
     # best first; at equal score the older one; avoid the same author twice in a row
-    ready.sort(key=lambda r: (-float(r.get("score") or 0), r.get("created_at") or ""))
+    # an editor's pick set for a time (publish_after) goes out at the first slot from that time
+    ready.sort(key=lambda r: (not r.get("editor_pick"), -float(r.get("score") or 0), r.get("created_at") or ""))
     last = sorted((p for p in _all_posts() if p.get("status") == "published"),
                   key=lambda p: p.get("published_at") or "")
     last_author = author_key(last[-1].get("source") or {}) if last else None
-    rec = next((r for r in ready if author_key(r.get("source") or {}) != last_author), ready[0])
+    rec = ready[0] if ready[0].get("editor_pick") else \
+        next((r for r in ready if author_key(r.get("source") or {}) != last_author), ready[0])
     # slug carries the publication date
     old = rec["slug"]
     date = now().date().isoformat()

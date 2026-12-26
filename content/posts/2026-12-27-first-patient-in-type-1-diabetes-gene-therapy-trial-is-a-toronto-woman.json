@@ -1,0 +1,48 @@
+{
+  "slug": "2026-12-27-first-patient-in-type-1-diabetes-gene-therapy-trial-is-a-toronto-woman",
+  "headline": "First patient in type 1 diabetes gene therapy trial is a Toronto woman",
+  "seo_title": "First patient gets KRIYA.288 gene therapy for type 1 diabetes",
+  "dek": "The Washington Post reports that a woman in Toronto received the first one-time injection of KRIYA.288, which makes muscle cells process glucose. It aims to tame after-meal spikes, not replace insulin.",
+  "body": "The first person to receive KRIYA.288, Kriya Therapeutics' experimental one-time gene therapy for type 1 diabetes, is a woman in Toronto who was given a single injection into her thigh, The Washington Post reported on 19 December. Kriya announced the first dosing on 17 December ([our earlier report](/news/2026-12-17-kriya-doses-first-participant-in-trial-of-in-vivo-gene-therapy-kriya-2/)).\n\nKRIYA.288 uses an adeno-associated virus (AAV) to carry instructions into skeletal muscle so that the muscle cells make glucokinase, an enzyme that helps cells take up and use glucose when blood sugar is high. The idea is to lower blood glucose without relying on the pancreas, rather than to replace the insulin-producing beta cells that the disease destroys.\n\nThe Phase 1/2 RELIEVE trial (NCT07831798) is mainly testing safety and tolerability in adults whose glucose stays poorly controlled despite an automated insulin delivery system. According to the Post, about 29 people aged 18 to 65 are expected to take part. Breakthrough T1D UK says the trial is running in Toronto and in Christchurch, New Zealand.\n\nExperts quoted by the Post stressed that the therapy is not meant to end insulin injections. The hope is that it could blunt the sharp blood sugar rises after meals. Jeremy Pettus, an endocrinologist at UC San Diego who advises Kriya and lives with type 1 diabetes, said it \"could really control those spikes.\" Irl Hirsch, an endocrinologist at the University of Washington who is not involved in the trial, welcomed more ideas for managing the condition.\n\nWith a single participant treated, it is far too early to know whether the therapy works, how long any effect lasts, or how safe it is.",
+  "key_quote": "It could really control those spikes.",
+  "tags": [
+    "type-1",
+    "diabetes",
+    "therapeutics",
+    "trial"
+  ],
+  "people": [
+    "Jeremy Pettus",
+    "Irl Hirsch"
+  ],
+  "for_patients": "A woman in Toronto is the first person to receive an experimental one-time gene therapy for type 1 diabetes. It is being tested for safety in a small trial, does not replace insulin, and it is too early to know whether it helps.",
+  "category": "research",
+  "score": 9.9,
+  "editor_pick": true,
+  "created_at": "2026-12-26T19:50:00+00:00",
+  "checker": {
+    "pass": true,
+    "issues": [],
+    "note": "Editor-requested follow-up to the 17 Dec article, written in the project thread from The Washington Post (19 Dec), Kriya's release and Breakthrough T1D UK"
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.washingtonpost.com/health/2026/12/19/first-patient-gets-experimental-gene-therapy-type-1-diabetes/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "submitted-wapo-kriya-20261219",
+    "source": "rss",
+    "url": "https://www.washingtonpost.com/health/2026/12/19/first-patient-gets-experimental-gene-therapy-type-1-diabetes/",
+    "title": "Radical new therapy for Type 1 diabetes gets its first human test",
+    "author_name": "The Washington Post",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-19T12:00:00+00:00",
+    "extra": {
+      "feed": "Submitted",
+      "submitted": true
+    }
+  },
+  "status": "draft"
+}

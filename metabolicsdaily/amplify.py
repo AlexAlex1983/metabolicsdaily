@@ -258,7 +258,8 @@ def run(stats: dict | None = None) -> None:
         url = f"{base}/news/{slug}/"
         shared = rec.setdefault("shared", {})
         retry = False
-        if acfg["x_post"] and "x" not in shared and x_cap and x_24h >= x_cap:
+        # an editor's pick (set by hand in the article file) is posted on X even when the cap is reached
+        if acfg["x_post"] and "x" not in shared and x_cap and x_24h >= x_cap and not rec.get("editor_pick"):
             log.info("X: daily cap of %d reached, %s is not posted on X", x_cap, slug)
         elif acfg["x_post"] and "x" not in shared:
             tid = post_x(rec, url, acfg)

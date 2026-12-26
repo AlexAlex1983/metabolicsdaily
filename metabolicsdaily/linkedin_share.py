@@ -372,7 +372,7 @@ def run_pending() -> int:
         """LinkedIn first: focus voices, then people stories, then articles that tag an organisation
         (it gets notified and can repost), then the rest; best score first within each group."""
         r = pr[1]
-        if r.get("kind") == "review":   # The Week in Review goes first, at the next LinkedIn slot
+        if r.get("kind") == "review" or r.get("editor_pick"):   # Week in Review / editor's pick go first
             return (False, False, False, -99.0, "")
         tagged = bool(linkedin_mentions(r, 1))
         person = r.get("category") == "people" or (r.get("source") or {}).get("source") == "linkedin"
