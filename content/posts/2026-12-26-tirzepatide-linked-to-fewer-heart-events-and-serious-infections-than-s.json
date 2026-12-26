@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-26-tirzepatide-linked-to-fewer-heart-events-and-serious-infections-than-s",
+  "headline": "Tirzepatide linked to fewer heart events and serious infections than sitagliptin in type 2 diabetes",
+  "seo_title": "Tirzepatide linked to fewer heart events and infections",
+  "dek": "A BMJ study of insurance data from more than 52,000 US adults found lower risks of major cardiovascular events and serious infections with tirzepatide than with sitagliptin.",
+  "body": "A study published in The BMJ has found that adults with type 2 diabetes who started tirzepatide, the active ingredient in Mounjaro, had a lower risk of major cardiovascular events and serious infections than those who started sitagliptin.\n\nResearchers at the Technical University of Munich and Harvard Medical School analysed US health insurance records for 52,971 adults aged 40 and older. All had type 2 diabetes, excess weight and established atherosclerotic cardiovascular disease. Of these, 35,353 started tirzepatide and 17,618 started sitagliptin. Both groups were followed for a year. Tirzepatide users faced a lower risk of major heart events, infections requiring hospitalisation and infection-related death.\n\nThe cardiovascular outcome combined heart attack, stroke and death from any cause. When the components were separated, the researchers saw a lower risk of heart attack but no meaningful difference in ischaemic stroke.\n\nDr Nils Krüger, the study's first author and a physician at TUM University Hospital, said: \"The data on infections surprised us because the findings were so striking.\" He suggested that \"obesity promotes inflammatory processes in the body, which may in turn impair immune function\", and said scientists need to determine whether any infection benefit is separate from weight loss.\n\nThe study cannot prove that the drug directly prevents illness, or that everyone taking it will see the same results. Insurance records cannot capture every lifestyle or health factor, so the infection findings are viewed as a promising lead rather than proof of a direct immune effect.",
+  "key_quote": "The data on infections surprised us because the findings were so striking.",
+  "tags": [
+    "type-2",
+    "glp-1",
+    "cardiometabolic",
+    "obesity",
+    "therapeutics"
+  ],
+  "people": [
+    "Nils Krüger"
+  ],
+  "for_patients": "A large US study of adults with type 2 diabetes and heart disease found fewer heart attacks and serious infections among people starting tirzepatide than those starting sitagliptin. The study cannot prove the drug caused this.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-26T17:09:47+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://blavity.com/health/mounjaro-benefits-beyond-weight-loss-heart-infections"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:cce51c6392334b22",
+    "source": "rss",
+    "url": "https://blavity.com/health/mounjaro-benefits-beyond-weight-loss-heart-infections",
+    "title": "Mounjaro Linked To Lower Risks Of Heart Attacks And Serious Infections, Study Finds",
+    "author_name": "Blavity News",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-26T15:45:00+00:00",
+    "extra": {
+      "feed": "Google News — GLP-1",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
