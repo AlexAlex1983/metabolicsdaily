@@ -673,5 +673,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-26T08:00:24+00:00"
+  },
+  "2026-12-26-taiwan-reviews-five-incretin-based-drug-ingredients-over-rare-eye-cond": {
+    "kind": "policy",
+    "body": "Taiwan Food and Drug Administration",
+    "subject": "",
+    "condition": "",
+    "country": "Taiwan",
+    "outcome": "announced",
+    "date": "2026-12-26",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-26T14:00:26+00:00"
   }
 }
