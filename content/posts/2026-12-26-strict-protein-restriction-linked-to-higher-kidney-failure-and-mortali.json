@@ -50,5 +50,10 @@
       "journal": "Google News — kidney disease"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-26T06:00:20+00:00",
+  "shared": {
+    "x": "2136704189950517402",
+    "x_at": "2026-12-26T06:02:31+00:00"
+  }
 }
