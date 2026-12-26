@@ -7,6 +7,8 @@
 
 Started by .github/workflows/dashboard.yml (1st of each month, or by hand). Written to the run summary
 and emailed to the editor (SMTP_* secrets). Nothing is committed: the repository is public.
+`dashboard week` instead emails the editor the visits of the last 7 days (GoatCounter only). The run page and
+log of a public repository are public, so that report goes by email alone: no numbers are printed or saved.
 Secrets: BEEHIIV_API_KEY + BEEHIIV_PUBLICATION_ID, GOATCOUNTER_TOKEN (GoatCounter -> Settings -> API, read).
 """
 from __future__ import annotations
@@ -226,3 +228,61 @@ def run(month: str | None = None) -> str:
         log.info("Dashboard emailed to %s", to)
     log.info("Dashboard %s done", label)
     return md
+
+
+# ---------------------------------------------------------------- last 7 days, by email only
+
+def week_numbers(code: str, end: dt.datetime) -> dict:
+    """Visits in the 7 x 24 hours up to `end` (UTC, whole hour), and in the 7 days before that."""
+    def get(path: str, a: dt.datetime, b: dt.datetime, **params) -> dict:
+        r = requests.get(f"https://{code}.goatcounter.com/api/v0{path}", timeout=60,
+                         params={"start": a.strftime("%Y-%m-%dT%H:00:00Z"), "end": b.strftime("%Y-%m-%dT%H:00:00Z"), **params},
+                         headers={"Authorization": f"Bearer {os.environ['GOATCOUNTER_TOKEN']}", "Content-Type": "application/json"})
+        r.raise_for_status()
+        return r.json()
+    start, before = end - dt.timedelta(days=7), end - dt.timedelta(days=14)
+    total = get("/stats/total", start, end)
+    return {"start": start, "end": end, "visits": total.get("total", 0),
+            "visits_prev": get("/stats/total", before, start).get("total", 0),
+            "days": [(d.get("day", ""), d.get("daily", 0)) for d in total.get("stats") or []],
+            "pages": [(h.get("title") or h.get("path") or "", h.get("count", 0))
+                      for h in get("/stats/hits", start, end, limit=10).get("hits") or []],
+            "refs": [(s.get("name") or "(direct)", s.get("count", 0))
+                     for s in get("/stats/toprefs", start, end, limit=10).get("stats") or []]}
+
+
+def compose_week(w: dict) -> str:
+    L = [f"# Website visits, {w['start']:%d %b %H:%M} to {w['end']:%d %b %Y %H:%M} UTC", "",
+         f"Visits: **{w['visits']}** (the 7 days before: {w['visits_prev']})", ""]
+    for title, col, rows in (("By day", "Day", w["days"]), ("Where visitors came from", "Referrer", w["refs"]),
+                             ("Most read pages", "Page", w["pages"])):
+        L += [f"## {title}", "", f"| {col} | Visits |", "|---|---|"]
+        L += [f"| {str(n).replace('|', '/')} | {c} |" for n, c in rows] + [""]
+    return "\n".join(L)
+
+
+def run_week() -> bool:
+    """Email the editor the last 7 days of visits. Returns False (with the reason in the log) if it could not."""
+    import markdown
+    from . import featured
+    cfg = settings()
+    site, fe = cfg["site"], cfg.get("featured_email") or {}
+    if not (site.get("goatcounter") and os.environ.get("GOATCOUNTER_TOKEN")):
+        log.error("Weekly visits: GoatCounter not connected (secret GOATCOUNTER_TOKEN is missing)")
+        return False
+    if not featured.smtp_ready(fe):
+        log.error("Weekly visits: SMTP_USER / SMTP_PASSWORD secrets missing")
+        return False
+    end = dt.datetime.now(dt.timezone.utc).replace(minute=0, second=0, microsecond=0)
+    try:
+        w = week_numbers(site["goatcounter"], end)
+    except requests.RequestException as e:
+        status = getattr(e.response, "status_code", None)
+        log.error("Weekly visits: GoatCounter request failed (%s)", status or type(e).__name__)
+        return False
+    md = compose_week(w)
+    to = (cfg.get("dashboard") or {}).get("to") or fe.get("from_address") or "editor@metabolicsdaily.com"
+    ok = featured.send(to, f"{site['name']}: website visits, last 7 days", md,
+                       markdown.markdown(md, extensions=["tables"]), dict(fe, bcc=""))
+    log.info("Weekly visits emailed: %s", ok)
+    return ok

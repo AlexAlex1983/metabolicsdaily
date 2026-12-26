@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
     inputs:
       month:
-        description: "Month as YYYY-MM (empty = last month)"
+        description: "Month as YYYY-MM (empty = last month), or week = email the last 7 days of visits (no numbers on this page)"
         required: false
         default: ""
 
@@ -36,6 +36,7 @@ jobs:
           SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
         run: python -m metabolicsdaily.run dashboard ${{ github.event.inputs.month }}
       - uses: actions/upload-artifact@v4
+        if: github.event.inputs.month != 'week'
         with:
           name: dashboard
           path: dashboard/

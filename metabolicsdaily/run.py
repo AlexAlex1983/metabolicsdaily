@@ -18,6 +18,7 @@
   python -m metabolicsdaily.run newsletter-area [force] [area]  Mon-Thu area newsletter + round-up article
   python -m metabolicsdaily.run newsletter [force]  this week's digest + area posts (beehiiv feeds / draft / editor copy)
   python -m metabolicsdaily.run dashboard [YYYY-MM]  monthly dashboard: subscribers, open/click rates, sources, site visits
+  python -m metabolicsdaily.run dashboard week   email the editor the site visits of the last 7 days (nothing printed)
   python -m metabolicsdaily.run linkedin-digest [force]  email the twice-weekly LinkedIn round-up draft to the editor
   python -m metabolicsdaily.run congress-daily   during a congress: today's congress issue
   python -m metabolicsdaily.run skipped          list items skipped as too thin (14 days) and the latest held articles
@@ -176,6 +177,8 @@ def main(argv: list[str]) -> int:
         newsletter.patients_monthly()       # first Friday of the month only
     elif cmd == "dashboard":
         from . import dashboard
+        if len(argv) > 1 and argv[1] == "week":
+            return 0 if dashboard.run_week() else 2
         print(dashboard.run(argv[1] if len(argv) > 1 else None))
     elif cmd == "patients-monthly":
         from . import newsletter
