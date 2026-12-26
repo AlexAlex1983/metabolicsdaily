@@ -300,3 +300,33 @@ def run(stats: dict | None = None) -> None:
             lines.append("Release a held article: Actions → Pipeline → Run workflow → release = slug")
         if len(lines) > 1 and (done or held or stats):
             tg_send(os.environ["TELEGRAM_ADMIN_CHAT_ID"], "\n".join(lines)[:4000])
+
+
+def x_thread(name: str) -> bool:
+    """Post content/social/<name>.x.txt on X as a chain (posts separated by a line '---'). Once only."""
+    import re
+    from .util import now
+    path = POSTS.parent / "social" / f"{name}.x.txt"
+    done = read_json(DATA / "social_posted.json", {})
+    key = f"{name}.x"
+    if not re.fullmatch(r"[0-9a-z-]+", name or "") or not path.exists() or key in done or not x_configured():
+        log.warning("X thread: text not found, already posted, or X not set up")
+        return False
+    posts = [p.strip() for p in path.read_text(encoding="utf-8").split("\n---\n") if p.strip()]
+    if any(len(p) > 280 for p in posts):
+        log.warning("X thread: a post is longer than 280 characters")
+        return False
+    ids, reply_to = [], None
+    for p in posts:
+        body = {"text": p, **({"reply": {"in_reply_to_tweet_id": reply_to}} if reply_to else {})}
+        r = requests.post(TWEET_URL, json=body, headers={"Authorization": _x_auth() or ""}, timeout=30)
+        if r.status_code >= 400:
+            log.warning("X thread: post %d failed: %s %s", len(ids) + 1, r.status_code, " ".join(r.text.split())[:300])
+            break
+        reply_to = r.json().get("data", {}).get("id")
+        ids.append(reply_to)
+    if ids:
+        done[key] = {"at": now().isoformat(timespec="seconds"), "ids": ids}
+        write_json(DATA / "social_posted.json", done)
+    log.info("X thread: %d of %d posts sent, first id %s", len(ids), len(posts), ids[0] if ids else "-")
+    return len(ids) == len(posts)

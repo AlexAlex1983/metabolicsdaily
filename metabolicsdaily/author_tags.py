@@ -918,3 +918,89 @@ def compose(blocks: list, cfg_all: dict) -> tuple[str, str]:
         t.append("")
         h.append("</ul>")
     return "\n".join(t), "<div style='font-family:-apple-system,Segoe UI,Arial,sans-serif;font-size:15px;line-height:1.45'>" + "".join(h) + "</div>"
+
+
+def week_lookup(slug: str, orgs: str = "") -> bool:
+    """Look up the LinkedIn profiles (Zernio ids) of everyone behind the stories a round-up article links to,
+    plus the company pages given as comma-separated LinkedIn vanity names (orgs). Same searches and matching
+    checks as the pipeline, nothing is published. Names go only to the editor by email (this repo is public)."""
+    from . import featured
+    rec = {"body": ""} if slug == "-" else read_json(POSTS / f"{slug}.json", {}) if re.fullmatch(r"[0-9a-z-]+", slug or "") else {}
+    if not rec:        # slug "-" = organisations only
+        log.warning("Week lookup: article not found")
+        return False
+    account = _account()
+    if not account:
+        log.warning("Week lookup: no Zernio account")
+        return False
+    base = settings()["site"]["base_url"].rstrip("/")
+    linked = list(dict.fromkeys(re.findall(r"/news/([0-9a-z-]+)/", rec.get("body", ""))))
+    state = {**read_json(AUTO, {}), "role": "auto"}
+    had = {**(read_json(SISTER, {}).get("zernio") or {}), **read_json(ZPEOPLE, {})}
+    lines, found_n, missed_n = [], 0, 0
+    for s in linked:
+        r = read_json(POSTS / f"{s}.json", {})
+        if not r:
+            continue
+        lines.append(f"\n== {r.get('headline', s)}")
+        for p in involved(r, 25, fetch=True, everyone=True):
+            if is_blocked(p["name"]):
+                continue
+            m = next(((e["linkedin_name"], u) for u, e in had.items() if same_person(p["name"], p["affil"], e["linkedin_name"], e)), None)
+            how = "tagged before"
+            if not m:
+                found = None if _missed_lately(p, state) else search(p, state)
+                if found and len(found) == 1 and not is_blocked(found[0]["name"], found[0]["url"]):
+                    m = zernio_mention(account, found[0]["url"], found[0]["name"], p["name"])
+                    how = f"found: {found[0]['url']} | {found[0].get('headline', '')}"
+                elif found is not None:
+                    _mark_missed(p, state)
+                    how = "no single sure profile" if found else "not found"
+                else:
+                    how = "searched lately without a sure profile" if _missed_lately(p, state) else "search not available (budget)"
+            if m:
+                found_n += 1
+                lines.append(f"TAG  @[{m[0]}]({m[1]})  <- {p['name']} ({p['affil'][:80]}) [{how}]")
+            else:
+                missed_n += 1
+                lines.append(f"MISS {p['name']} ({p['affil'][:80]}) [{how}]")
+    write_json(AUTO, state)
+    if orgs:
+        lines.append("\n== Organisations")
+        for o in [x.strip().strip("/") for x in orgs.split(",") if x.strip()]:
+            url = f"https://www.linkedin.com/company/{o}/"
+            try:
+                d = _zernio(f"/accounts/{account}/linkedin-mentions", url=url)
+                urn, name = str(d.get("urn") or ""), str(d.get("displayName") or "")
+                lines.append(f"{'TAG ' if ':organization:' in urn and not d.get('warning') else 'MISS'} {o}: @[{name}]({urn}) warning={d.get('warning')}")
+            except (requests.RequestException, ValueError) as e:
+                lines.append(f"MISS {o}: {getattr(getattr(e, 'response', None), 'status_code', '') or type(e).__name__}")
+    body = f"WEEK TAG LOOKUP. Nothing has been published.\n\nArticle: {base}/news/{slug}/\nZernio account: {account}\n" + "\n".join(lines)
+    fe = {**(settings().get("featured_email") or {}), "bcc": ""}
+    ok = featured.smtp_ready(fe) and featured.send(fe.get("from_address", "editor@metabolicsdaily.com"),
+                                                   "Metabolics Daily: week tag lookup", body,
+                                                   "<pre style='white-space:pre-wrap'>" + _html.escape(body) + "</pre>", fe)
+    log.info("Week lookup: %d stories, %d people with a tag, %d without, email sent: %s", len(linked), found_n, missed_n, ok)
+    return bool(ok)
+
+
+def week_post(name: str, slug: str) -> bool:
+    """Publish content/social/<name>.txt on the LinkedIn page through Zernio (tags in its @[Name](urn) form,
+    Zernio's own ids), with the card picture of article slug. Once only (data/social_posted.json)."""
+    from .linkedin_share import image_ready
+    path = POSTS.parent / "social" / f"{name}.txt"
+    done = read_json(DATA / "social_posted.json", {})
+    if not re.fullmatch(r"[0-9a-z-]+", name or "") or not path.exists() or name in done:
+        log.warning("Week post: text not found or already posted")
+        return False
+    account = _account()
+    image = f"{settings()['site']['base_url'].rstrip('/')}/cards/{slug}.png"
+    if not account or not image_ready(image):
+        log.warning("Week post: no Zernio account or picture not live")
+        return False
+    res = publish({"account": account, "text": path.read_text(encoding="utf-8").strip()}, image)
+    log.info("Week post: %s", res)
+    if res != "refused":
+        done[name] = {"at": now().isoformat(timespec="seconds"), "result": res}
+        write_json(DATA / "social_posted.json", done)
+    return res == "sent"

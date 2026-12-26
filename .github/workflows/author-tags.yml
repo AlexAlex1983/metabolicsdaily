@@ -11,9 +11,9 @@ on:
         type: boolean
         default: false
       action:
-        description: "daily = the author email · zernio-test = check the lookup · test-prepare = email one test post for approval · test-send = publish the approved test post"
+        description: "daily = the author email · zernio-test = check the lookup · test-prepare = email one test post for approval · test-send = publish the approved test post · week-lookup = email the LinkedIn tags for everyone behind the stories of round-up slug (code = company vanity names, comma-separated; slug - = organisations only) · week-post = publish content/social/<code>.txt on LinkedIn via Zernio with the card of slug"
         type: choice
-        options: [daily, zernio-test, test-prepare, test-send]
+        options: [daily, zernio-test, test-prepare, test-send, week-lookup, week-post]
         default: daily
       slug:
         description: "test-send, optional for test-prepare: article slug"
@@ -36,7 +36,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main
+          ref: ${{ github.ref_name }}
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -60,6 +60,8 @@ jobs:
           case "$ACTION" in
             zernio-test) python -m metabolicsdaily.run author-tags "$ACTION"; exit $? ;;
             test-prepare) python -m metabolicsdaily.run author-tags "$ACTION" $SLUG; exit $? ;;
+            week-post) python -m metabolicsdaily.run author-tags week-post "$CODE" "$SLUG"; exit $? ;;
+            week-lookup) python -m metabolicsdaily.run author-tags week-lookup "$SLUG" "$CODE"; exit $? ;;
             test-send) python -m metabolicsdaily.run author-tags test-send "$SLUG" "$CODE"; exit $? ;;
           esac
           F=""
@@ -72,4 +74,4 @@ jobs:
           git config user.email "metabolicsdaily-bot@users.noreply.github.com"
           git add data content
           git diff --cached --quiet || git commit -m "author-tags: $(date -u +%Y-%m-%d)"
-          git pull --rebase -q origin main && git push
+          git pull --rebase -q origin ${{ github.ref_name }} && git push origin HEAD:${{ github.ref_name }}
