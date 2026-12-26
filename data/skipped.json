@@ -1,27 +1,5 @@
 [
   {
-    "at": "2026-12-12T11:08:36+00:00",
-    "id": "rss:ae5d68eb4fc29844",
-    "kind": "thin",
-    "score": 6.0,
-    "source": "rss",
-    "author": "The Eastleigh Voice",
-    "title": "Ruto reveals SHA has spent Sh21 billion on cancer treatment and dialysis",
-    "url": "https://eastleighvoice.co.ke/health/434344/ruto-reveals-sha-has-spent-sh21-billion-on-cancer-treatment-and-dialysis",
-    "why": "source too thin (15 words of text)"
-  },
-  {
-    "at": "2026-12-12T14:28:43+00:00",
-    "id": "rss:a6960283740f0e51",
-    "kind": "thin",
-    "score": 6.0,
-    "source": "rss",
-    "author": "CBS News",
-    "title": "We followed the trail of a bootleg weight-loss drug. Here's where it took us.",
-    "url": "https://www.cbsnews.com/video/we-followed-the-trail-of-a-bootleg-weight-loss-drug-heres-where-it-took-us/",
-    "why": "source too thin (18 words of text)"
-  },
-  {
     "at": "2026-12-13T08:08:43+00:00",
     "id": "rss:d87bf8d9c77b5aa2",
     "kind": "thin",
@@ -1109,5 +1087,16 @@
     "title": "Baxter's imported peritoneal dialysis fluid fails sterility and description tests, J&K alerts CDSCO",
     "url": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/baxters-imported-peritoneal-dialysis-fluid-fails-sterility-and-description-tests-jk-alerts-cdsco/articleshow/137055255.cms?from=mdr",
     "why": "writer: Only a headline; page text contains unrelated teasers, no article facts."
+  },
+  {
+    "at": "2026-12-26T14:29:38+00:00",
+    "id": "rss:c476bd40aa25b131",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "Verywell Health",
+    "title": "There’s Little Evidence Blood Sugar Monitors Benefit People Without Diabetes, Review Says",
+    "url": "https://www.verywellhealth.com/blood-sugar-monitor-for-people-without-diabetes-12058575",
+    "why": "source too thin (15 words of text)"
   }
 ]
