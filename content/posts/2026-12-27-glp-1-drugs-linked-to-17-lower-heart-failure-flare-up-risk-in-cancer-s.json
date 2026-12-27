@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-27-glp-1-drugs-linked-to-17-lower-heart-failure-flare-up-risk-in-cancer-s",
+  "headline": "GLP-1 drugs linked to 17% lower heart failure flare-up risk in cancer survivors with type 2 diabetes",
+  "seo_title": "GLP-1 drugs and heart failure in cancer survivors with T2D",
+  "dek": "A propensity-matched cohort study of 12,530 pairs found fewer heart failure flare-ups with GLP-1 receptor agonists than with DPP-4 inhibitors; heart attack rates did not differ significantly.",
+  "body": "Cancer survivors with type 2 diabetes who started a GLP-1 receptor agonist had a lower hazard of heart failure flare-ups than those who started a DPP-4 inhibitor, according to a retrospective cohort study. It was published online on 11 December 2026 in The American Journal of Cardiology.\n\nBenjamin Mancini and colleagues compared 12,530 matched pairs of adults with type 2 diabetes. Each person began one of the two treatments at least a year after a cancer diagnosis. Over a median follow-up of about three years, those starting a GLP-1 receptor agonist had a 17% lower hazard of a heart failure flare-up. The difference in heart attacks was not statistically significant.\n\nThe investigators used electronic health record data from the TriNetX Global Network and excluded patients receiving hospice or palliative care. They used propensity score matching to pair each person starting a GLP-1 receptor agonist with a comparator. Both groups were new starters of a glucose-lowering drug, an active-comparator design intended to make the comparison closer to a real prescribing decision.\n\nThe study is observational, so it cannot show how much of the difference came from the medication and how much from the reasons clinicians chose it. The one-year interval was counted from cancer diagnosis, so some participants may still have been receiving cancer treatment. The eligibility requirement did not establish how long participants had been in remission.",
+  "key_quote": "The difference in heart attacks was not statistically significant.",
+  "tags": [
+    "glp-1",
+    "type-2",
+    "diabetes",
+    "cardiometabolic"
+  ],
+  "people": [
+    "Benjamin Mancini"
+  ],
+  "for_patients": "In a large records-based study of cancer survivors with type 2 diabetes, those who started a GLP-1 medicine had fewer heart failure flare-ups than those who started a DPP-4 inhibitor. The study cannot prove the drug itself was the cause.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-27T11:33:46+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.diabetesincontrol.com/glp-1-therapy-cancer-survivors-diabetes-heart-failure/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:648ee5b9e0889169",
+    "source": "rss",
+    "url": "https://www.diabetesincontrol.com/glp-1-therapy-cancer-survivors-diabetes-heart-failure/",
+    "title": "GLP-1s Linked to Fewer Heart Failure Events in Cancer Survivors",
+    "author_name": "Diabetes In Control",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-26T15:49:24+00:00",
+    "extra": {
+      "feed": "Google News — GLP-1",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

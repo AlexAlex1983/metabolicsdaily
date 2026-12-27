@@ -1,27 +1,5 @@
 [
   {
-    "at": "2026-12-13T08:08:43+00:00",
-    "id": "rss:d87bf8d9c77b5aa2",
-    "kind": "thin",
-    "score": 7.0,
-    "source": "rss",
-    "author": "Reuters",
-    "title": "AstraZeneca nears deal to buy obesity drugmaker Rhythm for $10 billion, FT reports",
-    "url": "https://www.reuters.com/legal/transactional/astrazeneca-nears-deal-buy-rare-disease-biotech-rhythm-10-billion-ft-reports-2026-12-13/",
-    "why": "source too thin (14 words of text)"
-  },
-  {
-    "at": "2026-12-13T08:08:44+00:00",
-    "id": "rss:5a27f68a2d1af1c0",
-    "kind": "thin",
-    "score": 7.0,
-    "source": "rss",
-    "author": "New Age BD",
-    "title": "Govt to expand dialysis services to upazila hospitals: minister",
-    "url": "https://www.newagebd.net/post/country/306073/articlelist/135/magazine",
-    "why": "source too thin (12 words of text)"
-  },
-  {
     "at": "2026-12-13T14:29:08+00:00",
     "id": "rss:db142e9041199961",
     "kind": "writer",
@@ -1098,5 +1076,27 @@
     "title": "There’s Little Evidence Blood Sugar Monitors Benefit People Without Diabetes, Review Says",
     "url": "https://www.verywellhealth.com/blood-sugar-monitor-for-people-without-diabetes-12058575",
     "why": "source too thin (15 words of text)"
+  },
+  {
+    "at": "2026-12-27T11:32:54+00:00",
+    "id": "rss:4fec74cecdaa35d2",
+    "kind": "thin",
+    "score": 7.0,
+    "source": "rss",
+    "author": "Traders Union",
+    "title": "Rhythm Pharmaceuticals announces regulatory approval for hypothalamic obesity therapy after muted trading session",
+    "url": "https://tradersunion.com/news/companies/show/4870415-rhythm-pharmaceuticals-stock-edges-lower/",
+    "why": "source too thin (15 words of text)"
+  },
+  {
+    "at": "2026-12-27T11:32:55+00:00",
+    "id": "rss:63c1dbbc5401cca7",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "NewsNation",
+    "title": "68 deaths reported among GLP-1 users with pancreatitis, analysis finds",
+    "url": "https://www.newsnationnow.com/health/weight-loss-ozempic-mounjaro-pancreatitis-deaths/",
+    "why": "source too thin (12 words of text)"
   }
 ]

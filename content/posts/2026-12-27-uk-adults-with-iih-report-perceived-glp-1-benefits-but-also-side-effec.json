@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-27-uk-adults-with-iih-report-perceived-glp-1-benefits-but-also-side-effec",
+  "headline": "UK adults with IIH report perceived GLP-1 benefits but also side effects and access barriers",
+  "seo_title": "GLP-1 drugs in IIH: UK patients report benefits, barriers",
+  "dek": "A small qualitative study of 13 UK adults with idiopathic intracranial hypertension found perceived symptom relief on GLP-1 medicines, alongside side effects, cost barriers and uncertainty about stopping.",
+  "body": "In written accounts from 13 people with idiopathic intracranial hypertension (IIH), participants described perceived improvements in symptoms, confidence and daily life after using GLP-1 receptor agonists. They also reported side effects, financial barriers and uncertainty about what might happen if treatment stopped.\n\nThe researchers recruited adults diagnosed with IIH who lived in the UK and were taking, or had previously taken, a GLP-1 receptor agonist. Recruitment was through online communities including Reddit, Facebook and WhatsApp groups, with snowball referrals. Fourteen responses were received between May and July 2026; one was excluded because consent had not been returned. Participants had used semaglutide, tirzepatide, or both in sequence. Where specified, treatment durations ranged from six weeks to 15 months.\n\nUsing reflexive thematic analysis, the researchers grouped the narratives into four themes: the burden of IIH before GLP-1 treatment; experiences of the medicines; quality of life and self-autonomy; and stigma, access and ongoing challenges. Before treatment, participants described severe headaches and vision concerns, including tunnelling vision or temporary sight loss. After starting a GLP-1, they reported weight loss and, for some, symptom relief. Some mentioned nausea or excessive appetite suppression, and cost and access shaped whether people could continue.\n\nThe study measured neither clinical outcomes nor a comparison group, so it does not show that the medicines caused the reported changes or confirm improvements in intracranial pressure, papilloedema or disease remission. The authors identify the small sample and online recruitment as limitations. People without access to GLP-1 treatment were excluded, and those who stopped early or had less favourable experiences may be underrepresented.",
+  "key_quote": "",
+  "tags": [
+    "obesity",
+    "glp-1",
+    "access",
+    "therapeutics"
+  ],
+  "people": [],
+  "for_patients": "",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-27T11:33:31+00:00",
+  "checker": {
+    "pass": true,
+    "issues": [],
+    "note": "patient box removed by fact-check"
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://bioengineer.org/uk-patients-with-iih-describe-glp-1-benefits-alongside-access-barriers/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:32bba960fb6a2374",
+    "source": "rss",
+    "url": "https://bioengineer.org/uk-patients-with-iih-describe-glp-1-benefits-alongside-access-barriers/",
+    "title": "UK Patients With IIH Describe GLP-1 Benefits Alongside Access Barriers",
+    "author_name": "Bioengineer.org",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-26T21:08:39+00:00",
+    "extra": {
+      "feed": "Google News — GLP-1",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

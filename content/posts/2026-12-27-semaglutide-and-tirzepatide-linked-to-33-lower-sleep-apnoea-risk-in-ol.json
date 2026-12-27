@@ -1,0 +1,43 @@
+{
+  "slug": "2026-12-27-semaglutide-and-tirzepatide-linked-to-33-lower-sleep-apnoea-risk-in-ol",
+  "headline": "Semaglutide and tirzepatide linked to 33% lower sleep apnoea risk in older adults with obesity",
+  "seo_title": "GLP-1 drugs linked to 33% lower sleep apnoea risk",
+  "dek": "A study of adults aged 65 and over with obesity found semaglutide or tirzepatide use was associated with a lower risk of developing obstructive sleep apnoea.",
+  "body": "Use of semaglutide or tirzepatide was associated with a 33% lower risk of developing obstructive sleep apnoea (OSA) among adults aged 65 and older with obesity, according to a study by Columbia Data Analytics, as reported by NewsNation.\n\nThe study looked at about 177,000 adults in this age group with obesity. Of these, 23,796 were using semaglutide or tirzepatide and 153,380 were using neither. The researchers matched people by age group, sex, comorbidity score, BMI and socioeconomic status, which produced 22,612 pairs.\n\nThe researchers found no difference in outcomes between the two drugs. The lower risk was seen regardless of obesity class, which ranges from 1 to 3 (severe obesity). They noted that the risk of OSA was higher in cases of severe obesity, and that male sex was also associated with a higher likelihood of the condition.\n\n\"In this large real-world cohort of insured older adults, initiation of semaglutide or tirzepatide was associated with a substantially lower hazard of incident OSA than no pharmacologic treatment for obesity,\" the researchers wrote.\n\nOSA is a sleep disorder in which people repeatedly stop and start breathing during sleep because the throat muscles relax and block the airway. The report describes obesity as the leading modifiable risk factor for the condition, which is linked to cardiovascular and metabolic complications and to increased economic burden from healthcare visits.\n\nThe researchers cautioned that the study does not establish causality. They said it provides a foundation for further research into the treatment and prevention of OSA.",
+  "key_quote": "reinforcing emerging evidence that GLP-1-based therapies may confer respiratory as well as metabolic benefits",
+  "tags": [
+    "glp-1",
+    "obesity",
+    "cardiometabolic",
+    "therapeutics"
+  ],
+  "people": [],
+  "for_patients": "A study of adults aged 65 and over with obesity found that those using semaglutide or tirzepatide were less likely to develop obstructive sleep apnoea. The researchers said the study cannot show that the drugs caused this.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-27T11:33:19+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.borderreport.com/news/glp-1s-could-lower-risk-of-obstructive-sleep-apnea-study/amp/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:8cd7c7713e025e7e",
+    "source": "rss",
+    "url": "https://www.borderreport.com/news/glp-1s-could-lower-risk-of-obstructive-sleep-apnea-study/amp/",
+    "title": "GLP-1s could lower risk of obstructive sleep apnea: Study",
+    "author_name": "BorderReport",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-26T19:21:28+00:00",
+    "extra": {
+      "feed": "Google News — obesity",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
