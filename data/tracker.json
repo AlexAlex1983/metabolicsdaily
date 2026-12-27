@@ -685,5 +685,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-26T14:00:26+00:00"
+  },
+  "2026-12-27-india-ranks-second-globally-for-childhood-obesity-health-ministry-outl": {
+    "kind": "policy",
+    "body": "Union Health Ministry",
+    "subject": "",
+    "condition": "childhood obesity",
+    "country": "India",
+    "outcome": "announced",
+    "date": "2026-12-22",
+    "date_basis": "event",
+    "v": 1,
+    "at": "2026-12-27T13:00:35+00:00"
   }
 }

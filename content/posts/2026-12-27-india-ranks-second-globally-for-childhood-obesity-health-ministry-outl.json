@@ -50,5 +50,10 @@
       "journal": "Google News — obesity"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-27T13:00:32+00:00",
+  "shared": {
+    "x": "2137172382011756575",
+    "x_at": "2026-12-27T13:02:57+00:00"
+  }
 }
