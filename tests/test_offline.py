@@ -23,6 +23,11 @@ from metabolicsdaily.sources import make_item
 from metabolicsdaily.util import POSTS, DATA, read_json
 
 fx = Path("tests/fixtures")
+# An import inside main() of a module imported at the top makes that name local to all of main(), so every other
+# command using it crashes (27 Dec 2026: "from . import amplify" in x-thread stopped write and publish-slot).
+from metabolicsdaily import run as _run
+_shadowed = set(_run.main.__code__.co_varnames) & set(vars(_run))
+assert not _shadowed, f"run.main() re-imports top-level modules: {_shadowed}"
 from metabolicsdaily.sources.page import real_url, _gnews_id
 # Google News links: old-style ids decode offline to the publisher URL; ids are found in /rss/articles/ links
 assert real_url("https://news.google.com/rss/articles/CBMiK2h0dHBzOi8vd3d3LmV4YW1wbGUuY29tL25ld3MvY29wZC1zdHVkeS0yMDI20gEA?oc=5") == "https://www.example.com/news/copd-study-2026", "google news decode"
