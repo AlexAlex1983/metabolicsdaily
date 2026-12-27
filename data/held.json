@@ -2325,5 +2325,54 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-27-kidney-foundation-of-canada-report-finds-dialysis-costs-forcing-patien",
+    "headline": "Kidney Foundation of Canada report finds dialysis costs forcing patients to cut spending on food and care",
+    "seo_title": "Canadian kidney disease costs force patients to skip care",
+    "dek": "A Kidney Foundation of Canada report says nearly half of survey respondents saw household income fall after starting dialysis, with rural patients facing the highest travel costs.",
+    "body": "A new report from the Kidney Foundation of Canada says the cost of accessing life-sustaining treatment is forcing some patients to choose between medical care, groceries and household bills. *The Financial Burden of Living with Kidney Disease in Canada* was released on 16 December.\n\nAccording to the report, nearly half of respondents experienced a decline in household income after starting dialysis. Patients travelling more than an hour for in-centre hemodialysis spent an average of $3,780 a year on transportation, compared with $2,040 for those travelling less than an hour. Including medications and travel for other appointments, annual out-of-pocket expenses averaged $6,000 for in-centre hemodialysis patients and $4,500 for those dialysing at home, which includes extra utility costs. These figures exclude items such as specialised diets, medical supplies and insurance premiums.\n\nApproximately one in five respondents receiving in-centre hemodialysis reported missing treatment because of transportation costs, distance, travel time or accessibility issues. Among caregivers, 31 per cent said they had reduced their working hours to provide care.\n\nThe foundation is calling on federal and provincial governments to recognise transportation as a health care access issue, reduce out-of-pocket expenses and strengthen financial assistance for patients and caregivers. It is also advocating for greater workplace flexibility and removal of financial barriers linked to kidney transplantation. \"People should not have to choose between paying for care and meeting basic needs,\" said Elizabeth Myles, the foundation's national executive director.\n\nThe report draws on a 2025 national survey of 551 participants, including patients, family members, caregivers and nephrology social workers, conducted with the Canadian Association of Nephrology Social Workers. The foundation cautions that the findings reflect respondents' experiences and may not represent all Canadians living with kidney disease. It says more than four million Canadians have chronic kidney disease, and that 30,213 people received dialysis in 2024 at an annual cost of more than $2.4 billion to the health-care system.",
+    "key_quote": "People should not have to choose between paying for care and meeting basic needs",
+    "tags": [
+      "kidney",
+      "ckd",
+      "dialysis",
+      "policy",
+      "access"
+    ],
+    "people": [
+      "Elizabeth Myles",
+      "Carrie Thibodeau"
+    ],
+    "for_patients": "A Canadian survey of 551 people found many dialysis patients and families face high travel and out-of-pocket costs, and about one in five in-centre patients reported missing treatment. The results reflect respondents' experiences and may not apply to everyone.",
+    "category": "policy",
+    "score": 6.0,
+    "created_at": "2026-12-27T17:08:53+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The dek says rural patients face \"the highest travel costs\". The source only says rural and remote patients face \"some of the greatest challenges\". The cost figures compare patients travelling more than an hour with those travelling less, and the source does not say rural patients have the highest travel costs. The claim is unsupported and overstated."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://www.ckom.com/2026/12/27/kidney-disease-costs-forcing-canadians-to-skip-food-medication-report/"
+    },
+    "mentions": [],
+    "source": {
+      "id": "rss:9ff898350dcdafd6",
+      "source": "rss",
+      "url": "https://www.ckom.com/2026/12/27/kidney-disease-costs-forcing-canadians-to-skip-food-medication-report/",
+      "title": "Kidney disease costs forcing Canadians to skip food, medication: report",
+      "author_name": "650 CKOM",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-27T15:00:00+00:00",
+      "extra": {
+        "feed": "Google News — kidney disease",
+        "page_fetched": true
+      }
+    },
+    "status": "held"
   }
 ]

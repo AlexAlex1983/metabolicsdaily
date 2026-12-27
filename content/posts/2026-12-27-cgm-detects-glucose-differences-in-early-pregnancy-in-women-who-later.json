@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-27-cgm-detects-glucose-differences-in-early-pregnancy-in-women-who-later",
+  "headline": "CGM detects glucose differences in early pregnancy in women who later develop gestational diabetes",
+  "seo_title": "CGM may detect gestational diabetes risk by 12 weeks",
+  "dek": "A UK study of 395 women at risk found that continuous glucose monitoring identified significant glucose differences from around 12 weeks' gestation in those who later developed gestational diabetes.",
+  "body": "Continuous glucose monitoring (CGM) can detect gestational diabetes (GDM) in early pregnancy, before conventional diagnosis methods, according to a study published in Diabetologia. CGM identified clinically significant differences in glucose levels in pregnant women as early as 12 weeks' gestation.\n\nGDM is typically diagnosed with an oral glucose tolerance test (OGTT) at around 28 weeks of pregnancy. The test relies on two to three glucose readings taken a few days apart, so it may not capture glycaemic variation across the whole of gestation and the postpartum period. OGTTs can also be burdensome, requiring an overnight fast, and are time-consuming and costly. Around 13% of women do not complete the test, limiting opportunities for diagnosis and management.\n\nThe study assessed whether CGM could detect maternal dysglycaemia early in pregnancy and predict later GDM, large-for-gestational-age birthweight (LGA) and hypertensive disorders of pregnancy (HDP). It included 395 pregnant women at risk of GDM, for example because of a BMI above 30 kg/m² or a first-degree relative with diabetes. Participants wore a CGM device for two weeks at each of five time points.\n\nOf the participants, 51 (13%) developed GDM. Before OGTT, these women showed consistently higher mean 24-hour glucose than those who did not develop the condition. At the first antenatal visit, at around 12 weeks' gestation, women who went on to develop GDM had higher mean sensor glucose, spent more time in hyperglycaemia and had higher HbA1c.\n\nThe research also indicated that CGM metrics had a predictive relationship with HDP. The findings reinforced the value of integrating CGM metrics into HDP prevention strategies, the report said.\n\nThe study, by Scott E et al., was titled \"Continuous glucose monitoring for the early detection of gestational diabetes, large-for-gestational-age birthweight and hypertensive disorders of pregnancy in a UK population\".",
+  "key_quote": "CGM was found to identify clinically significant differences in glucose levels in pregnant women as early as 12 weeks’ gestation.",
+  "tags": [
+    "diabetes",
+    "pregnancy",
+    "digital-health",
+    "screening",
+    "diagnostics"
+  ],
+  "people": [
+    "Scott E"
+  ],
+  "for_patients": "A UK study of 395 women at risk of gestational diabetes found that wearing a glucose sensor showed higher glucose levels from around 12 weeks of pregnancy in women who later developed the condition. The standard test is usually done at about 28 weeks.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-27T17:09:03+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.emjreviews.com/diabetes/news/cgm-may-facilitate-early-detection-of-gestational-diabetes/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:6a2574bba8d0be22",
+    "source": "rss",
+    "url": "https://www.emjreviews.com/diabetes/news/cgm-may-facilitate-early-detection-of-gestational-diabetes/",
+    "title": "CGM May Facilitate Early Detection of Gestational Diabetes",
+    "author_name": "EMJ",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-27T16:15:35+00:00",
+    "extra": {
+      "feed": "Google News — diabetes devices",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
