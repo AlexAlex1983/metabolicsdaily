@@ -1,5 +1,5 @@
 {
-  "slug": "2026-12-26-tirzepatide-linked-to-fewer-heart-events-and-serious-infections-than-s",
+  "slug": "2026-12-27-tirzepatide-linked-to-fewer-heart-events-and-serious-infections-than-s",
   "headline": "Tirzepatide linked to fewer heart events and serious infections than sitagliptin in type 2 diabetes",
   "seo_title": "Tirzepatide linked to fewer heart events and infections",
   "dek": "A BMJ study of insurance data from more than 52,000 US adults found lower risks of major cardiovascular events and serious infections with tirzepatide than with sitagliptin.",
@@ -42,5 +42,10 @@
       "page_fetched": true
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-27T14:00:21+00:00",
+  "shared": {
+    "x": "2137187425562575081",
+    "x_at": "2026-12-27T14:02:44+00:00"
+  }
 }
