@@ -1,1 +1,31 @@
-[]
+[
+  {
+    "id": "rss:bd066d6e6f196210",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9GZHF1SDVvcEJQTU9TUEo2cWMwMXZ3TndDbGNDUUJlM0tEdG00WjMxY3Rzc0s4RGx0Y1QyRkRDQ2E1eDM0NGFhem80STRqQTkyd09SOW9yRnRZVVhoWkhwVGcteFBQWDlxR0FrdEVzOA?oc=5",
+    "title": "GLP-1 Drugs Linked to New-Onset Muscle Disease",
+    "text": "GLP-1 Drugs Linked to New-Onset Muscle Disease MedPage Today",
+    "author_name": "MedPage Today",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-28T19:13:42+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — GLP-1"
+    },
+    "collected_at": "2026-12-28T20:08:33+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "GLP-1 muscle disease safety signal; notable but unclear detail",
+      "at": "2026-12-28T20:08:44+00:00"
+    }
+  }
+]

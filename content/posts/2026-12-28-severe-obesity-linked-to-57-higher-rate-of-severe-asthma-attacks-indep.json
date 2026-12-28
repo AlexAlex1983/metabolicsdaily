@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-28-severe-obesity-linked-to-57-higher-rate-of-severe-asthma-attacks-indep",
+  "headline": "Severe obesity linked to 57% higher rate of severe asthma attacks, independent of type 2 biomarkers",
+  "seo_title": "Severe obesity and asthma attacks: 57% higher risk",
+  "dek": "A patient-level meta-analysis of 22 placebo-controlled trials found severe obesity was tied to more severe asthma attacks even after adjusting for type 2 biomarkers, challenging a 'type 2-low' framing.",
+  "body": "Severe obesity is associated with a higher rate of severe asthma attacks that is not explained by classic type 2 inflammatory markers, according to a patient-level meta-analysis published in The Lancet Respiratory Medicine.\n\nSimon Couillard, MD, MSc, of Université de Sherbrooke in Canada, and colleagues analysed data from 6,513 adolescents and adults in the control groups of 22 randomised placebo-controlled asthma trials (the ORACLE2 consortium). Participants with a BMI of 40 or more had a 57% higher rate of severe attacks than those with normal BMI after adjustment for age, sex, lung function, treatment step, prior attacks and type 2 biomarkers (adjusted rate ratio 1.57, 95% CI 1.06-2.33).\n\nExcess weight was common: 79% of participants had overweight (37%) or obesity (42%). Compared with normal-weight peers, those with obesity had worse asthma control scores and impaired lung function despite more intensive treatment (83% vs 69% on Global Initiative for Asthma step 4 or 5 therapy). In the prior year, 83% had at least one severe attack, against 72% of normal-weight participants.\n\nType 2 biomarkers were slightly lower at higher BMIs. Median FeNO was 21 vs 27 ppb and blood eosinophil count 0.23 vs 0.28 × 10⁹ cells/L, and total immunoglobulin E was also lower. Dual type 2-high profiles were less common in the obesity group (15% vs 26%) and strictly type 2-low profiles more common (18% vs 13%). Even so, 82% of patients with obesity met conventional thresholds for some degree of type 2 inflammation. The researchers found no evidence that BMI modified the link between type 2 status and attack risk.\n\nIn an accompanying commentary, Sara Vázquez-Mera, PhD, and Lena Uller, PhD, of Lund University in Sweden, wrote that conventional biomarkers \"might not fully capture eosinophil phenotype, tissue trafficking, and the subsequent airway inflammation\".",
+  "key_quote": "challenge the concept of obesity-associated asthma as a predominantly type 2-low phenotype and show that obesity is associated with additional asthma attack risk beyond classic type 2 inflammatory pathways",
+  "tags": [
+    "obesity",
+    "trial",
+    "cardiometabolic"
+  ],
+  "people": [
+    "Simon Couillard",
+    "Sara Vázquez-Mera",
+    "Lena Uller"
+  ],
+  "for_patients": "A large analysis of asthma trials found that people with severe obesity (BMI 40 or more) had more severe asthma attacks, even after accounting for markers of allergic-type airway inflammation.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-28T20:09:03+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.medpagetoday.com/spotlight/obesity/124431"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:a69e3c0fa25be468",
+    "source": "rss",
+    "url": "https://www.medpagetoday.com/spotlight/obesity/124431",
+    "title": "Obesity-Related Asthma: Excess Weight Linked to Attack Risk Beyond Biomarkers",
+    "author_name": "MedPage Today",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-28T19:00:05+00:00",
+    "extra": {
+      "feed": "Google News — obesity",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

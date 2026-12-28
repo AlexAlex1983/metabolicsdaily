@@ -1,104 +1,5 @@
 [
   {
-    "at": "2026-12-14T14:29:14+00:00",
-    "id": "rss:485e51ae8b1e0408",
-    "kind": "thin",
-    "score": 9.0,
-    "source": "rss",
-    "author": "Medscape",
-    "title": "ADA 2027 Standards of Care Expand CGM, SGLT2i, and GLP-1 Guidance",
-    "url": "https://www.medscape.com/viewarticle/ada-2027-standards-care-expand-cgm-sglt2i-and-glp-1-guidance-2026a1001cdi",
-    "why": "source too thin (13 words of text)"
-  },
-  {
-    "at": "2026-12-14T14:29:15+00:00",
-    "id": "rss:3900113f3a312832",
-    "kind": "thin",
-    "score": 6.0,
-    "source": "rss",
-    "author": "Bradford Teaching Hospitals NHS Foundation Trust",
-    "title": "National recognition for Bradford liver specialist’s distinguished career",
-    "url": "https://www.bradfordhospitals.nhs.uk/national-recognition-for-bradford-liver-specialists-distinguished-career/",
-    "why": "source too thin (15 words of text)"
-  },
-  {
-    "at": "2026-12-14T14:29:16+00:00",
-    "id": "rss:37cad781b5ee7fa8",
-    "kind": "thin",
-    "score": 6.0,
-    "source": "rss",
-    "author": "Pharmaceutical Technology",
-    "title": "Trial designs adapted for early-intervention settings revitalise MASLD therapeutic development",
-    "url": "https://www.pharmaceutical-technology.com/sponsored/trial-designs-adapted-for-early-intervention-settings-revitalise-masld-therapeutic-development/",
-    "why": "source too thin (13 words of text)"
-  },
-  {
-    "at": "2026-12-14T14:29:16+00:00",
-    "id": "rss:4123e6b8399c757f",
-    "kind": "thin",
-    "score": 6.0,
-    "source": "rss",
-    "author": "Business Standard",
-    "title": "'Nearly 4 in 10 participants in 27-city study found to have fatty liver;' Pacific OneHealth marks Gut Health Week",
-    "url": "https://www.business-standard.com/amp/content/press-releases-ani/nearly-4-in-10-participants-in-27-city-study-found-to-have-fatty-liver-pacific-onehealth-marks-gut-health-week-126121400610_1.html",
-    "why": "source too thin (22 words of text)"
-  },
-  {
-    "at": "2026-12-14T17:08:53+00:00",
-    "id": "rss:9635177295d65789",
-    "kind": "thin",
-    "score": 7.0,
-    "source": "rss",
-    "author": "Becker's Hospital Review",
-    "title": "FDA warns of black-market GLP-1s as safety reports top 2,000",
-    "url": "https://www.beckershospitalreview.com/glp-1s/fda-warns-of-black-market-glp-1s-as-safety-reports-top-2000/",
-    "why": "source too thin (17 words of text)"
-  },
-  {
-    "at": "2026-12-14T17:08:56+00:00",
-    "id": "rss:80b5b3e4f20f35e5",
-    "kind": "thin",
-    "score": 6.0,
-    "source": "rss",
-    "author": "Medscape",
-    "title": "GLP-1 Drugs Linked to Fewer ED Visits in Opioid Use Disorder",
-    "url": "https://www.medscape.com/viewarticle/glp-1-receptor-agonists-linked-fewer-emergency-department-2026a1001cgc?src=rss",
-    "why": "source too thin (13 words of text)"
-  },
-  {
-    "at": "2026-12-14T17:08:59+00:00",
-    "id": "pubmed:43182996",
-    "kind": "writer",
-    "score": 9.0,
-    "source": "pubmed",
-    "author": "",
-    "title": "11. Chronic Kidney Disease and Risk Management: Standards of Care in Diabetes-2027.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43182996/",
-    "why": "writer: Abstract is generic boilerplate; contains no actual CKD recommendations or findings."
-  },
-  {
-    "at": "2026-12-14T17:09:53+00:00",
-    "id": "rss:7e439fe2b16806a2",
-    "kind": "writer",
-    "score": 6.0,
-    "source": "rss",
-    "author": "Kidney International (2026)",
-    "title": "Multidimensional sequence analysis to study pre-transplant care trajectories and their association with kidney transplantation outcomes",
-    "url": "https://www.kidney-international.org/article/S0085-2538(26)01061-6/fulltext?rss=yes",
-    "why": "writer: Abstract states only aims; no findings, data or results reported."
-  },
-  {
-    "at": "2026-12-14T20:08:46+00:00",
-    "id": "rss:033ee598d082c5ab",
-    "kind": "thin",
-    "score": 6.0,
-    "source": "rss",
-    "author": "MassDevice",
-    "title": "Dexcom to expand its CGM reach in Japan, Philippines",
-    "url": "https://www.massdevice.com/dexcom-to-expand-its-cgm-reach-in-japan-philippines/",
-    "why": "source too thin (10 words of text)"
-  },
-  {
     "at": "2026-12-15T08:09:08+00:00",
     "id": "rss:fe22713fae5ff3c9",
     "kind": "thin",
@@ -1131,5 +1032,16 @@
     "title": "Trouble Grasping Health Info Tied to Cirrhosis Complications",
     "url": "https://www.medscape.com/viewarticle/trouble-grasping-health-info-tied-cirrhosis-complications-2026a1001e4k",
     "why": "source too thin (9 words of text)"
+  },
+  {
+    "at": "2026-12-28T20:08:51+00:00",
+    "id": "rss:840cd173d72491ad",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "LehighValleyLive.com",
+    "title": "Ozempic, Wegovy linked to rare vision loss. What a study found",
+    "url": "https://www.lehighvalleylive.com/news/2026/12/weight-loss-drugs-linked-to-rare-health-risk-what-a-new-study-reveals.html",
+    "why": "source too thin (13 words of text)"
   }
 ]
