@@ -93,5 +93,7 @@
       ]
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-28T13:00:21+00:00",
+  "shared": {}
 }
