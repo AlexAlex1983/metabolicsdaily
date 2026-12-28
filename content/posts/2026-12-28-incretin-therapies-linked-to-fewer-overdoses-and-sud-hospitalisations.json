@@ -1,0 +1,89 @@
+{
+  "slug": "2026-12-28-incretin-therapies-linked-to-fewer-overdoses-and-sud-hospitalisations",
+  "headline": "Incretin therapies linked to fewer overdoses and SUD hospitalisations in meta-analysis, but certainty is low",
+  "seo_title": "Incretin therapies and substance use disorders: meta-analysis",
+  "dek": "A systematic review of 23 studies found GLP-1 receptor agonist and tirzepatide use associated with fewer overdoses and hospitalisations in established substance use disorder, though evidence certainty was low.",
+  "body": "A systematic review and meta-analysis published in Diabetes, Obesity & Metabolism has examined incretin-based therapies across substance use disorders (SUDs). The authors separated prevention of incident SUD from outcomes in people with established SUD.\n\nFollowing PRISMA 2020, the researchers searched PubMed, Embase, CENTRAL, Scopus, Web of Science and trial registries for randomised controlled trials and cohort studies of GLP-1 receptor agonists or tirzepatide in adults with, or free of, alcohol, cannabis, cocaine, nicotine or opioid use disorder. They included 25 reports of 23 studies: eight randomised trials (n = 707) and 15 observational studies covering 19 datasets (n = 1,694,413).\n\nIn established SUD, incretin-based therapy compared with non-incretin comparators was associated with fewer overdoses (pooled ratio 0.61, 95% CI 0.49-0.76; the prediction interval included unity) and fewer SUD-related hospitalisations (pooled ratio 0.74, 0.67-0.81). Certainty of evidence was low for hospitalisation and very low for other observational outcomes.\n\nIn alcohol use disorder trials, semaglutide reduced heavy drinking as the primary outcome in one trial and secondary drinking measures in two. Exenatide did not show an overall effect. Findings were null for cocaine and for smoking abstinence with dulaglutide.\n\nThe authors concluded that the observational evidence rests on five or six partly overlapping datasets per outcome, has low or very low certainty, and does not establish generalisable benefit. They described randomised evidence as limited and heterogeneous, and called for agent- and phenotype-specific randomised trials.",
+  "key_quote": "Observational evidence associates incretin-based therapy with fewer severe SUD-related outcomes, but it rests on five or six partly overlapping datasets per outcome",
+  "tags": [
+    "glp-1",
+    "therapeutics",
+    "trial",
+    "obesity"
+  ],
+  "people": [
+    "Aristomenis G Alevizopoulos",
+    "Georgios G Anastasiou",
+    "Dimitra N Dandolou"
+  ],
+  "for_patients": "A review of 23 studies found that people with substance use disorders who took GLP-1-type medicines had fewer overdoses and hospital stays in observational data. The evidence is low certainty, and the authors say more trials are needed.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-28T05:09:12+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43243876/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43243876",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43243876/",
+    "title": "Incretin-Based Therapies Across Substance Use Disorders: A Systematic Review and Meta-Analysis.",
+    "author_name": "Aristomenis G Alevizopoulos, Georgios G Anastasiou, Dimitra N Dandolou et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-27T00:00:00+00:00",
+    "extra": {
+      "journal": "Diabetes, obesity & metabolism",
+      "doi": "10.1111/dom.71763",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Aristomenis G Alevizopoulos",
+      "authors": [
+        {
+          "name": "Aristomenis G Alevizopoulos",
+          "affil": "Endocrine Unit and Diabetes Centre, Department of Clinical Therapeutics, Alexandra Hospital, School of Medicine, National and Kapodistrian University of Athens, Athens, Greece"
+        },
+        {
+          "name": "Georgios G Anastasiou",
+          "affil": "BIOSIM Laboratory, School of Electrical and Computer Engineering, National Technical University of Athens, Athens, Greece"
+        },
+        {
+          "name": "Dimitra N Dandolou",
+          "affil": "Third Department of Psychiatry, Agioi Anargyroi General Oncological Hospital of Kifisia, National and Kapodistrian University of Athens, Athens, Greece"
+        },
+        {
+          "name": "Katerina Stefanaki",
+          "affil": "Endocrine Unit and Diabetes Centre, Department of Clinical Therapeutics, Alexandra Hospital, School of Medicine, National and Kapodistrian University of Athens, Athens, Greece"
+        },
+        {
+          "name": "Dimitrios S Karagiannakis",
+          "affil": "Fourth Department of Internal Medicine, 'Attikon' University Hospital, School of Medicine, National and Kapodistrian University of Athens, Athens, Greece"
+        },
+        {
+          "name": "Efstathios Manios",
+          "affil": "Department of Clinical Therapeutics, Alexandra Hospital, School of Medicine, National and Kapodistrian University of Athens, Athens, Greece"
+        },
+        {
+          "name": "Kleopatra Alexiadou",
+          "affil": "Department of Metabolism, Digestion and Reproduction, Imperial College London, London, UK"
+        },
+        {
+          "name": "Theodora Psaltopoulou",
+          "affil": "Endocrine Unit and Diabetes Centre, Department of Clinical Therapeutics, Alexandra Hospital, School of Medicine, National and Kapodistrian University of Athens, Athens, Greece"
+        },
+        {
+          "name": "Stavroula A Paschou",
+          "affil": "Endocrine Unit and Diabetes Centre, Department of Clinical Therapeutics, Alexandra Hospital, School of Medicine, National and Kapodistrian University of Athens, Athens, Greece"
+        }
+      ]
+    }
+  },
+  "status": "ready"
+}

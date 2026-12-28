@@ -1,27 +1,5 @@
 [
   {
-    "at": "2026-12-13T14:29:08+00:00",
-    "id": "rss:db142e9041199961",
-    "kind": "writer",
-    "score": 6.0,
-    "source": "rss",
-    "author": "Voice of Healthcare",
-    "title": "Jitendra Singh Calls for Action Against India's Obesity Epidemic",
-    "url": "https://vohnetwork.com/news/policy/jitendra-singh-national-effort-india-obesity-epidemic",
-    "why": "writer: Source is only a teaser line; no substantive facts for an article."
-  },
-  {
-    "at": "2026-12-13T20:09:28+00:00",
-    "id": "rss:40fda72bf6b4a35c",
-    "kind": "writer",
-    "score": 6.0,
-    "source": "rss",
-    "author": "Medical Dialogues",
-    "title": "Body Roundness Index Outperforms BMI in Predicting Mortality Risk in MASLD: Study",
-    "url": "https://medicaldialogues.in/gastroenterology/news/body-roundness-index-outperforms-bmi-in-predicting-mortality-risk-in-masld-study-184735",
-    "why": "writer: Only a two-sentence summary; no design, numbers, journal or authors to build an article."
-  },
-  {
     "at": "2026-12-14T05:09:47+00:00",
     "id": "rss:a33941d297fe66b5",
     "kind": "thin",
@@ -1098,5 +1076,27 @@
     "title": "68 deaths reported among GLP-1 users with pancreatitis, analysis finds",
     "url": "https://www.newsnationnow.com/health/weight-loss-ozempic-mounjaro-pancreatitis-deaths/",
     "why": "source too thin (12 words of text)"
+  },
+  {
+    "at": "2026-12-28T05:09:01+00:00",
+    "id": "rss:dd0daa57db1d9502",
+    "kind": "thin",
+    "score": 7.0,
+    "source": "rss",
+    "author": "The Guardian",
+    "title": "Obesity crisis fuelled by food firms’ ‘addictive’ products, UK’s top children’s doctor says",
+    "url": "https://www.theguardian.com/society/2026/dec/28/obesity-crisis-fuelled-addictive-products-childrens-doctor",
+    "why": "source too thin (17 words of text)"
+  },
+  {
+    "at": "2026-12-28T05:09:01+00:00",
+    "id": "rss:cb73f597db3f63d3",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "www.fda.gov.ph",
+    "title": "FDA Advisory No.2026-1971 || Public Health Warning Against the Purchase and Use of the Unregistered Drug Product “M Tirzepatide 30mg + Sterile Multiple Dose Dil",
+    "url": "https://www.fda.gov.ph/fda-advisory-no-2026-1971-public-health-warning-against-the-purchase-and-use-of-the-unregistered-drug-product-m-tirzepatide-30mg-sterile-multiple-dose-diluent-m-bacteriostatic-water-for/",
+    "why": "source too thin (37 words of text)"
   }
 ]
