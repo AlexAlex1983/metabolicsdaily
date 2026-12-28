@@ -1,0 +1,48 @@
+{
+  "slug": "2026-12-28-early-and-late-time-restricted-eating-both-lower-bmi-in-adolescents-wi",
+  "headline": "Early and late time-restricted eating both lower BMI in adolescents with obesity, trial finds",
+  "seo_title": "Early vs late time-restricted eating in teens with obesity",
+  "dek": "A 24-week randomised trial in JAMA Network Open found no significant BMI difference between early and late 8-hour eating windows, though adherence patterns differed.",
+  "body": "A 24-week randomised clinical trial published in JAMA Network Open found that both early and late 8-hour time-restricted eating (TRE) windows improved BMI measures in young people with obesity. The study was led by Alaina Vidmar, MD, of the Keck School of Medicine at the University of Southern California and Children's Hospital Los Angeles, according to MedPage Today.\n\nThe researchers randomised 94 participants aged 12 to 20 years, all with a BMI at or above the 95th percentile, to early TRE (7 a.m. to 3 p.m.) or late TRE (noon to 8 p.m.). Participants ate all their daily calories within the window, without caloric restriction. Adherence was tracked with daily logs and continuous glucose monitoring.\n\nAt week 24, the percentage of the 95th percentile for BMI had fallen by 4.7% in the early group and 2.8% in the late group. The 1.8-percentage-point difference between groups favoured early eating numerically but was not statistically significant (P=0.08). Mean percentage weight change favoured early eating (-0.9% versus +0.9%, P=0.03). Absolute weight change, fat mass, sleep, reported caloric intake and cardiometabolic markers, including HbA1c, insulin resistance, lipids and CGM metrics, did not differ significantly between groups.\n\nRetention was 78.7%, with 74 completers. Late eating met the prespecified feasibility threshold of at least 5 days a week (median 6.0 days), whereas early eating adherence was more variable (median 5.0 days) and often clashed with family dinners and evening social events. Late eating fitted school and social schedules better, though late-night hunger sometimes caused difficulty.\n\n\"It suggests that, for adolescents in this study, an eating schedule that fits their lives may be a practical consideration,\" Vidmar told MedPage Today.",
+  "key_quote": "It suggests that, for adolescents in this study, an eating schedule that fits their lives may be a practical consideration.",
+  "tags": [
+    "obesity",
+    "paediatrics",
+    "nutrition",
+    "trial",
+    "digital-health"
+  ],
+  "people": [
+    "Alaina Vidmar",
+    "Michelle Katzow"
+  ],
+  "for_patients": "",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-28T17:09:02+00:00",
+  "checker": {
+    "pass": true,
+    "issues": [],
+    "note": "patient box removed by fact-check"
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.medpagetoday.com/spotlight/obesity/124429"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:2f159265101d4198",
+    "source": "rss",
+    "url": "https://www.medpagetoday.com/spotlight/obesity/124429",
+    "title": "Early Versus Late Time-Restricted Eating in Teens With Obesity: Does Timing Matter?",
+    "author_name": "MedPage Today",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-28T16:59:52+00:00",
+    "extra": {
+      "feed": "Google News — obesity",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
