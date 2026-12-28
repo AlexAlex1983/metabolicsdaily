@@ -85,5 +85,7 @@
       ]
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-28T06:00:22+00:00",
+  "shared": {}
 }
