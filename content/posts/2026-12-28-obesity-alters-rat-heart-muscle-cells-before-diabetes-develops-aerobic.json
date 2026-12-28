@@ -1,0 +1,50 @@
+{
+  "slug": "2026-12-28-obesity-alters-rat-heart-muscle-cells-before-diabetes-develops-aerobic",
+  "headline": "Obesity alters rat heart muscle cells before diabetes develops; aerobic exercise partly reverses changes",
+  "seo_title": "Obesity alters heart cells before diabetes, rat study",
+  "dek": "Researchers at the Biomedical Research Center SAS report that obesity disrupts calcium release and cell structure in heart muscle cells of female rats without diabetes, and exercise partly reversed this.",
+  "body": "Obesity can affect heart health before a person develops diabetes, according to research by a team at the Institute of Experimental Endocrinology of the Biomedical Research Center of the Slovak Academy of Sciences (BMC SAS). The scientists investigated how excess body weight changes the structure and functioning of heart muscle cells.\n\nThey reported that obesity disrupts the arrangement of tiny structures that ensure the transmission of signals needed for heart muscle contraction. It also reduces the release of calcium, which is essential for contraction, although the cells' ability to contract remained intact.\n\nThe work was carried out in obese female rats that had not developed diabetes. In these animals, aerobic exercise partially restored the proper arrangement of these structures and the release of calcium. The researchers said the findings suggest physical activity can have a beneficial effect on early cellular changes induced by obesity.\n\nThe study, by Novak A and colleagues, is titled \"Obesity-induced changes in ultrastructure and calcium release of female rat cardiomyocytes are partially reversed by aerobic exercise\". It was published in the American Journal of Physiology – Cell Physiology (2026;331(5):C1176-C1188).",
+  "key_quote": "obesity disrupts the arrangement of tiny structures that ensure the transmission of signals necessary for heart muscle contraction",
+  "tags": [
+    "obesity",
+    "cardiometabolic",
+    "diabetes"
+  ],
+  "people": [
+    "Novak A",
+    "Baglaeva I",
+    "Nejati Bervanlou R",
+    "Iaparov B",
+    "Zahradníková A",
+    "Cagalinec M",
+    "Novotová M"
+  ],
+  "for_patients": "In a study of obese female rats without diabetes, obesity changed how heart muscle cells release calcium, and aerobic exercise partly reversed these changes. These are animal findings, not results in people.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-28T14:29:01+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.sav.sk/?lang=en&doc=services-news&source_no=20&news_no=14147"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:b1e6a889758638d4",
+    "source": "rss",
+    "url": "https://www.sav.sk/?lang=en&doc=services-news&source_no=20&news_no=14147",
+    "title": "Obesity alters heart muscle cells even before the onset of diabetes",
+    "author_name": "Slovenská akadémia vied",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-28T11:50:40+00:00",
+    "extra": {
+      "feed": "Google News — obesity",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

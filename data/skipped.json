@@ -1098,5 +1098,38 @@
     "title": "Recurrent hepatic encephalopathy after initiation and rechallenge of GLP-1 Receptor Agonist in a patient with cirrhosis and TIPS",
     "url": "https://www.journal-of-hepatology.eu/article/S0168-8278(26)03167-3/fulltext?rss=yes",
     "why": "writer: Only a letter's opening paragraph; the case findings are absent."
+  },
+  {
+    "at": "2026-12-28T14:28:49+00:00",
+    "id": "rss:0750b754ac656a4a",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "The Guardian",
+    "title": "Weight-loss drugs could slow ageing process, say scientists",
+    "url": "https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists",
+    "why": "source too thin (11 words of text)"
+  },
+  {
+    "at": "2026-12-28T14:28:50+00:00",
+    "id": "rss:4ffaa743fb0e81d3",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "Specialty Pharmacy Continuum",
+    "title": "Federal Drug Pricing Models and Medicare GLP-1 Bridge",
+    "url": "https://www.specialtypharmacycontinuum.com/Operations-and-Management/Article/12-26/Federal-Drug-Pricing-Models-and-Medicare-GLP-1-Bridge/82196",
+    "why": "source too thin (12 words of text)"
+  },
+  {
+    "at": "2026-12-28T14:28:51+00:00",
+    "id": "rss:4c09a679c80ac986",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "Medscape",
+    "title": "Trouble Grasping Health Info Tied to Cirrhosis Complications",
+    "url": "https://www.medscape.com/viewarticle/trouble-grasping-health-info-tied-cirrhosis-complications-2026a1001e4k",
+    "why": "source too thin (9 words of text)"
   }
 ]
