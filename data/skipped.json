@@ -1,38 +1,5 @@
 [
   {
-    "at": "2026-12-14T05:09:47+00:00",
-    "id": "rss:a33941d297fe66b5",
-    "kind": "thin",
-    "score": 6.0,
-    "source": "rss",
-    "author": "News-Medical",
-    "title": "New testosterone metric challenges assumptions about low testosterone in men with obesity",
-    "url": "https://www.news-medical.net/news/20261213/New-testosterone-metric-challenges-assumptions-about-low-testosterone-in-men-with-obesity.aspx",
-    "why": "source too thin (14 words of text)"
-  },
-  {
-    "at": "2026-12-14T08:08:54+00:00",
-    "id": "rss:3d9cda7b8d552067",
-    "kind": "thin",
-    "score": 6.0,
-    "source": "rss",
-    "author": "THEJ.CA",
-    "title": "Israeli Study Links Ozempic And Other GLP-1 Medications To Lower Dementia Risk",
-    "url": "https://thej.ca/2026/12/14/israeli-study-links-ozempic-and-other-glp-1-medications-to-lower-dementia-risk/",
-    "why": "source too thin (15 words of text)"
-  },
-  {
-    "at": "2026-12-14T08:08:56+00:00",
-    "id": "rss:ecbfe8971df63a86",
-    "kind": "writer",
-    "score": 7.0,
-    "source": "rss",
-    "author": "MLex",
-    "title": "Novo Nordisk loses bid to halt Torrent’s semaglutide sales in India",
-    "url": "https://www.mlex.com/mlex/articles/2566418/novo-nordisk-loses-bid-to-halt-torrent-s-semaglutide-sales-in-india",
-    "why": "writer: Only a headline and paywall boilerplate; no article facts available."
-  },
-  {
     "at": "2026-12-14T11:08:47+00:00",
     "id": "rss:5ed43229934db596",
     "kind": "thin",
@@ -1098,5 +1065,38 @@
     "title": "FDA Advisory No.2026-1971 || Public Health Warning Against the Purchase and Use of the Unregistered Drug Product “M Tirzepatide 30mg + Sterile Multiple Dose Dil",
     "url": "https://www.fda.gov.ph/fda-advisory-no-2026-1971-public-health-warning-against-the-purchase-and-use-of-the-unregistered-drug-product-m-tirzepatide-30mg-sterile-multiple-dose-diluent-m-bacteriostatic-water-for/",
     "why": "source too thin (37 words of text)"
+  },
+  {
+    "at": "2026-12-28T08:08:56+00:00",
+    "id": "rss:2cefc161edcca02d",
+    "kind": "thin",
+    "score": 8.0,
+    "source": "rss",
+    "author": "더파마뉴스",
+    "title": "Lilly’s oral obesity drug Foundayo approved in Japan",
+    "url": "https://thepharmanews.net/en/article/rilli-meongneun-bimannyak-paundayo-ilbon-heoga",
+    "why": "source too thin (10 words of text)"
+  },
+  {
+    "at": "2026-12-28T08:08:56+00:00",
+    "id": "rss:dd4ad2dca74311ad",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "Medscape",
+    "title": "Metabolic Health From 20 to 30 Linked to Brain Health at 60",
+    "url": "https://www.medscape.com/viewarticle/having-healthy-brain-60-may-mean-avoiding-chronic-obesity-2026a1001e3h",
+    "why": "source too thin (13 words of text)"
+  },
+  {
+    "at": "2026-12-28T08:08:57+00:00",
+    "id": "rss:085507fd8c94c2e5",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "GeneOnline",
+    "title": "AstraZeneca Bets US$10.1 Billion on Rare Obesity While Ending Volrustomig Cancer Program",
+    "url": "https://www.geneonline.com/astrazeneca-bets-us10-1-billion-on-rare-obesity-while-ending-volrustomig-cancer-program/",
+    "why": "source too thin (15 words of text)"
   }
 ]
