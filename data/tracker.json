@@ -709,5 +709,17 @@
     "date_basis": "event",
     "v": 1,
     "at": "2026-12-28T08:00:20+00:00"
+  },
+  "2026-12-28-novo-nordisk-asks-us-trade-body-to-block-imports-of-semaglutide-produc": {
+    "kind": "policy",
+    "body": "US International Trade Commission",
+    "subject": "",
+    "condition": "",
+    "country": "United States",
+    "outcome": "other",
+    "date": "2026-12-18",
+    "date_basis": "event",
+    "v": 1,
+    "at": "2026-12-28T09:00:25+00:00"
   }
 }
