@@ -1,0 +1,74 @@
+{
+  "slug": "2026-12-28-full-cgm-reimbursement-linked-to-hba1c-fall-in-children-with-type-1-di",
+  "headline": "Full CGM reimbursement linked to HbA1c fall in children with type 1 diabetes in financial hardship",
+  "seo_title": "CGM reimbursement and HbA1c in children with type 1 diabetes",
+  "dek": "A real-world cohort study found HbA1c fell only among reimbursed continuous CGM users, though gaps between access groups persisted at one year.",
+  "body": "Full reimbursement of continuous glucose monitoring (CGM) was associated with a reduction in HbA1c among children with type 1 diabetes from families in severe financial hardship, according to a real-world cohort study published in Diabetic Medicine.\n\nThe researchers, led by Aylin Gunay, Nihal Bekar and Ceylan Ates, examined children followed at a tertiary paediatric diabetes centre between 2021 and 2024. Access to CGM remains unequal where reimbursement is limited, and intermittent use is often adopted as a cost-saving strategy. Children were classified as reimbursed continuous users (Group 1), self-funded intermittent users (Group 2) or self-funded continuous users (Group 3). The policy studied provides full reimbursement to children from families in severe financial hardship.\n\nOf 207 children screened, 111 were included (46, 28 and 37 in Groups 1, 2 and 3). Baseline HbA1c was highest in Group 1, at a median of 78 mmol/mol (9.3%). At one year, HbA1c remained highest in Group 1 (69 mmol/mol, 8.5%) and lowest in Group 3 (54 mmol/mol, 7.1%), and this persisted after adjustment for baseline HbA1c.\n\nA significant reduction in HbA1c occurred only in Group 1 (-7 mmol/mol, or -0.6%), although the change did not differ significantly between groups (p = 0.09). Group 2 had lower HbA1c than Group 1, but showed no significant difference in time above range level 2 (TAR-2) and had higher time below range at levels 1 and 2 (TBR-1 and TBR-2).\n\nThe authors concluded that differences between access groups persisted, and that the findings in intermittent users highlight the importance of assessing CGM-derived metrics alongside HbA1c.",
+  "key_quote": "Findings in intermittent users highlight the importance of assessing CGM-derived metrics alongside HbA1c.",
+  "tags": [
+    "type-1",
+    "paediatrics",
+    "digital-health",
+    "access",
+    "policy"
+  ],
+  "people": [
+    "Aylin Gunay",
+    "Nihal Bekar",
+    "Ceylan Ates"
+  ],
+  "for_patients": "In a study of children with type 1 diabetes, those whose glucose sensors were fully paid for due to severe family hardship had a fall in average blood glucose (HbA1c) after one year. Gaps remained between groups, and children using sensors only intermittently had more low glucose readings.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-28T11:09:27+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43244162/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43244162",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43244162/",
+    "title": "Accessibility and reimbursement status of continuous glucose monitoring on glycaemic outcomes in children with type 1 diabetes: A real-world cohort study.",
+    "author_name": "Aylin Gunay, Nihal Bekar, Ceylan Ates et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-27T00:00:00+00:00",
+    "extra": {
+      "journal": "Diabetic medicine : a journal of the British Diabetic Association",
+      "doi": "10.1111/dme.70566",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Aylin Gunay",
+      "authors": [
+        {
+          "name": "Aylin Gunay",
+          "affil": "Department of Paediatric Endocrinology and Diabetes, School of Medicine, Marmara University, Istanbul, Turkiye"
+        },
+        {
+          "name": "Nihal Bekar",
+          "affil": "Department of Paediatric Endocrinology and Diabetes, School of Medicine, Marmara University, Istanbul, Turkiye"
+        },
+        {
+          "name": "Ceylan Ates",
+          "affil": "Department of Paediatric Endocrinology and Diabetes, School of Medicine, Marmara University, Istanbul, Turkiye"
+        },
+        {
+          "name": "Abdullah Bereket",
+          "affil": "Department of Paediatric Endocrinology and Diabetes, School of Medicine, Marmara University, Istanbul, Turkiye"
+        },
+        {
+          "name": "Belma Haliloglu",
+          "affil": "Department of Paediatric Endocrinology and Diabetes, School of Medicine, Marmara University, Istanbul, Turkiye"
+        }
+      ]
+    }
+  },
+  "status": "ready"
+}

@@ -1,0 +1,97 @@
+{
+  "slug": "2026-12-28-uk-parents-view-general-population-screening-for-childhood-type-1-diab",
+  "headline": "UK parents view general population screening for childhood type 1 diabetes positively, interview study finds",
+  "seo_title": "Parents back childhood type 1 diabetes screening: ELSA",
+  "dek": "Interviews with 122 parents in the ELSA programme found positive attitudes and high acceptability, though some screen-negative parents misread low risk as no risk.",
+  "body": "Parents who took part in a UK general population screening programme for paediatric type 1 diabetes viewed it positively, according to a qualitative study published in Diabetic Medicine.\n\nThe researchers, led by Lauren M Quinn, interviewed parents after their participation in the EarLy Surveillance for Autoimmune diabetes (ELSA) research programme. Purposive sampling was used to include under-represented groups, including ethnic minorities and families without a family history of type 1 diabetes. Decliners were also interviewed. The team carried out a framework analysis informed by the Theoretical Framework of Acceptability (TFA).\n\nIn total, 122 parents were interviewed: 61 with a screen-negative child and 57 with a screen-positive child. Four were decliners. The findings aligned with all seven TFA constructs. Parents who opted in considered screening worthwhile, and the programme came highly recommended.\n\nThe test, when done by the parent at home, was described as convenient and manageable but more difficult than expected. Home testing was preferred, though community testing by a healthcare provider was considered beneficial for families lacking experience or confidence.\n\nA screen-negative result brought reassurance with minimal burden. A screen-positive result generated anxiety, followed by coming to terms with it and appreciating the opportunity gains over the costs. Screen-positive parents understood their results, whereas some screen-negative parents could misconstrue low risk as no risk. Among the four decliners, the perceived benefits and lack of treatment did not justify screening.\n\nThe authors concluded that the study shows a positive attitude, high procedural acceptability and clear opportunity gains from population-level type 1 diabetes screening in the UK.",
+  "key_quote": "A screen-positive result generated anxiety, followed by coming to terms and appreciating the opportunity gains over the costs.",
+  "tags": [
+    "type-1",
+    "screening",
+    "paediatrics",
+    "diabetes"
+  ],
+  "people": [
+    "Lauren M Quinn",
+    "Josephine Elliott",
+    "Olga Boiko"
+  ],
+  "for_patients": "In interviews with 122 parents, most who took part in a UK screening programme for type 1 diabetes in children found it worthwhile. A positive result caused anxiety at first, and some parents with a negative result wrongly took low risk to mean no risk.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-28T11:09:39+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43244104/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43244104",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43244104/",
+    "title": "Acceptability of general population screening for paediatric type 1 diabetes-The EarLy Surveillance for autoimmune diabetes (ELSA) study.",
+    "author_name": "Lauren M Quinn, Josephine Elliott, Olga Boiko et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-27T00:00:00+00:00",
+    "extra": {
+      "journal": "Diabetic medicine : a journal of the British Diabetic Association",
+      "doi": "10.1111/dme.70556",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Lauren M Quinn",
+      "authors": [
+        {
+          "name": "Lauren M Quinn",
+          "affil": "Department of Immunology and Immunotherapy, College of Medicine and Health, University of Birmingham, Birmingham, UK"
+        },
+        {
+          "name": "Josephine Elliott",
+          "affil": "Department of Cancer and Genomic Medicine, University of Birmingham, Birmingham, UK"
+        },
+        {
+          "name": "Olga Boiko",
+          "affil": "Department of Applied Health Sciences, College of Medicine and Health, University of Birmingham, Birmingham, UK"
+        },
+        {
+          "name": "Fatima Zakia",
+          "affil": "Community Connexions, Birmingham Community Healthcare NHS Foundation Trust, Birmingham, UK"
+        },
+        {
+          "name": "Matthew J Randell",
+          "affil": "Warwick Applied Health, Warwick Medical School, Warwick, UK"
+        },
+        {
+          "name": "Theodora Papanikolaou",
+          "affil": "Department of Immunology and Immunotherapy, College of Medicine and Health, University of Birmingham, Birmingham, UK"
+        },
+        {
+          "name": "Renuka P Dias",
+          "affil": "Department of Applied Health Sciences, College of Medicine and Health, University of Birmingham, Birmingham, UK"
+        },
+        {
+          "name": "Felicity K Boardman",
+          "affil": "Warwick Applied Health, Warwick Medical School, Warwick, UK"
+        },
+        {
+          "name": "Ian J Litchfield",
+          "affil": "Department of Applied Health Sciences, College of Medicine and Health, University of Birmingham, Birmingham, UK"
+        },
+        {
+          "name": "Sheila M Greenfield",
+          "affil": "Department of Applied Health Sciences, College of Medicine and Health, University of Birmingham, Birmingham, UK"
+        },
+        {
+          "name": "Parth Narendran",
+          "affil": "Department of Immunology and Immunotherapy, College of Medicine and Health, University of Birmingham, Birmingham, UK"
+        }
+      ]
+    }
+  },
+  "status": "ready"
+}

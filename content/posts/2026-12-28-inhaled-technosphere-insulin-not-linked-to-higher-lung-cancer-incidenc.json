@@ -1,0 +1,68 @@
+{
+  "slug": "2026-12-28-inhaled-technosphere-insulin-not-linked-to-higher-lung-cancer-incidenc",
+  "headline": "Inhaled Technosphere insulin not linked to higher lung cancer incidence in type 2 diabetes cohort",
+  "seo_title": "Inhaled insulin (Afrezza) and lung cancer risk in type 2 diabetes",
+  "dek": "A retrospective US study of more than 7.4 million adults with type 2 diabetes found lower lung cancer incidence among Afrezza users, though the authors say definitive conclusions are not possible.",
+  "body": "A retrospective cohort study has found no sign of increased primary lung cancer risk among adults with type 2 diabetes using inhaled Technosphere insulin (TI; Afrezza). The work was published in Diabetes Technology & Therapeutics.\n\nThe researchers used an integrated US database of adjudicated medical and pharmacy claims linked to electronic medical records. Adults with type 2 diabetes identified between 1 January 2018 and 28 February 2025 were assigned to mutually exclusive treatment cohorts. The primary outcome was incident primary lung cancer. Multivariable Cox models and logistic regression were adjusted for demographics, smoking, comorbidity burden, diabetes complications and lung cancer risk factors.\n\nOf 7,494,072 eligible adults, 2,056 received TI. Incidence of newly diagnosed primary lung cancer was 1.46 per 1,000 person-years (0.70-2.68) among TI users, against 4.10 (4.02-4.19) among patients receiving injected rapid- or ultra-rapid-acting insulin. The adjusted hazard ratio versus injected insulin was 0.44 (95% CI 0.22-0.88). Compared with untreated patients, the adjusted hazard ratio was 0.34 (95% CI 0.17-0.68; P = 0.002). Across progressively adjusted logistic regression models, cumulative TI exposure was not associated with lung cancer risk (odds ratios about 1.0; all P > 0.05).\n\nThe authors concluded that TI exposure was not associated with an increased observed risk of newly diagnosed primary lung cancer compared with injected rapid-acting insulin. They cautioned that residual confounding, especially unaccounted lung cancer risk from obesity, together with limited TI exposure and follow-up, precludes definitive conclusions about long-term risk.",
+  "key_quote": "TI exposure was not associated with an increased observed risk of newly diagnosed primary lung cancer compared with injected rapid-/ultra-rapid-acting insulin",
+  "tags": [
+    "type-2",
+    "diabetes",
+    "therapeutics"
+  ],
+  "people": [
+    "Joseph R Singer",
+    "Karen Jaffe",
+    "Joseph Sylvan"
+  ],
+  "for_patients": "A large US records study found no higher rate of new lung cancer in adults with type 2 diabetes who used inhaled insulin (Afrezza) than in those using injected mealtime insulin. The authors say longer follow-up is needed to be sure.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-28T11:09:15+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43244294/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43244294",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43244294/",
+    "title": "Assessment of the Incidence of Post-Exposure Primary Lung Cancer in Adults with Type 2 Diabetes Mellitus Treated with Technosphere Insulin (Afrezza): A Real-World Evidence Study.",
+    "author_name": "Joseph R Singer, Karen Jaffe, Joseph Sylvan et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-27T00:00:00+00:00",
+    "extra": {
+      "journal": "Diabetes technology & therapeutics",
+      "doi": "10.1177/15209156261518881",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Joseph R Singer",
+      "authors": [
+        {
+          "name": "Joseph R Singer",
+          "affil": "RWE Clinical Informatics LLC, Parkland, Florida, USA"
+        },
+        {
+          "name": "Karen Jaffe",
+          "affil": "MannKind Corporation, Westlake Village, California, USA"
+        },
+        {
+          "name": "Joseph Sylvan",
+          "affil": "MannKind Corporation, Westlake Village, California, USA"
+        },
+        {
+          "name": "Kevin Kaiserman",
+          "affil": "MannKind Corporation, Westlake Village, California, USA"
+        }
+      ]
+    }
+  },
+  "status": "ready"
+}

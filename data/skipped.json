@@ -1,27 +1,5 @@
 [
   {
-    "at": "2026-12-14T11:08:47+00:00",
-    "id": "rss:5ed43229934db596",
-    "kind": "thin",
-    "score": 7.0,
-    "source": "rss",
-    "author": "Modern Healthcare",
-    "title": "Why the government’s CGM proposal fell short of the industry’s hopes",
-    "url": "https://www.modernhealthcare.com/medical-devices/mh-government-cgm-proposal-explained-cms/",
-    "why": "source too thin (15 words of text)"
-  },
-  {
-    "at": "2026-12-14T11:08:49+00:00",
-    "id": "rss:120c94bd5ae1de09",
-    "kind": "thin",
-    "score": 6.0,
-    "source": "rss",
-    "author": "Journal of Hepatology (2026)",
-    "title": "Data inconsistencies and competing-risk bias undermine the conclusions on cardiometabolic risk in heavy drinkers",
-    "url": "https://www.journal-of-hepatology.eu/article/S0168-8278(26)02929-6/fulltext?rss=yes",
-    "why": "source too thin (47 words of text)"
-  },
-  {
     "at": "2026-12-14T14:29:14+00:00",
     "id": "rss:485e51ae8b1e0408",
     "kind": "thin",
@@ -1098,5 +1076,27 @@
     "title": "AstraZeneca Bets US$10.1 Billion on Rare Obesity While Ending Volrustomig Cancer Program",
     "url": "https://www.geneonline.com/astrazeneca-bets-us10-1-billion-on-rare-obesity-while-ending-volrustomig-cancer-program/",
     "why": "source too thin (15 words of text)"
+  },
+  {
+    "at": "2026-12-28T11:08:54+00:00",
+    "id": "rss:16dec9196439a523",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "Kunio Miyake, Sanae Otawa, Megumi Kushima et al.",
+    "title": "Mother–Child Correlations of Obesity‐Associated Gut Microbial Taxa in Relation to Childhood Overweight and Obesity",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1002/oby.70366?af=R",
+    "why": "source too thin (2 words of text)"
+  },
+  {
+    "at": "2026-12-28T11:09:43+00:00",
+    "id": "rss:dc00bfa067de3472",
+    "kind": "writer",
+    "score": 6.0,
+    "source": "rss",
+    "author": "Journal of Hepatology (2026)",
+    "title": "Recurrent hepatic encephalopathy after initiation and rechallenge of GLP-1 Receptor Agonist in a patient with cirrhosis and TIPS",
+    "url": "https://www.journal-of-hepatology.eu/article/S0168-8278(26)03167-3/fulltext?rss=yes",
+    "why": "writer: Only a letter's opening paragraph; the case findings are absent."
   }
 ]

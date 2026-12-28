@@ -1,0 +1,48 @@
+{
+  "slug": "2026-12-28-hospital-care-for-alcohol-related-cirrhosis-in-over-60s-in-england-up",
+  "headline": "Hospital care for alcohol-related cirrhosis in over-60s in England up by over a third since 2019-20",
+  "seo_title": "Alcohol-related cirrhosis care up by a third in over-60s",
+  "dek": "NHS England figures show episodes of hospital care for alcoholic liver cirrhosis among people aged 60 to 79 rose from 9,167 to 12,395 between 2019-20 and 2025-26.",
+  "body": "The number of people over 60 in England needing hospital care for serious alcohol-related liver disease has risen by more than a third since before the Covid pandemic, according to new NHS England analysis.\n\nThe figures show 12,395 episodes of hospital care for alcoholic liver cirrhosis among people aged 60 to 79 in 2025-26, up from 9,167 in 2019-20. Among those aged 75 to 79, episodes rose by 50%, from 926 to 1,387 over six years. NHS England says admissions across all conditions in the 60 to 79 age group have risen by around 15% since 2019-20, so the increase for alcohol-related liver disease was more than double that.\n\nNHS national cancer director Prof Peter Johnson said the data related to a generation that \"grew up when alcohol was more freely available and awareness of its long-term harms was much lower\". He said doctors can now identify serious liver damage earlier through \"quick and painless liver scans\", often before symptoms appear. The NHS notes that cirrhosis can develop without obvious symptoms.\n\nThe latest Health Survey for England shows 29% of people aged 65 to 74 drink more than the recommended maximum of 14 units a week, compared with 14% of those aged 25 to 34.\n\nThe NHS has 47 specialist alcohol care teams in hospitals in England. It says more than 160,000 people have had a liver scan through its community screening programme, with around 12,800 referred for further liver cancer checks.\n\nThe Portman Group, which represents the alcohol industry, welcomed the specialist teams but called for more targeted measures, including accessible treatment. Dr Richard Piper of Alcohol Change UK called for action on alcohol pricing, marketing, availability and labelling.",
+  "key_quote": "grew up when alcohol was more freely available and awareness of its long-term harms was much lower",
+  "tags": [
+    "liver",
+    "cirrhosis",
+    "screening",
+    "policy"
+  ],
+  "people": [
+    "Peter Johnson",
+    "Fari Ahmad",
+    "Matt Lambert",
+    "Richard Piper"
+  ],
+  "for_patients": "NHS figures show more people aged 60 to 79 in England are needing hospital care for cirrhosis caused by alcohol. The NHS says cirrhosis can develop without obvious symptoms, and liver scans can often detect serious damage before symptoms appear.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-28T11:09:57+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.bbc.com/news/articles/ckgee7gjp3j9o"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:ca68f42290be2850",
+    "source": "rss",
+    "url": "https://www.bbc.com/news/articles/ckgee7gjp3j9o",
+    "title": "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care",
+    "author_name": "BBC",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-28T09:09:15+00:00",
+    "extra": {
+      "feed": "Google News — liver disease",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
