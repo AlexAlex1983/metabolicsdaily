@@ -721,5 +721,17 @@
     "date_basis": "event",
     "v": 1,
     "at": "2026-12-28T09:00:25+00:00"
+  },
+  "2026-12-29-brazil-s-anvisa-registers-once-weekly-insulin-onswick-for-adults-with": {
+    "kind": "approval",
+    "body": "Anvisa",
+    "subject": "",
+    "condition": "type 2 diabetes",
+    "country": "Brazil",
+    "outcome": "approved",
+    "date": "2026-12-22",
+    "date_basis": "event",
+    "v": 1,
+    "at": "2026-12-29T09:00:23+00:00"
   }
 }
