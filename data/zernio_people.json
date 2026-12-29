@@ -256,5 +256,11 @@
   "urn:li:person:H_GXN7xLwr": {
     "linkedin_name": "Alaina Vidmar, MD",
     "affils": []
+  },
+  "urn:li:person:r-HQ5FEgtc": {
+    "linkedin_name": "Hila Zelicha",
+    "affils": [
+      "Division of Clinical Nutrition, UCLA School of Medicine, USA"
+    ]
   }
 }
