@@ -1,0 +1,94 @@
+{
+  "slug": "2026-12-29-bariatric-surgery-gave-greatest-weight-loss-after-semaglutide-or-tirze",
+  "headline": "Bariatric surgery gave greatest weight loss after semaglutide or tirzepatide in Cleveland Clinic emulation study",
+  "seo_title": "Obesity treatment after semaglutide or tirzepatide: study",
+  "dek": "A target trial emulation of 20,486 patients found metabolic and bariatric surgery produced the largest two-year weight reduction, while discontinuing treatment produced the smallest.",
+  "body": "Researchers compared options for patients after initial obesity treatment with semaglutide or tirzepatide, using a target trial emulation of Cleveland Clinic electronic health records from Ohio and Florida, linked to pharmacy dispensation data. The study, published in EClinicalMedicine, covered January 2021 to December 2025.\n\nThe analysis included 20,486 patients (mean age 56.7 years; 63.0% female; mean BMI 38.0). Strategies were continuing the original medication, switching between semaglutide and tirzepatide, switching to another obesity medication, undergoing metabolic and bariatric surgery, or discontinuing, defined as a supply gap of more than 90 days. Outcomes were changes in body weight, HbA1c in patients with type 2 diabetes, and systolic blood pressure in patients with hypertension, measured from the initial fill to one and two years after enrolment.\n\nIn the per-protocol analysis, weight change from the initial fill to two years was -10.9% with continued original medication, -16.0% with switching between semaglutide and tirzepatide, -8.2% with switching to another obesity medication, -28.2% with surgery and -4.0% with discontinuation.\n\nAmong 15,154 patients who started on semaglutide, switching to tirzepatide produced greater weight reduction than continuing semaglutide, a difference of 3.0 kg (95% CI 1.2-5.0). Among 5,332 patients who started on tirzepatide, continuing produced greater weight loss than switching to semaglutide, a difference of 4.5 kg (95% CI 0.1-7.3). Changes in HbA1c and systolic blood pressure largely followed the same pattern.\n\nThe authors said the findings highlight the importance of continued obesity management and warrant further investigation in diverse populations and real-world clinical settings. The work was funded by Cleveland Clinic Mandel Accelerator Grants.",
+  "key_quote": "Our findings highlight the importance of continued obesity management and warrant further investigation in diverse populations and real-world clinical settings.",
+  "tags": [
+    "obesity",
+    "glp-1",
+    "type-2",
+    "therapeutics",
+    "trial"
+  ],
+  "people": [
+    "Hamlet Gasoyan",
+    "Christopher B Boyer",
+    "Rebecca Isakoff"
+  ],
+  "for_patients": "A large study of patients who started semaglutide or tirzepatide found that those who continued treatment, switched between the two, or had weight-loss surgery lost more weight over two years than those who stopped. It was observational, so it cannot prove cause.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-29T05:53:14+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43249908/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43249908",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43249908/",
+    "title": "Comparative effectiveness of obesity treatments after initial therapy with semaglutide or tirzepatide: a target trial emulation using data from Cleveland Clinic electronic health records.",
+    "author_name": "Hamlet Gasoyan, Christopher B Boyer, Rebecca Isakoff et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-14T00:00:00+00:00",
+    "extra": {
+      "journal": "EClinicalMedicine",
+      "doi": "10.1016/j.eclinm.2026.104321",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Hamlet Gasoyan",
+      "authors": [
+        {
+          "name": "Hamlet Gasoyan",
+          "affil": "Center for Value-based Care Research, Department of Internal Medicine and Geriatrics, Primary Care Institute, Cleveland Clinic, Cleveland, OH USA"
+        },
+        {
+          "name": "Christopher B Boyer",
+          "affil": "Department of Quantitative Health Sciences, Cleveland Clinic, Cleveland, OH, USA"
+        },
+        {
+          "name": "Rebecca Isakoff",
+          "affil": "Department of Quantitative Health Sciences, Cleveland Clinic, Cleveland, OH, USA"
+        },
+        {
+          "name": "Nicholas J Casacchia",
+          "affil": "Center for Value-based Care Research, Department of Internal Medicine and Geriatrics, Primary Care Institute, Cleveland Clinic, Cleveland, OH USA"
+        },
+        {
+          "name": "Marcio L Griebeler",
+          "affil": "Endocrinology and Metabolism Department, Medical Specialty Institute, Cleveland Clinic, Cleveland, OH, USA"
+        },
+        {
+          "name": "W Scott Butsch",
+          "affil": "Bariatric Metabolic Interdisciplinary Surgery Program, Department of Surgery, Cleveland Clinic, Cleveland, OH, USA"
+        },
+        {
+          "name": "Phuc Le",
+          "affil": "Center for Value-based Care Research, Department of Internal Medicine and Geriatrics, Primary Care Institute, Cleveland Clinic, Cleveland, OH USA"
+        },
+        {
+          "name": "Bartolome Burguera",
+          "affil": "Endocrinology and Metabolism Department, Medical Specialty Institute, Cleveland Clinic, Cleveland, OH, USA"
+        },
+        {
+          "name": "Ali Aminian",
+          "affil": "Bariatric Metabolic Interdisciplinary Surgery Program, Department of Surgery, Cleveland Clinic, Cleveland, OH, USA"
+        },
+        {
+          "name": "Michael B Rothberg",
+          "affil": "Center for Value-based Care Research, Department of Internal Medicine and Geriatrics, Primary Care Institute, Cleveland Clinic, Cleveland, OH USA"
+        }
+      ]
+    }
+  },
+  "status": "ready"
+}

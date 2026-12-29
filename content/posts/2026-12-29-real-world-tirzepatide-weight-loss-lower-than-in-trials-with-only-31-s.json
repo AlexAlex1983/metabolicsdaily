@@ -1,0 +1,70 @@
+{
+  "slug": "2026-12-29-real-world-tirzepatide-weight-loss-lower-than-in-trials-with-only-31-s",
+  "headline": "Real-world tirzepatide weight loss lower than in trials, with only 31% still on treatment at one year",
+  "seo_title": "Tirzepatide real-world weight loss and persistence",
+  "dek": "A cohort study of 135,072 adults across six University of California health systems found mean weight loss of 8.0% at 52 weeks and limited long-term persistence.",
+  "body": "Weight loss with tirzepatide in routine clinical practice was lower than the efficacy reported in pivotal trials, and long-term treatment persistence was limited, according to a retrospective cohort study in EClinicalMedicine.\n\nThe researchers, led by Edward H Livingston, Hila Zelicha and Zhaoping Li, used electronic health records from six University of California health systems in the University of California Data Discovery Platform. They included 135,072 adults who started tirzepatide between May 2022 and 31 March 2026. Of these, 89,040 (65.9%) had post-initiation weight measurements, and 70,858 had a baseline weight measurement within 90 days before initiation.\n\nMean total body weight loss was 8.0% at 52 weeks, 9.3% at 78 weeks and 9.8% at 104 weeks. Kaplan-Meier treatment persistence was 56.0% at six months, 31.1% at 52 weeks, 17.0% at 78 weeks and 10.4% at 104 weeks. Among 118,940 adults with ascertainable six-month outcomes, 54,373 discontinued and 64,567 persisted.\n\nType 2 diabetes was present in 39,969 adults (29.6%) and was associated with less 12-month weight loss (6.3% versus 9.4% without diabetes). Prior GLP-1 receptor agonist exposure, present in 55,041 adults (40.7%), was associated with lower odds of six-month discontinuation (adjusted odds ratio 0.780, 95% CI 0.758-0.802).\n\nThe authors wrote that differences in patient characteristics, prior GLP-1 exposure, persistence and dose escalation may contribute to the gap between efficacy and effectiveness. The study was funded by UCLA Department of Surgery Research Funds.",
+  "key_quote": "Tirzepatide-associated weight loss in routine clinical practice was lower than efficacy reported in pivotal trials.",
+  "tags": [
+    "glp-1",
+    "obesity",
+    "type-2",
+    "therapeutics",
+    "digital-health"
+  ],
+  "people": [
+    "Edward H Livingston",
+    "Hila Zelicha",
+    "Zhaoping Li"
+  ],
+  "for_patients": "In a large study of people prescribed tirzepatide in routine care, average weight loss was lower than in clinical trials, and many people stopped treatment within the first year. People with type 2 diabetes lost less weight on average.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-29T05:52:40+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43249973/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43249973",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43249973/",
+    "title": "Real-world effectiveness and treatment persistence with tirzepatide: a multicenter electronic health record cohort study.",
+    "author_name": "Edward H Livingston, Hila Zelicha, Zhaoping Li et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "extra": {
+      "journal": "EClinicalMedicine",
+      "doi": "10.1016/j.eclinm.2026.104355",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Edward H Livingston",
+      "authors": [
+        {
+          "name": "Edward H Livingston",
+          "affil": "Department of Surgery, UCLA School of Medicine, USA"
+        },
+        {
+          "name": "Hila Zelicha",
+          "affil": "Division of Clinical Nutrition, UCLA School of Medicine, USA"
+        },
+        {
+          "name": "Zhaoping Li",
+          "affil": "Division of Clinical Nutrition, UCLA School of Medicine, USA"
+        },
+        {
+          "name": "Matthew L Maciejewski",
+          "affil": "Department of Population Health Sciences, Duke University, USA"
+        }
+      ]
+    }
+  },
+  "status": "ready"
+}

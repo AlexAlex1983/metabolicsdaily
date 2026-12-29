@@ -1,0 +1,68 @@
+{
+  "slug": "2026-12-29-scoping-review-cgm-in-diabetes-and-ckd-detects-hidden-hypoglycaemia-bu",
+  "headline": "Scoping review: CGM in diabetes and CKD detects hidden hypoglycaemia, but outcome evidence is thin",
+  "seo_title": "CGM in diabetes and CKD: scoping review finds evidence gaps",
+  "dek": "A scoping review of 89 reports found continuous glucose monitoring picks up hypoglycaemia missed by other methods in CKD, but benefits on patient-important outcomes remain uncertain.",
+  "body": "A scoping review in Frontiers in Endocrinology has mapped the evidence on continuous glucose monitoring (CGM) in adults with diabetes across the chronic kidney disease (CKD) continuum. The authors note that glycated haemoglobin (HbA1c) may not accurately reflect actual glycaemic exposure in CKD.\n\nThe team followed Joanna Briggs Institute methodology and the PRISMA Extension for Scoping Reviews. They searched PubMed/MEDLINE, Embase, the Cochrane Library and ClinicalTrials.gov for records from January 2011 to August 2026. Eligible studies covered adults with diabetes and non-dialysis CKD, haemodialysis, peritoneal dialysis or kidney transplantation. The review identified 89 reports from 76 independent cohorts, plus 9 guidelines or consensus statements.\n\nThe evidence was mainly observational and concentrated in haemodialysis. Four randomised controlled trials were found, and evidence in peritoneal dialysis and transplantation was scarce. Mean absolute relative differences, a measure of sensor accuracy, ranged from 8.1% to 29.0% and varied with device, reference method and dialysis context. Accuracy in the hypoglycaemic range was reported in only 8 of 23 accuracy reports.\n\nCGM detected asymptomatic, nocturnal and dialysis-associated hypoglycaemia that symptoms or intermittent testing had not identified. However, few reports addressed clinically meaningful outcomes, and the randomised trial in haemodialysis did not meet its primary hypoglycaemia endpoint. Time in range varied substantially by population and setting, and differences between the glucose management indicator and laboratory HbA1c varied in size and direction.\n\nGuidelines increasingly recommend CGM when HbA1c is unreliable or hypoglycaemia risk is high. According to the review, no finalised document sets CGM targets by CKD stage, dialysis modality or transplant status. The authors list priorities: accuracy validation in the hypoglycaemic range and during dialysis, standardised metric reporting, and randomised trials with patient-important outcomes.",
+  "key_quote": "CGM detected asymptomatic, nocturnal, and dialysis-associated hypoglycemia not identified by symptoms or intermittent testing",
+  "tags": [
+    "diabetes",
+    "ckd",
+    "dialysis",
+    "transplant",
+    "digital-health"
+  ],
+  "people": [
+    "Su Hyun Kim",
+    "Hee Jun Kim",
+    "Hyun Min Kim"
+  ],
+  "for_patients": "A review of existing studies found that continuous glucose monitors can pick up low blood sugar in people with diabetes and kidney disease that symptoms or finger-prick tests miss. It is still unclear whether this improves health outcomes, and kidney-specific glucose targets have not been set.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-29T05:52:52+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43246824/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43246824",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43246824/",
+    "title": "Continuous glucose monitoring for diabetes management across the chronic kidney disease continuum: a scoping review.",
+    "author_name": "Su Hyun Kim, Hee Jun Kim, Hyun Min Kim",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-11T00:00:00+00:00",
+    "extra": {
+      "journal": "Frontiers in endocrinology",
+      "doi": "10.3389/fendo.2026.1992150",
+      "pub_types": [
+        "Journal Article",
+        "Scoping Review",
+        "Systematic Review"
+      ],
+      "first_author": "Su Hyun Kim",
+      "authors": [
+        {
+          "name": "Su Hyun Kim",
+          "affil": "Department of Internal Medicine, Chung-Ang University Gwangmyeong Hospital, Chung-Ang University College of Medicine, Gwangmyeong, Republic of Korea"
+        },
+        {
+          "name": "Hee Jun Kim",
+          "affil": "Department of Internal Medicine, Chung-Ang University College of Medicine, Seoul, Republic of Korea"
+        },
+        {
+          "name": "Hyun Min Kim",
+          "affil": "Department of Internal Medicine, Chung-Ang University College of Medicine, Seoul, Republic of Korea"
+        }
+      ]
+    }
+  },
+  "status": "ready"
+}

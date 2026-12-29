@@ -1,0 +1,93 @@
+{
+  "slug": "2026-12-29-glp-1-therapies-and-lean-mass-in-type-2-diabetes-meta-analysis-finds-u",
+  "headline": "GLP-1 therapies and lean mass in type 2 diabetes: meta-analysis finds uncertain effect, very low certainty evidence",
+  "seo_title": "GLP-1 therapies and lean mass in type 2 diabetes: meta-analysis",
+  "dek": "A meta-analysis of randomised trials found lower lean mass with GLP-1-based therapy in point estimates, but confidence intervals included no difference and the evidence was of very low certainty.",
+  "body": "A systematic review and meta-analysis published in Frontiers in endocrinology has examined how GLP-1-based therapies affect whole-body lean soft-tissue mass, measured by dual-energy X-ray absorptiometry (DXA), in adults with type 2 diabetes. According to the authors, led by Zhi Chen, Jiaojiao Shi and Jinya Chen, the effect had remained uncertain.\n\nThe team searched four databases through 9 September 2026 and included 12 trials from 11 reports. Comparisons with placebo or matched lifestyle intervention were the primary analyses, while comparisons with non-GLP-1 active controls were analysed separately. Five trials informed each primary comparison.\n\nIn the primary comparison, the mean difference in lean mass was -1.32 kg (95% CI -3.74 to 1.10; I² = 77%). The body-weight mean difference was -2.31 kg (95% CI -9.90 to 5.27; I² = 92%). Against active controls, the lean-mass mean difference was -0.51 kg (95% CI -1.30 to 0.29; four trials), and the body-weight mean difference was -3.06 kg (95% CI -12.05 to 5.93; three trials).\n\nCertainty of evidence was very low for both primary comparisons and for active-control body weight, and low for active-control lean mass. Three trials with uncertain adjusted contrast variances contributed only to approximate sensitivity analyses.\n\nThe authors concluded that point estimates indicated lower lean mass with GLP-1-based therapy, although the confidence intervals included no difference and higher lean mass. They said the magnitude and clinical importance of the effect remain uncertain, and that strength and physical performance should be assessed alongside body composition to clarify its consequences. The review is registered in PROSPERO (CRD420261355100).",
+  "key_quote": "Point estimates indicated lower lean mass with GLP-1-based therapy, although CIs included no difference and higher lean mass.",
+  "tags": [
+    "type-2",
+    "diabetes",
+    "glp-1",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [
+    "Zhi Chen",
+    "Jiaojiao Shi",
+    "Jinya Chen"
+  ],
+  "for_patients": "",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-29T05:53:03+00:00",
+  "checker": {
+    "pass": true,
+    "issues": [],
+    "note": "patient box removed by fact-check"
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43246387/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43246387",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43246387/",
+    "title": "Effects of GLP-1-based therapies on DXA-measured whole-body lean mass in adults with type 2 diabetes: a systematic review and meta-analysis of randomized trials.",
+    "author_name": "Zhi Chen, Jiaojiao Shi, Jinya Chen et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-11T00:00:00+00:00",
+    "extra": {
+      "journal": "Frontiers in endocrinology",
+      "doi": "10.3389/fendo.2026.2016926",
+      "pub_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis"
+      ],
+      "first_author": "Zhi Chen",
+      "authors": [
+        {
+          "name": "Zhi Chen",
+          "affil": "Department of Clinical Nutrition, The General Hospital of Western Theater Command, Chengdu, China"
+        },
+        {
+          "name": "Jiaojiao Shi",
+          "affil": "Department of Clinical Nutrition, The General Hospital of Western Theater Command, Chengdu, China"
+        },
+        {
+          "name": "Jinya Chen",
+          "affil": "Wuhan Quality Supervision Station, Wuhan, China"
+        },
+        {
+          "name": "Li Ren",
+          "affil": "Department of Endocrinology, The General Hospital of Western Theater Command, Chengdu, China"
+        },
+        {
+          "name": "Wei Zhang",
+          "affil": "Department of Endocrinology, The General Hospital of Western Theater Command, Chengdu, China"
+        },
+        {
+          "name": "Chunxiu Xiao",
+          "affil": "Department of Clinical Nutrition, The General Hospital of Western Theater Command, Chengdu, China"
+        },
+        {
+          "name": "Xiaoying Wang",
+          "affil": "School of Medical Technology, Suzhou Vocational Health College, Suzhou, China"
+        },
+        {
+          "name": "Chuan Han",
+          "affil": "Department of Endocrinology, The General Hospital of Western Theater Command, Chengdu, China"
+        },
+        {
+          "name": "Ning Lin",
+          "affil": "Department of Clinical Nutrition, The General Hospital of Western Theater Command, Chengdu, China"
+        }
+      ]
+    }
+  },
+  "status": "ready"
+}

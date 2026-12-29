@@ -1,5 +1,114 @@
 [
   {
+    "id": "rss:3f892f532228bf98",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOWFvVFlyNHVNTVNxczVBbXdhMVU1VEgwd01FMDNHX2NpSFBvbWgzWVhKbUxnVFFwYS1FekdrcU9KZVdKLUVXRFR5TElBRzFsOGhSSFlYamZQWEJ5OE1HSlU1QVRyRzdLYmZROFdIY0dKaWZMLXN1OUVjMVp4cFNCTnpiR25tVlk?oc=5",
+    "title": "Adagene sells antibody for ConjugateBio’s bispecific ADC for $8 million",
+    "text": "Adagene sells antibody for ConjugateBio’s bispecific ADC for $8 million 더파마뉴스",
+    "author_name": "더파마뉴스",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-28T07:20:41+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — metabolic trial results"
+    },
+    "collected_at": "2026-12-29T05:51:31+00:00"
+  },
+  {
+    "id": "rss:cf5b538d3fee3005",
+    "source": "rss",
+    "url": "https://www.razonysaber.com/en/2026/brazil/brazil-weekly-insulin-onswick-anvisa-registration-access-december-28-2026/",
+    "title": "Brazil registers weekly insulin for type 2 diabetes; price and public access remain unsettled",
+    "text": "Brazil registers weekly insulin for type 2 diabetes; price and public access remain unsettled www.razonysaber.com\n\nARTICLE PAGE TEXT:\nAnvisa authorizes Lilly’s Onswick for adults. Registration does not mean immediate sales or automatic coverage by Brazil’s public health service.\nBrazil has granted registration to Onswick, a once-weekly insulin for adults with type 2 diabetes, under a decision published on Monday, December 28. The authorization by Anvisa, the country's health regulatory agency, adds a treatment option to the Brazilian market's regulatory framework. It does not mean the medicine is already on pharmacy shelves or that the public health service will immediately supply it.\nThe active ingredient is insulin efsitora alfa, a long-acting insulin given by injection under the skin. Its most visible practical distinction from daily basal insulins is the interval between administrations: once a week. The approved indication concerns adults with type 2 diabetes, rather than everyone living with diabetes or every existing insulin treatment plan.\nResolution 5,004 was dated December 22 and took effect when published in Brazil's federal official gazette on December 28. Its annex names Eli Lilly do Brasil as the registration holder and lists two presentations with an injection pen. Brazilian newspaper Correio reported that commercial sale still depends on a pricing decision and that a confirmed launch date has not been announced.\nAnvisa identifies three properties behind efsitora's prolonged action. The molecule's size reduces clearance through the kidneys. Its ability to bind to a protein helps protect it from degradation and allows it to be recycled in circulation. Lower affinity for the insulin receptor also contributes to slower elimination. Together, these properties allow a longer interval between injections.\nBasal insulin provides background insulin coverage as part of diabetes treatment. Changing its frequency does not mean that every injection in a person's overall regimen becomes weekly. It also does not remove the need to monitor blood glucose. Other prescribed medicines, including components serving different purposes within an insulin regimen, are not automatically replaced by a new regulatory authorization.\nType 2 diabetes involves resistance to insulin and insufficient production of the hormone. According to Anvisa, it accounts for approximately 90% of diabetes cases. The agency says treatment continues to aim at achieving and maintaining glucose control to reduce complications, using lifestyle changes and medicines as needed. The weekly formulation changes an available treatment option, rather than that underlying clinical objective.\nThe QWINT clinical program examined weekly efsitora in different groups of adults with type 2 diabetes. Correio, attributing the information to the manufacturer, reported that the phase 3 studies included more than 3,400 adults and compared the formulation with daily basal insulins. That total describes the research program, rather than the size of any single trial.\nOne study, QWINT-3, appeared in the medical journal The Lancet in 2025. It randomly assigned 986 adults already using basal insulin to weekly efsitora or daily degludec at 127 sites in nine countries. Its main measure was the change in glycated hemoglobin, often called HbA1c, a marker used to assess blood glucose control over time.\nThe trial met its prespecified non-inferiority criterion. This means that, for the principal outcome and within a margin defined before analysis, the weekly option was not worse than the daily comparator. It does not establish superiority across all treatment outcomes or show that results apply identically to every patient group. Overall follow-up lasted 78 weeks, while the primary HbA1c comparison was made at week 26.\nClinically significant or severe hypoglycemia, meaning low blood glucose, was also recorded, at similar rates in the two groups. Eli Lilly funded the study, and several authors disclosed relationships with the company. Those disclosures, the population studied and the duration of follow-up matter when",
+    "author_name": "www.razonysaber.com",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-28T21:28:26+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — diabetes",
+      "page_fetched": true
+    },
+    "collected_at": "2026-12-29T05:51:31+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "approvals",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "Brazil registers weekly insulin; access and pricing unresolved",
+      "at": "2026-12-29T05:51:53+00:00"
+    }
+  },
+  {
+    "id": "rss:9a908b9b4ce34d41",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9MLUprc2tsXzlERlBBT1NBVFd2VkdjZVR6c2ZwRFFvVkxFNmlZQ3E1dGxKNHdOdkc0bV9ZZmxCSWFXelN3eWMzeE12MF9QTXB6UzA3bmVPaUpJOTFMZ180VHF4eXFvaEpPV0o5YTRzMUlEcllXU1IyeE5Mak42dVU?oc=5",
+    "title": "New Jersey Bill Would Require Insurers to Cover GLP-1 Obesity Drugs Without Using BMI to Judge Medical Need",
+    "text": "New Jersey Bill Would Require Insurers to Cover GLP-1 Obesity Drugs Without Using BMI to Judge Medical Need Medical Daily",
+    "author_name": "Medical Daily",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-29T04:50:53+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — obesity"
+    },
+    "collected_at": "2026-12-29T05:51:31+00:00",
+    "triage": {
+      "score": 7.0,
+      "category": "policy",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "New Jersey bill on GLP-1 obesity drug insurance coverage",
+      "at": "2026-12-29T05:51:53+00:00"
+    }
+  },
+  {
+    "id": "rss:072782317c0cf08e",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNOEs4RHhuVzdhTlF2d2NLTDh0RzVzOFpRTXo2eDFxcjNGUzZBQldIdW1mMWYwZ1BfdElhSmVKYzJfZXg4TDR3NUhoaVRRNVJwTVJLQ2p1VEFXelVLbmpVRzNTTzFaSGpsTy0ycG00cHRsbkJkbDNOTWZfNHloVzJLRnNYeXc0bXFibVFBa1JHQ2xUTHBvQmx0eVBlLTlzVkZfRWVvVGRQU1VScjUtRmxBdVRUa2pCNFpKU0xvMGVVSTkyc1d3M1dPQlY4bkc4R2NCeEthUWFxUWt6bUU0eHNzZ2lFR07SAeoBQVVfeXFMUEoybkthcFpFTW83TS1OLTVHNW9Ob21wSkt0MEZaRzRCRnVaZ2p5b2h4M0M3ODdwZVpWMkJKeGpzSmU3Zk9oUHp5dTZ3Szg3SV8zckFSQnVpN3RrSnY3eWhZZzZvZ3B2U3VYSmZhYlh6d2xTNUlYaEVYRm1mVVZQOFJwRDdYWF81WkszUmM5QzBHbUs0c0tCYUhTQVhGLUN1dHZYQXRGaUlIcnl1S3Jtc05fX2Zibk9Dam4wT2tPZWMxMGphWEMxMXFXSk43M2Ewd1Ytanc4cGlrQnY4UjBtV3BWOFBRN1FKODJB?oc=5",
+    "title": "Lean MASLD Patients Face Similar Risk of Adverse Clinical Outcomes as Those With Obesity: JAMA",
+    "text": "Lean MASLD Patients Face Similar Risk of Adverse Clinical Outcomes as Those With Obesity: JAMA Medical Dialogues",
+    "author_name": "Medical Dialogues",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-29T02:00:51+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — liver disease"
+    },
+    "collected_at": "2026-12-29T05:51:31+00:00",
+    "triage": {
+      "score": 7.0,
+      "category": "research",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "JAMA study: lean MASLD carries outcome risk similar to obesity",
+      "at": "2026-12-29T05:52:03+00:00"
+    }
+  },
+  {
     "id": "rss:bd066d6e6f196210",
     "source": "rss",
     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9GZHF1SDVvcEJQTU9TUEo2cWMwMXZ3TndDbGNDUUJlM0tEdG00WjMxY3Rzc0s4RGx0Y1QyRkRDQ2E1eDM0NGFhem80STRqQTkyd09SOW9yRnRZVVhoWkhwVGcteFBQWDlxR0FrdEVzOA?oc=5",
@@ -24,8 +133,89 @@
       "category": "research",
       "author_type": "media",
       "duplicate": false,
-      "reason": "GLP-1 muscle disease safety signal; notable but unclear detail",
-      "at": "2026-12-28T20:08:44+00:00"
+      "reason": "Media report on GLP-1 and new-onset muscle disease; no details given",
+      "at": "2026-12-29T05:51:40+00:00"
+    }
+  },
+  {
+    "id": "pubmed:43245246",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43245246/",
+    "title": "Pediatric Obesity and Labor Market Outcomes.",
+    "text": "IMPORTANCE: Pediatric obesity has been associated with adverse educational and health outcomes, but its impact on early labor market participation has been less studied, despite important implications for population health and social inequality. OBJECTIVE: To examine whether pediatric obesity is associated with labor market participation at age 25 years, compared with matched population comparators. DESIGN, SETTING, AND PARTICIPANTS: This is a nationwide cohort study in Sweden with general population comparators. Children initiating obesity treatment and recorded in The Swedish Childhood Obesity Treatment Register between December 1994 and May 2015 and matched general population comparators were linked to mandatory national registers, with a median follow-up time to age 25 years of 11.0 years. Participants were children and adolescents with obesity aged 3 to 19 years. General population comparators were matched (ratio 1:5) based on sex, birth year, and residential area. Study data were analyzed from January to April 2026. EXPOSURE: Pediatric obesity according to International Obesity Task Force. MAIN OUTCOMES AND MEASURES: Labor market participation at age 25 years was classified into 6 mutually exclusive categories: working, low-paid work, studying, parental leave, long-term medical leave, and welfare recipient or other. RESULTS: This cohort study included 3514 individuals with pediatric obesity (1855 male [52.8%]) and 16 809 general population comparators (8897 [52.9%] male). The median (IQR) age at obesity treatment initiation was 14.0 (12.0-15.7) years. At age 25 years, individuals with a history of pediatric obesity were less likely to be working than population comparators (-6.5 percentage points [pp]; 95% CI, -8.3 to -4.6 pp) and more likely to be on long-term medical leave, (5.8 pp; 95% CI, 4.9 to 6.8 pp). Differences varied markedly by educational attainment: among individuals with the highest attained education, pediatric obesity was not associated with a lower probability of working, (-2.7 pp; 95% CI, -6.2 to 1.0 pp), while a small increase in long-term medical leave still was observed (3.3 pp; 95% CI, 2.1 to 4.7 pp). CONCLUSIONS AND RELEVANCE: In this cohort study, pediatric obesity was associated with lower labor market participation and higher risk of long-term medical leave at age 25 years. These findings suggest that pediatric obesity may contribute to long-term socioeconomic disadvantages and health-associated exclusion from the labor market. Educational attainment appeared to mitigate some of these differences, highlighting the potential importance of educational and social support across the life course.",
+    "author_name": "Resthie R Putri, Claude Marcus, Pernilla Danielsson et al.",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "journal": "JAMA network open",
+      "doi": "10.1001/jamanetworkopen.2026.50775",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Resthie R Putri",
+      "authors": [
+        {
+          "name": "Resthie R Putri",
+          "affil": "Division of Pediatrics, Department of Clinical Science, Intervention and Technology, Karolinska Institutet, Stockholm, Sweden"
+        },
+        {
+          "name": "Claude Marcus",
+          "affil": "Division of Pediatrics, Department of Clinical Science, Intervention and Technology, Karolinska Institutet, Stockholm, Sweden"
+        },
+        {
+          "name": "Pernilla Danielsson",
+          "affil": "Division of Pediatrics, Department of Clinical Science, Intervention and Technology, Karolinska Institutet, Stockholm, Sweden"
+        },
+        {
+          "name": "Emilia Hagman",
+          "affil": "Division of Pediatrics, Department of Clinical Science, Intervention and Technology, Karolinska Institutet, Stockholm, Sweden"
+        }
+      ]
+    },
+    "collected_at": "2026-12-29T05:51:31+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "Swedish cohort on pediatric obesity and labour market outcomes",
+      "at": "2026-12-29T05:51:53+00:00"
+    }
+  },
+  {
+    "id": "rss:a010f9aaf1d434e0",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTXVIdDVZVy02OTFEV0ZzcG9KU18zREI2bk5fOXZsTmtOdjg4aV9vRC01ZHVjUTVDc2hpajFhR1RHX2VKN25UN0pQVWVSN204Wk9OcFJJOUZwLWZnWjRqdWpiYjdYQ1ZmVk9SWmR4cWZPNmhHQTlEajMyWTdRLW5EUVhYNGZKNkJIQ1E?oc=5",
+    "title": "Michigan Medicaid Limits on GLP-1 Drugs May Save Just $40 Million After Lawmakers Aimed for $240 Million",
+    "text": "Michigan Medicaid Limits on GLP-1 Drugs May Save Just $40 Million After Lawmakers Aimed for $240 Million Medical Daily",
+    "author_name": "Medical Daily",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-29T04:20:17+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — GLP-1"
+    },
+    "collected_at": "2026-12-29T05:51:31+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "policy",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "State Medicaid GLP-1 limits and savings estimates; access policy angle",
+      "at": "2026-12-29T05:52:03+00:00"
     }
   }
 ]

@@ -2374,5 +2374,88 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-29-continuous-glucose-monitors-linked-to-modest-1-2-kg-greater-weight-los",
+    "headline": "Continuous glucose monitors linked to modest 1.2 kg greater weight loss in meta-analysis of seven trials",
+    "seo_title": "CGMs linked to modest weight loss in type 2 diabetes risk",
+    "dek": "A systematic review in Frontiers in Medicine found CGM use was associated with a mean 1.21 kg greater weight reduction than control in adults with or at risk of type 2 diabetes.",
+    "body": "A systematic review and meta-analysis published in Frontiers in Medicine has examined whether continuous glucose monitors (CGMs) can improve body weight or adiposity in adults with or at risk of type 2 diabetes. The authors, led by Crystal L Romero and Arch G Mainous, searched five databases for randomised controlled trials published from 1999 to February 2026.\n\nPopulations with type 2 diabetes, prediabetes, or overweight/obesity were included. Studies on type 1 or gestational diabetes, newly diagnosed type 2 diabetes, or remote or AI-based coaching were excluded. Of 1,995 screened articles, seven met the eligibility criteria. Risk of bias was low to unclear across most domains, except participant and personnel blinding, which was high across studies.\n\nFour studies reported significant reductions in weight, BMI and/or fat mass, although the effects were modest over follow-up periods of 8 weeks to 12 months. Four studies showed significant behaviour modification. Five studies measuring weight change were pooled using a fixed-effect model. CGM was associated with a significantly greater reduction in body weight than control (mean difference -1.21 kg; 95% CI -1.88 to -0.54; p = 0.0004), with low-to-moderate, non-significant heterogeneity (I2 = 22%; p = 0.27).\n\nThe authors concluded that the findings align with a gradual approach to sustained weight loss. They said further trials should focus on populations with a narrower metabolic risk and consistently include direct measures of adiposity, to determine whether larger treatment effects are detectable beyond weight loss. The review was registered with PROSPERO (CRD420251244779).",
+    "key_quote": "CGM was associated with a significantly greater reduction in body weight vs. control (mean difference = -1.21 kg; 95% CI -1.88 to -0.54; p = 0.0004)",
+    "tags": [
+      "type-2",
+      "diabetes",
+      "obesity",
+      "digital-health",
+      "trial"
+    ],
+    "people": [
+      "Crystal L Romero",
+      "Arch G Mainous",
+      "Ariel Pomputius"
+    ],
+    "for_patients": "A review of seven trials found that adults with or at risk of type 2 diabetes who used a continuous glucose monitor lost about 1.2 kg more on average than those who did not. The effect was modest.",
+    "category": "research",
+    "score": 7.0,
+    "created_at": "2026-12-29T05:52:30+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "Headline misstates the evidence: it says \"meta-analysis of seven trials\", but seven trials met the review's eligibility criteria and only five weight-change studies were pooled in the meta-analysis, which gave the -1.21 kg result.",
+        "for_patients: it says \"A review of seven trials found... lost about 1.2 kg more\", which wrongly implies the 1.2 kg figure comes from all seven trials. It came from the five pooled studies.",
+        "Minor: \"led by Crystal L Romero and Arch G Mainous\" is not supported. The source only lists them as authors (first and second, with others), not as leaders of the work."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43247024/"
+    },
+    "mentions": [],
+    "source": {
+      "id": "pubmed:43247024",
+      "source": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43247024/",
+      "title": "Can continuous glucose monitors improve body weight or adiposity in adults with or at risk for type 2 diabetes? A systematic review and meta-analysis of randomized controlled trials.",
+      "author_name": "Crystal L Romero, Arch G Mainous, Ariel Pomputius et al.",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "extra": {
+        "journal": "Frontiers in medicine",
+        "doi": "10.3389/fmed.2026.1975637",
+        "pub_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "first_author": "Crystal L Romero",
+        "authors": [
+          {
+            "name": "Crystal L Romero",
+            "affil": "Department of Community Health and Family Medicine, University of Florida, College of Medicine, Gainesville, FL, United States"
+          },
+          {
+            "name": "Arch G Mainous",
+            "affil": "Department of Community Health and Family Medicine, University of Florida, College of Medicine, Gainesville, FL, United States"
+          },
+          {
+            "name": "Ariel Pomputius",
+            "affil": "Health Sciences Center Libraries, University of Florida, Gainesville, FL, United States"
+          },
+          {
+            "name": "Christopher R Piszczatoski",
+            "affil": "Department of Community Health and Family Medicine, University of Florida, College of Medicine, Gainesville, FL, United States"
+          },
+          {
+            "name": "Aaron A Saguil",
+            "affil": "Department of Community Health and Family Medicine, University of Florida, College of Medicine, Gainesville, FL, United States"
+          },
+          {
+            "name": "Frank A Orlando",
+            "affil": "Department of Community Health and Family Medicine, University of Florida, College of Medicine, Gainesville, FL, United States"
+          }
+        ]
+      }
+    },
+    "status": "held"
   }
 ]
