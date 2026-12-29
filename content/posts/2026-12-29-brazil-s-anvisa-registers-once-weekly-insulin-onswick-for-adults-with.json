@@ -1,0 +1,43 @@
+{
+  "slug": "2026-12-29-brazil-s-anvisa-registers-once-weekly-insulin-onswick-for-adults-with",
+  "headline": "Brazil's Anvisa registers once-weekly insulin Onswick for adults with type 2 diabetes",
+  "seo_title": "Brazil registers weekly insulin Onswick for type 2 diabetes",
+  "dek": "Anvisa has registered Eli Lilly's insulin efsitora alfa for adults with type 2 diabetes, though pricing and public-system access remain unsettled.",
+  "body": "Brazil's health regulator, Anvisa, has granted registration to Onswick, a once-weekly insulin for adults with type 2 diabetes. The decision, Resolution 5,004, was dated 22 December and took effect on publication in the federal official gazette on Monday 28 December. Its annex names Eli Lilly do Brasil as registration holder and lists two presentations with an injection pen.\n\nThe active ingredient is insulin efsitora alfa, a long-acting insulin injected under the skin. Anvisa attributes its prolonged action to three properties: the molecule's size reduces clearance through the kidneys, its ability to bind to a protein protects it from degradation, and lower affinity for the insulin receptor slows elimination.\n\nRegistration does not mean the product is on sale or that Brazil's public health service will supply it. Brazilian newspaper Correio reported that commercial sale depends on a pricing decision and that no launch date has been confirmed.\n\nThe QWINT programme tested weekly efsitora in adults with type 2 diabetes. Correio, citing the manufacturer, reported that the phase 3 studies included more than 3,400 adults and compared the drug with daily basal insulins. One study, QWINT-3, published in The Lancet in 2025, randomly assigned 986 adults already using basal insulin to weekly efsitora or daily degludec at 127 sites in nine countries. It met its prespecified non-inferiority criterion for change in HbA1c, assessed at week 26, with overall follow-up of 78 weeks. Clinically significant or severe hypoglycaemia occurred at similar rates in both groups. Eli Lilly funded the study, and several authors disclosed relationships with the company.",
+  "key_quote": "",
+  "tags": [
+    "type-2",
+    "diabetes",
+    "therapeutics",
+    "access"
+  ],
+  "people": [],
+  "for_patients": "Brazil's regulator has approved a once-weekly insulin for adults with type 2 diabetes. It is not yet confirmed when it will be sold, at what price, or whether the public health service will supply it.",
+  "category": "approvals",
+  "score": 7.0,
+  "created_at": "2026-12-29T08:09:15+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.razonysaber.com/en/2026/brazil/brazil-weekly-insulin-onswick-anvisa-registration-access-december-28-2026/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:cf5b538d3fee3005",
+    "source": "rss",
+    "url": "https://www.razonysaber.com/en/2026/brazil/brazil-weekly-insulin-onswick-anvisa-registration-access-december-28-2026/",
+    "title": "Brazil registers weekly insulin for type 2 diabetes; price and public access remain unsettled",
+    "author_name": "www.razonysaber.com",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-28T21:28:26+00:00",
+    "extra": {
+      "feed": "Google News — diabetes",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

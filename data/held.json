@@ -2457,5 +2457,65 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-29-lean-masld-carries-similar-risk-of-adverse-outcomes-to-masld-with-over",
+    "headline": "Lean MASLD carries similar risk of adverse outcomes to MASLD with overweight or obesity, JAMA study finds",
+    "seo_title": "Lean MASLD carries similar outcome risk to obese MASLD",
+    "dek": "A study of 18,326 patients with biopsy-proven MASLD across 41 countries found fibrosis severity, not body composition, was linked to prognosis.",
+    "body": "Patients with lean metabolic dysfunction-associated steatotic liver disease (MASLD) have a risk of adverse clinical outcomes comparable to that of overweight or obese patients, despite milder histological disease, according to a study published in JAMA.\n\nThe researchers, led by de Avila L, AlNaamani KM, Papatheodoridi M and colleagues, analysed 18,326 adults with histologically proven MASLD from 41 countries. Patients were classified as lean or overweight/obese using body mass index and waist circumference.\n\nThe primary endpoints were overall mortality and significant clinical events, including hepatocellular carcinoma, hepatic decompensation, liver transplantation or death. The investigators assessed disease stage using the NAFLD activity score and fibrosis staging. They also compared the Fibrosis-4 (FIB-4) index, a blood biomarker-based score, with liver stiffness measurement (LSM) by transient elastography.\n\nThe study found that fibrosis severity, rather than body composition, was associated with prognosis. LSM provided more accurate risk stratification than FIB-4, which the authors said demonstrates its utility in assessing disease severity and predicting outcomes in lean people with MASLD.\n\nThe authors concluded that lean MASLD is a distinct metabolic entity, with less severe initial histological abnormalities but equal risks of adverse clinical outcomes compared with MASLD in people who are overweight or obese. The degree of hepatic fibrosis, rather than body mass index, was responsible for mortality and other complications.\n\nThe paper is titled \"Histologic Features and Clinical Outcomes of Lean Metabolic Dysfunction–Associated Steatotic Liver Disease\" (doi:10.1001/jama.2026.18491).",
+    "key_quote": "fibrosis severity, rather than body composition, was associated with prognosis",
+    "tags": [
+      "masld",
+      "liver",
+      "diagnostics",
+      "cirrhosis",
+      "liver-cancer"
+    ],
+    "people": [
+      "Leyla de Avila",
+      "Khalid M AlNaamani",
+      "Margarita Papatheodoridi"
+    ],
+    "for_patients": "A large international study found that people with MASLD (fatty liver disease linked to metabolic problems) who are a healthy weight had a similar risk of serious liver outcomes as those who are overweight. The amount of liver scarring, not body weight, was linked to outcomes.",
+    "category": "research",
+    "score": 7.0,
+    "created_at": "2026-12-29T08:09:27+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "people: the first names \"Khalid\" (AlNaamani KM) and \"Margarita\" (Papatheodoridi M) are not in the source. The source gives only \"Leyla\" and the initials of the other two authors, so the expanded names are unsupported.",
+        "for_patients: \"who are a healthy weight\" is not supported and misleads. The source says \"lean\" by BMI and waist circumference, not \"healthy weight\", and lean MASLD is a disease state.",
+        "Minor: the body says \"the authors said\" LSM demonstrates its utility. In the source this is the news writer's summary, not a statement attributed to the authors.",
+        "Minor: the \"cirrhosis\" tag is not supported by the source, which never mentions cirrhosis."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://medicaldialogues.in/gastroenterology/news/lean-masld-patients-face-similar-risk-of-adverse-clinical-outcomes-as-those-with-obesity-jama-184798"
+    },
+    "mentions": [],
+    "source": {
+      "id": "rss:072782317c0cf08e",
+      "source": "rss",
+      "url": "https://medicaldialogues.in/gastroenterology/news/lean-masld-patients-face-similar-risk-of-adverse-clinical-outcomes-as-those-with-obesity-jama-184798",
+      "title": "Lean MASLD Patients Face Similar Risk of Adverse Clinical Outcomes as Those With Obesity: JAMA",
+      "author_name": "Dr Riya Dave",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-29T02:00:51+00:00",
+      "extra": {
+        "feed": "Google News — liver disease",
+        "page_fetched": true,
+        "authors": [
+          {
+            "name": "Dr Riya Dave",
+            "affil": ""
+          }
+        ],
+        "journal": "Google News — liver disease"
+      }
+    },
+    "status": "held"
   }
 ]
