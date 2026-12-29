@@ -1,0 +1,82 @@
+{
+  "slug": "2026-12-29-gmi-and-hba1c-predict-microvascular-complications-equally-well-in-type",
+  "headline": "GMI and HbA1c predict microvascular complications equally well in type 1 diabetes, DCCT analysis finds",
+  "seo_title": "GMI matches HbA1c for predicting type 1 diabetes complications",
+  "dek": "A re-analysis of Diabetes Control and Complications Trial data found the glucose management indicator and HbA1c were nearly identical in predicting retinopathy, microalbuminuria and neuropathy.",
+  "body": "The glucose management indicator (GMI) performed equivalently to glycated haemoglobin (HbA1c) in predicting microvascular complications in type 1 diabetes, according to an analysis of data from the Diabetes Control and Complications Trial (DCCT). The work, led by Irl B Hirsch, Anila Bindal, Yaghoub Dabiri and colleagues, was published in Diabetes Technology & Therapeutics.\n\nThe researchers used seven-point capillary glucose profiles to calculate average glucose and an updated GMI. They assessed associations with persistent retinopathy progression and microalbuminuria using unadjusted and adjusted time-varying Cox models, and associations with neuropathy status at five years using logistic regression. Differences between HbA1c and updated GMI were tested using Wald-style tests with participant-level paired-bootstrap standard errors.\n\nGMI was significantly associated with the risk of developing or progressing retinopathy, microalbuminuria and neuropathy (all P values below 0.0001). Progression rates and hazard ratios for GMI were nearly identical to those for HbA1c (all P values above 0.5), which the authors said demonstrated equivalence of the two measures in predicting microvascular disease.\n\nThe authors concluded that the high level of agreement supports considering clinical targets for HbA1c and GMI as interchangeable in the type 1 diabetes population. The analysis also aimed to help establish clinical targets for GMI in type 1 diabetes.",
+  "key_quote": "clinical targets for HbA1c and GMI may be considered interchangeable in the T1D population",
+  "tags": [
+    "type-1",
+    "diabetes",
+    "technology",
+    "diagnostics"
+  ],
+  "people": [
+    "Irl B Hirsch",
+    "Anila Bindal",
+    "Yaghoub Dabiri"
+  ],
+  "for_patients": "",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-29T17:09:12+00:00",
+  "checker": {
+    "pass": true,
+    "issues": [],
+    "note": "patient box removed by fact-check"
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43251553/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43251553",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43251553/",
+    "title": "The Value of Glucose Management Indicator and Glycated Hemoglobin in Predicting Microvascular Complications: Analysis of the Diabetes Control and Complications Trial Data.",
+    "author_name": "Irl B Hirsch, Anila Bindal, Yaghoub Dabiri et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-28T00:00:00+00:00",
+    "extra": {
+      "journal": "Diabetes technology & therapeutics",
+      "doi": "10.1177/15209156261516613",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Irl B Hirsch",
+      "authors": [
+        {
+          "name": "Irl B Hirsch",
+          "affil": "University of Washington School of Medicine, Seattle, Washington, USA"
+        },
+        {
+          "name": "Anila Bindal",
+          "affil": "Abbott Diabetes Care, Alameda, California, USA"
+        },
+        {
+          "name": "Yaghoub Dabiri",
+          "affil": "Abbott Diabetes Care, Alameda, California, USA"
+        },
+        {
+          "name": "Yongjin Xu",
+          "affil": "Abbott Diabetes Care, Alameda, California, USA"
+        },
+        {
+          "name": "Timothy C Dunn",
+          "affil": "Abbott Diabetes Care, Alameda, California, USA"
+        },
+        {
+          "name": "Richard M Bergenstal",
+          "affil": "International Diabetes Center, Health Partners Institute, Minneapolis, Minnesota, USA"
+        },
+        {
+          "name": "Ramzi Ajjan",
+          "affil": "University of Leeds, Leeds, United Kingdom"
+        }
+      ]
+    }
+  },
+  "status": "ready"
+}

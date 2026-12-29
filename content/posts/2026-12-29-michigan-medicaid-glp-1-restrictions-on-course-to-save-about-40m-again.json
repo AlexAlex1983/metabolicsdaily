@@ -1,0 +1,47 @@
+{
+  "slug": "2026-12-29-michigan-medicaid-glp-1-restrictions-on-course-to-save-about-40m-again",
+  "headline": "Michigan Medicaid GLP-1 restrictions on course to save about $40m against $240m target",
+  "seo_title": "Michigan Medicaid GLP-1 limits save $40m, not $240m",
+  "dek": "Michigan's curbs on Medicaid coverage of GLP-1 drugs are on pace to save about $40 million, far short of the $240 million budgeted, according to the state.",
+  "body": "Michigan's decision to restrict Medicaid coverage of GLP-1 drugs is on pace to save about $40 million, well below the $240 million in reduced drug spending set out in budget documents, according to EUP News. A spokesperson for the Michigan Department of Health and Human Services said the change may have ended coverage for some 20,000 people who had been using the medications.\n\nFrom 1 January, Medicaid coverage was generally limited to people with a body mass index of 40 or higher. Coverage continued for people diagnosed with type 2 diabetes, and where a physician could document that other weight-loss interventions had failed or that the patient had weight-related sleep apnoea or heart disease.\n\nThe number of Medicaid beneficiaries taking GLP-1s fell from 54,258 in December to 44,646 in February, and to 34,632 by October, the latest month with data. State officials noticed that some beneficiaries were no longer taking the drugs despite remaining eligible. Lynn Sutfin, the department's spokesperson, said the reasons, including possible confusion over the new rules, are unclear.\n\nMedicaid had paid $393 million to pharmacies for the drugs by 2023, up from $89 million in 2021. Drug company rebates fell from about 80% to about 65%, according to the state.\n\nCoverage became more complicated in July, when the Medicare GLP-1 Bridge began offering the drugs to certain Medicare beneficiaries for $50 a month. Nearly 46,000 Michigan Medicare beneficiaries have received at least one GLP-1 prescription under it, according to federal data.\n\nDr Lauren Oshman of the University of Michigan said patients regularly call after losing coverage. Dr Mark Fendrick, also of the university, called GLP-1 drugs among \"the most impressive medical innovations we've seen in decades\".",
+  "key_quote": "There’s no other medical condition or disease that I manage where there is so much red tape and so many administrative challenges to treat",
+  "tags": [
+    "glp-1",
+    "obesity",
+    "policy",
+    "access"
+  ],
+  "people": [
+    "Lauren Oshman",
+    "Mark Fendrick",
+    "Lynn Sutfin"
+  ],
+  "for_patients": "Michigan's Medicaid programme now covers GLP-1 drugs for weight loss only in certain cases, and fewer people are filling prescriptions. Some people who still qualify have also stopped taking them, and the state says it is unclear why.",
+  "category": "policy",
+  "score": 6.0,
+  "created_at": "2026-12-29T17:09:50+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.eupnews.com/2026/12/michigan-tried-to-save-drug-costs-by-limiting-glp-1-usage/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:b0225a7b69f3aedc",
+    "source": "rss",
+    "url": "https://www.eupnews.com/2026/12/michigan-tried-to-save-drug-costs-by-limiting-glp-1-usage/",
+    "title": "Michigan tried to save drug costs by limiting GLP 1 usage",
+    "author_name": "EUP News",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-29T15:22:49+00:00",
+    "extra": {
+      "feed": "Google News — GLP-1",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

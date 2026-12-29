@@ -1,0 +1,102 @@
+{
+  "slug": "2026-12-29-freestyle-libre-3-and-dexcom-g7-show-suboptimal-accuracy-during-haemod",
+  "headline": "FreeStyle Libre 3 and Dexcom G7 show suboptimal accuracy during haemodialysis in type 2 diabetes",
+  "seo_title": "CGM accuracy in haemodialysis: Libre 3 vs Dexcom G7",
+  "dek": "A head-to-head study of 18 people with type 2 diabetes on haemodialysis found both sensors gave useful trend data, but point accuracy fell during dialysis sessions.",
+  "body": "Two continuous glucose monitoring (CGM) systems, Dexcom G7 (DG7) and FreeStyle Libre 3 (FSL3), were compared in people with type 2 diabetes on maintenance haemodialysis in a prospective, head-to-head observational study published in Diabetes Technology & Therapeutics. The authors, led by Elena Gamarra, enrolled 18 participants and followed each for one month.\n\nSensor readings were checked against home capillary self-monitoring of blood glucose (SMBG) and against arterialised venous laboratory glucose measurements taken during dialysis. Against SMBG, the mean absolute relative difference (MARD) was 14.0% for FSL3 and 14.4% for DG7. During dialysis, with laboratory glucose as the reference, MARD rose to 15.8% for FSL3 and 20.3% for DG7.\n\nThe share of readings within ±20% of the reference against SMBG was 77.1% for FSL3 and 78.6% for DG7. Against laboratory values during dialysis, this fell to 67.4% and 60.1% respectively. On the Diabetes Technology Society Error Grid, more than 99% of comparisons for both devices fell in the clinically acceptable zones (A + B), against both SMBG and laboratory references.\n\nFSL3 tended to underestimate glucose (mean error -19 mg/dL versus SMBG and -17 mg/dL versus laboratory values), while DG7 tended to overestimate it (+18 and +22 mg/dL). Mixed-effects models found no significant independent association between MARD and ultrafiltration volume, ultrafiltration rate, weight change, or changes in haematocrit or haemoglobin.\n\nThe authors concluded that both systems provide clinically useful glucose trend information in this group, but that point accuracy is suboptimal in specific contexts, particularly during dialysis. They wrote that confirmatory blood glucose measurements remain advisable during dialysis and when therapeutic decisions are required, supporting adjunctive rather than non-adjunctive use of CGM.",
+  "key_quote": "These data support adjunctive rather than nonadjunctive use of CGM in this population.",
+  "tags": [
+    "type-2",
+    "dialysis",
+    "kidney",
+    "diabetes",
+    "digital-health"
+  ],
+  "people": [
+    "Elena Gamarra",
+    "Davide Salera",
+    "Mariangela Ventresca"
+  ],
+  "for_patients": "In a small study of 18 people with type 2 diabetes on haemodialysis, two glucose sensors showed useful trends but were less accurate during dialysis. The researchers said blood glucose checks were still advisable during dialysis.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-29T17:09:01+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43251558/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43251558",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43251558/",
+    "title": "Accuracy of Continuous Glucose Monitoring in Diabetic Patients Receiving Hemodialysis: A Comparative Study of FreeStyle Libre 3 and Dexcom G7.",
+    "author_name": "Elena Gamarra, Davide Salera, Mariangela Ventresca et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-28T00:00:00+00:00",
+    "extra": {
+      "journal": "Diabetes technology & therapeutics",
+      "doi": "10.1177/15209156261517464",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Elena Gamarra",
+      "authors": [
+        {
+          "name": "Elena Gamarra",
+          "affil": "Servizio di Endocrinologia e Diabetologia, Dipartimento di Medicina, Ente Ospedaliero Cantonale (EOC), Lugano, Switzerland"
+        },
+        {
+          "name": "Davide Salera",
+          "affil": "Servizio di Nefrologia e Dialisi, Ente Ospedaliero Cantonale, Lugano, Switzerland"
+        },
+        {
+          "name": "Mariangela Ventresca",
+          "affil": "Servizio di Nefrologia e Dialisi, Ente Ospedaliero Cantonale, Lugano, Switzerland"
+        },
+        {
+          "name": "Martina Bassi",
+          "affil": "Servizio di Endocrinologia e Diabetologia, Dipartimento di Medicina, Ente Ospedaliero Cantonale (EOC), Lugano, Switzerland"
+        },
+        {
+          "name": "Alessandro Torgani",
+          "affil": "Servizio di Endocrinologia e Diabetologia, Dipartimento di Medicina, Ente Ospedaliero Cantonale (EOC), Lugano, Switzerland"
+        },
+        {
+          "name": "Marie-Eve Brodeur",
+          "affil": "Servizio di Nefrologia e Dialisi, Ente Ospedaliero Cantonale, Lugano, Switzerland"
+        },
+        {
+          "name": "Silvia Manuela Teixeira Martins",
+          "affil": "Servizio di Nefrologia e Dialisi, Ente Ospedaliero Cantonale, Lugano, Switzerland"
+        },
+        {
+          "name": "Eleonora Mecatti",
+          "affil": "Servizio di Nefrologia e Dialisi, Ente Ospedaliero Cantonale, Lugano, Switzerland"
+        },
+        {
+          "name": "Silvia Forapianti",
+          "affil": "Servizio di Nefrologia e Dialisi, Ente Ospedaliero Cantonale, Lugano, Switzerland"
+        },
+        {
+          "name": "Davide Giunzioni",
+          "affil": "Servizio di Nefrologia e Dialisi, Ente Ospedaliero Cantonale, Lugano, Switzerland"
+        },
+        {
+          "name": "Pierpaolo Trimboli",
+          "affil": "Servizio di Endocrinologia e Diabetologia, Dipartimento di Medicina, Ente Ospedaliero Cantonale (EOC), Lugano, Switzerland"
+        },
+        {
+          "name": "Antonio Bellasi",
+          "affil": "Facoltà di Scienze Biomediche, Università della Svizzera Italiana (USI), Lugano, Switzerland"
+        }
+      ]
+    }
+  },
+  "status": "ready"
+}

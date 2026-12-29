@@ -2517,5 +2517,120 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-29-automated-ilft-pathway-in-tayside-primary-care-costs-24-less-per-patie",
+    "headline": "Automated iLFT pathway in Tayside primary care costs 24% less per patient over five years",
+    "seo_title": "iLFT liver testing in primary care: 5-year Tayside results",
+    "dek": "A five-year regional study of automated, reflexive liver function testing reports a high diagnostic yield and lower mean costs than best-practice standard care.",
+    "body": "An automated, reflexive liver function testing pathway called intelligent liver function testing (iLFT) cost 24% less per patient than best-practice standard care over five years of routine use in Tayside, according to a study published in Clinical Gastroenterology and Hepatology.\n\nThe researchers, led by Paul N Brennan, identified primary care iLFT requests from 1 August 2018 to 31 July 2023. Their primary objective was diagnostic yield; clinical uptake, specialist referral patterns and health care resource use were secondary objectives. Mean costs were derived from hybrid real-world and modelled outcomes.\n\nOf 28,864 requests, 24,828 patients underwent incident screening through iLFT, and 17,045 (68.7%) cascaded to aetiological and fibrosis assessment. The most common outcome was raised alanine aminotransferase with a negative aetiological screen and no fibrosis (4,768 people, 28.0% of cascades). Alcohol-related liver disease accounted for 3,002 people (17.6%), MASLD for 2,376 (13.9%) and MetALD for 631 (3.7%).\n\nNon-invasive tests suggested \"at risk\" fibrosis in 2,866 people (16.8%), and advanced chronic liver disease was confirmed in 2,246 (13.2%). The tool also suggested outcomes across lower-prevalence and rare liver disease phenotypes. According to the authors, iLFT became the de-facto utility for abnormal liver function assessment in the region.\n\nThe authors concluded that moving from episodic abnormal liver function testing to system-wide automated, reflexive testing brought benefits in mean costs, productivity and diagnostic yield, and altered specialist referral patterns. They noted that clinical endpoints were not assessed.",
+    "key_quote": "The pathway costs 24% less per patient than best practice standard care.",
+    "tags": [
+      "liver",
+      "masld",
+      "primary-care",
+      "diagnostics",
+      "digital-health"
+    ],
+    "people": [
+      "Paul N Brennan",
+      "Jennifer Nobes",
+      "Damien Leith"
+    ],
+    "for_patients": "A study in Tayside found that an automated follow-up pathway for abnormal liver blood tests in primary care identified causes of liver disease and scarring in many people, at lower cost than standard care. It did not assess clinical outcomes.",
+    "category": "research",
+    "score": 6.0,
+    "created_at": "2026-12-29T17:09:33+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The dek says the study \"reports a high diagnostic yield\". The source never calls the yield high. It only lists \"diagnostic yield\" among the benefits and gives no comparator, so \"high\" is an unsupported characterisation.",
+        "The headline and lead say the pathway cost 24% less per patient \"over five years\" of routine use. The source says mean costs came from hybrid real-world and modelled outcomes, so the 24% is not a measured five-year saving. The headline and lead present it as one, which overstates the source.",
+        "Minor: \"led by Paul N Brennan\" is not in the source, which only lists him as first author.",
+        "for_patients: \"identified causes of liver disease and scarring in many people\" is vague and leans positive. The source reports the pathway's outputs but gives no comparison showing it identified more cases than standard care. The cost claim also omits that the figure is partly modelled."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43250788/"
+    },
+    "mentions": [],
+    "source": {
+      "id": "pubmed:43250788",
+      "source": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43250788/",
+      "title": "Five-year outcomes of the automated intelligent liver function testing (iLFT) decision support tool in primary care.",
+      "author_name": "Paul N Brennan, Jennifer Nobes, Damien Leith et al.",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-28T00:00:00+00:00",
+      "extra": {
+        "journal": "Clinical gastroenterology and hepatology : the official clinical practice journal of the American Gastroenterological Association",
+        "doi": "10.1016/j.cgh.2026.12.018",
+        "pub_types": [
+          "Journal Article"
+        ],
+        "first_author": "Paul N Brennan",
+        "authors": [
+          {
+            "name": "Paul N Brennan",
+            "affil": "Faculty of Health, University of Dundee Medical School, Ninewells Hospital and Medical School, Dundee, United Kingdom; NHS Tayside, Ninewells Hospital and Medical School, James Arrott Drive, Dundee, United Kingdom"
+          },
+          {
+            "name": "Jennifer Nobes",
+            "affil": "Faculty of Health, University of Dundee Medical School, Ninewells Hospital and Medical School, Dundee, United Kingdom; NHS Tayside, Ninewells Hospital and Medical School, James Arrott Drive, Dundee, United Kingdom"
+          },
+          {
+            "name": "Damien Leith",
+            "affil": "Faculty of Health, University of Dundee Medical School, Ninewells Hospital and Medical School, Dundee, United Kingdom; NHS Tayside, Ninewells Hospital and Medical School, James Arrott Drive, Dundee, United Kingdom"
+          },
+          {
+            "name": "Christopher J Byrne",
+            "affil": "Faculty of Health, University of Dundee Medical School, Ninewells Hospital and Medical School, Dundee, United Kingdom"
+          },
+          {
+            "name": "Iain Macpherson",
+            "affil": "Faculty of Health, University of Dundee Medical School, Ninewells Hospital and Medical School, Dundee, United Kingdom; NHS Greater Glasgow and Clyde, Glasgow, Scotland, United Kingdom"
+          },
+          {
+            "name": "Rachael Barrett",
+            "affil": "Faculty of Health, University of Dundee Medical School, Ninewells Hospital and Medical School, Dundee, United Kingdom; NHS Tayside, Ninewells Hospital and Medical School, James Arrott Drive, Dundee, United Kingdom"
+          },
+          {
+            "name": "Sava Handjiev",
+            "affil": "Faculty of Health, University of Dundee Medical School, Ninewells Hospital and Medical School, Dundee, United Kingdom; NHS Tayside, Ninewells Hospital and Medical School, James Arrott Drive, Dundee, United Kingdom"
+          },
+          {
+            "name": "Elizabeth Furrie",
+            "affil": "NHS Tayside, Ninewells Hospital and Medical School, James Arrott Drive, Dundee, United Kingdom"
+          },
+          {
+            "name": "Leire Agirre-Garrido",
+            "affil": "Barcelona Institute for Global Health (ISGlobal), Barcelona, Spain"
+          },
+          {
+            "name": "Christopher J Kopka",
+            "affil": "Barcelona Institute for Global Health (ISGlobal), Barcelona, Spain"
+          },
+          {
+            "name": "Jeffrey V Lazarus",
+            "affil": "Barcelona Institute for Global Health (ISGlobal), Barcelona, Spain; CUNY Graduate School of Public Health and Health Policy (CUNY SPH), New York, NY, USA; Division of Gastroenterology and Hepatology, Department of Medici"
+          },
+          {
+            "name": "Eleanor Dow",
+            "affil": "Faculty of Health, University of Dundee Medical School, Ninewells Hospital and Medical School, Dundee, United Kingdom; NHS Tayside, Ninewells Hospital and Medical School, James Arrott Drive, Dundee, United Kingdom"
+          },
+          {
+            "name": "Ruairi W Lynch",
+            "affil": "Faculty of Health, University of Dundee Medical School, Ninewells Hospital and Medical School, Dundee, United Kingdom; NHS Tayside, Ninewells Hospital and Medical School, James Arrott Drive, Dundee, United Kingdom"
+          },
+          {
+            "name": "John F Dillon",
+            "affil": "Faculty of Health, University of Dundee Medical School, Ninewells Hospital and Medical School, Dundee, United Kingdom; NHS Tayside, Ninewells Hospital and Medical School, James Arrott Drive, Dundee, United Kingdom"
+          }
+        ]
+      }
+    },
+    "status": "held"
   }
 ]
