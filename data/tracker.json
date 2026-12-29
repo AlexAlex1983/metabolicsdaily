@@ -757,5 +757,17 @@
     "date_basis": "event",
     "v": 1,
     "at": "2026-12-29T14:33:13+00:00"
+  },
+  "2026-12-29-lanifibranor-in-mash-phase-2b-native-results-and-phase-3-nativ3-trial": {
+    "kind": "readout",
+    "body": "",
+    "subject": "NATIVE",
+    "condition": "MASH",
+    "country": "",
+    "outcome": "results reported",
+    "date": "2026-12-29",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-29T15:00:27+00:00"
   }
 }
