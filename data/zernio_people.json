@@ -282,5 +282,17 @@
   "urn:li:person:pjYWBd6HzI": {
     "linkedin_name": "Lena Uller",
     "affils": []
+  },
+  "urn:li:person:wpY5_ZqVIp": {
+    "linkedin_name": "Resthie Rachmanta Putri",
+    "affils": [
+      "Division of Pediatrics, Department of Clinical Science, Intervention and Technology, Karolinska Institutet, Stockholm, Sweden"
+    ]
+  },
+  "urn:li:person:y7DRmZ3t3d": {
+    "linkedin_name": "Claude Marcus",
+    "affils": [
+      "Division of Pediatrics, Department of Clinical Science, Intervention and Technology, Karolinska Institutet, Stockholm, Sweden"
+    ]
   }
 }
