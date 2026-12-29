@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-29-jw-pharmaceutical-wins-korean-approval-for-phase-3-obesity-trial-of-fo",
+  "headline": "JW Pharmaceutical wins Korean approval for Phase 3 obesity trial of fortnightly Bofanglutide",
+  "seo_title": "Bofanglutide: Korea approves Phase 3 obesity trial",
+  "dek": "South Korea's drug regulator has approved a 640-patient Phase 3 trial of Bofanglutide, a GLP-1 agonist given once every two weeks, JW Pharmaceutical said.",
+  "body": "JW Pharmaceutical said on 29 December that South Korea's Ministry of Food and Drug Safety had approved its investigational new drug application for a domestic Phase 3 trial of Bofanglutide in obesity.\n\nBofanglutide is a long-acting GLP-1 receptor agonist. JW Pharmaceutical obtained exclusive rights to develop and commercialise it in South Korea from China's Gan & Lee Pharmaceuticals last April. It is being developed as a subcutaneous injection given once every two weeks, which would reduce annual doses from 52 to 26 compared with existing once-weekly formulations.\n\nThe Korean trial will enrol 640 adults with obesity or overweight. Over 52 weeks, it will compare changes in body weight, and the proportion of patients losing at least 5% of body weight, between Bofanglutide and placebo, among other measures. Long-term safety will then be assessed during 32 weeks of extended treatment.\n\nIn an earlier Phase 3 trial in China involving 640 patients with obesity or overweight, average weight loss at 52 weeks was 15.12% in the 24 mg group and 18.54% in the 48 mg group, against 1.11% with placebo. In a Phase 3b trial in China, 155 patients who had received Bofanglutide for 52 weeks moved to once-every-four-weeks maintenance dosing. At 24 weeks, body weight had risen by 0.41% in the 24 mg group and fallen by 0.12% in the 48 mg group, while it rose by 8.52% with placebo.\n\nAn application for marketing authorisation for obesity was filed in China last September. In the United States, the drug met the primary endpoint in a Phase 2 trial in people with obesity or overweight.\n\nThrough this trial and a previously approved Phase 3 trial in type 2 diabetes, JW Pharmaceutical plans to assess efficacy and safety in a total of 814 patients in South Korea.",
+  "key_quote": "Bofanglutide is a drug candidate that has shown in overseas clinical trials not only weight-loss effects but also the potential for maintenance therapy with an extended dosing interval.",
+  "tags": [
+    "obesity",
+    "glp-1",
+    "trial",
+    "therapeutics",
+    "type-2"
+  ],
+  "people": [],
+  "for_patients": "A Phase 3 trial of Bofanglutide, a GLP-1 injection given every two weeks, has been approved in South Korea for adults with obesity or overweight. It will compare the drug with placebo over 52 weeks.",
+  "category": "approvals",
+  "score": 7.0,
+  "created_at": "2026-12-29T11:09:02+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.mk.co.kr/en/it/12245152"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:2f3d99f35e0c358d",
+    "source": "rss",
+    "url": "https://www.mk.co.kr/en/it/12245152",
+    "title": "JW Pharmaceutical Wins MFDS Approval for Domestic Phase 3 Trial of an Obesity Drug Administered Every Two Weeks",
+    "author_name": "매일경제",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-29T07:30:37+00:00",
+    "extra": {
+      "feed": "Google News — diabetes",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

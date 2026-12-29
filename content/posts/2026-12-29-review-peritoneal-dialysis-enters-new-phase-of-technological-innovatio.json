@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-29-review-peritoneal-dialysis-enters-new-phase-of-technological-innovatio",
+  "headline": "Review: peritoneal dialysis enters new phase of technological innovation",
+  "seo_title": "Peritoneal dialysis technology advances: Kidney International review",
+  "dek": "A Kidney International review says peritoneal dialysis, despite outcomes comparable to haemodialysis, is used less worldwide, and that new fluids and drugs are being developed.",
+  "body": "A review in Kidney International examines recent advances in peritoneal dialysis (PD) technology. According to the authors, PD has outcomes comparable to haemodialysis, yet its use remains consistently lower than that of haemodialysis worldwide.\n\nThe authors suggest that insufficient innovation in PD products may be one reason for this underutilisation. They write that PD is now entering a new round of technological innovation intended to meet diverse clinical needs, and the review focuses on recent advances across several well-recognised areas.\n\nNovel PD fluids and potential therapeutic drugs are primarily designed to mitigate peritoneal damage and improve solute and fluid clearance, according to the review. The authors say that some of these exhibit great potential for clinical application.",
+  "key_quote": "Insufficient innovation in the PD products may be one of reasons for the underutilization of PD.",
+  "tags": [
+    "dialysis",
+    "kidney",
+    "ckd",
+    "technology",
+    "therapeutics"
+  ],
+  "people": [],
+  "for_patients": "A review of new peritoneal dialysis technology describes new dialysis fluids and potential drugs designed to reduce damage to the peritoneum and to improve the removal of waste and fluid. The authors say some may be promising.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-29T11:09:28+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.kidney-international.org/article/S0085-2538(26)01141-5/fulltext?rss=yes"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:feb746b27d9da973",
+    "source": "rss",
+    "url": "https://www.kidney-international.org/article/S0085-2538(26)01141-5/fulltext?rss=yes",
+    "title": "Advances in the Technology of Peritoneal Dialysis",
+    "author_name": "Kidney International (2026)",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-29T00:00:00+00:00",
+    "extra": {
+      "feed": "Kidney International",
+      "long_feed_text": true,
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-29-glp-1-drug-use-linked-to-rare-new-onset-myopathy-often-with-sertraline",
+  "headline": "GLP-1 drug use linked to rare new-onset myopathy, often with sertraline, in Mayo Clinic study",
+  "seo_title": "GLP-1 drugs and rare new-onset myopathy: Mayo study",
+  "dek": "A Mayo Clinic review found 14 cases of new-onset myopathy among 208,052 GLP-1 drug recipients, mostly fatty acid oxidation disorders, frequently involving sertraline.",
+  "body": "Fourteen cases of new-onset myopathy were identified among 208,052 patients treated with GLP-1 receptor agonists, a rate of 6.7 per 100,000 (95% CI 4.0-11.3), according to a retrospective analysis led by Teerin Liewluck, MD, of the Mayo Clinic in Rochester, Minnesota. The findings were published as a research letter in JAMA Neurology.\n\nEight of the 14 patients had fatty acid beta-oxidation disorders, including six with sertraline-associated multiple acyl-CoA dehydrogenase deficiency (sertraline-MADD). Five had statin-related myopathies and one had seronegative inflammatory myopathy. Median latency of symptom onset from GLP-1 initiation or dose escalation was 2.1 months. Sertraline-MADD was 4.24-fold more frequent with GLP-1 drugs than without co-exposure, the researchers noted.\n\nThe team evaluated adult Mayo Clinic patients with new-onset muscle disease after GLP-1 exposure from April 2005 to July 2026, identifying them through a muscle pathology registry, diagnostic codes and word searches, with each case confirmed by record review. Ten of the 14 patients were women, and median age at onset was 53 years. Creatine kinase was elevated in nine patients, and one patient with sertraline-MADD had rhabdomyolysis. Ten patients had been prescribed GLP-1 drugs for type 2 diabetes and four for obesity alone. Median weight loss was 7.1 kg.\n\nStatin-related myopathies resolved after statins were stopped, without stopping GLP-1 treatment, and the inflammatory myopathy responded to immunotherapy. Of the six sertraline-MADD patients, one recovered fully after stopping both drugs without riboflavin; of five treated with riboflavin and coenzyme Q10, two regained full strength and three partial strength.\n\nThe authors hypothesised a metabolic \"double-hit\", in which chronic sertraline use may prime fatty acid oxidation for dysfunction and GLP-1 therapy may unmask a MADD-like phenotype. They stressed that the findings do not establish causality. Denominators were based on prescriptions rather than person-time, and small numbers prevented adjustment for body mass index, diabetes or indication.",
+  "key_quote": "new-onset myopathy after GLP-1 RA exposure was rare and fatty acid beta-oxidation disorders, principally sertraline-MADD, predominated",
+  "tags": [
+    "glp-1",
+    "obesity",
+    "type-2",
+    "therapeutics"
+  ],
+  "people": [
+    "Teerin Liewluck"
+  ],
+  "for_patients": "A Mayo Clinic review found new muscle disease was rare among people taking GLP-1 drugs, and most cases involved a metabolic disorder, often in people also taking sertraline. The researchers said the study cannot show that the drugs caused it.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-29T11:09:14+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.medpagetoday.com/neurology/generalneurology/124432"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:bd066d6e6f196210",
+    "source": "rss",
+    "url": "https://www.medpagetoday.com/neurology/generalneurology/124432",
+    "title": "GLP-1 Drugs Linked to New-Onset Muscle Disease",
+    "author_name": "MedPage Today",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-28T19:13:42+00:00",
+    "extra": {
+      "feed": "Google News — GLP-1",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
