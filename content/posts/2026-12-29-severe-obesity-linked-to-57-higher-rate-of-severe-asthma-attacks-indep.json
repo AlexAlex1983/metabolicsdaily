@@ -1,5 +1,5 @@
 {
-  "slug": "2026-12-28-severe-obesity-linked-to-57-higher-rate-of-severe-asthma-attacks-indep",
+  "slug": "2026-12-29-severe-obesity-linked-to-57-higher-rate-of-severe-asthma-attacks-indep",
   "headline": "Severe obesity linked to 57% higher rate of severe asthma attacks, independent of type 2 biomarkers",
   "seo_title": "Severe obesity and asthma attacks: 57% higher risk",
   "dek": "A patient-level meta-analysis of 22 placebo-controlled trials found severe obesity was tied to more severe asthma attacks even after adjusting for type 2 biomarkers, challenging a 'type 2-low' framing.",
@@ -42,5 +42,7 @@
       "page_fetched": true
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-29T09:30:22+00:00",
+  "shared": {}
 }
