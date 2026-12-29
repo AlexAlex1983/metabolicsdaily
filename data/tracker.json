@@ -733,5 +733,17 @@
     "date_basis": "event",
     "v": 1,
     "at": "2026-12-29T09:00:23+00:00"
+  },
+  "2026-12-29-jw-pharmaceutical-wins-korean-approval-for-phase-3-obesity-trial-of-fo": {
+    "kind": "approval",
+    "body": "Ministry of Food and Drug Safety",
+    "subject": "Bofanglutide",
+    "condition": "obesity",
+    "country": "South Korea",
+    "outcome": "approved",
+    "date": "2026-12-29",
+    "date_basis": "event",
+    "v": 1,
+    "at": "2026-12-29T13:00:21+00:00"
   }
 }
