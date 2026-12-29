@@ -1,0 +1,47 @@
+{
+  "slug": "2026-12-29-lanifibranor-in-mash-phase-2b-native-results-and-phase-3-nativ3-trial",
+  "headline": "Lanifibranor in MASH: phase 2b NATIVE results and phase 3 NATiV3 trial design reviewed",
+  "seo_title": "Lanifibranor in MASH: phase 2b results, phase 3 design",
+  "dek": "Clinicians reviewed phase 2b data on the pan-PPAR agonist lanifibranor in MASH and outlined the phase 3 NATiV3 histology trial, which has completed enrolment.",
+  "body": "Clinicians have reviewed phase 2b results for lanifibranor, a pan-PPAR agonist, in metabolic dysfunction-associated steatohepatitis (MASH), and outlined the phase 3 trial that followed, according to an HCP Live discussion.\n\nThe phase 2b NATIVE trial ran for 24 weeks and enrolled 247 participants. The cohort was enriched for at-risk MASH: more than 40% had diabetes, mean body mass index was about 33, and about two thirds had stage 2 or 3 fibrosis. Participants received lanifibranor 1200 mg, 800 mg or placebo.\n\nThe main endpoint was a reduction of at least 2 points in the SAF activity score without worsening of fibrosis. This was achieved by 55% of patients on the higher dose versus 33% on placebo. Fibrosis improved by at least one stage without worsening hepatitis in 48% versus 29%. The combined endpoint of fibrosis improvement plus MASH resolution was reached by 35% versus 9%. Dr. Allen described this composite as the highest endpoint clinicians could hope for, because it removes the driver of further progression.\n\nOn safety, Dr. Allen cited gastrointestinal symptoms and known PPAR gamma effects. Mean weight gain was about 2.7 kg, and some patients developed oedema and dilutional anaemia with lower haemoglobin. She said none of this was surprising, and discontinuation stayed below 5%. Dr. Alkhouri called the results impressive after only 24 weeks.\n\nDr. Bril described the phase 3 NATiV3 trial, which randomised about 1,000 patients to placebo, lanifibranor 800 mg daily or 1200 mg daily. Enrolment is complete. The first part runs for 72 weeks with histology, and its primary outcome is the combination of MASH resolution and fibrosis improvement. A 48-week on-treatment extension will gather further safety data.",
+  "key_quote": "Despite its modest size and duration, results were substantial enough to launch a larger phase 3 program.",
+  "tags": [
+    "masld",
+    "liver",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [
+    "Alkhouri",
+    "Allen",
+    "Bril"
+  ],
+  "for_patients": "Lanifibranor, a medicine for MASH (fatty liver disease with inflammation and liver damage), improved liver inflammation and scarring in a 24-week trial. It is now being tested in a larger phase 3 trial of about 1,000 people.",
+  "category": "approvals",
+  "score": 7.0,
+  "created_at": "2026-12-29T14:29:23+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.hcplive.com/view/lanifibranor-phase-2b-results-and-phase-3-trial-design-in-mash"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:d452dbee623d5c50",
+    "source": "rss",
+    "url": "https://www.hcplive.com/view/lanifibranor-phase-2b-results-and-phase-3-trial-design-in-mash",
+    "title": "Lanifibranor Phase 2b Results and Phase 3 Trial Design in MASH",
+    "author_name": "HCP Live",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-29T13:11:17+00:00",
+    "extra": {
+      "feed": "Google News — liver disease",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

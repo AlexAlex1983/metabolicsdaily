@@ -1,0 +1,47 @@
+{
+  "slug": "2026-12-29-fda-orders-naion-warning-on-glp-1-drugs-as-eye-study-identifies-anatom",
+  "headline": "FDA orders NAION warning on GLP-1 drugs as eye study identifies anatomical risk group",
+  "seo_title": "GLP-1 drugs and NAION: FDA warning, optic disc study",
+  "dek": "The FDA has ordered GLP-1 agonist labels to mention NAION risk, while a new Ophthalmology study links a small optic disc cup-to-disc ratio to the condition.",
+  "body": "The US Food and Drug Administration (FDA) on 9 October ordered that product warnings for GLP-1 agonists explicitly mention the potential for increased risk of non-arteritic anterior ischemic optic neuropathy (NAION), according to a report from DongA Science citing the Washington Post. In a pooled analysis of 126 clinical trials, the FDA found NAION occurred at 6.4 cases per 100,000 person-years in treatment groups, against 3.8 per 100,000 person-years in control groups.\n\nSeparately, a study led by neuro-ophthalmologist Kenneth C. Lao of the Baylor Scott & White Eye Institute and colleagues, published in the November issue of Ophthalmology, examined eye anatomy in NAION. The team reviewed records of 2,169 patients diagnosed at 16 medical centres between 2018 and 2024, comparing 1,812 unaffected fellow eyes with the eyes of 465 control individuals.\n\nThey focused on the cup-to-disc ratio (CDR) of the optic disc. A CDR of 0.2 or less was found in 54% of eyes in the NAION group and 9% of controls. Eyes with a CDR of 0.2 or less had a 46.3-fold higher statistical likelihood of NAION than eyes with a CDR above 0.4. The researchers suggest that densely packed nerve fibres may allow swelling to compress blood vessels and impede blood flow. The pattern appeared regardless of GLP-1 agonist use, and roughly 1 in 10 people fall into the relatively high-risk group, according to the report.\n\nThe study does not establish a causal link between GLP-1 drugs and NAION. Experts quoted say the absolute risk remains low and that diabetes itself is a risk factor. John Chen, professor of ophthalmology and neurology at Mayo Clinic, told the Washington Post that people who have had NAION in one eye face a higher risk in the other, so the benefits and risks of continuing treatment must be weighed carefully.",
+  "key_quote": "Because this study does not establish a causal relationship between GLP-1 drugs and the onset of NAION, its findings must be interpreted with caution.",
+  "tags": [
+    "glp-1",
+    "obesity",
+    "diabetes",
+    "therapeutics",
+    "policy"
+  ],
+  "people": [
+    "Kenneth C. Lao",
+    "John Chen"
+  ],
+  "for_patients": "The FDA has asked for GLP-1 drug labels to mention a possible raised risk of NAION, a rare cause of sudden vision loss. Experts quoted say the overall risk remains low, and the new eye study does not prove the drugs cause it.",
+  "category": "approvals",
+  "score": 7.0,
+  "created_at": "2026-12-29T14:29:06+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.dongascience.com/en/news/81644"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:92b64f67638cc558",
+    "source": "rss",
+    "url": "https://www.dongascience.com/en/news/81644",
+    "title": "FDA flags NAION risk as GLP-1 obesity drugs pose higher danger for 1 in 10 patients",
+    "author_name": "DongA Science",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-29T08:45:00+00:00",
+    "extra": {
+      "feed": "Google News — obesity",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

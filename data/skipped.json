@@ -1,38 +1,5 @@
 [
   {
-    "at": "2026-12-15T11:09:09+00:00",
-    "id": "rss:82cc3009ba064422",
-    "kind": "writer",
-    "score": 6.0,
-    "source": "rss",
-    "author": "Journal of Hepatology (2026)",
-    "title": "A case series of drug-induced liver injury following recent use of grey-market peptides containing retatrutide in Victoria, Australia.",
-    "url": "https://www.journal-of-hepatology.eu/article/S0168-8278(26)03153-3/fulltext?rss=yes",
-    "why": "writer: Only title and background; no case findings or results stated"
-  },
-  {
-    "at": "2026-12-15T14:28:58+00:00",
-    "id": "rss:0bbafc55350a10de",
-    "kind": "thin",
-    "score": 8.0,
-    "source": "rss",
-    "author": "Pharmaceutical Technology",
-    "title": "AstraZeneca bolsters rare obesity portfolio with $11.2bn Rhythm acquisition",
-    "url": "https://www.pharmaceutical-technology.com/news/astrazeneca-bolsters-rare-obesity-portfolio-with-11-2bn-rhythm-acquisition/",
-    "why": "source too thin (12 words of text)"
-  },
-  {
-    "at": "2026-12-15T14:29:01+00:00",
-    "id": "rss:ad59415efef06675",
-    "kind": "writer",
-    "score": 8.0,
-    "source": "rss",
-    "author": "MedWatch",
-    "title": "WHO prequalifies Novo Nordisk's semaglutide",
-    "url": "https://medwatch.com/News/Pharma___Biotech/article19926519.ece",
-    "why": "writer: Paywalled teaser; only headline and one Novo comment, no further facts."
-  },
-  {
     "at": "2026-12-15T17:09:10+00:00",
     "id": "rss:8081795df44872ac",
     "kind": "thin",
@@ -1043,5 +1010,27 @@
     "title": "New Jersey Bill Would Require Insurers to Cover GLP-1 Obesity Drugs Without Using BMI to Judge Medical Need",
     "url": "https://www.medicaldaily.com/new-jersey-glp-1-obesity-coverage-bill-482907",
     "why": "writer: Only a headline; page text contains unrelated teasers, no bill details."
+  },
+  {
+    "at": "2026-12-29T14:29:40+00:00",
+    "id": "rss:a010f9aaf1d434e0",
+    "kind": "writer",
+    "score": 7.0,
+    "source": "rss",
+    "author": "Medical Daily",
+    "title": "Michigan Medicaid Limits on GLP-1 Drugs May Save Just $40 Million After Lawmakers Aimed for $240 Million",
+    "url": "https://www.medicaldaily.com/michigan-medicaid-glp-1-limits-save-40-million-482904",
+    "why": "writer: Only a headline; page text covers unrelated stories, no article content."
+  },
+  {
+    "at": "2026-12-29T14:29:42+00:00",
+    "id": "rss:5ba70c5316ff57c5",
+    "kind": "writer",
+    "score": 6.0,
+    "source": "rss",
+    "author": "Kidney International (2026)",
+    "title": "A Phase 2, Open-Label, Single-Arm, Multicenter Study of Early Repeated Ricefidase Dosing Regimens in Anti-GBM Disease",
+    "url": "https://www.kidney-international.org/article/S0085-2538(26)01144-0/fulltext?rss=yes",
+    "why": "writer: Abstract gives only trial design and background, with no results or findings."
   }
 ]
