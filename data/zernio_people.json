@@ -302,5 +302,17 @@
   "urn:li:person:PDO1rDirbU": {
     "linkedin_name": "John Chen, CSP®, CPE®",
     "affils": []
+  },
+  "urn:li:person:yJVvdZ9CKY": {
+    "linkedin_name": "Elena Gamarra",
+    "affils": [
+      "Servizio di Endocrinologia e Diabetologia, Dipartimento di Medicina, Ente Ospedaliero Cantonale (EOC), Lugano, Switzerland"
+    ]
+  },
+  "urn:li:person:n5OVyIVBR_": {
+    "linkedin_name": "Antonio Bellasi",
+    "affils": [
+      "Facoltà di Scienze Biomediche, Università della Svizzera Italiana (USI), Lugano, Switzerland"
+    ]
   }
 }
