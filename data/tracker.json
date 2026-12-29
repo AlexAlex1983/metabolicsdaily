@@ -745,5 +745,17 @@
     "date_basis": "event",
     "v": 1,
     "at": "2026-12-29T13:00:21+00:00"
+  },
+  "2026-12-29-fda-orders-naion-warning-on-glp-1-drugs-as-eye-study-identifies-anatom": {
+    "kind": "approval",
+    "body": "US Food and Drug Administration",
+    "subject": "",
+    "condition": "non-arteritic anterior ischemic optic neuropathy (NAION)",
+    "country": "",
+    "outcome": "other",
+    "date": "2026-10-09",
+    "date_basis": "event",
+    "v": 1,
+    "at": "2026-12-29T14:33:13+00:00"
   }
 }
