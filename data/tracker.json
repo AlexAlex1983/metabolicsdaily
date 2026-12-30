@@ -781,5 +781,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-29T15:45:23+00:00"
+  },
+  "2026-12-30-rokit-healthcare-gets-final-approval-for-first-in-human-kidney-regener": {
+    "kind": "readout",
+    "body": "Institutional Review Board (IRB) for Advanced Regenerative Medicine at Asan Medical Center",
+    "subject": "",
+    "condition": "chronic kidney disease",
+    "country": "South Korea",
+    "outcome": "trial started",
+    "date": "2026-12-30",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-30T09:30:25+00:00"
   }
 }
