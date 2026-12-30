@@ -793,5 +793,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-30T09:30:25+00:00"
+  },
+  "2026-12-30-michigan-medicaid-glp-1-restrictions-on-course-to-save-about-40m-again": {
+    "kind": "policy",
+    "body": "Michigan Department of Health and Human Services",
+    "subject": "",
+    "condition": "",
+    "country": "Michigan",
+    "outcome": "adopted / enacted",
+    "date": "2026-01-01",
+    "date_basis": "event",
+    "v": 1,
+    "at": "2026-12-30T10:30:25+00:00"
   }
 }

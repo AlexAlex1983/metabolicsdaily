@@ -1,5 +1,5 @@
 {
-  "slug": "2026-12-29-michigan-medicaid-glp-1-restrictions-on-course-to-save-about-40m-again",
+  "slug": "2026-12-30-michigan-medicaid-glp-1-restrictions-on-course-to-save-about-40m-again",
   "headline": "Michigan Medicaid GLP-1 restrictions on course to save about $40m against $240m target",
   "seo_title": "Michigan Medicaid GLP-1 limits save $40m, not $240m",
   "dek": "Michigan's curbs on Medicaid coverage of GLP-1 drugs are on pace to save about $40 million, far short of the $240 million budgeted, according to the state.",
@@ -43,5 +43,7 @@
       "page_fetched": true
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-30T10:30:20+00:00",
+  "shared": {}
 }
