@@ -805,5 +805,17 @@
     "date_basis": "event",
     "v": 1,
     "at": "2026-12-30T10:30:25+00:00"
+  },
+  "2026-12-30-sun-pharma-s-oral-semaglutide-non-inferior-to-comparator-tablets-in-in": {
+    "kind": "readout",
+    "body": "Sun Pharma",
+    "subject": "Sun Pharma's semaglutide tablets",
+    "condition": "type 2 diabetes",
+    "country": "India",
+    "outcome": "met primary endpoint",
+    "date": "2026-12-30",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-30T13:00:25+00:00"
   }
 }
