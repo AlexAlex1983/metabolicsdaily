@@ -285,7 +285,10 @@
     "3fbdcf50b1ddb6d8",
     "08faab89b055e349",
     "83eb0e11c766fea8",
-    "1f9740692cd6769a"
+    "1f9740692cd6769a",
+    "9d24bb5311596824",
+    "53398bd9dc34d78d",
+    "febe6be214aacf40"
   ],
   "month": "2026-12",
   "searches": 23,
@@ -489,6 +492,6 @@
     "67ee0aefb4477dfe": "2026-12-30T10:04:28+00:00"
   },
   "brave_month": "2026-12",
-  "brave": 251,
+  "brave": 254,
   "brave_paused": false
 }
