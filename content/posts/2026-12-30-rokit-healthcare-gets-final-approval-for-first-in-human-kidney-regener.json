@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-30-rokit-healthcare-gets-final-approval-for-first-in-human-kidney-regener",
+  "headline": "Rokit Healthcare gets final approval for first-in-human kidney regeneration trial in 10 patients",
+  "seo_title": "Rokit Healthcare wins approval for kidney regeneration trial",
+  "dek": "The South Korean company said Asan Medical Center's review board gave final approval for a procedure using an omentum-derived cell patch in 10 people with chronic kidney disease.",
+  "body": "South Korean biotech company Rokit Healthcare said it has received final approval from the Institutional Review Board (IRB) for Advanced Regenerative Medicine at Asan Medical Center in Seoul to begin a human clinical trial of kidney regeneration surgery. The company announced the approval on the 13th.\n\nThe trial will involve 10 patients with chronic kidney disease and uses cells derived from the patient's own omentum. The company said the IRB decision completes all regulatory procedures, following approval of the research plan by the Ministry of Health and Welfare's 6th Advanced Regenerative Medicine and Advanced Biopharmaceuticals Review Committee in late May.\n\nAccording to the company, omental tissue is extracted from the patient, mixed with a fibrin glue medical adhesive support to make a bio-ink, and formed into a patch that is implanted under the kidney capsule. An AI-based 3D bioprinter is used to match the patch to the size and shape of the kidney, and robotic surgery is used for implantation. The company said using the patient's own tissue blocks immune rejection responses, and that core technologies are patented in the United States, Japan and South Korea.\n\nRokit Healthcare said preclinical animal studies with researchers from Harvard Medical School and Seoul National University showed a kidney function regeneration rate of about 63% and a roughly 70% reduction in kidney fibrosis. It also reported a roughly threefold increase in microvascular density, a 20% fall in renal vascular resistance and about 90% kidney structure preservation. These figures were disclosed by the company.\n\nA company official said Rokit plans to pursue rapid approval for advanced regenerative treatment once the trial is completed.",
+  "key_quote": "We plan to pursue rapid approval for advanced regenerative treatment as soon as this clinical trial is completed",
+  "tags": [
+    "ckd",
+    "kidney",
+    "trial",
+    "therapeutics",
+    "ai"
+  ],
+  "people": [],
+  "for_patients": "A South Korean company has won approval to test a kidney patch made from patients' own tissue in 10 people with chronic kidney disease. The results so far come from animal studies, and the human trial is only starting.",
+  "category": "approvals",
+  "score": 7.0,
+  "created_at": "2026-12-30T08:08:51+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://finance.biggo.com/news/56077700-d704-4390-b133-13468057926d"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:e3b342b79e52c182",
+    "source": "rss",
+    "url": "https://finance.biggo.com/news/56077700-d704-4390-b133-13468057926d",
+    "title": "Rokit Healthcare Launches World's First Human Clinical Trial for Kidney Regeneration, Challenging Life on Dialysis",
+    "author_name": "BigGo Finance",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-29T10:19:50+00:00",
+    "extra": {
+      "feed": "Google News — kidney disease",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
