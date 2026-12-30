@@ -1,0 +1,86 @@
+{
+  "slug": "2026-12-30-the-week-in-review-glp-1-eye-safety-reviews-real-world-tirze",
+  "headline": "The Week in Review: GLP-1 eye safety reviews, real-world tirzepatide results and protein in CKD",
+  "seo_title": "The Week in Review, 23–30 December 2026",
+  "dek": "Real-world and observational data dominate the week, from regulators examining incretin drugs for a rare eye condition to cohort studies in obesity, liver disease and CKD.",
+  "body": "Regulators are looking again at the safety of the incretin drug class, while large real-world datasets show how those drugs and other treatments perform outside trials. Most of this week's findings are observational, and the authors say so.\n\n**1. Incretins and NAION**\n\nThe Taiwan Food and Drug Administration is reviewing 42 marketing authorisations covering dulaglutide, liraglutide, lixisenatide, semaglutide and tirzepatide over nonarteritic anterior ischemic optic neuropathy, according to a Focus Taiwan report of 26 December. The review follows the European Medicines Agency's 2025 conclusion that semaglutide-containing medicines can, in very rare cases, cause the condition, and a US FDA requirement last month for NAION warnings on GLP-1 receptor agonist labelling. This is a regulatory step that could change package inserts across a widely used drug class, and the agency expects to finish by the end of March. The main caveat is that it remains unclear whether some ingredients carry higher risks than others, because research findings have been inconsistent.\n\n[Read the full story](https://metabolicsdaily.com/news/2026-12-26-taiwan-reviews-five-incretin-based-drug-ingredients-over-rare-eye-cond/) · via Focus Taiwan\n\n**2. Real-world tirzepatide**\n\nA retrospective cohort study in EClinicalMedicine used electronic health records from six University of California health systems to follow 135,072 adults who started tirzepatide. Mean weight loss was 8.0% at 52 weeks, and treatment persistence was 31.1% at 52 weeks and 10.4% at 104 weeks. The findings give clinicians and payers a picture of effectiveness that is lower than pivotal-trial efficacy, with limited persistence. Weight loss at 12 months was smaller in people with type 2 diabetes (6.3% versus 9.4%), and the authors say patient characteristics, prior GLP-1 exposure, persistence and dose escalation may contribute to the gap.\n\n[Read the full story](https://metabolicsdaily.com/news/2026-12-29-real-world-tirzepatide-weight-loss-lower-than-in-trials-with-only-31-s/) · via EClinicalMedicine\n\n**3. GLP-1 and fatty liver**\n\nResearchers at the Penn State College of Medicine analysed electronic medical records of more than 440,000 adults with steatotic liver disease and excess weight, and reported the findings in the European Journal of Internal Medicine. Starting a GLP-1 drug was linked to a 28% lower likelihood of a major cardiovascular event, 56% lower likelihood of hospitalisation and 83% lower likelihood of death at one year, with consistent results at three and five years. The size of the cohort and the signal in a group at high cardiovascular risk make this relevant to hepatologists and cardiologists. The authors stress that the study was observational, that the associations do not prove the drugs caused the improvements, and that confirmation is needed.\n\n[Read the full story](https://metabolicsdaily.com/news/2026-12-24-glp-1-drug-use-linked-to-fewer-major-cardiovascular-events-in-adults-w/) · via UA.NEWS\n\n**4. Protein restriction in CKD**\n\nA JAMA Network Open analysis of 1,861 patients in the Korean KNOW-CKD cohort measured protein intake by 24-hour urinary nitrogen excretion and followed patients for a median of 9.3 years. Strict protein restriction was associated with a greater risk of kidney failure requiring replacement therapy and of death, with no additional kidney protection. The result challenges the assumption that lower protein intake always eases the kidneys' workload in non-dialysis CKD, and it is relevant to nephrologists and dietitians. The findings are observational, and the report says nutritional management should be based on individual requirements.\n\n[Read the full story](https://metabolicsdaily.com/news/2026-12-26-strict-protein-restriction-linked-to-higher-kidney-failure-and-mortali/) · via Dr Riya Dave\n\n**The bigger picture**\n\nMuch of this week's evidence comes from routine-care data rather than randomised trials, and each study's authors are careful about what it cannot show. The Taiwan review of incretin-based drugs, expected to finish by the end of March, is the next concrete step to watch.\n\n*Every story of the week is in [All stories](https://metabolicsdaily.com/news/). For the top story in each area, get [our free newsletter](https://metabolicsdaily.com/newsletter/) on Fridays.*",
+  "key_quote": "",
+  "tags": [
+    "glp-1",
+    "policy",
+    "diabetes",
+    "obesity",
+    "therapeutics"
+  ],
+  "people": [],
+  "category": "week-in-review",
+  "kind": "review",
+  "score": 9.9,
+  "created_at": "2026-12-30T05:07:46+00:00",
+  "checker": {
+    "pass": true,
+    "issues": [],
+    "note": "Week in Review: every figure checked against our articles"
+  },
+  "embed": {},
+  "mentions": [],
+  "review": {
+    "period": "23–30 December 2026",
+    "items": [
+      {
+        "slug": "2026-12-26-taiwan-reviews-five-incretin-based-drug-ingredients-over-rare-eye-cond",
+        "label": "Incretins and NAION",
+        "headline": "Taiwan reviews five incretin-based drug ingredients over rare eye condition risk",
+        "area": "obesity",
+        "area_name": "Obesity",
+        "colour": "#5B2A5E",
+        "via": "Focus Taiwan",
+        "source_url": "https://focustaiwan.tw/society/202612260014"
+      },
+      {
+        "slug": "2026-12-29-real-world-tirzepatide-weight-loss-lower-than-in-trials-with-only-31-s",
+        "label": "Real-world tirzepatide",
+        "headline": "Real-world tirzepatide weight loss lower than in trials, with only 31% still on treatment at one year",
+        "area": "digital",
+        "area_name": "AI & Digital",
+        "colour": "#E4572E",
+        "via": "EClinicalMedicine",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/43249973/"
+      },
+      {
+        "slug": "2026-12-24-glp-1-drug-use-linked-to-fewer-major-cardiovascular-events-in-adults-w",
+        "label": "GLP-1 and fatty liver",
+        "headline": "GLP-1 drug use linked to fewer major cardiovascular events in adults with fatty liver disease",
+        "area": "liver",
+        "area_name": "Liver",
+        "colour": "#9A5A9E",
+        "via": "UA.NEWS",
+        "source_url": "https://ua.news/en/dovkolo-svitu/preparati-klasu-glp-1-poviazali-zi-znizhenniam-riziku-infarktu-pri-zhirovii-khvorobi-pechinki-news-medical"
+      },
+      {
+        "slug": "2026-12-26-strict-protein-restriction-linked-to-higher-kidney-failure-and-mortali",
+        "label": "Protein restriction in CKD",
+        "headline": "Strict protein restriction linked to higher kidney failure and mortality risk in CKD, cohort study finds",
+        "area": "kidney",
+        "area_name": "Kidney",
+        "colour": "#3FA3A6",
+        "via": "Dr Riya Dave",
+        "source_url": "https://medicaldialogues.in/nephrology/news/strict-protein-restriction-may-worsen-outcomes-in-chronic-kidney-disease-suggests-study-184510"
+      }
+    ]
+  },
+  "source": {
+    "id": "review:2026-12-30",
+    "source": "review",
+    "url": "https://metabolicsdaily.com/week-in-review/",
+    "title": "The Week in Review, 23–30 December 2026",
+    "author_name": "",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-30T05:07:46+00:00",
+    "extra": {
+      "feed": "Week in Review"
+    }
+  },
+  "status": "ready"
+}

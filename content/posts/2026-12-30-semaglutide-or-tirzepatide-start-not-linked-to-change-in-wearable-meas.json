@@ -1,0 +1,85 @@
+{
+  "slug": "2026-12-30-semaglutide-or-tirzepatide-start-not-linked-to-change-in-wearable-meas",
+  "headline": "Semaglutide or tirzepatide start not linked to change in wearable-measured physical activity over a year",
+  "seo_title": "Semaglutide, tirzepatide and physical activity: wearable data",
+  "dek": "A matched cohort study found weight loss but no significant change in daily steps or moderate to vigorous activity among adults with obesity starting semaglutide or tirzepatide.",
+  "body": "Starting semaglutide or tirzepatide was associated with weight loss but no significant change in device-measured physical activity over one year, according to a study in JAMA Network Open.\n\nThe researchers noted that physical activity is often assumed to rise as body mass falls, but that the semaglutide and tirzepatide trials measured activity by questionnaire rather than by device. They used a retrospective matched cohort design with a difference-in-differences approach, linking electronic health records in the All of Us Research Program with wearable device data.\n\nThe analysis included 1489 adults with a body mass index of 30 or greater. Of these, 539 initiated semaglutide or tirzepatide between April 18, 2018, and December 31, 2023, and were matched to 950 adults with obesity and no record of GLP-1 receptor agonist treatment. Participants were followed for 12 months. The mean age was 54.2 years, and 73.9% were female.\n\nThe primary outcome was the difference-in-differences in mean daily step count from months 7 to 12 compared with the year before initiation. Step count did not change significantly relative to controls (-48.1 steps a day; 95% CI, -208.7 to 112.6). Moderate to vigorous physical activity also showed no significant change (-1.53 minutes a day; 95% CI, -3.13 to 0.08). Step counts declined in both groups.\n\nWeight fell more in the GLP-1 receptor agonist group, by 5.19 kg (95% CI, -6.24 to -4.14) relative to controls. The authors concluded that the findings suggest pairing pharmacotherapy with structured physical activity support rather than expecting activity to follow weight loss.",
+  "key_quote": "initiation of semaglutide or tirzepatide therapy was associated with weight loss but no significant change in device-measured physical activity during 1 year",
+  "tags": [
+    "obesity",
+    "glp-1",
+    "digital-health",
+    "therapeutics"
+  ],
+  "people": [
+    "Amit Bhandari",
+    "Quang Le",
+    "Manan Pancholy"
+  ],
+  "for_patients": "In this study of adults with obesity, people who started semaglutide or tirzepatide lost more weight than similar people who did not, but their daily steps and activity levels, measured by wearable devices, did not change significantly over a year.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-30T05:10:19+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43253167/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43253167",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43253167/",
+    "title": "Physical Activity After Semaglutide or Tirzepatide Initiation in Routine Care.",
+    "author_name": "Amit Bhandari, Quang Le, Manan Pancholy et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "extra": {
+      "journal": "JAMA network open",
+      "doi": "10.1001/jamanetworkopen.2026.50838",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Amit Bhandari",
+      "authors": [
+        {
+          "name": "Amit Bhandari",
+          "affil": "Department of Internal Medicine, The Wright Center for Graduate Medical Education, Scranton, Pennsylvania"
+        },
+        {
+          "name": "Quang Le",
+          "affil": "Department of Internal Medicine, The Wright Center for Graduate Medical Education, Scranton, Pennsylvania"
+        },
+        {
+          "name": "Manan Pancholy",
+          "affil": "Brown University, Providence, Rhode Island"
+        },
+        {
+          "name": "Amninder Singh",
+          "affil": "Department of Internal Medicine, The Wright Center for Graduate Medical Education, Scranton, Pennsylvania"
+        },
+        {
+          "name": "Bhavya Yarlagadda",
+          "affil": "Department of Internal Medicine, University of South Carolina, Camden"
+        },
+        {
+          "name": "Gulshan Dangol",
+          "affil": "Department of Internal Medicine, HSHS St John's Hospital, Springfield, Illinois"
+        },
+        {
+          "name": "Sajana Maharjan",
+          "affil": "Department of Internal Medicine, HSHS St John's Hospital, Springfield, Illinois"
+        },
+        {
+          "name": "Linda Thomas",
+          "affil": "Department of Internal Medicine, The Wright Center for Graduate Medical Education, Scranton, Pennsylvania"
+        }
+      ]
+    }
+  },
+  "status": "ready"
+}

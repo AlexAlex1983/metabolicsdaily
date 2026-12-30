@@ -1,23 +1,61 @@
 [
   {
-    "id": "rss:618309af80c797e6",
+    "id": "rss:a23f32d56add9273",
     "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNWEVGcEd1OTFjNkM4UmpBQUZGT084NkRlYUppLTIxUUdzdVg0ZElsN2F5ZEVEV1Nzbm9XR0lUeVpiMUhUV01ablJMTFJFVThvRS1JN0prZ1RYUGxqbjFaMjA2ZTg5Zm0wSGZIY1N0eDdPQTNFM1dXWUpiNmJMQ3JCUC1SSEp4MmpVeEJMV19lNVNIQUhyWjVLeVlZSVZBM1JBZXVTQUJMQUpGVW56anZjejQ2dVBIQ2xCRTJ6NFJKNGIwWWoxVkZLRnZtSFBpcUh3WXpjNzhnMVhvNlNKeXZ0NEdKUVEzMGVmSHRhMFRZa0dtZEV4VFZSdHhvdVc5X2tvRVEySEk5d2tkMkRhb3N3N3Vnam9jYkk?oc=5",
-    "title": "The Obesity-Drug Race Just Got Reset. Here's Where Lilly, Novo, Viking, and Pfizer Stand Heading Into 2027",
-    "text": "The Obesity-Drug Race Just Got Reset. Here's Where Lilly, Novo, Viking, and Pfizer Stand Heading Into 2027 The Globe and Mail",
-    "author_name": "The Globe and Mail",
+    "url": "https://www.medpagetoday.com/glp-1/glp-1/124453",
+    "title": "Study Questions How GLP-1 Microdosing Is Sold to Consumers",
+    "text": "Study Questions How GLP-1 Microdosing Is Sold to Consumers MedPage Today\n\nARTICLE PAGE TEXT:\n— Companies often made claims about doses and regimens that lacked testing or FDA authorization\nOnline U.S. sellers of GLP-1 receptor agonist microdosing obscured the risks and often misrepresented the benefits of this practice that has no formal clinical or regulatory standard, a cross-sectional analysis showed.\nOf 156 unique U.S. direct-to-consumer (DTC) websites screened earlier this year, 49 (31.4%) marketed microdosing, all selling injectables and 14 (28.6%) offering oral versions. Where specified, median starting doses came in at roughly 7% and 10% of the FDA-approved chronic weight management maintenance doses for semaglutide (Wegovy) and tirzepatide (Zepbound), respectively.\nMore than half of the sites (59.2%) portrayed the risks of microdosing as minimal or lower than standard dosing, yet not a single site backed up its safety claims with actual numbers. While 69.4% noted that compounded drugs are not FDA-approved, just 38.8% disclosed that the promoted uses are off-label.\nThe findings \"suggest that microdosing websites are advertising largely unsubstantiated information to consumers,\" wrote Joseph Ross, MD, MHS, of the Yale School of Medicine in New Haven, Connecticut, and colleagues in a JAMA Network Open research letter.\n\"These findings suggest that clinicians and regulators should be aware of widespread patient use of GLP-1 receptor agonists at dosages not authorized by FDA, with potential implications for safety monitoring,\" they added.\nWeight loss was the top selling point -- promoted by 45 of the 49 sites (91.8%) -- though sites pitched a median of four clinical uses overall. Roughly one-fifth marketed weight loss for the FDA-labeled population, nearly half promoted compounded formulations to maintain weight after standard dosing, and about a third targeted people with a body mass index below 25 (under the overweight threshold).\nBeyond weight loss, sites frequently advertised unapproved claims such as curbing appetite, promoting general wellness, stabilizing glucose, lowering inflammation, boosting mental or cognitive function, easing menopause-related weight gain, and preventing type 2 diabetes.\nTo support their effectiveness claims, just over half of the sites (51.0%) linked to 54 unique published studies -- nine of which were actually standard-dose trials. Nearly three-quarters (71.4%) claimed fewer gastrointestinal side effects, and 28.6% claimed \"better absorption.\"\nAlthough 39 sites (79.6%) included some risk details -- ranging from nausea and contraindications to boxed warnings and serious events -- those warnings were often hard to find. Twenty-nine sites (59.2%) put safety information on the same page as effectiveness claims, and 28 of those hid it within expandable FAQ drop-downs. In addition, 14 sites (28.6%) required no live consultation at all, handling prescribing entirely asynchronously.\n\"We found that websites advertising microdosing disclosed contraindications less frequently and advertised non-FDA approved indications more frequently than those advertising standard dose compounded GLP-1 receptor agonists,\" the authors wrote.\nOverall, none of the sites satisfied all Code of Federal Regulations fair balance requirements : including safety information, covering serious risks and boxed warnings, placing warnings alongside benefit claims, presenting risks without downplaying them, and quantifying both risks and benefits.\nThe microdose wave stems from a boom in GLP-1 compounding that began in 2022, when FDA declared shortages of several brand-name drugs and opened a temporary window for 503A compounding pharmacies and 503B outsourcing facilities to make copies of branded agents.\n\"Since the shortage's resolution , 503A pharmacies have continued compounding GLP-1 receptor agonists with altered dosages, formulations, and routes of administration,\" the authors explained. \"These personalized compounded versions are permissible under 503A regulations allowing modification of FDA-approved therapies to",
+    "author_name": "MedPage Today",
     "author_handle": "",
     "author_url": "",
     "author_headline": "",
-    "published_at": "2026-12-28T20:50:12+00:00",
+    "published_at": "2026-12-29T22:20:09+00:00",
     "metrics": {
       "likes": 0,
       "reposts": 0,
       "comments": 0
     },
     "extra": {
-      "feed": "Google News — metabolic trial results"
+      "feed": "Google News — GLP-1",
+      "page_fetched": true
     },
-    "collected_at": "2026-12-29T20:08:32+00:00"
+    "collected_at": "2026-12-30T05:09:25+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "Study on how GLP-1 microdosing is marketed; relevant but thin detail",
+      "at": "2026-12-30T05:09:48+00:00"
+    }
+  },
+  {
+    "id": "rss:b1973a3cc68db2da",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1PbVRvWS1ndExjVVRydHFHOHNVQ2pqRlFsenRGbVRScjc5RWNMaWx0cFNzTDFmcFNkV3J0ZEpPWHluWFdHQll1elJLUzk5VWlMM21LbDZMNS1oNnJPYXd6RTBkbWZHcjhfYW1PblRHXy1sQQ?oc=5",
+    "title": "Nearly 4 in 10 Americans Still Have Metabolic Syndrome",
+    "text": "Nearly 4 in 10 Americans Still Have Metabolic Syndrome MedPage Today",
+    "author_name": "MedPage Today",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-29T21:30:08+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — cardiometabolic"
+    },
+    "collected_at": "2026-12-30T05:09:25+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "Metabolic syndrome prevalence data in Americans; relevant but secondhand report",
+      "at": "2026-12-30T05:09:54+00:00"
+    }
   }
 ]

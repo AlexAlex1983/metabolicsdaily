@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T05:55:41+00:00",
+  "fetched_at": "2026-12-30T05:13:10+00:00",
   "groups": [
     {
       "slug": "diabetes",
@@ -90,6 +90,20 @@
           "url": "https://clinicaltrials.gov/study/NCT07985913"
         },
         {
+          "nct": "NCT07983313",
+          "title": "Study on the Effects of Miglitol on Body Weight and Intrahepatic Fat in Patients With Type 2 Diabetes Mellitus Complicated by Overweight or Obesity",
+          "phase": "Phase 4",
+          "sponsor": "Peking Union Medical College Hospital",
+          "countries": [
+            "China"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-09",
+          "status": "RECRUITING",
+          "enrollment": 23,
+          "url": "https://clinicaltrials.gov/study/NCT07983313"
+        },
+        {
           "nct": "NCT07981987",
           "title": "A Study to Test Whether BI 3034701 Helps Control Blood Sugar in Adults With Type 2 Diabetes",
           "phase": "Phase 2",
@@ -107,20 +121,6 @@
           "status": "RECRUITING",
           "enrollment": 240,
           "url": "https://clinicaltrials.gov/study/NCT07981987"
-        },
-        {
-          "nct": "NCT07983313",
-          "title": "Study on the Effects of Miglitol on Body Weight and Intrahepatic Fat in Patients With Type 2 Diabetes Mellitus Complicated by Overweight or Obesity",
-          "phase": "Phase 4",
-          "sponsor": "Peking Union Medical College Hospital",
-          "countries": [
-            "China"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-12-09",
-          "status": "RECRUITING",
-          "enrollment": 23,
-          "url": "https://clinicaltrials.gov/study/NCT07983313"
         },
         {
           "nct": "NCT07980375",
@@ -185,20 +185,6 @@
       "label": "Obesity",
       "rows": [
         {
-          "nct": "NCT08009859",
-          "title": "A Study on the Treatment of Overweight or Obesity With CS0159 Tablet Combined With Semaglutide Injection",
-          "phase": "Phase 2",
-          "sponsor": "Cascade Pharmaceuticals, Inc",
-          "countries": [
-            "China"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-12-28",
-          "status": "RECRUITING",
-          "enrollment": 240,
-          "url": "https://clinicaltrials.gov/study/NCT08009859"
-        },
-        {
           "nct": "NCT08015046",
           "title": "A Motivational Nutritional Weight Loss Programme for Overweight Subfertile Women With PCOS",
           "phase": "N/A",
@@ -227,20 +213,6 @@
           "url": "https://clinicaltrials.gov/study/NCT08013915"
         },
         {
-          "nct": "NCT08015007",
-          "title": "A Study of AP026 in Healthy Adult Participants",
-          "phase": "Phase 1",
-          "sponsor": "Ampsource Biopharma Shanghai Inc.",
-          "countries": [
-            "China"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-12-28",
-          "status": "RECRUITING",
-          "enrollment": 40,
-          "url": "https://clinicaltrials.gov/study/NCT08015007"
-        },
-        {
           "nct": "NCT08014006",
           "title": "Staple Height Sequence and Staple-Line Bleeding in Laparoscopic Sleeve Gastrectomy",
           "phase": "N/A",
@@ -267,6 +239,34 @@
           "status": "RECRUITING",
           "enrollment": 40,
           "url": "https://clinicaltrials.gov/study/NCT08010639"
+        },
+        {
+          "nct": "NCT08015007",
+          "title": "A Study of AP026 in Healthy Adult Participants",
+          "phase": "Phase 1",
+          "sponsor": "Ampsource Biopharma Shanghai Inc.",
+          "countries": [
+            "China"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-28",
+          "status": "RECRUITING",
+          "enrollment": 40,
+          "url": "https://clinicaltrials.gov/study/NCT08015007"
+        },
+        {
+          "nct": "NCT08009859",
+          "title": "A Study on the Treatment of Overweight or Obesity With CS0159 Tablet Combined With Semaglutide Injection",
+          "phase": "Phase 2",
+          "sponsor": "Cascade Pharmaceuticals, Inc",
+          "countries": [
+            "China"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-28",
+          "status": "RECRUITING",
+          "enrollment": 240,
+          "url": "https://clinicaltrials.gov/study/NCT08009859"
         },
         {
           "nct": "NCT08007688",
@@ -311,20 +311,6 @@
           "url": "https://clinicaltrials.gov/study/NCT08000395"
         },
         {
-          "nct": "NCT07995858",
-          "title": "A Real-World Study of GLP-1 RA Treatment Persistence in Patients Using Semagultide Tablets for Weight Management With Biolinq Shine™",
-          "phase": "—",
-          "sponsor": "Biolinq Inc.",
-          "countries": [
-            "United States"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-12-15",
-          "status": "RECRUITING",
-          "enrollment": 300,
-          "url": "https://clinicaltrials.gov/study/NCT07995858"
-        },
-        {
           "nct": "NCT07994337",
           "title": "Clinical Study of Gut Microbiota-Regulated Comprehensive Intervention for Severe Obesity in Adolescents",
           "phase": "N/A",
@@ -339,18 +325,32 @@
           "url": "https://clinicaltrials.gov/study/NCT07994337"
         },
         {
-          "nct": "NCT07993648",
-          "title": "Effects of Semaglutide and Tirzepatide on Antropyloroduodenal Motility and Gastric Emptying of Solids in Obesity",
-          "phase": "Phase 4",
-          "sponsor": "Mayo Clinic",
+          "nct": "NCT07993804",
+          "title": "Automated Versus Manual Control of Minimal-Flow Sevoflurane Anesthesia in Bariatric Surgery",
+          "phase": "N/A",
+          "sponsor": "Zonguldak Bulent Ecevit University",
+          "countries": [
+            "Turkey (Türkiye)"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-15",
+          "status": "RECRUITING",
+          "enrollment": 70,
+          "url": "https://clinicaltrials.gov/study/NCT07993804"
+        },
+        {
+          "nct": "NCT07995858",
+          "title": "A Real-World Study of GLP-1 RA Treatment Persistence in Patients Using Semagultide Tablets for Weight Management With Biolinq Shine™",
+          "phase": "—",
+          "sponsor": "Biolinq Inc.",
           "countries": [
             "United States"
           ],
           "n_countries": 1,
           "first_posted": "2026-12-15",
           "status": "RECRUITING",
-          "enrollment": 12,
-          "url": "https://clinicaltrials.gov/study/NCT07993648"
+          "enrollment": 300,
+          "url": "https://clinicaltrials.gov/study/NCT07995858"
         }
       ]
     },
@@ -358,20 +358,6 @@
       "slug": "kidney",
       "label": "Kidney disease",
       "rows": [
-        {
-          "nct": "NCT08013265",
-          "title": "Global Observational Study of Donor Umbilical Cord Stem Cell and Exosome Therapies Evaluating Safety and Outcomes for Neurological, Neurodegenerative, Musculoskeletal, Autoimmune, Urology, Cardiac, Pulmonary, Renal, Liver, Diabetes, Autism, Fertility",
-          "phase": "—",
-          "sponsor": "R3 Stem Cell",
-          "countries": [
-            "United States"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-12-28",
-          "status": "RECRUITING",
-          "enrollment": 12000,
-          "url": "https://clinicaltrials.gov/study/NCT08013265"
-        },
         {
           "nct": "NCT08010223",
           "title": "Comparing Two Ureteral Access Sheath Sizes During Kidney Stone Surgery",
@@ -399,6 +385,20 @@
           "status": "RECRUITING",
           "enrollment": 75,
           "url": "https://clinicaltrials.gov/study/NCT08013889"
+        },
+        {
+          "nct": "NCT08013265",
+          "title": "Global Observational Study of Donor Umbilical Cord Stem Cell and Exosome Therapies Evaluating Safety and Outcomes for Neurological, Neurodegenerative, Musculoskeletal, Autoimmune, Urology, Cardiac, Pulmonary, Renal, Liver, Diabetes, Autism, Fertility",
+          "phase": "—",
+          "sponsor": "R3 Stem Cell",
+          "countries": [
+            "United States"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-28",
+          "status": "RECRUITING",
+          "enrollment": 12000,
+          "url": "https://clinicaltrials.gov/study/NCT08013265"
         },
         {
           "nct": "NCT08012745",
@@ -459,20 +459,6 @@
           "url": "https://clinicaltrials.gov/study/NCT07993362"
         },
         {
-          "nct": "NCT07983950",
-          "title": "Preoperative Anemia and Iron Deficiency Subtypes in Major Abdominal Surgery",
-          "phase": "—",
-          "sponsor": "Bursa City Hospital",
-          "countries": [
-            "Turkey (Türkiye)"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-12-09",
-          "status": "RECRUITING",
-          "enrollment": 8000,
-          "url": "https://clinicaltrials.gov/study/NCT07983950"
-        },
-        {
           "nct": "NCT07984483",
           "title": "Cardiovascular Comorbidities and Long-term Outcomes in Chronic Kidney Disease",
           "phase": "—",
@@ -485,6 +471,20 @@
           "status": "RECRUITING",
           "enrollment": 20000,
           "url": "https://clinicaltrials.gov/study/NCT07984483"
+        },
+        {
+          "nct": "NCT07983950",
+          "title": "Preoperative Anemia and Iron Deficiency Subtypes in Major Abdominal Surgery",
+          "phase": "—",
+          "sponsor": "Bursa City Hospital",
+          "countries": [
+            "Turkey (Türkiye)"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-09",
+          "status": "RECRUITING",
+          "enrollment": 8000,
+          "url": "https://clinicaltrials.gov/study/NCT07983950"
         },
         {
           "nct": "NCT07977996",
@@ -549,20 +549,6 @@
           "url": "https://clinicaltrials.gov/study/NCT08013265"
         },
         {
-          "nct": "NCT08012745",
-          "title": "Renal Dysfunction in Hepatic Cirrhosis Patients",
-          "phase": "—",
-          "sponsor": "Sohag University",
-          "countries": [
-            "Egypt"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-12-28",
-          "status": "RECRUITING",
-          "enrollment": 250,
-          "url": "https://clinicaltrials.gov/study/NCT08012745"
-        },
-        {
           "nct": "NCT08015007",
           "title": "A Study of AP026 in Healthy Adult Participants",
           "phase": "Phase 1",
@@ -575,6 +561,20 @@
           "status": "RECRUITING",
           "enrollment": 40,
           "url": "https://clinicaltrials.gov/study/NCT08015007"
+        },
+        {
+          "nct": "NCT08012745",
+          "title": "Renal Dysfunction in Hepatic Cirrhosis Patients",
+          "phase": "—",
+          "sponsor": "Sohag University",
+          "countries": [
+            "Egypt"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-28",
+          "status": "RECRUITING",
+          "enrollment": 250,
+          "url": "https://clinicaltrials.gov/study/NCT08012745"
         },
         {
           "nct": "NCT07997158",
@@ -619,20 +619,6 @@
           "url": "https://clinicaltrials.gov/study/NCT07993050"
         },
         {
-          "nct": "NCT07983313",
-          "title": "Study on the Effects of Miglitol on Body Weight and Intrahepatic Fat in Patients With Type 2 Diabetes Mellitus Complicated by Overweight or Obesity",
-          "phase": "Phase 4",
-          "sponsor": "Peking Union Medical College Hospital",
-          "countries": [
-            "China"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-12-09",
-          "status": "RECRUITING",
-          "enrollment": 23,
-          "url": "https://clinicaltrials.gov/study/NCT07983313"
-        },
-        {
           "nct": "NCT07984470",
           "title": "PRISM: Predicting Outcomes After Surgery for Bile Duct Cancer in the Liver",
           "phase": "—",
@@ -645,6 +631,20 @@
           "status": "RECRUITING",
           "enrollment": 4000,
           "url": "https://clinicaltrials.gov/study/NCT07984470"
+        },
+        {
+          "nct": "NCT07983313",
+          "title": "Study on the Effects of Miglitol on Body Weight and Intrahepatic Fat in Patients With Type 2 Diabetes Mellitus Complicated by Overweight or Obesity",
+          "phase": "Phase 4",
+          "sponsor": "Peking Union Medical College Hospital",
+          "countries": [
+            "China"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-09",
+          "status": "RECRUITING",
+          "enrollment": 23,
+          "url": "https://clinicaltrials.gov/study/NCT07983313"
         },
         {
           "nct": "NCT07983053",

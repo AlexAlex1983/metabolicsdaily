@@ -2632,5 +2632,110 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-30-intracortical-bone-measures-flag-more-high-turnover-patients-than-trab",
+    "headline": "Intracortical bone measures flag more high-turnover patients than trabecular ones across CKD stages",
+    "seo_title": "Intracortical bone biopsy measures in CKD high turnover",
+    "dek": "A biopsy study of 110 patients with chronic kidney disease found bone remodelling varied widely between bone compartments, particularly in stage 5D disease.",
+    "body": "Bone remodelling in chronic kidney disease (CKD) is highly heterogeneous and differs between bone compartments, according to a study in Kidney International. The findings were strongest in stage 5D disease.\n\nThe researchers, led by Corinne E Metzger, Kalisha D O'Neill and Neal X Chen, analysed tetracycline-labelled trans-iliac crest biopsies from 110 patients across all CKD stages. They used dynamic and static histomorphometry to quantify intracortical and trabecular remodelling indices. A group of 29 healthy pre-menopausal women served as the reference population.\n\nTrabecular bone area/total area was highest in CKD stages 1-2 and significantly lower in stages 3 and 5D, though most values fell within two standard deviations of the reference population. Cortical porosity did not differ across stages, and most values were above the reference population.\n\nBone formation rate (BFR) was highest and most variable in stage 5D in both compartments. Eleven of the 5D samples (21%) had trabecular BFR above the highest reference value. Within individuals, trabecular BFR was generally higher than intracortical BFR, but some patients showed discordant results between the two sites. More patients were classed as having high bone turnover on intracortical BFR than on trabecular BFR.\n\nThe authors concluded that adding intracortical histomorphometry to biopsy assessment may help identify patients with high bone turnover and support clinical decision-making in the management of CKD-related bone disease. The authors noted that traditional biopsy assessment often focuses on trabecular measures.",
+    "key_quote": "Bone remodeling in CKD, especially in stage 5D disease, is highly heterogeneous and compartment-specific.",
+    "tags": [
+      "ckd",
+      "kidney",
+      "dialysis",
+      "diagnostics"
+    ],
+    "people": [
+      "Corinne E Metzger",
+      "Kalisha D O'Neill",
+      "Neal X Chen"
+    ],
+    "for_patients": "A study of bone biopsies from 110 people with chronic kidney disease found that bone turnover differs between parts of the bone, especially in those on dialysis (stage 5D). Looking at the outer bone layer as well may help spot high bone turnover.",
+    "category": "research",
+    "score": 6.0,
+    "created_at": "2026-12-30T05:10:37+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The article says the study was 'led by Corinne E Metzger, Kalisha D O'Neill and Neal X Chen'. The source only lists them as the first authors ('et al.') and says nothing about who led the study.",
+        "The headline's phrase 'across CKD stages' overstates the source. The source reports that more patients were high-turnover by intracortical than by trabecular BFR as a cohort-wide count (29 vs 16). It does not say this held in each stage, and the high-BFR findings were concentrated in stage 5D.",
+        "for_patients: 'Looking at the outer bone layer' is not what the source says. It refers to intracortical bone remodelling, meaning remodelling within the cortex, and does not describe an 'outer layer'. The box also leaves out that the finding concerns biopsy assessment."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43254259/"
+    },
+    "mentions": [],
+    "source": {
+      "id": "pubmed:43254259",
+      "source": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43254259/",
+      "title": "Relationship of trabecular and intracortical bone histological measures across stages of chronic kidney disease.",
+      "author_name": "Corinne E Metzger, Kalisha D O'Neill, Neal X Chen et al.",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-29T00:00:00+00:00",
+      "extra": {
+        "journal": "Kidney international",
+        "doi": "10.1016/j.kint.2026.11.054",
+        "pub_types": [
+          "Journal Article"
+        ],
+        "first_author": "Corinne E Metzger",
+        "authors": [
+          {
+            "name": "Corinne E Metzger",
+            "affil": "Department of Anatomy, Cell Biology, and Physiology, Indiana University School of Medicine, Indianapolis, IN"
+          },
+          {
+            "name": "Kalisha D O'Neill",
+            "affil": "Department of Medicine, Division of Nephrology, Indiana University School of Medicine, Indianapolis IN"
+          },
+          {
+            "name": "Neal X Chen",
+            "affil": "Department of Medicine, Division of Nephrology, Indiana University School of Medicine, Indianapolis IN"
+          },
+          {
+            "name": "Maria Alejandra Aponte",
+            "affil": "Division of Bone and Mineral Diseases, Washington University School of Medicine, St. Louis, MO"
+          },
+          {
+            "name": "Mariam Baolgun",
+            "affil": "Division of Bone and Mineral Diseases, Washington University School of Medicine, St. Louis, MO"
+          },
+          {
+            "name": "Adi Cohen",
+            "affil": "Department of Medicine/Division of Endocrinology, Columbia University, New York, NY"
+          },
+          {
+            "name": "Elizabeth Shane",
+            "affil": "Department of Medicine/Division of Endocrinology, Columbia University, New York, NY"
+          },
+          {
+            "name": "Sharon M Moe",
+            "affil": "Department of Anatomy, Cell Biology, and Physiology, Indiana University School of Medicine, Indianapolis, IN; Department of Medicine, Division of Nephrology, Indiana University School of Medicine, Indianapolis IN"
+          },
+          {
+            "name": "Rosa M A Moyses",
+            "affil": "LIM 16 do Hospital das Clínicas da Faculdade de Medicina da Universidade de São Paulo; São Paulo, SP, Brazil"
+          },
+          {
+            "name": "Donald J McMahon",
+            "affil": "Department of Medicine/Division of Endocrinology, Columbia University, New York, NY"
+          },
+          {
+            "name": "Thomas L Nickolas",
+            "affil": "Division of Bone and Mineral Diseases, Washington University School of Medicine, St. Louis, MO"
+          },
+          {
+            "name": "Matthew R Allen",
+            "affil": "Department of Anatomy, Cell Biology, and Physiology, Indiana University School of Medicine, Indianapolis, IN; Department of Medicine, Division of Nephrology, Indiana University School of Medicine, Indianapolis IN; Roudeb"
+          }
+        ]
+      }
+    },
+    "status": "held"
   }
 ]

@@ -1,0 +1,98 @@
+{
+  "slug": "2026-12-30-young-onset-type-2-diabetes-incidence-highest-among-native-hawaiian-pa",
+  "headline": "Young-onset type 2 diabetes incidence highest among Native Hawaiian/Pacific Islander and Filipino groups",
+  "seo_title": "Young-onset type 2 diabetes highest in NHPI, Filipino groups",
+  "dek": "A retrospective Kaiser Permanente cohort of about 1.8 million people aged 10-30 found the highest type 2 diabetes incidence among NHPI and Filipino individuals.",
+  "body": "Native Hawaiian and Pacific Islander (NHPI) and Filipino adolescents and young adults had the highest incidence of type 2 diabetes in a large US cohort, according to the PAPAYA Study published in Diabetes Care.\n\nThe researchers, led by Ai Kubo, Shylaja Srinivasan, Julia Acker and colleagues, noted that Asian American and NHPI populations have historically been aggregated or excluded from large-scale studies, which may obscure differences between subgroups. They conducted a retrospective cohort study of about 1.8 million members aged 10-30 years without pre-existing diabetes in Kaiser Permanente Northern and Southern California during 2021-2024. The systems serve 25% of California's population with uniform access to care. Incident type 2 diabetes was identified using a validated electronic health record-based typing algorithm, and rates were standardised by age and sex to the 2020 US Census population.\n\nIn total, 9,859 people with incident type 2 diabetes were identified, an average annual incidence of 1.19 per 1,000 people (95% CI 1.16-1.21). Incidence was highest among NHPI (2.23 per 1,000) and Filipino (2.05) individuals, roughly five times that among White individuals (0.45). It also exceeded the rates among Black (1.40), Hispanic (1.60) and Native American (1.47) individuals.\n\nThe authors concluded that NHPI and Filipino young people had higher incidence than groups with historically documented high risk. They noted that incidence may be underestimated because screening is not universal, and said the findings highlight the need for greater awareness of type 2 diabetes risk in these two populations in clinical practice and public health surveillance.",
+  "key_quote": "NHPI and Filipino adolescents and young adults had the highest type 2 diabetes incidence, exceeding groups with historically documented high risk.",
+  "tags": [
+    "type-2",
+    "diabetes",
+    "paediatrics",
+    "equity",
+    "screening"
+  ],
+  "people": [
+    "Ai Kubo",
+    "Shylaja Srinivasan",
+    "Julia Acker"
+  ],
+  "for_patients": "A large study of young people aged 10-30 in California found type 2 diabetes was most common among Native Hawaiian/Pacific Islander and Filipino groups. The authors say awareness of risk in these groups should increase.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-30T05:10:09+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43254700/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43254700",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43254700/",
+    "title": "Elevated Young-Onset Type 2 Diabetes Incidence Among Native Hawaiian/Pacific Islander and Filipino Groups: The PAPAYA Study.",
+    "author_name": "Ai Kubo, Shylaja Srinivasan, Julia Acker et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-29T00:00:00+00:00",
+    "extra": {
+      "journal": "Diabetes care",
+      "doi": "10.2337/dca26-0086",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Ai Kubo",
+      "authors": [
+        {
+          "name": "Ai Kubo",
+          "affil": "Division of Research, Kaiser Permanente Northern California, Pleasanton, CA"
+        },
+        {
+          "name": "Shylaja Srinivasan",
+          "affil": "Division of Pediatric Endocrinology, Department of Pediatrics, University of California, San Francisco, San Francisco, CA"
+        },
+        {
+          "name": "Julia Acker",
+          "affil": "Division of Research, Kaiser Permanente Northern California, Pleasanton, CA"
+        },
+        {
+          "name": "Saher Daredia",
+          "affil": "School of Public Health, University of California, Berkeley, Berkeley, CA"
+        },
+        {
+          "name": "Cindy J Huang",
+          "affil": "Division of Research, Kaiser Permanente Northern California, Pleasanton, CA"
+        },
+        {
+          "name": "Julianna Deardorff",
+          "affil": "School of Public Health, University of California, Berkeley, Berkeley, CA"
+        },
+        {
+          "name": "Jennifer Liu",
+          "affil": "Division of Research, Kaiser Permanente Northern California, Pleasanton, CA"
+        },
+        {
+          "name": "Siyan Chen",
+          "affil": "Department of Research & Evaluation, Kaiser Permanente Southern California, Pasadena, CA"
+        },
+        {
+          "name": "Sonya Negriff",
+          "affil": "Department of Research & Evaluation, Kaiser Permanente Southern California, Pasadena, CA"
+        },
+        {
+          "name": "Alka M Kanaya",
+          "affil": "Division of General Internal Medicine, Department of Medicine, University of California, San Francisco, San Francisco, CA"
+        },
+        {
+          "name": "Andrew J Karter",
+          "affil": "Division of Research, Kaiser Permanente Northern California, Pleasanton, CA"
+        }
+      ]
+    }
+  },
+  "status": "ready"
+}
