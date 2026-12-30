@@ -1,1 +1,23 @@
-[]
+[
+  {
+    "id": "rss:ff768fe060e225ba",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Uclo0X1VjRXBMSUxwZ3puYkRCTDdsb1BNNlFvdTZxa240bGUzVmdZQ1N1Y1hkWndvWmRxdFdGaHVOc3ROZnZURzRNQkRwYzZQVjFXbXpwd21Oa21VaVM5YUVzRkRfSDg?oc=5",
+    "title": "Amgen Inc. (TAH) News — EURONEXT:2AMGN",
+    "text": "Amgen Inc. (TAH) News — EURONEXT:2AMGN TradingView",
+    "author_name": "TradingView",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-28T11:00:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — metabolic trial results"
+    },
+    "collected_at": "2026-12-30T20:09:33+00:00"
+  }
+]

@@ -1,16 +1,5 @@
 [
   {
-    "at": "2026-12-16T17:09:13+00:00",
-    "id": "rss:6324939b11235c65",
-    "kind": "thin",
-    "score": 6.0,
-    "source": "rss",
-    "author": "PR Newswire Canada",
-    "title": "Kidney patients skipping dialysis, food and medication to cover care costs: new report",
-    "url": "https://www.newswire.ca/news-releases/kidney-patients-skipping-dialysis-food-and-medication-to-cover-care-costs-new-report-812987217.html",
-    "why": "source too thin (16 words of text)"
-  },
-  {
     "at": "2026-12-17T05:09:11+00:00",
     "id": "rss:a5aed23f0f31abe1",
     "kind": "thin",
@@ -1032,5 +1021,27 @@
     "title": "Impaired Renal Clearance Elevates Gut Microbiota-Derived Phenylacetylglutamine Driving Adverse Cardiac Remodeling and Increased Cardiovascular Risk in Chronic K",
     "url": "https://www.kidney-international.org/article/S0085-2538(26)01143-9/fulltext?rss=yes",
     "why": "writer: Source gives only background and title; no methods, data or results."
+  },
+  {
+    "at": "2026-12-30T20:09:44+00:00",
+    "id": "rss:8e187da3c773bc40",
+    "kind": "thin",
+    "score": 7.0,
+    "source": "rss",
+    "author": "BioWorld News",
+    "title": "Micot's MT-1013 tops cinacalcet in phase III kidney trial",
+    "url": "https://www.bioworld.com/articles/736153-micots-mt-1013-tops-cinacalcet-in-phase-iii-kidney-trial",
+    "why": "source too thin (13 words of text)"
+  },
+  {
+    "at": "2026-12-30T20:09:45+00:00",
+    "id": "rss:3f867da5867aa001",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "Vera Health",
+    "title": "Obesity: redefining “clinical” may restrict access to effective therapy",
+    "url": "https://www.verahealth.ai/fr/news/obesity-redefining-clinical-may-restrict-access-to-effective-therapy",
+    "why": "source too thin (11 words of text)"
   }
 ]
