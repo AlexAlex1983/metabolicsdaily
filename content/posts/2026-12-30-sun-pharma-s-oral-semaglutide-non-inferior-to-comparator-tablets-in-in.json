@@ -1,0 +1,143 @@
+{
+  "slug": "2026-12-30-sun-pharma-s-oral-semaglutide-non-inferior-to-comparator-tablets-in-in",
+  "headline": "Sun Pharma's oral semaglutide non-inferior to comparator tablets in Indian adults with type 2 diabetes",
+  "seo_title": "Sun Pharma oral semaglutide non-inferior in Indian T2D trial",
+  "dek": "A phase 3 trial of 314 Indian adults found Sun Pharma's semaglutide tablets matched comparator tablets for HbA1c reduction over 24 weeks, with no anti-drug antibodies detected.",
+  "body": "A phase 3 study has found that Sun Pharma's semaglutide tablets were non-inferior to comparator semaglutide tablets in Indian adults with type 2 diabetes inadequately controlled on metformin, diet and exercise. The results were published in Frontiers in Endocrinology.\n\nThe multicentre, randomised (1:1), double-blind, double-dummy, active-controlled trial enrolled 314 adults. Participants received the test or comparator tablets for 24 weeks, with the dose escalated from 3 mg/day to 14 mg/day, as applicable. The primary endpoint was change in HbA1c at Week 24 in the per-protocol population. Non-inferiority was declared if the upper bound of the 95% confidence interval for the between-arm difference was below 0.4%.\n\nFrom a mean baseline of 8.5%, HbA1c fell by 1.9% in both arms (p<0.0001). The between-arm least-squares mean difference was -0.07% (95% CI: -0.21, 0.08), establishing non-inferiority. By Week 24, 72.5% of patients in the test arm and 68.9% in the comparator arm had reached HbA1c below 7.0%. The authors reported comparable reductions in fasting and postprandial blood glucose, body weight, body mass index and serum lipid parameters.\n\nSafety was dominated by mild-to-moderate gastrointestinal events. There were no serious events, deaths, or hypoglycaemia requiring management in either arm, and no anti-drug antibodies were detected. Two non-serious, asymptomatic ocular events, non-proliferative diabetic retinopathy and macular oedema, occurred in the test arm.\n\nThe authors concluded that the test tablet showed comparable efficacy, safety and immunogenicity over 24 weeks, supporting its use as an additional therapeutic option for this population. They noted that longer-term studies are needed to confirm durability and long-term safety. The trial is registered as CTRI/2025/10/095698.",
+  "key_quote": "Test semaglutide tablet (Sun Pharma) demonstrated comparable efficacy, safety, and immunogenicity to the Comparator product in Indian patients with T2DM, over 24 weeks",
+  "tags": [
+    "type-2",
+    "diabetes",
+    "glp-1",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [
+    "Ambika Gopalakrishnan Unnikrishnan",
+    "Richa Giri",
+    "K Neelaveni"
+  ],
+  "for_patients": "In a 24-week trial of 314 Indian adults with type 2 diabetes, a Sun Pharma semaglutide tablet lowered blood sugar (HbA1c) as much as another semaglutide tablet. Side effects were mostly mild to moderate digestive problems.",
+  "category": "approvals",
+  "score": 6.0,
+  "created_at": "2026-12-30T11:09:10+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43255552/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43255552",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43255552/",
+    "title": "Efficacy, safety, and immunogenicity of semaglutide tablets in Indian adults with type 2 diabetes mellitus: a randomized, double-blind, active-controlled, phase 3 non-inferiority study.",
+    "author_name": "Ambika Gopalakrishnan Unnikrishnan, Richa Giri, K Neelaveni et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-15T00:00:00+00:00",
+    "extra": {
+      "journal": "Frontiers in endocrinology",
+      "doi": "10.3389/fendo.2026.2017233",
+      "pub_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Multicenter Study",
+        "Clinical Trial, Phase III",
+        "Equivalence Trial",
+        "Clinical Trial"
+      ],
+      "first_author": "Ambika Gopalakrishnan Unnikrishnan",
+      "authors": [
+        {
+          "name": "Ambika Gopalakrishnan Unnikrishnan",
+          "affil": "Chellaram Diabetes Institute, Pune, India"
+        },
+        {
+          "name": "Richa Giri",
+          "affil": "Ganesh Shankar Vidyarthi Memorial Medical College, Kanpur, India"
+        },
+        {
+          "name": "K Neelaveni",
+          "affil": "Osmania General Hospital, Hyderabad, India"
+        },
+        {
+          "name": "Mani Deepathi Dasari",
+          "affil": "Rajalakshmi Hospital and Research Center, Bangalore, India"
+        },
+        {
+          "name": "Biplab Mandal",
+          "affil": "North Bengal Medical College & Hospital, Siliguri, India"
+        },
+        {
+          "name": "Arjun Baidya",
+          "affil": "Nil Ratan Sircar Medical College & Hospital, Kolkata, India"
+        },
+        {
+          "name": "Sanjiv Maheshwari",
+          "affil": "Jawahar Lal Nehru Medical College, Ajmer, India"
+        },
+        {
+          "name": "Valluri Satya Prasad",
+          "affil": "King George Hospital, Visakhapatnam, India"
+        },
+        {
+          "name": "Jitendra Shukla",
+          "affil": "Moti Lal Nehru Medical College, Prayagraj, India"
+        },
+        {
+          "name": "Jangid Sanjay Kumar",
+          "affil": "Hi-Tech Medical College & Hospital, Khordha, India"
+        },
+        {
+          "name": "Bharat Das",
+          "affil": "Sparsh Hospitals and Critical Care Private Limited, Bhubaneswar, India"
+        },
+        {
+          "name": "M Swapna",
+          "affil": "Gandhi Hospital, Secunderabad, India"
+        },
+        {
+          "name": "Ambanna Gowda",
+          "affil": "Citizen Hospital, Bangalore, India"
+        },
+        {
+          "name": "C Ambrish",
+          "affil": "Medstar Speciality Hospital, Bangalore, India"
+        },
+        {
+          "name": "Niranjan Pandurang Pathak",
+          "affil": "Ojas Multispeciality Hospital, Pune, India"
+        },
+        {
+          "name": "Aditya Shrirang Bari",
+          "affil": "Pulse Multispeciality Hospital, Pune, India"
+        },
+        {
+          "name": "M C Rekha",
+          "affil": "Mandya Institute of Medical Sciences, Mandya, India"
+        },
+        {
+          "name": "Amit Bhaskar",
+          "affil": "Janta Hospital and Maternity Center, Varanasi, India"
+        },
+        {
+          "name": "Aquil Kalanad",
+          "affil": "Government Medical College, Kozhikode, India"
+        },
+        {
+          "name": "Ved Saoji",
+          "affil": "Sun Pharma Laboratories Limited, Mumbai, India"
+        },
+        {
+          "name": "Suyog Mehta",
+          "affil": "Sun Pharma Laboratories Limited, Mumbai, India"
+        }
+      ]
+    }
+  },
+  "status": "ready"
+}

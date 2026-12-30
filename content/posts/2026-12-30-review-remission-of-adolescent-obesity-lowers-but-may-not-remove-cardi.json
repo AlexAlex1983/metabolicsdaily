@@ -1,0 +1,66 @@
+{
+  "slug": "2026-12-30-review-remission-of-adolescent-obesity-lowers-but-may-not-remove-cardi",
+  "headline": "Review: remission of adolescent obesity lowers but may not remove cardiometabolic risk in young adulthood",
+  "seo_title": "Adolescent obesity remission and young adult metabolic risk",
+  "dek": "A literature review finds that people who lose adolescent obesity have lower risk than those with persistent obesity, though remission is uncommon and some residual risk, notably for type 2 diabetes, may remain.",
+  "body": "A review in The Journal of Clinical Endocrinology and Metabolism has examined whether transient obesity in childhood or late adolescence leaves residual cardiometabolic risk. The authors are Maya Simchoni, Orit Pinhas-Hamiel and Gilad Twig.\n\nThe researchers searched PubMed and Undermind.ai for English-language articles published through June 2026. They included large, population-based longitudinal cohorts with repeated BMI measurements in childhood and adolescence that compared cardiometabolic risk in young adulthood between resolved and sustained weight trajectory groups. The authors note that most reported outcomes predate the widespread use of GLP-1 receptor agonists.\n\nAccording to the review, people with obesity in late adolescence who reached normal weight by adulthood had significantly lower metabolic risk than those with persistent obesity. Such remission was infrequent, at under 10%. Some studies reported residual risk compared with people who stayed at normal weight throughout, particularly for type 2 diabetes, while findings for cardiovascular outcomes were inconsistent.\n\nOverall cancer risk appeared to normalise after remission, although some cancers may carry a higher risk regardless of adult weight. Limited evidence suggested that remission of adolescent obesity largely removed excess risk of metabolic dysfunction-associated steatotic liver disease, chronic kidney injury and gestational diabetes. Weight loss in young adulthood removed the protective effect of sustained obesity against osteoporosis. The authors said several mechanisms, mostly supported by preclinical data, could explain a lasting effect of transient obesity.\n\nThe authors concluded that childhood and adolescence are critical, time-sensitive windows for primary prevention of obesity, and that early intervention is needed to mitigate or ideally reverse excess weight once apparent.",
+  "key_quote": "These findings mark childhood and adolescence as critical, time-sensitive windows for primary prevention of obesity",
+  "tags": [
+    "obesity",
+    "cardiometabolic",
+    "type-2",
+    "paediatrics",
+    "masld"
+  ],
+  "people": [
+    "Maya Simchoni",
+    "Orit Pinhas-Hamiel",
+    "Gilad Twig"
+  ],
+  "for_patients": "A review of earlier studies found that young people who lose obesity in adolescence have lower health risks as adults than those whose obesity persists. Some extra risk, especially for type 2 diabetes, may remain compared with people who never had obesity.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-30T11:09:03+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43255075/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43255075",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43255075/",
+    "title": "Transient Adolescent Obesity and Long-Term Cardiometabolic Morbidity in Young Adulthood.",
+    "author_name": "Maya Simchoni, Orit Pinhas-Hamiel, Gilad Twig",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-30T00:00:00+00:00",
+    "extra": {
+      "journal": "The Journal of clinical endocrinology and metabolism",
+      "doi": "10.1210/clinem/dgag521",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Maya Simchoni",
+      "authors": [
+        {
+          "name": "Maya Simchoni",
+          "affil": "Israel Defense Forces Medical Corps, Ramat Gan, Israel"
+        },
+        {
+          "name": "Orit Pinhas-Hamiel",
+          "affil": "School of Medicine, Gray Faculty of Medical & Health Sciences, Tel Aviv University, Tel Aviv, Israel"
+        },
+        {
+          "name": "Gilad Twig",
+          "affil": "Department of Preventive Medicine and Epidemiology, School of Public Health, Gray Faculty of Medical & Health Sciences, Tel Aviv University, Tel Aviv, Israel"
+        }
+      ]
+    }
+  },
+  "status": "ready"
+}
