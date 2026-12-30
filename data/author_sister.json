@@ -1281,6 +1281,88 @@
       "linkedin_name": "Julian Marshall",
       "aliases": [],
       "affils": []
+    },
+    "urn:li:person:1tGIBIJHRk": {
+      "linkedin_name": "Ahmad Karimi",
+      "aliases": [],
+      "affils": [
+        "Ludwig Boltzmann Institute for Lung Health, Vienna, Austria"
+      ]
+    },
+    "urn:li:person:AM_F9W5m5O": {
+      "linkedin_name": "Mohammad Azizzadeh",
+      "aliases": [],
+      "affils": [
+        "Ludwig Boltzmann Institute for Lung Health, Vienna, Austria"
+      ]
+    },
+    "urn:li:person:2M0Mb5XwrL": {
+      "linkedin_name": "Assoc. Prof. Marie-Kathrin Breyer, MD, PhD",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:zWq7aLe9VP": {
+      "linkedin_name": "Frits Franssen",
+      "aliases": [],
+      "affils": [
+        "NUTRIM, Institute for Nutrition and Translational Research in Metabolism, Maastricht, the Netherlands"
+      ]
+    },
+    "urn:li:person:8RflPHBSxC": {
+      "linkedin_name": "Rosa Faner",
+      "aliases": [],
+      "affils": [
+        "Cátedra de Salud Respiratoria, University of Barcelona, Barcelona, Spain"
+      ]
+    },
+    "urn:li:person:6AJE8fxY-6": {
+      "linkedin_name": "Robab Breyer-Kohansal",
+      "aliases": [],
+      "affils": [
+        "Ludwig Boltzmann Institute for Lung Health, Vienna, Austria"
+      ]
+    },
+    "urn:li:person:hBP6nMcbMA": {
+      "linkedin_name": "Danielle Antin-Ozerkis",
+      "aliases": [],
+      "affils": [
+        "Division of Pulmonary, Critical Care & Sleep Medicine, Yale University, New Haven, CT"
+      ]
+    },
+    "urn:li:person:a5MI5Wmy8R": {
+      "linkedin_name": "Nicole Davis",
+      "aliases": [],
+      "affils": [
+        "University of South Florida, Tampa General Hospital, Tampa, FL"
+      ]
+    },
+    "urn:li:person:DlUAI0fXt3": {
+      "linkedin_name": "Daniel Dilling",
+      "aliases": [],
+      "affils": [
+        "Division of Pulmonary and Critical Care, Loyola University Chicago, Stritch School of Medicine, Maywood, IL"
+      ]
+    },
+    "urn:li:person:Tv66bh7se1": {
+      "linkedin_name": "Jonathan Kropski",
+      "aliases": [],
+      "affils": [
+        "Division of Allergy, Pulmonary, and Critical Care Medicine, Vanderbilt University Medical Center, Nashville, TN"
+      ]
+    },
+    "urn:li:person:FCAFeQ6FAj": {
+      "linkedin_name": "Jamie Lederer",
+      "aliases": [],
+      "affils": [
+        "Pulmonary Fibrosis Foundation, Chicago, IL"
+      ]
+    },
+    "urn:li:person:jNsvDmKDy2": {
+      "linkedin_name": "Jennifer Simokaitis",
+      "aliases": [],
+      "affils": [
+        "Pulmonary Fibrosis Foundation, Chicago, IL"
+      ]
     }
   },
   "zernio": {
@@ -1497,6 +1579,42 @@
       "linkedin_name": "Alvar Agustí",
       "affils": [
         "Cátedra de Salud Respiratoria, University of Barcelona, Barcelona, Spain"
+      ]
+    },
+    "urn:li:person:P00GYcSt9U": {
+      "linkedin_name": "Danielle Antin-Ozerkis",
+      "affils": [
+        "Division of Pulmonary, Critical Care & Sleep Medicine, Yale University, New Haven, CT"
+      ]
+    },
+    "urn:li:person:0D_9EtcDgj": {
+      "linkedin_name": "Nicole Davis",
+      "affils": [
+        "University of South Florida, Tampa General Hospital, Tampa, FL"
+      ]
+    },
+    "urn:li:person:z6FSXUQiE7": {
+      "linkedin_name": "Daniel Dilling",
+      "affils": [
+        "Division of Pulmonary and Critical Care, Loyola University Chicago, Stritch School of Medicine, Maywood, IL"
+      ]
+    },
+    "urn:li:person:bxkzX9pKEP": {
+      "linkedin_name": "Jonathan Kropski",
+      "affils": [
+        "Division of Allergy, Pulmonary, and Critical Care Medicine, Vanderbilt University Medical Center, Nashville, TN"
+      ]
+    },
+    "urn:li:person:rWhLnnsbGG": {
+      "linkedin_name": "Jamie Lederer",
+      "affils": [
+        "Pulmonary Fibrosis Foundation, Chicago, IL"
+      ]
+    },
+    "urn:li:person:kM10Xh728e": {
+      "linkedin_name": "Jennifer Simokaitis",
+      "affils": [
+        "Pulmonary Fibrosis Foundation, Chicago, IL"
       ]
     }
   }
