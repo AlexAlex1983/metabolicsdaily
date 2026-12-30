@@ -1,0 +1,43 @@
+{
+  "slug": "2026-12-30-jersey-survey-54-of-adults-overweight-or-obese-up-from-46-in-2017",
+  "headline": "Jersey survey: 54% of adults overweight or obese, up from 46% in 2017",
+  "seo_title": "Jersey survey: 54% of adults overweight or obese",
+  "dek": "The 2026 Jersey Opinions and Lifestyle Survey found more than half of respondents were overweight, obese or severely obese by BMI, up from 46% in 2017.",
+  "body": "The proportion of adults in Jersey who are overweight has risen over the past decade, according to the 2026 Jersey Opinions and Lifestyle Survey, reported by the BBC.\n\nThe survey is based on responses from about 1,400 adults aged over 16, a response rate of 36%. On body mass index (BMI) measures, 54% of respondents were overweight, obese or severely obese. The figure stood at 46% in 2017.\n\nOn diet and activity, 36% of adults ate the recommended five portions of fruit and vegetables a day, falling to 26% among those aged 16 to 34. Half (50%) met recommended physical activity levels of 150 minutes of moderate activity or 75 minutes of vigorous activity per week. Women (48%) were slightly less likely than men (53%) to meet this requirement. There was little difference by age, apart from the 65 and over group, at 46%.\n\nNearly three-quarters (74%) of respondents rated their general health as good or very good. More than a third (36%) had a longstanding physical or mental health condition or illness, a proportion slightly higher among women (39%) than men (33%).\n\nStatistics Jersey runs the survey each year to find out what life is like for residents and to help inform government policy.",
+  "key_quote": "more than half (54%) of respondents were overweight, obese, or severely obese, according to body mass index (BMI) measures.",
+  "tags": [
+    "obesity",
+    "nutrition",
+    "policy",
+    "public-health"
+  ],
+  "people": [],
+  "for_patients": "",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-30T17:10:22+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.bbc.com/news/articles/c6rrrzlpjgdqo"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:de570e0b6c3aefeb",
+    "source": "rss",
+    "url": "https://www.bbc.com/news/articles/c6rrrzlpjgdqo",
+    "title": "Adult obesity has risen in past decade - survey",
+    "author_name": "BBC",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-30T15:18:40+00:00",
+    "extra": {
+      "feed": "Google News — obesity",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

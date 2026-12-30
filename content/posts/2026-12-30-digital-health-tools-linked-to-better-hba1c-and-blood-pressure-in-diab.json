@@ -1,0 +1,70 @@
+{
+  "slug": "2026-12-30-digital-health-tools-linked-to-better-hba1c-and-blood-pressure-in-diab",
+  "headline": "Digital health tools linked to better HbA1c and blood pressure in diabetic nephropathy, review finds",
+  "seo_title": "Digital health in diabetic nephropathy: meta-analysis",
+  "dek": "A systematic review of 15 empirical studies found mHealth lowered HbA1c and systolic blood pressure, while decision support raised RAS inhibitor use; evidence certainty was moderate to very low.",
+  "body": "A systematic review and meta-analysis has assessed digital health interventions (DHIs) in diabetic nephropathy (DN) and diabetes-associated chronic kidney disease (CKD). The authors, Liping Zhu, Muhammad Abubakr Shabbir and Jiakai Han, published it in the Journal of visualized experiments (JoVE). They note that DN is a major cause of end-stage kidney disease, but that the role of DHIs in its management remains insufficiently studied.\n\nThe review covered mobile health (mHealth), telehealth, clinical decision support systems (CDSSs) and artificial intelligence/machine learning (AI/ML) prediction models. Five databases were searched from January 2009 to June 2025. Eighteen sources met the prespecified criteria: 15 empirical studies and three guidelines or frameworks used for context only. Mean differences were pooled with random-effects models.\n\nmHealth interventions reduced glycated haemoglobin by 0.48% (95% CI −0.62 to −0.35; three sources) and systolic blood pressure by 4.02 mmHg (95% CI −7.87 to −0.18; two sources). A meta-analysis of six trials found that CDSSs increased the odds of use of renin–angiotensin–aldosterone system inhibitors (OR 1.38; 95% CI 1.12–1.70).\n\nFor AI/ML models predicting CKD progression, discrimination ranged from an AUROC of 0.88 to 0.967. Only one of the six sources was externally validated. The certainty of evidence was moderate to very low.\n\nThe authors concluded that DHIs may have a positive impact on modifiable risk factors and care processes in DN, and that long-term trials with kidney endpoints and externally validated AI models are urgently required.",
+  "key_quote": "long-term trials with kidney endpoints and externally validated AI models are urgently required",
+  "tags": [
+    "diabetes",
+    "kidney",
+    "ckd",
+    "digital-health",
+    "ai"
+  ],
+  "people": [
+    "Liping Zhu",
+    "Muhammad Abubakr Shabbir",
+    "Jiakai Han"
+  ],
+  "for_patients": "",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-30T17:09:52+00:00",
+  "checker": {
+    "pass": true,
+    "issues": [],
+    "note": "patient box removed by fact-check"
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43257228/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43257228",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43257228/",
+    "title": "Effectiveness of Digital Health Interventions in Diabetic Nephropathy: A Systematic Review and Meta-analysis with Public Health Implications.",
+    "author_name": "Liping Zhu, Muhammad Abubakr Shabbir, Jiakai Han",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-11T00:00:00+00:00",
+    "extra": {
+      "journal": "Journal of visualized experiments : JoVE",
+      "doi": "10.3791/73266",
+      "pub_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis",
+        "Video-Audio Media"
+      ],
+      "first_author": "Liping Zhu",
+      "authors": [
+        {
+          "name": "Liping Zhu",
+          "affil": "Department of Endocrinology, Huaihe Hospital of Henan University"
+        },
+        {
+          "name": "Muhammad Abubakr Shabbir",
+          "affil": "Institute of Microbiology, University of Veterinary and Animal Sciences"
+        },
+        {
+          "name": "Jiakai Han",
+          "affil": "Department of Endocrinology, Huaihe Hospital of Henan University"
+        }
+      ]
+    }
+  },
+  "status": "ready"
+}

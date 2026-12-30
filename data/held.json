@@ -2784,5 +2784,86 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-30-nurse-coordinated-care-raised-time-in-range-by-6-85-points-in-adults-w",
+    "headline": "Nurse-coordinated care raised time in range by 6.85 points in adults with type 2 diabetes",
+    "seo_title": "Nurse-coordinated care raises CGM time in range in type 2 diabetes",
+    "dek": "A single-centre trial of 180 adults found nurse coordination, structured education and decision support improved 12-week time in range versus CGM and thyroid testing alone.",
+    "body": "A randomised trial has evaluated nurse-coordinated outpatient care, combined with structured education and checklist support, in adults with type 2 diabetes and metabolic risk. The study was published in the Journal of Visualized Experiments (JoVE).\n\nIn the single-centre, open-label trial, 180 adults were randomised 1:1. Both groups received professional continuous glucose monitoring (CGM), thyroid testing and scheduled assessments. The intervention group additionally received nurse coordination, structured education and threshold-based decision support. People with previously diagnosed, stably treated thyroid dysfunction were excluded.\n\nThe primary outcome was the 12-week change in time in range (TIR) on the recorded scale. A post-hoc analysis included all randomised participants and used 500 multiple imputations for 27 missing or inadequate-CGM outcomes. Assuming data were missing at random, the baseline-adjusted difference in recorded-scale TIR was 6.85 percentage points (95% CI 4.51–9.18). The analysis of 146 evaluable participants gave 6.16 points (95% CI 3.89–8.43). CGM estimates were interpreted on the recorded scale, with an unclassified component reported separately.\n\nThyroid management or referral was recorded in 16 of 17 participants versus 7 of 13, a risk difference of 40.3 percentage points (95% CI 9.1–65.4; Fisher exact P = 0.025). Secondary findings were exploratory.\n\nThe authors said the findings suggest a potential short-term benefit from the combined care approach and warrant evaluation with standardised CGM reporting and longer follow-up.",
+    "key_quote": "The findings suggest potential short-term benefit from the combined care approach and warrant evaluation with standardized CGM reporting and longer follow-up.",
+    "tags": [
+      "type-2",
+      "diabetes",
+      "trial",
+      "digital-health",
+      "primary-care"
+    ],
+    "people": [
+      "Xuan Luo",
+      "Jiali Zhang",
+      "Lingguang Luo"
+    ],
+    "for_patients": "In a trial of 180 adults with type 2 diabetes, those who also had nurse-coordinated care and structured education spent more time in their target glucose range after 12 weeks. The authors say longer studies are needed.",
+    "category": "research",
+    "score": 6.0,
+    "created_at": "2026-12-30T17:10:15+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The headline says nurse-coordinated care \"raised\" time in range by 6.85 points. That is a causal claim. The source describes a single-centre, open-label trial and says the findings only \"suggest potential short-term benefit\".",
+        "The headline's 6.85-point figure comes from the post-hoc multiple-imputation analysis, which assumes data were missing at random. The headline gives this as the main result, while the 146-person evaluable analysis gave 6.16 points.",
+        "The seo_title (\"raises CGM time in range\") and the dek (\"improved 12-week time in range\") state the benefit as established. The source's own conclusion is tentative.",
+        "for_patients: says those who also had nurse-coordinated care \"spent more time in their target glucose range\", stated as a plain fact. It leaves out that the trial was open-label and single-centre, that the figure came from a post-hoc analysis, and that the authors called the benefit only potential."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43257245/"
+    },
+    "mentions": [],
+    "source": {
+      "id": "pubmed:43257245",
+      "source": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43257245/",
+      "title": "Nurse-Coordinated Outpatient Care with Structured Education and Checklist Support in Adults with Type 2 Diabetes Undergoing CGM and Thyroid Testing.",
+      "author_name": "Xuan Luo, Jiali Zhang, Lingguang Luo et al.",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "extra": {
+        "journal": "Journal of visualized experiments : JoVE",
+        "doi": "10.3791/74099",
+        "pub_types": [
+          "Journal Article",
+          "Video-Audio Media",
+          "Randomized Controlled Trial"
+        ],
+        "first_author": "Xuan Luo",
+        "authors": [
+          {
+            "name": "Xuan Luo",
+            "affil": "Department of Endocrinology and Metabolism, The People's Hospital of Laibin"
+          },
+          {
+            "name": "Jiali Zhang",
+            "affil": "Department of Endocrinology and Metabolism, The People's Hospital of Laibin"
+          },
+          {
+            "name": "Lingguang Luo",
+            "affil": "Department of Endocrinology and Metabolism, The People's Hospital of Laibin"
+          },
+          {
+            "name": "Quya Liu",
+            "affil": "Intensive Care Unit (ICU), Kunming Medical University Second Affiliated Hospital"
+          },
+          {
+            "name": "Zhenhong Wei",
+            "affil": "Department of Endocrinology and Metabolism, The People's Hospital of Laibin"
+          }
+        ]
+      }
+    },
+    "status": "held"
   }
 ]

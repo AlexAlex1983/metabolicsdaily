@@ -1,0 +1,67 @@
+{
+  "slug": "2026-12-30-diet-plus-exercise-cuts-weight-and-fat-mass-in-older-adults-with-obesi",
+  "headline": "Diet plus exercise cuts weight and fat mass in older adults with obesity; lean mass and function evidence uncertain",
+  "seo_title": "Diet plus exercise cuts weight and fat in older adults",
+  "dek": "An exploratory systematic review of randomised trials found the clearest evidence for weight and fat reduction with diet plus exercise, while lean tissue and physical function findings remained uncertain.",
+  "body": "A systematic review published in Frontiers in public health has assessed nutrition- and lifestyle-based weight management in older adults with overweight or obesity, looking beyond body weight to adiposity, lean tissue, physical function, skeletal health and tolerability. The authors are Chunlei Fu, Hao Wang and Yanqiang He.\n\nThe review was registered with PROSPERO (CRD420261406147), with searches through 25 July 2026. It replaced its planned network meta-analysis with direct pairwise comparisons after registration and data extraction, so the analyses are described as exploratory. Of 58 identified trial families, 10 contributed intervention-end unadjusted change scores to the principal analyses. Sensitivity analyses added further data from 18 families.\n\nDiet plus exercise versus control showed the clearest evidence of benefit. Body weight fell by a mean difference of -8.02 kg (95% Wald CI -9.65 to -6.40; four trials; N = 156), and total fat mass by -7.55 kg (95% Wald CI -8.93 to -6.17; three trials; N = 122). Certainty was moderate for both. With sensitivity data added, the body-weight estimate was -7.02 kg (nine trials; N = 1,009).\n\nFor total-body lean mass, adding exercise to diet gave +1.08 kg (95% Wald CI 0.31-1.85; two trials; N = 95). However, the modified Hartung-Knapp interval included zero (-3.92 to 6.09), so the result was inconclusive. Walking outcomes were task specific and uncertain, and skeletal and safety evidence was sparse and not pooled.\n\nThe authors concluded that evidence for lean tissue and physical function rested on one or two small trials per comparison and remained uncertain. They said weight-management strategies in later life should be evaluated across clinically distinct outcomes, rather than treating weight reduction alone as evidence of overall benefit.",
+  "key_quote": "the clearest direct randomized evidence concerned weight and fat reduction with diet plus exercise vs. control",
+  "tags": [
+    "obesity",
+    "nutrition",
+    "trial",
+    "guidelines"
+  ],
+  "people": [
+    "Chunlei Fu",
+    "Hao Wang",
+    "Yanqiang He"
+  ],
+  "for_patients": "",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-30T17:10:04+00:00",
+  "checker": {
+    "pass": true,
+    "issues": [],
+    "note": "patient box removed by fact-check"
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43255763/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43255763",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43255763/",
+    "title": "Nutrition- and lifestyle-based weight management in older adults with overweight or obesity: a systematic review with exploratory synthesis of body composition and physical function outcomes from randomized trials.",
+    "author_name": "Chunlei Fu, Hao Wang, Yanqiang He",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-15T00:00:00+00:00",
+    "extra": {
+      "journal": "Frontiers in public health",
+      "doi": "10.3389/fpubh.2026.2008284",
+      "pub_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "first_author": "Chunlei Fu",
+      "authors": [
+        {
+          "name": "Chunlei Fu",
+          "affil": "School of Physical Education, Xinyang Agriculture and Forestry University, Xinyang, China"
+        },
+        {
+          "name": "Hao Wang",
+          "affil": "School of Physical Education, Xinyang Agriculture and Forestry University, Xinyang, China"
+        },
+        {
+          "name": "Yanqiang He",
+          "affil": "School of Physical Education, Xinyang Agriculture and Forestry University, Xinyang, China"
+        }
+      ]
+    }
+  },
+  "status": "ready"
+}
