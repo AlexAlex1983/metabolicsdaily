@@ -2737,5 +2737,52 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-30-study-finds-online-glp-1-microdosing-sellers-make-largely-unsubstantia",
+    "headline": "Study finds online GLP-1 microdosing sellers make largely unsubstantiated claims",
+    "seo_title": "GLP-1 microdosing websites make unsubstantiated claims",
+    "dek": "A JAMA Network Open analysis of US direct-to-consumer websites found microdosing offers that downplayed risks, promoted unapproved uses and met none of the fair balance requirements.",
+    "body": "Online sellers of GLP-1 receptor agonist microdosing obscured risks and often misrepresented benefits, according to a cross-sectional analysis reported by MedPage Today. The practice has no formal clinical or regulatory standard.\n\nOf 156 unique US direct-to-consumer websites screened earlier this year, 49 (31.4%) marketed microdosing. All sold injectables, and 14 (28.6%) also offered oral versions. Where specified, median starting doses were roughly 7% and 10% of the FDA-approved chronic weight management maintenance doses for semaglutide (Wegovy) and tirzepatide (Zepbound), respectively.\n\nMore than half of the sites (59.2%) portrayed microdosing risks as minimal or lower than with standard dosing, yet none backed safety claims with figures. While 69.4% noted that compounded drugs are not FDA-approved, 38.8% disclosed that the promoted uses are off-label. Weight loss was promoted by 45 of 49 sites (91.8%), and sites pitched a median of four clinical uses. Other claims included appetite control, stabilising glucose, lowering inflammation and preventing type 2 diabetes.\n\nJust over half of the sites (51.0%) linked to 54 published studies, nine of which were standard-dose trials. Some 71.4% claimed fewer gastrointestinal side effects. Although 79.6% included some risk details, 28 of the 29 sites that placed safety information on the same page as effectiveness claims hid it in expandable FAQ drop-downs. Fourteen sites required no live consultation. None met all Code of Federal Regulations fair balance requirements.\n\nThe findings \"suggest that microdosing websites are advertising largely unsubstantiated information to consumers,\" wrote Joseph Ross, MD, MHS, of the Yale School of Medicine, and colleagues in a JAMA Network Open research letter. They added that clinicians and regulators should be aware of widespread patient use of GLP-1 receptor agonists at dosages not authorised by the FDA, with potential implications for safety monitoring.",
+    "key_quote": "suggest that microdosing websites are advertising largely unsubstantiated information to consumers",
+    "tags": [
+      "glp-1",
+      "obesity",
+      "policy",
+      "digital-health"
+    ],
+    "people": [
+      "Joseph Ross"
+    ],
+    "for_patients": "A study of US websites selling low-dose GLP-1 medicines found many played down risks and promoted uses the FDA has not approved. None gave figures to support their safety claims.",
+    "category": "research",
+    "score": 7.0,
+    "created_at": "2026-12-30T05:44:24+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The dek says the offers 'met none of the fair balance requirements'. The source says only that none of the sites satisfied all of the Code of Federal Regulations fair balance requirements. That is a much weaker finding, so the dek overstates it."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://www.medpagetoday.com/glp-1/glp-1/124453"
+    },
+    "mentions": [],
+    "source": {
+      "id": "rss:a23f32d56add9273",
+      "source": "rss",
+      "url": "https://www.medpagetoday.com/glp-1/glp-1/124453",
+      "title": "Study Questions How GLP-1 Microdosing Is Sold to Consumers",
+      "author_name": "MedPage Today",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-29T22:20:09+00:00",
+      "extra": {
+        "feed": "Google News — GLP-1",
+        "page_fetched": true
+      }
+    },
+    "status": "held"
   }
 ]
