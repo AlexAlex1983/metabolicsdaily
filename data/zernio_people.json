@@ -326,5 +326,23 @@
     "affils": [
       "University of Leeds, Leeds, United Kingdom"
     ]
+  },
+  "urn:li:person:E7KmZ43Tjb": {
+    "linkedin_name": "Shylaja Srinivasan",
+    "affils": [
+      "Division of Pediatric Endocrinology, Department of Pediatrics, University of California, San Francisco, San Francisco, CA"
+    ]
+  },
+  "urn:li:person:Pb89IdzaML": {
+    "linkedin_name": "Saher Daredia",
+    "affils": [
+      "School of Public Health, University of California, Berkeley, Berkeley, CA"
+    ]
+  },
+  "urn:li:person:zgU0CI-2Ap": {
+    "linkedin_name": "Cindy Huang",
+    "affils": [
+      "Division of Research, Kaiser Permanente Northern California, Pleasanton, CA"
+    ]
   }
 }
