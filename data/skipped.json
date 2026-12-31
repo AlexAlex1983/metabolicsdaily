@@ -1,60 +1,5 @@
 [
   {
-    "at": "2026-12-17T11:10:22+00:00",
-    "id": "rss:3e96289db602d0b3",
-    "kind": "thin",
-    "score": 9.0,
-    "source": "rss",
-    "author": "New England Journal of Medicine",
-    "title": "Weekly Survodutide Treatment of Adults with Obesity",
-    "url": "https://www.nejm.org/doi/full/10.1056/NEJMc2612296?af=R&rss=currentIssue",
-    "why": "source too thin (15 words of text)"
-  },
-  {
-    "at": "2026-12-17T11:10:22+00:00",
-    "id": "rss:11fc6fe6d17adc48",
-    "kind": "thin",
-    "score": 7.0,
-    "source": "rss",
-    "author": "Medscape",
-    "title": "New Guidance for Managing Esophageal and Gastric Varices in Cirrhosis",
-    "url": "https://www.medscape.com/viewarticle/new-guidance-managing-esophageal-and-gastric-varices-2026a1001d23",
-    "why": "source too thin (11 words of text)"
-  },
-  {
-    "at": "2026-12-17T11:10:22+00:00",
-    "id": "rss:9ec2544a587e9d5b",
-    "kind": "thin",
-    "score": 6.0,
-    "source": "rss",
-    "author": "Wiley: Obesity: Table of Contents",
-    "title": "Treatment Response to NB‐ER in Menopausal Patients: A Post Hoc Analysis of the Phase 3 COR Trials",
-    "url": "https://onlinelibrary.wiley.com/doi/10.1002/oby.70358?af=R",
-    "why": "source too thin (2 words of text)"
-  },
-  {
-    "at": "2026-12-17T11:10:51+00:00",
-    "id": "rss:7de4594b53ca41a8",
-    "kind": "writer",
-    "score": 6.0,
-    "source": "rss",
-    "author": "Medical Daily",
-    "title": "B. Braun Recalls 11 Dialysis Bloodline Lots After Leaks at Tubing Joints Are Linked to 22 Serious Injuries",
-    "url": "https://www.medicaldaily.com/b-braun-dialysis-bloodline-recall-22-injuries-482454",
-    "why": "writer: Only a headline; page text covers unrelated stories, no recall details"
-  },
-  {
-    "at": "2026-12-17T11:26:33+00:00",
-    "id": "rss:c6883f7562f360d5",
-    "kind": "thin",
-    "score": 8.0,
-    "source": "rss",
-    "author": "New England Journal of Medicine",
-    "title": "Finerenone in Persons with Chronic Kidney Disease without Diabetes",
-    "url": "https://www.nejm.org/doi/full/10.1056/NEJMc2612076?af=R&rss=currentIssue",
-    "why": "source too thin (15 words of text)"
-  },
-  {
     "at": "2026-12-17T17:10:26+00:00",
     "id": "rss:9539bb13c792bb46",
     "kind": "thin",
@@ -1065,5 +1010,16 @@
     "title": "NHS health boards failing to check whether GP surgeries can test children for type 1 diabetes",
     "url": "https://www.diabetes.co.uk/news/2026/dec/nhs-health-boards-failing-to-check-whether-gp-surgeries-can-test-children-for-type-1-diabetes.html",
     "why": "source too thin (19 words of text)"
+  },
+  {
+    "at": "2026-12-31T14:29:02+00:00",
+    "id": "rss:8fe76f2e673b94bb",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "Asian Leader",
+    "title": "National recognition for Bradford liver specialist’s distinguished career",
+    "url": "https://asianleader.co.uk/national-recognition-for-bradford-liver-specialists-distinguished-career/",
+    "why": "source too thin (11 words of text)"
   }
 ]
