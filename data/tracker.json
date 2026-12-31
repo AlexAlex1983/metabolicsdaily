@@ -817,5 +817,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-30T13:00:25+00:00"
+  },
+  "2026-12-31-medicare-competitive-bidding-for-cgms-and-insulin-pumps-raises-access": {
+    "kind": "policy",
+    "body": "Centers for Medicare and Medicaid Services",
+    "subject": "",
+    "condition": "diabetes",
+    "country": "US",
+    "outcome": "adopted / enacted",
+    "date": "2026-12-31",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-31T10:00:27+00:00"
   }
 }
