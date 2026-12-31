@@ -480,7 +480,14 @@
   "urn:li:person:rlsx6kJoHH": {
     "linkedin_name": "Sharon Macwan",
     "affils": [
-      "Phoenix VA Health Care System (111E), Phoenix, Arizona, USA"
+      "Phoenix VA Health Care System (111E), Phoenix, Arizona, USA",
+      "Phoenix VA Health Care System, Phoenix, Arizona, USA"
+    ]
+  },
+  "urn:li:person:Escs_Uwu6O": {
+    "linkedin_name": "Jin Zhou",
+    "affils": [
+      "Phoenix VA Health Care System, Phoenix, Arizona, USA"
     ]
   }
 }
