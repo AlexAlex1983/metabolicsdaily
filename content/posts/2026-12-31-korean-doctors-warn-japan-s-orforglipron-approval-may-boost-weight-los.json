@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-31-korean-doctors-warn-japan-s-orforglipron-approval-may-boost-weight-los",
+  "headline": "Korean doctors warn Japan's orforglipron approval may boost weight-loss drug tourism",
+  "seo_title": "Japan's orforglipron approval may fuel Korean drug tourism",
+  "dek": "Korean doctors say Japan's approval of Eli Lilly's oral GLP-1 drug orforglipron could add to Koreans travelling to Japan for obesity prescriptions.",
+  "body": "Korean doctors are concerned that Japan's approval of Eli Lilly's oral GLP-1 drug orforglipron could further fuel the trend of Koreans travelling to Japan for weight-loss drugs, Korea Biomedical Review reported.\n\nUnlike Wegovy and Mounjaro, which are available in Korea and require weekly injections, orforglipron is taken orally once daily, without restrictions on meal timing or water intake. In the global phase 3 ATTAIN-1 trial, patients on the highest dose, 36 mg, lost an average of 11.2 percent of body weight over 72 weeks. The report notes this is a study average, not a guaranteed result for every patient.\n\nDr Park Jong-eun, an internal medicine specialist, said the approval could accelerate the \"sushijaro\" phenomenon, his term for Koreans travelling to Tsushima Island to obtain obesity drug prescriptions. He said that after the Japanese government cut Mounjaro's price by 25 percent in August 2026, a one-month supply of the 2.5 mg dose fell to around 60,000 won ($45) at some clinics, against more than 300,000 won in Korea. He said Koreans are obtaining prescriptions through Korean-language telemedicine consultations, having drugs delivered to their accommodation and bringing home three-month supplies.\n\nPark said gastrointestinal side effects such as nausea, constipation, diarrhoea and vomiting are fairly common with orforglipron. He noted that Japan limits prescriptions to patients with a BMI of 27 or higher and at least two obesity-related conditions, or a BMI of 35 or higher. He warned that unsupervised use of overseas supplies can make side effects hard to manage, and that drug interactions and underlying conditions may be overlooked.",
+  "key_quote": "lower prices and the convenience of pills do not guarantee safe treatment",
+  "tags": [
+    "glp-1",
+    "obesity",
+    "policy",
+    "access"
+  ],
+  "people": [
+    "Park Jong-eun"
+  ],
+  "for_patients": "Japan has approved orforglipron, a once-daily GLP-1 pill for obesity. A Korean doctor says buying drugs through overseas telemedicine without medical supervision can carry risks, including side effects and drug interactions.",
+  "category": "policy",
+  "score": 6.0,
+  "created_at": "2026-12-31T08:08:51+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34364"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:c5fc656a5566d99e",
+    "source": "rss",
+    "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34364",
+    "title": "Doctors fear Japan’s GLP-1 pill approval could fuel Korean weight-loss drug tourism",
+    "author_name": "Korea Biomedical Review",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-31T04:43:37+00:00",
+    "extra": {
+      "feed": "Google News — obesity",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
