@@ -2955,5 +2955,53 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-31-mini-review-sets-out-framework-for-transition-care-in-young-people-wit",
+    "headline": "Mini-review sets out framework for transition care in young people with kidney disease",
+    "seo_title": "Transition care for young people with kidney disease",
+    "dek": "A Kidney International mini-review examines barriers, readiness tools and predictors of failed transfer from paediatric to adult kidney services, and proposes a nephrology-focused framework.",
+    "body": "A mini-review in Kidney International examines healthcare transition (HCT) for adolescents and young adults (AYAs) with kidney disease, a group the authors say increasingly survives into adulthood.\n\nAccording to the review, AYAs with chronic kidney disease (CKD), congenital or hereditary kidney disorders, kidney failure or a kidney transplant require a deliberate move from paediatric- to adult-focused services. The authors describe this period as vulnerable to discontinuity, nonadherence, morbidity and graft loss.\n\nThe review synthesises barriers and facilitators across four interacting domains and compares international recommendations and programme approaches. It also summarises readiness instruments and their limitations, and identifies predictors of unsuccessful transfer.\n\nOn this basis, the authors propose a nephrology-focused framework for longitudinal HCT.",
+    "key_quote": "This period is vulnerable to discontinuity, nonadherence, morbidity, and graft loss.",
+    "tags": [
+      "kidney",
+      "ckd",
+      "transplant",
+      "paediatrics",
+      "guidelines"
+    ],
+    "people": [],
+    "for_patients": "A review looks at how young people with kidney disease or a kidney transplant move from children's to adult services. It describes this period as vulnerable to gaps in care and graft loss, and proposes a framework to support the move.",
+    "category": "research",
+    "score": 6.0,
+    "created_at": "2026-12-31T20:09:40+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The article is thin. It paraphrases the source abstract sentence by sentence and gives no findings. It names the four domains, the readiness instruments and the predictors of failed transfer without saying what any of them are. It does not describe the proposed framework. A reader learns little beyond the headline and dek.",
+        "Every claim and the key quote are supported by the source, but the supported content amounts to a topic description, not a report of what the review found."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://www.kidney-international.org/article/S0085-2538(26)01147-6/fulltext?rss=yes"
+    },
+    "mentions": [],
+    "source": {
+      "id": "rss:ac22a7f59b75ae35",
+      "source": "rss",
+      "url": "https://www.kidney-international.org/article/S0085-2538(26)01147-6/fulltext?rss=yes",
+      "title": "Transition Care for Young People with Kidney Diseases",
+      "author_name": "Kidney International (2026)",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-31T00:00:00+00:00",
+      "extra": {
+        "feed": "Kidney International",
+        "long_feed_text": true,
+        "page_fetched": true
+      }
+    },
+    "status": "held"
   }
 ]

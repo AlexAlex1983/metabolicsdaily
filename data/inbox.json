@@ -1,1 +1,31 @@
-[]
+[
+  {
+    "id": "rss:81638f2bb9a23ede",
+    "source": "rss",
+    "url": "https://www.kidney-international.org/article/S0085-2538(26)01142-7/fulltext?rss=yes",
+    "title": "ADPKD-spectrum phenotype in carriers of IFT172 pathogenic variants",
+    "text": "Autosomal dominant polycystic kidney disease (ADPKD) is a common, inherited cause of kidney failure. PKD1 and PKD2 are the major genes, but additional genetic heterogeneity includes seven minor genes; the third most frequent, IFT140, encodes an intraflagellar transport complex A (IFT-A) protein. Here we screened clinical and population cohorts to find additional genes associated with kidney cysts and identified IFT172, encoding an IFT-B protein.",
+    "author_name": "Kidney International (2026)",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-31T00:00:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Kidney International"
+    },
+    "collected_at": "2026-12-31T20:09:18+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "Genetic study linking IFT172 variants to ADPKD-spectrum kidney cysts",
+      "at": "2026-12-31T20:09:26+00:00"
+    }
+  }
+]
