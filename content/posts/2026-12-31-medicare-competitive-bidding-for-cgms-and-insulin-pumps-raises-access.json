@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-31-medicare-competitive-bidding-for-cgms-and-insulin-pumps-raises-access",
+  "headline": "Medicare competitive bidding for CGMs and insulin pumps raises access concerns in Kentucky",
+  "seo_title": "Medicare bidding rules may limit CGM and pump access",
+  "dek": "From 1 January 2028, Medicare will cover CGMs and insulin pumps only from suppliers winning federal contracts, prompting concern from a Kentucky patient and the American Diabetes Association.",
+  "body": "A Lebanon, Kentucky, woman with type 1 diabetes has voiced concern that upcoming Medicare changes could limit where patients can obtain continuous glucose monitors (CGMs) and insulin pumps, Spectrum News reported.\n\nFrom 1 January 2028, Medicare will cover CGMs and insulin pumps only from suppliers that win federal contracts. The change could reduce the number of suppliers from hundreds of companies to about 10 nationwide, according to the report. Bidding for the contracts is set to open in early 2027.\n\nKaye Peterson, who has lived with type 1 diabetes for 43 years, said her CGM is a critical part of managing her condition. She said she worries her current supplier may not be included in the contracts, potentially causing delays in getting supplies. \"You just hope and pray that your supplier of insulin supplies is on that list because, with most bidding processes, they'll go for the cheapest,\" Peterson said.\n\nThe American Diabetes Association said competitive bidding has historically limited the number of supplies and devices available to patients. Its press team said applying it to CGMs and insulin pumps \"could reduce choice and increase administrative burdens and barriers\".\n\nThe Centers for Medicare and Medicaid Services did not respond to requests for comment from Spectrum News in Kentucky. In a statement sent to Spectrum News in Texas about the same issue, CMS said it is \"committed to ensuring people with Medicare continue to have access to continuous glucose monitors (CGMs) they rely on to manage diabetes, while being responsible stewards of taxpayer dollars\".\n\nBills in both the US House and Senate would exempt CGMs and insulin pumps from Medicare competitive bidding. If Congress does not act, the new contracts and payment rules will take effect on 1 January 2028.",
+  "key_quote": "Applying it to CGMs and insulin pumps could reduce choice and increase administrative burdens and barriers",
+  "tags": [
+    "type-1",
+    "diabetes",
+    "policy",
+    "access",
+    "digital-health"
+  ],
+  "people": [
+    "Kaye Peterson"
+  ],
+  "for_patients": "From 1 January 2028, Medicare will cover CGMs and insulin pumps only from suppliers that win federal contracts, which could cut the number of suppliers sharply. Bills in Congress would exempt these devices from the change.",
+  "category": "policy",
+  "score": 6.0,
+  "created_at": "2026-12-31T05:10:08+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://spectrumnews1.com/ky/louisville/news/2027/12/30/kentucky-woman-medicare-changes"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:ec60b336971b4c9a",
+    "source": "rss",
+    "url": "https://spectrumnews1.com/ky/louisville/news/2027/12/30/kentucky-woman-medicare-changes",
+    "title": "Medicare bidding rules could affect glucose monitor access for Kentucky patients",
+    "author_name": "Spectrum News",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-30T19:15:00+00:00",
+    "extra": {
+      "feed": "Google News — diabetes devices",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

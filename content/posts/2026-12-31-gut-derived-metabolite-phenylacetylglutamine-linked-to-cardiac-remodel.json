@@ -1,0 +1,136 @@
+{
+  "slug": "2026-12-31-gut-derived-metabolite-phenylacetylglutamine-linked-to-cardiac-remodel",
+  "headline": "Gut-derived metabolite phenylacetylglutamine linked to cardiac remodelling and cardiovascular risk in chronic kidney disease",
+  "seo_title": "Phenylacetylglutamine linked to heart risk in CKD",
+  "dek": "Serum levels of the gut microbiota-derived metabolite rose as kidney function fell and were associated with cardiovascular events; in mice, it drove cardiac remodelling only when renal clearance was impaired.",
+  "body": "Phenylacetylglutamine (PAG), a metabolite derived from gut microbiota, accumulates when kidney clearance is impaired and may contribute to cardiovascular disease in chronic kidney disease (CKD), according to a study in Kidney International by M Gesper, A Puetz, W Zadora and colleagues.\n\nThe researchers measured serum PAG in 477 patients with CKD and related it to 5-point major adverse cardiovascular events (MACE) and all-cause mortality over 9 years. Two echocardiography cohorts (n=97 and n=104) were used to assess cardiac remodelling and dysfunction. Mechanistic work used C57BL/6J mice with 5/6 nephrectomy and PAG supplementation, combining in vivo phenotyping, isolated-heart perfusion and cardiomyocyte assays, including mRNA sequencing.\n\nSerum PAG rose as estimated glomerular filtration rate (eGFR) declined and was associated with 5-point MACE. The relative association with cardiovascular risk was strongest in patients with preserved kidney function and appeared less pronounced as eGFR fell. The highest predicted hazard was seen in patients with low eGFR and high PAG. In both echocardiography cohorts, higher PAG was associated with left ventricular structural remodelling and lower ejection fraction, independent of eGFR.\n\nIn the experimental work, PAG enhanced contractility in mouse hearts and cardiomyocyte calcium flux. In mice with CKD, PAG accumulated and facilitated cardiac remodelling characterised by fibrosis and diastolic dysfunction. Cardiomyocyte transcriptomics showed PAG-induced profibrotic gene programmes.\n\nThe authors concluded that PAG induced adverse cardiac remodelling in mice only when renal clearance was compromised, identifying it as a mechanistic mediator of the gut-kidney-heart axis whose associations with cardiovascular outcomes depend on eGFR.",
+  "key_quote": "In mice, phenylacetylglutamine induced adverse cardiac remodeling only when renal clearance was compromised.",
+  "tags": [
+    "kidney",
+    "ckd",
+    "cardiometabolic"
+  ],
+  "people": [
+    "M Gesper",
+    "A Puetz",
+    "W Zadora"
+  ],
+  "for_patients": "A study found that a substance made by gut bacteria builds up as kidney function declines and was linked to heart problems in people with chronic kidney disease. In mice, it harmed the heart only when the kidneys were not clearing it well.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-31T05:09:30+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43258789/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43258789",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43258789/",
+    "title": "Impaired Renal Clearance Elevates Gut Microbiota-Derived Phenylacetylglutamine Driving Adverse Cardiac Remodeling and Increased Cardiovascular Risk in Chronic Kidney Disease.",
+    "author_name": "M Gesper, A Puetz, W Zadora et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-30T00:00:00+00:00",
+    "extra": {
+      "journal": "Kidney international",
+      "doi": "10.1016/j.kint.2026.12.019",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "M Gesper",
+      "authors": [
+        {
+          "name": "M Gesper",
+          "affil": "Department of Cardiology, Vascular Medicine and Critical Care, RWTH Aachen University Hospital, Aachen, Germany"
+        },
+        {
+          "name": "A Puetz",
+          "affil": "Department of Cardiology, Vascular Medicine and Critical Care, RWTH Aachen University Hospital, Aachen, Germany; CCM(ABCD) (Center for Cardiovascular Medicine Aachen Bonn Cologne Düsseldorf), Partner Site Aachen, Germany"
+        },
+        {
+          "name": "W Zadora",
+          "affil": "Nephrology and Renal Transplantation Research Group, Department of Microbiology, Immunology and Transplantation, KU Leuven, Leuven, Belgium; Translational Research Center for Gastrointestinal Disorders (TARGID), KU Leuve"
+        },
+        {
+          "name": "M Berger",
+          "affil": "Department of Cardiology, Vascular Medicine and Critical Care, RWTH Aachen University Hospital, Aachen, Germany; CCM(ABCD) (Center for Cardiovascular Medicine Aachen Bonn Cologne Düsseldorf), Partner Site Aachen, Germany"
+        },
+        {
+          "name": "H de Loor",
+          "affil": "Nephrology and Renal Transplantation Research Group, Department of Microbiology, Immunology and Transplantation, KU Leuven, Leuven, Belgium"
+        },
+        {
+          "name": "P Thissen",
+          "affil": "Department of Cardiology, Vascular Medicine and Critical Care, RWTH Aachen University Hospital, Aachen, Germany"
+        },
+        {
+          "name": "M Pulwey",
+          "affil": "Department of Cardiology, Vascular Medicine and Critical Care, RWTH Aachen University Hospital, Aachen, Germany"
+        },
+        {
+          "name": "C Kuo",
+          "affil": "RWTH Aachen Genomics Core Facility, RWTH Aachen University Hospital, Aachen, Germany"
+        },
+        {
+          "name": "K Thiele",
+          "affil": "Department of Cardiology, Vascular Medicine and Critical Care, RWTH Aachen University Hospital, Aachen, Germany; CCM(ABCD) (Center for Cardiovascular Medicine Aachen Bonn Cologne Düsseldorf), Partner Site Aachen, Germany"
+        },
+        {
+          "name": "V Jankowski",
+          "affil": "Institute for Molecular Cardiovascular Research, RWTH Aachen University Hospital, Aachen, Germany"
+        },
+        {
+          "name": "K Claes",
+          "affil": "Nephrology and Renal Transplantation Research Group, Department of Microbiology, Immunology and Transplantation, KU Leuven, Leuven, Belgium"
+        },
+        {
+          "name": "P Evenepoel",
+          "affil": "Nephrology and Renal Transplantation Research Group, Department of Microbiology, Immunology and Transplantation, KU Leuven, Leuven, Belgium"
+        },
+        {
+          "name": "K Marx-Schütt",
+          "affil": "Department of Cardiology, Vascular Medicine and Critical Care, RWTH Aachen University Hospital, Aachen, Germany; CCM(ABCD) (Center for Cardiovascular Medicine Aachen Bonn Cologne Düsseldorf), Partner Site Aachen, Germany"
+        },
+        {
+          "name": "M Rau",
+          "affil": "Department of Cardiology, Vascular Medicine and Critical Care, RWTH Aachen University Hospital, Aachen, Germany; CCM(ABCD) (Center for Cardiovascular Medicine Aachen Bonn Cologne Düsseldorf), Partner Site Aachen, Germany"
+        },
+        {
+          "name": "A Napp",
+          "affil": "Department of Cardiology, Vascular Medicine and Critical Care, RWTH Aachen University Hospital, Aachen, Germany; CCM(ABCD) (Center for Cardiovascular Medicine Aachen Bonn Cologne Düsseldorf), Partner Site Aachen, Germany"
+        },
+        {
+          "name": "M Gramlich",
+          "affil": "Department of Cardiology, Vascular Medicine and Critical Care, RWTH Aachen University Hospital, Aachen, Germany; CCM(ABCD) (Center for Cardiovascular Medicine Aachen Bonn Cologne Düsseldorf), Partner Site Aachen, Germany"
+        },
+        {
+          "name": "J Franzen",
+          "affil": "RWTH Aachen Genomics Core Facility, RWTH Aachen University Hospital, Aachen, Germany"
+        },
+        {
+          "name": "E Dahl",
+          "affil": "RWTH centralized Biomaterial Bank (RWTH cBMB) at the Institute of Pathology, Medical Faculty of RWTH Aachen University, Aachen, Germany"
+        },
+        {
+          "name": "N Marx",
+          "affil": "Department of Cardiology, Vascular Medicine and Critical Care, RWTH Aachen University Hospital, Aachen, Germany; CCM(ABCD) (Center for Cardiovascular Medicine Aachen Bonn Cologne Düsseldorf), Partner Site Aachen, Germany"
+        },
+        {
+          "name": "B Meijers",
+          "affil": "Nephrology and Renal Transplantation Research Group, Department of Microbiology, Immunology and Transplantation, KU Leuven, Leuven, Belgium"
+        },
+        {
+          "name": "B A Kappel",
+          "affil": "Department of Cardiology, Vascular Medicine and Critical Care, RWTH Aachen University Hospital, Aachen, Germany; CCM(ABCD) (Center for Cardiovascular Medicine Aachen Bonn Cologne Düsseldorf), Partner Site Aachen, Germany"
+        }
+      ]
+    }
+  },
+  "status": "ready"
+}

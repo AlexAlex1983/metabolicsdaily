@@ -2865,5 +2865,49 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-31-five-variable-score-stratifies-carotid-plaque-risk-in-normal-bmi-adult",
+    "headline": "Five-variable score stratifies carotid plaque risk in normal-BMI adults with fatty liver",
+    "seo_title": "Plaque risk score for normal-BMI adults with fatty liver",
+    "dek": "A retrospective study from one Chinese centre found carotid plaque prevalence rose from 2.4% to 57.6% across quartiles of a score based on age, sex, blood pressure, glucose and cholesterol.",
+    "body": "A five-variable score separated levels of carotid plaque risk among adults with normal body mass index (BMI) and ultrasound-detected fatty liver, according to a retrospective health-examination study. The score combined age, sex, systolic blood pressure, glucose and total cholesterol.\n\nThe researchers used routine records from the Health Management Centre of the First Affiliated Hospital of Anhui Medical University, collected from 2018 to 2023. The main cross-sectional analysis included 4,573 adults with a BMI of 18.5 to 23.9 kg/m² and fatty liver on abdominal ultrasound. At the index examination, 1,231 participants (26.9%) had carotid plaque. The median age was 55 years and 60% of participants were male.\n\nThe team randomly split the cohort 8:2 into a development group and a locked-test group. They narrowed the candidate variables with LASSO logistic regression and compared combinations using the Bayesian information criterion. In the locked-test group, the selected model had an area under the receiver operating characteristic curve of 0.790 (95% confidence interval 0.760 to 0.820). In the main cohort, plaque prevalence rose from 2.4% in the lowest score quartile to 57.6% in the highest.\n\nThe fixed score was also associated with plaque detected at later examinations in two longitudinal datasets. Its added discrimination over age and sex alone was modest in one of them. The authors note that the internal test split is not validation in an independently recruited population. Carotid plaque served as a measure of subclinical atherosclerosis, not as a clinical event such as heart attack or stroke.",
+    "key_quote": "it does not establish that the score predicts major cardiovascular events or that the measured factors cause plaque",
+    "tags": [
+      "liver",
+      "cardiometabolic",
+      "diagnostics"
+    ],
+    "people": [],
+    "for_patients": "In a single-centre Chinese study of adults with fatty liver and a normal BMI, a score using age, sex, blood pressure, glucose and cholesterol grouped people by their likelihood of having artery plaque in the neck. It did not show that the score predicts heart attacks or strokes.",
+    "category": "research",
+    "score": 6.0,
+    "created_at": "2026-12-31T05:09:45+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The body says \"The authors note that the internal test split is not validation in an independently recruited population.\" The source states this as the news writer's own caveat, not as something the authors said, so the attribution is unsupported."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://bioengineer.org/five-routine-measures-stratify-plaque-risk-in-normal-bmi-adults-with-fatty-liver/"
+    },
+    "mentions": [],
+    "source": {
+      "id": "rss:4d519735feba1e51",
+      "source": "rss",
+      "url": "https://bioengineer.org/five-routine-measures-stratify-plaque-risk-in-normal-bmi-adults-with-fatty-liver/",
+      "title": "Five Routine Measures Stratify Plaque Risk in Normal-BMI Adults With Fatty Liver",
+      "author_name": "Bioengineer.org",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-31T01:55:20+00:00",
+      "extra": {
+        "feed": "Google News — liver disease",
+        "page_fetched": true
+      }
+    },
+    "status": "held"
   }
 ]

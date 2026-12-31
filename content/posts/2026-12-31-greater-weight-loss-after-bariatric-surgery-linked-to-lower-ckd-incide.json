@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-31-greater-weight-loss-after-bariatric-surgery-linked-to-lower-ckd-incide",
+  "headline": "Greater weight loss after bariatric surgery linked to lower CKD incidence",
+  "seo_title": "Greater weight loss after bariatric surgery tied to lower CKD",
+  "dek": "A real-world analysis at ObesityWeek 2026 found that larger weight reductions after metabolic and bariatric surgery were associated with fewer new diagnoses of chronic kidney disease.",
+  "body": "Greater weight reduction after metabolic and bariatric surgery (MBS) was associated with a lower incidence of chronic kidney disease (CKD), according to a real-world analysis presented at ObesityWeek 2026, held 14 to 17 November in Washington, DC.\n\nInvestigators used the US TriNetX database to identify 28,211 adults with obesity (78% women; mean age 46.3 years) who underwent MBS and had body mass index (BMI) data one to two years afterwards. Mean BMI fell from 43.6 kg/m² to 32.1 kg/m², a mean weight reduction of 26.4%. Over a median follow-up of 2.5 years, 774 participants were diagnosed with CKD. Compared with a 10% weight reduction, CKD incidence was lower with a 20% reduction (incidence rate ratio [IRR] 0.80; 95% CI 0.68-0.93) and a 30% reduction (IRR 0.69; 95% CI 0.55-0.86). The association did not differ by baseline type 2 diabetes status.\n\nGreater weight reduction was also associated with lower incidence of type 2 diabetes and stroke. For myocardial infarction, baseline diabetes status modified the association: among patients without type 2 diabetes, incidence was lower at 20% and 30% weight reduction, while no such pattern was seen among those with diabetes. Six of the poster's eight authors list Novo Nordisk affiliations. Because the study is observational, the findings show associations rather than cause and effect.\n\nA second poster examined obesity treatment in patients with advanced CKD. Its author concluded that access, rather than efficacy, is now the main barrier to GLP-1 receptor agonists. Prior authorisation outcomes depended on coding, and monthly copays frequently exceeded $400. Some patients expressed interest in compounded products from online sources because of cost; these were not provided because of safety concerns.",
+  "key_quote": "Greater weight reduction after metabolic and bariatric surgery (MBS) was associated with a lower incidence of chronic kidney disease (CKD)",
+  "tags": [
+    "obesity",
+    "ckd",
+    "kidney",
+    "glp-1",
+    "access"
+  ],
+  "people": [],
+  "for_patients": "In a large observational analysis, people who lost more weight after weight-loss surgery were less likely to be diagnosed with chronic kidney disease. A separate poster found that cost and insurance approval can stop people with advanced kidney disease from using GLP-1 medicines.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-31T05:09:58+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.pharmacytimes.com/view/greater-weight-loss-tied-to-lower-ckd-risk-but-access-lags"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:b72ae16f3b2ba1c8",
+    "source": "rss",
+    "url": "https://www.pharmacytimes.com/view/greater-weight-loss-tied-to-lower-ckd-risk-but-access-lags",
+    "title": "Greater Weight Loss Tied to Lower CKD Risk, But Access Lags",
+    "author_name": "Pharmacy Times",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-30T22:55:12+00:00",
+    "extra": {
+      "feed": "Google News — cardiometabolic",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
