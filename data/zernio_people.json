@@ -497,5 +497,17 @@
   "urn:li:person:M-NQ1g_a93": {
     "linkedin_name": "Eleanor Shaw",
     "affils": []
+  },
+  "urn:li:person:D_33X2alb0": {
+    "linkedin_name": "CARLOS MARTIN",
+    "affils": [
+      "Facultad de Medicina, Universidad Católica de la Santísima Concepción, Concepción, Chile"
+    ]
+  },
+  "urn:li:person:3mYOLliB0F": {
+    "linkedin_name": "Ricardo Silvariño",
+    "affils": [
+      "Unidad Académica de Nefrología, Hospital de Clínicas, Facultad de Medicina, Universidad de la República, Montevideo, Uruguay"
+    ]
   }
 }
