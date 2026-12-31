@@ -1,5 +1,5 @@
 {
-  "slug": "2026-12-30-jersey-survey-54-of-adults-overweight-or-obese-up-from-46-in-2017",
+  "slug": "2026-12-31-jersey-survey-54-of-adults-overweight-or-obese-up-from-46-in-2017",
   "headline": "Jersey survey: 54% of adults overweight or obese, up from 46% in 2017",
   "seo_title": "Jersey survey: 54% of adults overweight or obese",
   "dek": "The 2026 Jersey Opinions and Lifestyle Survey found more than half of respondents were overweight, obese or severely obese by BMI, up from 46% in 2017.",
@@ -39,5 +39,10 @@
       "page_fetched": true
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-31T06:00:20+00:00",
+  "shared": {
+    "x": "2138516133057814886",
+    "x_at": "2026-12-31T06:02:32+00:00"
+  }
 }
