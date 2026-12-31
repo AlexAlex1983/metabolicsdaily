@@ -1363,6 +1363,30 @@
       "affils": [
         "Pulmonary Fibrosis Foundation, Chicago, IL"
       ]
+    },
+    "urn:li:person:bAYmjtwqoQ": {
+      "linkedin_name": "Yuval Ebenstein",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:nbaFewjJjG": {
+      "linkedin_name": "Caroline Cherry, PhD",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:_XSwhKVRWn": {
+      "linkedin_name": "Shoaib Afzal",
+      "aliases": [],
+      "affils": [
+        "Department of Clinical Biochemistry, Copenhagen University Hospital - Herlev and Gentofte, and Department of Clinical Medicine, Faculty of Health and Medical Sciences, University of Copenhagen, Copenhagen, Denmark"
+      ]
+    },
+    "urn:li:person:0sBJvxaFzS": {
+      "linkedin_name": "Anders Lundquist",
+      "aliases": [],
+      "affils": [
+        "Department of Statistics, Umeå School of Business, Economics and Statistics, Umeå University, Umeå, Sweden"
+      ]
     }
   },
   "zernio": {
@@ -1616,6 +1640,26 @@
       "affils": [
         "Pulmonary Fibrosis Foundation, Chicago, IL"
       ]
+    },
+    "urn:li:person:ffcqye-MXb": {
+      "linkedin_name": "Shoaib Afzal",
+      "affils": [
+        "Department of Clinical Biochemistry, Copenhagen University Hospital - Herlev and Gentofte, and Department of Clinical Medicine, Faculty of Health and Medical Sciences, University of Copenhagen, Copenhagen, Denmark"
+      ]
+    },
+    "urn:li:person:OyD2BoMisd": {
+      "linkedin_name": "Anders Lundquist",
+      "affils": [
+        "Department of Statistics, Umeå School of Business, Economics and Statistics, Umeå University, Umeå, Sweden"
+      ]
+    },
+    "urn:li:person:1HsK0vF6-C": {
+      "linkedin_name": "Caroline Cherry, PhD",
+      "affils": []
+    },
+    "urn:li:person:yxSA4D37nv": {
+      "linkedin_name": "Yuval Ebenstein",
+      "affils": []
     }
   }
 }
