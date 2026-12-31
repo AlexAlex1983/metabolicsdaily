@@ -1,0 +1,82 @@
+{
+  "slug": "2026-12-31-cgm-initiation-linked-to-lower-risk-of-severe-kidney-disease-in-vetera",
+  "headline": "CGM initiation linked to lower risk of severe kidney disease in veterans with type 1 diabetes",
+  "seo_title": "CGM initiation linked to lower kidney disease risk in T1D",
+  "dek": "A target trial emulation using Veterans Health Administration records found that starting continuous glucose monitoring was associated with fewer cases of end-stage renal disease or eGFR decline.",
+  "body": "Starting continuous glucose monitoring (CGM) was associated with a lower risk of serious kidney disease in adults with type 1 diabetes, according to a study in Diabetes Technology & Therapeutics.\n\nThe researchers, led by Peter D Reaven, used a target trial emulation design with observational health records from the Veterans Health Administration. They included adults with type 1 diabetes whose second endocrine visit, defined as time zero, fell between 2017 and 2020. The composite outcome was incident end-stage renal disease (ESRD) or a decline of at least 30% in estimated glomerular filtration rate (eGFR). CGM users were compared with non-users.\n\nPatients were cloned to both treatment strategies and censored if their observed care deviated from the assigned strategy during a 6-month grace period. Inverse probability weights accounted for administrative censoring, and negative outcomes were used to examine residual confounding.\n\nOf 7,829 patients initially assigned across both groups, 945 remained in the CGM group and 6,769 in the no-CGM group at the end of the grace period, after censoring or development of the renal outcome. Similar protection was seen with a 3-month grace period.\n\nCGM initiation was associated with reduced development of each component of the primary outcome: 0.61 (0.39–0.92) for ESRD events and 0.85 (0.67–0.99) for eGFR declines. Several subgroups appeared to benefit more, but evidence of interaction was present only for baseline HbA1c (P = 0.06). Risk ratios did not differ between groups for incident non-diabetes outcomes, including musculoskeletal or gastrointestinal conditions.\n\nThe authors concluded that, in this large target trial emulation, CGM use was associated with reduced risk of serious renal disease.",
+  "key_quote": "CGM use was associated with reduced risk for serious renal disease.",
+  "tags": [
+    "type-1",
+    "diabetes",
+    "kidney",
+    "technology",
+    "digital-health"
+  ],
+  "people": [
+    "Peter D Reaven",
+    "Sharon A Macwan",
+    "Kevin McConeghy"
+  ],
+  "for_patients": "In a study of US veterans with type 1 diabetes, people who started continuous glucose monitoring had a lower risk of serious kidney problems. The study was observational, so it shows an association rather than proof of cause.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-31T11:09:13+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43259587/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43259587",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43259587/",
+    "title": "Continuous Glucose Monitoring Initiation Is Associated with Reduced Risk for Severe Renal Disease in Type 1 Diabetes Patients: A Target Trial Emulation Study.",
+    "author_name": "Peter D Reaven, Sharon A Macwan, Kevin McConeghy et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-31T00:00:00+00:00",
+    "extra": {
+      "journal": "Diabetes technology & therapeutics",
+      "doi": "10.1177/15209156261510532",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Peter D Reaven",
+      "authors": [
+        {
+          "name": "Peter D Reaven",
+          "affil": "Phoenix VA Health Care System, Phoenix, Arizona, USA"
+        },
+        {
+          "name": "Sharon A Macwan",
+          "affil": "Phoenix VA Health Care System, Phoenix, Arizona, USA"
+        },
+        {
+          "name": "Kevin McConeghy",
+          "affil": "Transformative Health Systems Research to Improve Veteran Equity and Independence Center of Innovation (THRIVE COIN), Veterans Affairs Providence Health Care System, Providence, Rhode Island, USA"
+        },
+        {
+          "name": "Gregory J Norman",
+          "affil": "Dexcom, Inc., San Diego, California, USA"
+        },
+        {
+          "name": "Paul R Conlin",
+          "affil": "VA Boston Healthcare System and Harvard Medical School, West Roxbury, Massachusetts, USA"
+        },
+        {
+          "name": "Donald R Miller",
+          "affil": "Department of Biomedical and Nutritional Sciences, University of Massachusetts, Lowell, Massachusetts, USA"
+        },
+        {
+          "name": "Jin J Zhou",
+          "affil": "Phoenix VA Health Care System, Phoenix, Arizona, USA"
+        }
+      ]
+    }
+  },
+  "status": "ready"
+}

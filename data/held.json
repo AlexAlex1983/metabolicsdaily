@@ -2909,5 +2909,51 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-31-greater-glucose-variability-linked-to-higher-liver-cancer-hazard-in-ta",
+    "headline": "Greater glucose variability linked to higher liver cancer hazard in Taiwanese adults with type 2 diabetes",
+    "seo_title": "Glucose variability and liver cancer risk in type 2 diabetes",
+    "dek": "A hospital cohort of 23,626 adults in Taiwan found that larger fluctuations in fasting glucose and HbA1c were associated with higher hazards of hepatocellular carcinoma.",
+    "body": "In a hospital-based study of 23,626 adults with type 2 diabetes in Taiwan, greater fluctuations in fasting plasma glucose (FPG) and HbA1c were associated with higher estimated hazards of hepatocellular carcinoma (HCC). The association appeared alongside markedly elevated hazards among patients with hepatitis and other liver conditions. The researchers identified 405 new HCC cases during follow-up, an overall incidence of 1.73 per 1,000 person-years.\n\nThe records came from the Clinical Research Data Repository at China Medical University Hospital in Taichung, covering people enrolled in the hospital's diabetes care programme between 2003 and 2021. Participants were aged 30 to 95.7 years and had at least two recorded glucose measurements. Those with HCC at baseline, type 1 diabetes or gestational diabetes were excluded. Cases were identified through linkage to a national catastrophic illness registry, and follow-up ran until HCC diagnosis, death, loss to follow-up or the end of 2023.\n\nGlucose variability was assessed during the first year after enrolment using four indices: standard deviation, coefficient of variation, average real variability and variability independent of the mean. Each was calculated separately for FPG and HbA1c and grouped into quartiles. Cox regression, adjusted for age, sex and further lifestyle, clinical, medication and comorbidity variables, showed that the highest quartiles of several measures had higher adjusted HCC hazards than the lowest quartiles.\n\nThe authors stress that this is a retrospective analysis from a single centre, so it shows associations rather than evidence that glucose variability causes cancer or that reducing it would prevent HCC. Residual confounding cannot be ruled out, and the results may not apply to other settings. The authors describe the joint associations, including interaction tests with liver-related comorbidities, as exploratory.",
+    "key_quote": "greater fluctuations in fasting blood glucose and HbA1c were associated with higher estimated hazards of hepatocellular carcinoma (HCC)",
+    "tags": [
+      "type-2",
+      "diabetes",
+      "liver-cancer",
+      "liver",
+      "cardiometabolic"
+    ],
+    "people": [],
+    "for_patients": "A study of adults with type 2 diabetes in Taiwan found that larger swings in blood glucose over time were linked to a higher chance of liver cancer. It shows a link only, not that swings cause cancer.",
+    "category": "research",
+    "score": 6.0,
+    "created_at": "2026-12-31T11:09:30+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "Misattribution: the article says \"The authors stress\" the retrospective, single-centre design, that the results show associations rather than causation, that residual confounding cannot be ruled out, and that the results may not apply elsewhere. In the source these caveats are the news writer's own framing. The source attributes only the 'exploratory' description of the joint associations and interaction tests to the authors."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://bioengineer.org/glucose-fluctuations-linked-to-liver-cancer-risk-in-type-2-diabetes/"
+    },
+    "mentions": [],
+    "source": {
+      "id": "rss:fe10552cdf116a2e",
+      "source": "rss",
+      "url": "https://bioengineer.org/glucose-fluctuations-linked-to-liver-cancer-risk-in-type-2-diabetes/",
+      "title": "Glucose Fluctuations Linked to Liver Cancer Risk in Type 2 Diabetes",
+      "author_name": "Bioengineer.org",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-31T11:04:22+00:00",
+      "extra": {
+        "feed": "Google News — diabetes",
+        "page_fetched": true
+      }
+    },
+    "status": "held"
   }
 ]

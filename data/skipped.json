@@ -1,16 +1,5 @@
 [
   {
-    "at": "2026-12-17T05:09:11+00:00",
-    "id": "rss:a5aed23f0f31abe1",
-    "kind": "thin",
-    "score": 9.0,
-    "source": "rss",
-    "author": "Magzter",
-    "title": "WHO Releases First Guidelines on Type 1 Diabetes in Adults",
-    "url": "https://www.magzter.com/stories/health/Diabetes-Health/WHO-RELEASES-FIRST-GUIDELINES-ON-TYPE-1-DIABETES-IN-ADULTS",
-    "why": "source too thin (11 words of text)"
-  },
-  {
     "at": "2026-12-17T11:10:22+00:00",
     "id": "rss:3e96289db602d0b3",
     "kind": "thin",
@@ -1065,5 +1054,16 @@
     "title": "Glycaemic status before percutaneous coronary intervention: a marker of risk, not a criterion for the timing of revascularization",
     "url": "https://academic.oup.com/eurheartj/advance-article/doi/10.1093/eurheartj/ehag693/9302839?rss=1",
     "why": "source too thin (59 words of text)"
+  },
+  {
+    "at": "2026-12-31T11:08:48+00:00",
+    "id": "rss:d0e20fee2a42497b",
+    "kind": "thin",
+    "score": 7.0,
+    "source": "rss",
+    "author": "Diabetes.co.uk",
+    "title": "NHS health boards failing to check whether GP surgeries can test children for type 1 diabetes",
+    "url": "https://www.diabetes.co.uk/news/2026/dec/nhs-health-boards-failing-to-check-whether-gp-surgeries-can-test-children-for-type-1-diabetes.html",
+    "why": "source too thin (19 words of text)"
   }
 ]

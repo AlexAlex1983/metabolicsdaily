@@ -1,0 +1,82 @@
+{
+  "slug": "2026-12-31-cgm-glucose-metrics-linked-to-kidney-function-decline-in-us-veterans-w",
+  "headline": "CGM glucose metrics linked to kidney function decline in US veterans with diabetes, independent of HbA1c",
+  "seo_title": "CGM metrics linked to kidney decline beyond HbA1c",
+  "dek": "A real-world study of Veterans Health Administration data found continuous glucose monitoring metrics were associated with kidney deterioration even after accounting for HbA1c.",
+  "body": "Metrics derived from continuous glucose monitoring (CGM) were associated with declining kidney function in adults with type 1 or type 2 diabetes, even after adjusting for concurrent glycated haemoglobin (HbA1c), according to a study in Diabetes Technology & Therapeutics.\n\nBowen Zhang, Tomoki Okuno, Sharon A Macwan and colleagues analysed linked CGM and electronic health record data from the Veterans Health Administration. Exposures were assessed over a 3-month landmark period. The primary outcome was a sustained decline of at least 30% in estimated glomerular filtration rate (eGFR). The secondary outcome was incident chronic kidney disease (CKD), defined as eGFR below 45 mL/min/1.73 m2 or microalbuminuria. Cox models estimated the associations.\n\nAmong 2,315 participants, 367 experienced the primary outcome. After adjustment for age, baseline risk factors and landmark HbA1c, all evaluated CGM metrics remained associated with sustained eGFR decline, with hazard ratios of 1.14 to 1.24 per standard deviation. Among 1,792 participants, 126 developed incident CKD. Mean glucose, time above range, J-index and mean glucose outside one standard deviation remained associated with this outcome after HbA1c adjustment.\n\nIn several subgroups, including those with baseline eGFR below 60 mL/min/1.73 m2, HbA1c of 8% or lower, and age 65 or older, CGM metrics were more consistently and robustly linked with outcomes than landmark HbA1c. Associations were directionally consistent across type 1 and type 2 diabetes.\n\nThe authors concluded that CGM may provide alternative or complementary information to HbA1c in long-term kidney risk characterisation.",
+  "key_quote": "CGM may provide alternative or complementary information to HbA1c in long-term kidney risk characterization.",
+  "tags": [
+    "diabetes",
+    "type-1",
+    "type-2",
+    "kidney",
+    "ckd"
+  ],
+  "people": [
+    "Bowen Zhang",
+    "Tomoki Okuno",
+    "Sharon A Macwan"
+  ],
+  "for_patients": "A study of US veterans with type 1 or type 2 diabetes found that glucose patterns measured by continuous glucose monitors were linked to a later decline in kidney function, even after accounting for HbA1c, the usual long-term blood sugar test.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-31T11:09:01+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43259600/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43259600",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43259600/",
+    "title": "Continuous Glucose Monitoring Metrics Are Associated with Development of Diabetic Nephropathy: A Real-World Long-Term Study.",
+    "author_name": "Bowen Zhang, Tomoki Okuno, Sharon A Macwan et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-31T00:00:00+00:00",
+    "extra": {
+      "journal": "Diabetes technology & therapeutics",
+      "doi": "10.1177/15209156261519011",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Bowen Zhang",
+      "authors": [
+        {
+          "name": "Bowen Zhang",
+          "affil": "Department of Biostatistics, University of California, Los Angeles, California, USA"
+        },
+        {
+          "name": "Tomoki Okuno",
+          "affil": "Department of Biostatistics, University of California, Los Angeles, California, USA"
+        },
+        {
+          "name": "Sharon A Macwan",
+          "affil": "Phoenix VA Health Care System (111E), Phoenix, Arizona, USA"
+        },
+        {
+          "name": "Gregory J Norman",
+          "affil": "Dexcom, Inc., San Diego, California, USA"
+        },
+        {
+          "name": "Donald R Miller",
+          "affil": "Department of Biomedical and Nutritional Sciences, University of Massachusetts, Lowell, Massachusetts, USA"
+        },
+        {
+          "name": "Peter D Reaven",
+          "affil": "Phoenix VA Health Care System (111E), Phoenix, Arizona, USA"
+        },
+        {
+          "name": "Jin J Zhou",
+          "affil": "Department of Biostatistics, University of California, Los Angeles, California, USA"
+        }
+      ]
+    }
+  },
+  "status": "ready"
+}

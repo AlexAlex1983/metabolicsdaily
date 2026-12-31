@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-31-weight-loss-not-diet-type-may-drive-liver-fat-reduction-in-masld-revie",
+  "headline": "Weight loss, not diet type, may drive liver fat reduction in MASLD, review of 32 trials finds",
+  "seo_title": "Weight loss may matter more than diet type in fatty liver",
+  "dek": "A review of 32 randomised trials found structured diets reduced liver fat, but the benefit was no longer clear once weight loss and calorie intake were accounted for.",
+  "body": "A review of 32 randomised clinical trials published over the past decade has examined whether changing what and when people eat can improve fatty liver disease, now called metabolic dysfunction-associated steatotic liver disease (MASLD). The trials involved just over 2,000 adults with the condition and overweight or obesity.\n\nTen trials, with nearly 800 participants, measured liver fat using medical scans, allowing comparison across studies. They tested the Mediterranean diet, intermittent fasting, the DASH eating plan and low-carb, high-fat diets. Across the combined trials, structured diets reduced liver fat compared with comparison groups, by 2.03% or 3.27% depending on the imaging method. Both the Mediterranean diet and intermittent fasting were associated with lower liver fat, although results varied by scan type, and the Mediterranean diet did not clearly outperform the other approaches.\n\nFor liver scarring, combined results showed no clear improvement. Only a handful of diet groups across all 32 trials reported meaningful changes, and these involved the DASH and Mediterranean diets.\n\nWhen the researchers accounted for changes in body weight and calorie intake, alongside age, the overall benefit of structured diets on liver fat was no longer clear. A separate analysis found that participants who lost more weight generally had greater reductions in liver fat, regardless of age, sex or calorie changes. This suggests weight loss, rather than one particular eating pattern, may be a major driver of improvement.\n\nThe guidelines cited in the review still treat weight loss and lifestyle changes as the foundation of managing fatty liver disease, even with newer medications available. MASLD is estimated to affect 38% of adults worldwide.",
+  "key_quote": "participants who lost more weight generally experienced greater reductions in liver fat, regardless of age, sex, or calorie changes.",
+  "tags": [
+    "masld",
+    "liver",
+    "nutrition",
+    "obesity",
+    "trial"
+  ],
+  "people": [],
+  "for_patients": "A review of 32 trials found that diets such as the Mediterranean diet and intermittent fasting were linked to less liver fat, but losing weight appeared to be a main reason for the improvement. Liver scarring showed no clear change overall.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-31T11:09:52+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://health.yahoo.com/conditions/liver/fatty-liver/articles/32-clinical-trials-reveal-really-100700653.html"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:5d9676463b332ffa",
+    "source": "rss",
+    "url": "https://health.yahoo.com/conditions/liver/fatty-liver/articles/32-clinical-trials-reveal-really-100700653.html",
+    "title": "32 Clinical Trials Reveal What Really Helps Fatty Liver Disease",
+    "author_name": "Yahoo Health",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-31T10:07:00+00:00",
+    "extra": {
+      "feed": "Google News — liver disease",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
