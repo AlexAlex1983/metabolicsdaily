@@ -1,0 +1,55 @@
+{
+  "slug": "2026-12-31-commentary-maps-three-common-exercise-pitfalls-for-people-with-type-1",
+  "headline": "Commentary maps three common exercise pitfalls for people with type 1 diabetes using automated insulin delivery",
+  "seo_title": "Exercise pitfalls with automated insulin delivery in T1D",
+  "dek": "A commentary in the Journal of Diabetes Science and Technology uses visual examples to show how common behaviours can backfire when exercising with automated insulin delivery.",
+  "body": "A commentary published in the Journal of Diabetes Science and Technology examines why exercise remains challenging for people with type 1 diabetes who use automated insulin delivery (AID). According to the authors, successful management requires anticipating how exercise physiology, user behaviour and algorithm-driven insulin delivery interact.\n\nThe authors note that real-world studies indicate recommended exercise strategies are inconsistently implemented. They highlight three common scenarios: late activation of physical activity mode, preventive carbohydrate intake that may trigger additional algorithm-driven insulin delivery, and prolonged manual suspension of insulin delivery.\n\nThe commentary provides a visual representation of these scenarios, along with an illustrative approach to planned aerobic exercise. This approach emphasises timely reduction of active insulin and trend-guided carbohydrate intake.\n\nThe authors say that by showing how apparently intuitive behaviours may become counterproductive with AID, the framework may help build mechanistic understanding of AID-exercise interactions and support the education of health care professionals and patients. The article is a commentary rather than a trial, and the abstract does not report outcome data.",
+  "key_quote": "By illustrating how apparently intuitive behaviors may become counterproductive with AID, this framework may facilitate mechanistic understanding of AID-exercise interactions",
+  "tags": [
+    "type-1",
+    "diabetes",
+    "technology",
+    "digital-health"
+  ],
+  "people": [
+    "Michael Joubert"
+  ],
+  "for_patients": "A commentary describes three common habits that may work against automated insulin delivery during exercise, such as starting physical activity mode late or suspending insulin for a long time. It is aimed at people with type 1 diabetes using these systems and at their care teams.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-31T17:09:24+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43261661/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43261661",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43261661/",
+    "title": "Common Exercise-Management Pitfalls With Automated Insulin Delivery: A Visual Guide to Algorithm-Behavior Interactions.",
+    "author_name": "Michael Joubert",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-31T00:00:00+00:00",
+    "extra": {
+      "journal": "Journal of diabetes science and technology",
+      "doi": "10.1177/19322968261518935",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Michael Joubert",
+      "authors": [
+        {
+          "name": "Michael Joubert",
+          "affil": "Diabetes Care Unit, Caen University Hospital, UNICAEN, Caen, France"
+        }
+      ]
+    }
+  },
+  "status": "ready"
+}

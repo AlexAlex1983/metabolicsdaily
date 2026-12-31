@@ -1,0 +1,94 @@
+{
+  "slug": "2026-12-31-latin-american-nephrology-society-sets-out-regional-kidney-health-stra",
+  "headline": "Latin American nephrology society sets out regional kidney health strategy for 2025 to 2030",
+  "seo_title": "Latin America kidney health strategy 2025-2030 set out",
+  "dek": "The Latin American Society of Nephrology and Hypertension has published a six-axis regional strategy, following the first World Health Assembly resolution on kidney health in May 2025.",
+  "body": "The Latin American Society of Nephrology and Hypertension (SLANH) has published a regional strategy for kidney health in Latin America and the Caribbean (LAC), covering 2025 to 2030 with a long-term implementation horizon to 2035. The position statement appears in Kidney International Reports.\n\nAccording to the authors, kidney disease imposes a growing and disproportionate burden in the region, where structural inequities, late diagnosis and fragmented health systems call for a coordinated response. The strategy was developed after the World Health Assembly adopted its first resolution on kidney health in May 2025.\n\nSLANH gathered input from experts organised in 21 thematic working groups, using a virtual questionnaire and an in-person meeting in which the groups rated and proposed priority actions. Ten of the 14 working groups with ratings had a mean priority score of 4.0 or higher. The authors classified each action by its dependency on external decision-makers. Actions that SLANH and national societies can implement directly were the most feasible, whereas transplantation, registries, medicines and public policy depend largely on ministries and international bodies.\n\nThe strategy has six axes: governance and policy; prevention and early detection; comprehensive care of chronic kidney disease; kidney replacement therapy and conservative care; information, research, innovation and training; and sustainable financing and financial protection. Each recommendation is labelled by provenance: published evidence, working-group input, previous documents, or the authors' advocacy priority. The authors also propose indicators with targets for 2030 and 2035.\n\nNephrologists predominated among participants, though multilateral agencies and patient associations also took part. The authors state that the recommendations reflect SLANH's position, informed by expert input and published evidence, and are not direct evidence of intervention effectiveness.",
+  "key_quote": "The recommendations reflect the position of SLANH, informed by expert input and published evidence and not direct evidence of intervention effectiveness.",
+  "tags": [
+    "kidney",
+    "ckd",
+    "policy",
+    "global-health",
+    "equity"
+  ],
+  "people": [
+    "Cristina Carlino",
+    "Jessica Bravo-Zúñiga",
+    "Pablo Ríos"
+  ],
+  "for_patients": "A Latin American kidney specialists' society has set out a regional plan for 2025 to 2030 covering prevention, early detection, care and financing for people with kidney disease. It is a position statement, not proof that the actions work.",
+  "category": "policy",
+  "score": 7.0,
+  "created_at": "2026-12-31T17:09:16+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43260591/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43260591",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43260591/",
+    "title": "A Regional Strategy for Renal Health in Latin America and the Caribbean: A Latin American Society of Nephrology and Hypertension Position Statement.",
+    "author_name": "Cristina Carlino, Jessica Bravo-Zúñiga, Pablo Ríos et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2027-02-17T00:00:00+00:00",
+    "extra": {
+      "journal": "Kidney international reports",
+      "doi": "10.1016/j.ekir.2026.107188",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Cristina Carlino",
+      "authors": [
+        {
+          "name": "Cristina Carlino",
+          "affil": "Unidad Renal, Hospital Provincial de Rosario, Rosario, Santa Fe Argentina"
+        },
+        {
+          "name": "Jessica Bravo-Zúñiga",
+          "affil": "Departamento de Nefrología, Hospital Nacional Edgardo Rebagliati Martins, Lima, Perú"
+        },
+        {
+          "name": "Pablo Ríos",
+          "affil": "Comisión Asesora en Salud Renal, Ministerio de Salud Pública de Uruguay, Montevideo, Uruguay"
+        },
+        {
+          "name": "Eric Zúñiga",
+          "affil": "Departamento de Ciencias Médicas, Universidad de Antofagasta, Antofagasta, Chile"
+        },
+        {
+          "name": "Alfonso Cueto-Manzano",
+          "affil": "Unidad de Investigación Médica en Enfermedades Renales, Hospital de Especialidades, Centro Médico Nacional de Occidente, Instituto Mexicano del Seguro Social, Guadalajara, México"
+        },
+        {
+          "name": "Carlos Zúñiga-San Martín",
+          "affil": "Facultad de Medicina, Universidad Católica de la Santísima Concepción, Concepción, Chile"
+        },
+        {
+          "name": "Ricardo Silvariño",
+          "affil": "Unidad Académica de Nefrología, Hospital de Clínicas, Facultad de Medicina, Universidad de la República, Montevideo, Uruguay"
+        },
+        {
+          "name": "Augusto Vallejos",
+          "affil": "Programa de Abordaje Integral de las Enfermedades Renales (PAIER), Ministerio de Salud de la Nación, Ciudad Autónoma de Buenos Aires, Argentina"
+        },
+        {
+          "name": "Santiago Torales",
+          "affil": "Agencia Provincial de Evaluación de Tecnologías Sanitarias, Ministerio de Salud de la provincia de Santa Fe, Santa Fe Argentina"
+        },
+        {
+          "name": "Vicente Sánchez Polo",
+          "affil": "Departamento de Nefrología, Instituto Guatemalteco de Seguridad Social, Guatemala, Guatemala"
+        }
+      ]
+    }
+  },
+  "status": "ready"
+}
