@@ -1,0 +1,67 @@
+{
+  "slug": "2027-01-01-corneal-nerve-loss-worsens-with-diabetic-retinopathy-severity-meta-ana",
+  "headline": "Corneal nerve loss worsens with diabetic retinopathy severity, meta-analysis of 17 studies finds",
+  "seo_title": "Corneal nerve loss tracks diabetic retinopathy severity",
+  "dek": "A meta-analysis of 17 studies found corneal nerve measures declined progressively with retinopathy stage, with reductions already present in people with diabetes but no retinopathy.",
+  "body": "A systematic review and meta-analysis published in Frontiers in Endocrinology has quantified how corneal nerve measures change across stages of diabetic retinopathy (DR), using in vivo corneal confocal microscopy (IVCM).\n\nThe authors, Yongran Li, Chenlin Li and Quanwen Chen, searched four databases through 28 September 2026 and included cross-sectional and case-control studies. They compared corneal nerve fibre density (CNFD), corneal nerve branch density (CNBD) and corneal nerve fibre length (CNFL) in people with diabetes versus controls, or between DR subgroups. Seventeen studies covering 2,841 eyes were included. Effect sizes were calculated as Cohen's d using random-effects models.\n\nPeople with diabetes but no retinopathy (NDR) had significantly lower CNFD (d = 0.72), CNBD (d = 0.65) and CNFL (d = 0.86) than controls. Reductions were larger in those with DR: CNFD d = 1.79, CNBD d = 1.46 and CNFL d = 2.00 versus controls. Significant differences were also seen between NDR and non-proliferative DR (NPDR), and between NPDR and proliferative DR (PDR). The authors reported that effect sizes increased progressively with DR severity.\n\nSensitivity analyses did not reverse statistical significance for any pooled estimate. Heterogeneity fell substantially when the analysis was restricted to single-eye studies or excluded median-converted data. The authors nonetheless noted substantial heterogeneity in several comparisons and said the pooled estimates warrant cautious interpretation.\n\nThe authors concluded that corneal nerve loss may precede clinically visible retinopathy.",
+  "key_quote": "Effect sizes increased progressively with DR severity.",
+  "tags": [
+    "diabetes",
+    "diagnostics",
+    "screening"
+  ],
+  "people": [
+    "Yongran Li",
+    "Chenlin Li",
+    "Quanwen Chen"
+  ],
+  "for_patients": "",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2027-01-01T17:08:48+00:00",
+  "checker": {
+    "pass": true,
+    "issues": [],
+    "note": "patient box removed by fact-check"
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43264646/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43264646",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43264646/",
+    "title": "In vivo corneal confocal microscopy assessment of the sub-basal nerve plexus in relation to diabetic retinopathy severity: a systematic review and meta-analysis.",
+    "author_name": "Yongran Li, Chenlin Li, Quanwen Chen",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-17T00:00:00+00:00",
+    "extra": {
+      "journal": "Frontiers in endocrinology",
+      "doi": "10.3389/fendo.2026.2062627",
+      "pub_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis"
+      ],
+      "first_author": "Yongran Li",
+      "authors": [
+        {
+          "name": "Yongran Li",
+          "affil": "Department of Ophthalmology, Heyou Hospital, Foshan, China"
+        },
+        {
+          "name": "Chenlin Li",
+          "affil": "Department of Cardiology, Jieyang People's Hospital, Jieyang, China"
+        },
+        {
+          "name": "Quanwen Chen",
+          "affil": "Airport Hospital of The Second Affiliated Hospital of Guangxi University of Chinese Medicine (Fusui County Traditional Chinese Medicine Hospital), Chongzuo, China"
+        }
+      ]
+    }
+  },
+  "status": "ready"
+}

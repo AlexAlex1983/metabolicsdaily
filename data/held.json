@@ -3003,5 +3003,54 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2027-01-01-fda-grants-accelerated-approval-to-vera-s-trutakna-for-iga-nephropathy",
+    "headline": "FDA grants accelerated approval to Vera's Trutakna for IgA nephropathy proteinuria",
+    "seo_title": "FDA approves Trutakna (atacicept) for IgA nephropathy",
+    "dek": "The US regulator approved Vera Therapeutics' atacicept-vymj to reduce proteinuria in adults with primary IgA nephropathy at risk of deterioration, and the company's shares rose.",
+    "body": "The US Food and Drug Administration (FDA) has approved Trutakna (atacicept-vymj), from Vera Therapeutics, to reduce proteinuria in adults with primary IgA nephropathy (IgAN) whose health is at risk of deteriorating. The approval was an early, fast-tracked one, according to the report.\n\nIgAN is a life-threatening kidney disease in which an abnormal form of immunoglobulin A (IgA) antibody builds up in the kidneys, causing inflammation and damage, according to the FDA. The damage can cause protein to leak from the blood into the urine, with loss of kidney function over time and, ultimately, kidney failure.\n\n\"We believe Trutakna offers a novel approach to addressing this serious disease and has the potential to advance care for patients with this significant unmet medical need,\" said Marshall Fordyce, M.D., Founder and CEO of Vera Therapeutics.\n\nIn the ongoing Phase 3 Origin trial, data from 428 patients who had received at least one dose of the drug or placebo were assessed. Trutakna was well tolerated, with infections and local administration reactions the most common adverse effects. Under prespecified study conditions, patients treated for 9 months achieved a 46% reduction in proteinuria compared with placebo.\n\nAlongside the approval, the FDA advised against giving live vaccines within 30 days before starting Trutakna or during treatment with it.\n\nVera shares (VERA) were up 7% at the time of writing, according to Stocktwits.",
+    "key_quote": "We believe Trutakna offers a novel approach to addressing this serious disease and has the potential to advance care for patients with this significant unmet medical need",
+    "tags": [
+      "kidney",
+      "ckd",
+      "therapeutics",
+      "trial"
+    ],
+    "people": [
+      "Marshall Fordyce"
+    ],
+    "for_patients": "The US FDA has approved Trutakna to reduce protein in the urine in adults with IgA nephropathy, a kidney disease, whose health is at risk of worsening. In a Phase 3 trial, proteinuria fell 46% more than with placebo after 9 months.",
+    "category": "approvals",
+    "score": 6.0,
+    "created_at": "2027-01-01T17:09:07+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "Headline: it says 'accelerated approval', but the source only says 'early, fast-tracked approval'. 'Accelerated approval' is a specific FDA pathway that the source never names, so the headline claims more than the source supports.",
+        "for_patients: 'proteinuria fell 46% more than with placebo' misstates the source, which reports a 46% reduction in proteinuria compared with placebo. The wording changes the meaning of the result and could overstate the benefit.",
+        "for_patients: it leaves out that the approval was early and fast-tracked, based on reduced proteinuria. It also omits that the Phase 3 trial is ongoing. A reader could take the approval to be fully established rather than provisional."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://stocktwits.com/news-articles/markets/equity/vera-stock-surges-after-drug-to-treat-rare-kidney-disease-gets-fda-approval-retail-sees-the-move-as-catalyst-for-vera-therapeutics/cZmlrx7R7Zj"
+    },
+    "mentions": [],
+    "source": {
+      "id": "rss:4df34be596ef2b17",
+      "source": "rss",
+      "url": "https://stocktwits.com/news-articles/markets/equity/vera-stock-surges-after-drug-to-treat-rare-kidney-disease-gets-fda-approval-retail-sees-the-move-as-catalyst-for-vera-therapeutics/cZmlrx7R7Zj",
+      "title": "VERA Stock Surges After Drug To Treat Rare Kidney Disease Gets FDA Approval – Retail Sees The Move As Catalyst For Vera Therapeutics",
+      "author_name": "Stocktwits",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2027-01-01T11:06:38+00:00",
+      "extra": {
+        "feed": "Google News — metabolic approvals",
+        "page_fetched": true
+      }
+    },
+    "status": "held"
   }
 ]
