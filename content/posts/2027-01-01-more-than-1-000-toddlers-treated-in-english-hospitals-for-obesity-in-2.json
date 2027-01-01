@@ -43,5 +43,8 @@
   },
   "status": "published",
   "published_at": "2027-01-01T14:35:47+00:00",
-  "shared": {}
+  "shared": {
+    "linkedin": "zernio",
+    "linkedin_at": "2027-01-01T14:39:56+00:00"
+  }
 }
