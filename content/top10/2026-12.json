@@ -1,0 +1,142 @@
+{
+  "month": "2026-12",
+  "label": "December 2026",
+  "title": "Top 10 in Metabolic Health",
+  "status": "review",
+  "created_at": "2027-01-01T15:23:20+00:00",
+  "reviewed_by": "",
+  "issues": [
+    "1. no 'why it matters' line — add one when reviewing, or leave it out",
+    "2. no 'why it matters' line — add one when reviewing, or leave it out",
+    "3. no 'why it matters' line — add one when reviewing, or leave it out",
+    "4. no 'why it matters' line — add one when reviewing, or leave it out",
+    "5. no 'why it matters' line — add one when reviewing, or leave it out",
+    "6. no 'why it matters' line — add one when reviewing, or leave it out",
+    "7. no 'why it matters' line — add one when reviewing, or leave it out",
+    "8. no 'why it matters' line — add one when reviewing, or leave it out",
+    "9. no 'why it matters' line — add one when reviewing, or leave it out",
+    "10. no 'why it matters' line — add one when reviewing, or leave it out"
+  ],
+  "items": [
+    {
+      "n": 1,
+      "slug": "2026-12-10-glp-1-therapies-linked-to-fewer-cardiovascular-events-than-mras-in-obe",
+      "headline": "GLP-1 drugs matched MRAs on blood pressure and were linked to fewer heart events in obesity with resistant hypertension",
+      "summary": "In about 8,300 matched US adults, semaglutide or tirzepatide lowered blood pressure about as much as spironolactone or eplerenone, with fewer major cardiovascular events, in an observational eClinicalMedicine study.",
+      "why": "",
+      "source": "EClinicalMedicine",
+      "source_url": "https://doi.org/10.1016/j.eclinm.2026.104176",
+      "category": "research",
+      "date": "2026-12-10",
+      "url": "https://metabolicsdaily.com/news/2026-12-10-glp-1-therapies-linked-to-fewer-cardiovascular-events-than-mras-in-obe/"
+    },
+    {
+      "n": 2,
+      "slug": "2026-12-05-fda-approves-25-mg-oral-semaglutide-tablet-for-adults-with-type-2-diab",
+      "headline": "FDA approves 25 mg oral semaglutide tablet for adults with type 2 diabetes",
+      "summary": "The 25 mg tablet becomes the highest available dose of oral semaglutide for type 2 diabetes, according to Novo Nordisk, and will be available from January 2027.",
+      "why": "",
+      "source": "Drug Topics",
+      "source_url": "https://www.drugtopics.com/view/fda-approves-higher-dose-semaglutide-pill-for-type-2-diabetes",
+      "category": "approvals",
+      "date": "2026-12-05",
+      "url": "https://metabolicsdaily.com/news/2026-12-05-fda-approves-25-mg-oral-semaglutide-tablet-for-adults-with-type-2-diab/"
+    },
+    {
+      "n": 3,
+      "slug": "2026-12-07-lilly-says-retatrutide-beat-zepbound-on-weight-loss-in-head-to-head-ph",
+      "headline": "Lilly says retatrutide beat Zepbound on weight loss in head-to-head Phase 3 trial",
+      "summary": "Eli Lilly reported that its triple-hormone obesity drug produced greater weight loss than Zepbound at 80 weeks, and plans to seek US approval in the first quarter of 2027.",
+      "why": "",
+      "source": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html",
+      "category": "approvals",
+      "date": "2026-12-07",
+      "url": "https://metabolicsdaily.com/news/2026-12-07-lilly-says-retatrutide-beat-zepbound-on-weight-loss-in-head-to-head-ph/"
+    },
+    {
+      "n": 4,
+      "slug": "2026-12-14-ada-releases-standards-of-care-in-diabetes2027-with-updates-on-technol",
+      "headline": "ADA releases Standards of Care in Diabetes—2027 with updates on technology, cardiovascular and kidney risk",
+      "summary": "The American Diabetes Association has published its annual guidelines, with updates spanning diabetes technology, cardiovascular and kidney risk, obesity, pregnancy and paediatric care.",
+      "why": "",
+      "source": "BioSpace",
+      "source_url": "https://www.biospace.com/press-releases/the-american-diabetes-association-releases-the-standards-of-care-in-diabetes-2027",
+      "category": "research",
+      "date": "2026-12-14",
+      "url": "https://metabolicsdaily.com/news/2026-12-14-ada-releases-standards-of-care-in-diabetes2027-with-updates-on-technol/"
+    },
+    {
+      "n": 5,
+      "slug": "2026-12-06-regenerate-end-of-study-obeticholic-acid-misses-primary-endpoint-but-f",
+      "headline": "REGENERATE end-of-study: obeticholic acid misses primary endpoint but fewer MASH patients progress to cirrhosis",
+      "summary": "Final results of the phase 3 trial in 2,187 patients with MASH and fibrosis stage 2 or 3 show fewer clinical outcomes with obeticholic acid than with placebo, though the primary endpoint was not met.",
+      "why": "",
+      "source": "Journal of Hepatology",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43139210/",
+      "category": "research",
+      "date": "2026-12-06",
+      "url": "https://metabolicsdaily.com/news/2026-12-06-regenerate-end-of-study-obeticholic-acid-misses-primary-endpoint-but-f/"
+    },
+    {
+      "n": 6,
+      "slug": "2026-12-06-fda-issues-safety-warning-on-rare-vision-loss-condition-for-glp-1-rece",
+      "headline": "FDA issues safety warning on rare vision-loss condition for GLP-1 receptor agonists",
+      "summary": "The US regulator's November warning concerns non-arteritic anterior ischemic optic neuropathy (NAION); a neuro-ophthalmologist said the evidence shows an association, not causation.",
+      "why": "",
+      "source": "KING5.com",
+      "source_url": "https://www.king5.com/article/news/health/fda-issues-vision-loss-warning-on-glp-1-medication-healthlink/281-4178208b-90aa-4bdb-bc38-8437648c986d",
+      "category": "approvals",
+      "date": "2026-12-06",
+      "url": "https://metabolicsdaily.com/news/2026-12-06-fda-issues-safety-warning-on-rare-vision-loss-condition-for-glp-1-rece/"
+    },
+    {
+      "n": 7,
+      "slug": "2026-12-06-nice-recommends-wegovy-for-some-adults-with-mash-in-final-draft-guidan",
+      "headline": "NICE recommends Wegovy for some adults with MASH in final draft guidance",
+      "summary": "The UK health technology body has recommended Novo Nordisk's Wegovy for eligible adults with non-cirrhotic MASH and moderate to advanced liver fibrosis, which could make it the first NICE-recommended medicine for the condition.",
+      "why": "",
+      "source": "Mezha.net",
+      "source_url": "https://mezha.net/eng/news/mezha-d1dd085ab9298d6b2394f9bf_nice_recommends_wegovy/",
+      "category": "approvals",
+      "date": "2026-12-06",
+      "url": "https://metabolicsdaily.com/news/2026-12-06-nice-recommends-wegovy-for-some-adults-with-mash-in-final-draft-guidan/"
+    },
+    {
+      "n": 8,
+      "slug": "2026-12-06-bariatric-surgery-linked-to-39-lower-myocardial-infarction-risk-in-met",
+      "headline": "Bariatric surgery linked to 39% lower myocardial infarction risk in meta-analysis of 21 cohort studies",
+      "summary": "A systematic review in Obesity Reviews found bariatric surgery was associated with a lower risk of myocardial infarction, with a consistent benefit in people with type 2 diabetes.",
+      "why": "",
+      "source": "Obesity Reviews",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43126496/",
+      "category": "research",
+      "date": "2026-12-06",
+      "url": "https://metabolicsdaily.com/news/2026-12-06-bariatric-surgery-linked-to-39-lower-myocardial-infarction-risk-in-met/"
+    },
+    {
+      "n": 9,
+      "slug": "2026-12-06-aasld-easl-delphi-panel-agrees-16-statements-and-42-recommendations-on",
+      "headline": "AASLD-EASL Delphi panel agrees 16 statements and 42 recommendations on PBC endpoints and real-world evidence",
+      "summary": "An international panel of 62 experts has produced a consensus framework to support regulatory approval of new primary biliary cholangitis therapies, published in Hepatology.",
+      "why": "",
+      "source": "Hepatology",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43123036/",
+      "category": "research",
+      "date": "2026-12-06",
+      "url": "https://metabolicsdaily.com/news/2026-12-06-aasld-easl-delphi-panel-agrees-16-statements-and-42-recommendations-on/"
+    },
+    {
+      "n": 10,
+      "slug": "2026-12-07-incretin-therapy-linked-to-lower-mortality-and-hepatic-decompensation",
+      "headline": "Incretin therapy linked to lower mortality and hepatic decompensation in alcohol use disorder, meta-analysis finds",
+      "summary": "A systematic review of ten reports found incretin therapies were associated with lower odds of all-cause mortality and hepatic decompensation in people with alcohol use disorder, harmful alcohol use or alcohol-related liver disease.",
+      "why": "",
+      "source": "Liver International",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43136621/",
+      "category": "research",
+      "date": "2026-12-07",
+      "url": "https://metabolicsdaily.com/news/2026-12-07-incretin-therapy-linked-to-lower-mortality-and-hepatic-decompensation/"
+    }
+  ]
+}
