@@ -1,0 +1,23 @@
+The Week in Metabolic Health, 26 December 2026 – 1 January 2027: our 8 picks
+
+1. A Korean cohort study of 1,861 people with CKD finds strict protein restriction gave no added kidney protection and was linked to higher risks of kidney failure and death.
+
+2. Brazil's @[ANVISA](urn:li:organization:110615) registers @[Eli Lilly and Company](urn:li:organization:1663)'s once-weekly insulin efsitora alfa (Onswick) for adults with type 2 diabetes.
+
+3. Taiwan's Food and Drug Administration reviews 42 authorisations for five incretin-based drugs over a rare eye condition, NAION. (via @[Focus Taiwan](urn:li:organization:6420681))
+
+4. India ranks second globally for childhood obesity in the World Obesity Atlas 2026; the Union Health Ministry sets out its measures in the Rajya Sabha.
+
+5. A meta-analysis of 23 studies links GLP-1 receptor agonists and tirzepatide to fewer overdoses and hospitalisations in substance use disorder, though certainty is low. @[Theodora Psaltopoulou](urn:li:person:xIrFTlj4we)
+
+6. @[Inventiva Pharma](urn:li:organization:3488283)'s lanifibranor in MASH: phase 2b NATIVE results and the fully enrolled phase 3 NATiV3 trial. (via @[HCPLive](urn:li:organization:766893))
+
+7. Inpatient CGM was not linked to lower mortality or fewer readmissions after discharge in 160 adults with type 2 diabetes. @[Kirsten Nørgaard](urn:li:person:zclXKhOXsE) @[Hans Gottlieb](urn:li:person:vfTQsKcDQ7)
+
+8. An explainable deep-learning model, AEGIS-MASLD, predicts multisystem outcomes in MASLD from biopsy images and lifestyle data, outperforming fibrosis scores.
+
+Read the full round-up: https://metabolicsdaily.com/news/2027-01-01-the-week-in-metabolic-health-26-december-1-january-2027/
+
+Free weekly digest: https://metabolicsdaily.com/newsletter/?utm_source=linkedin&utm_medium=social
+
+#Diabetes #Obesity #MASLD #KidneyHealth #MetabolicHealth
