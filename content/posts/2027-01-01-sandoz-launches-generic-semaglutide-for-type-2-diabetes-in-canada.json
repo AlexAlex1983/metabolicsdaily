@@ -42,5 +42,7 @@
       "page_fetched": true
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2027-01-01T13:00:13+00:00",
+  "shared": {}
 }
