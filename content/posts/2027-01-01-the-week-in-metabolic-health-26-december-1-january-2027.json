@@ -40,6 +40,7 @@
       "feed": "Newsletter"
     }
   },
-  "status": "ready",
-  "dek": "Our pick of the week's metabolic-health news: Brazil's Anvisa registers once-weekly insulin Onswick for adults with type 2 diabetes; Taiwan reviews five incretin-based drug ingredients over rare eye condition risk"
+  "status": "published",
+  "dek": "Our pick of the week's metabolic-health news: Brazil's Anvisa registers once-weekly insulin Onswick for adults with type 2 diabetes; Taiwan reviews five incretin-based drug ingredients over rare eye condition risk",
+  "published_at": "2027-01-01T08:00:17+00:00"
 }
