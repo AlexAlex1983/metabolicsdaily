@@ -1,0 +1,45 @@
+{
+  "slug": "2027-01-01-women-regaining-weight-after-bariatric-surgery-show-heightened-inflamm",
+  "headline": "Women regaining weight after bariatric surgery show heightened inflammation in fat tissue",
+  "seo_title": "Fat tissue inflammation after weight regain post-bariatric surgery",
+  "dek": "A study of 56 women with severe obesity found an inflammatory signature in subcutaneous fat among those undergoing repeat bariatric surgery after weight loss and regain.",
+  "body": "Women who regained substantial weight after bariatric surgery had elevated inflammation in their fat tissue, even though they appeared metabolically similar to women without a history of surgical weight loss, according to a study in The Journal of Clinical Endocrinology & Metabolism.\n\nResearchers from Ben-Gurion University of the Negev's Faculty of Health Sciences, Soroka University Medical Center and Assuta Ashdod University Hospital examined 56 women with severe obesity. Of these, 35 were undergoing bariatric surgery for the first time and 21 were having a second procedure after substantial weight loss and regain.\n\nMicroscopic examination showed no significant differences in the major structural characteristics of fat tissue between the groups. Molecular analysis of subcutaneous fat, however, showed greater activity in pathways linked to inflammation and immune responses in the repeat-surgery group. Their tissue also secreted higher levels of the inflammatory signalling proteins IL-6 and IL-8.\n\nWomen undergoing repeat surgery were slightly older and had a lower average body mass index than those having a first procedure. Their laboratory results indicated somewhat better metabolic health despite the heightened fat tissue inflammation.\n\nDr Yulia Haim, who co-led the study, said: \"Apparently, the biological state of adipose tissue is not always reflected by conventional clinical measurements or even by its microscopic appearance.\" She added that understanding these changes may eventually help assess individual risks and personalise obesity treatment.\n\nThe authors noted that further research is needed to determine whether weight cycling directly contributes to the inflammation and whether the molecular changes can reliably predict surgical outcomes. The findings were limited to women with severe obesity who had surgically induced weight loss, so they may not extend to other forms of weight cycling.",
+  "key_quote": "I was genuinely surprised by the RNA sequencing results.",
+  "tags": [
+    "obesity",
+    "trial",
+    "cardiometabolic"
+  ],
+  "people": [
+    "Ariel Shneyour",
+    "Yulia Haim"
+  ],
+  "for_patients": "A study of 56 women with severe obesity found that fat tissue in those who regained weight after bariatric surgery showed more inflammation, even when standard tests looked similar. More research is needed to understand what this means.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2027-01-01T14:31:28+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://scitechdaily.com/regained-weight-may-be-biologically-different-scientists-discover/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:85826fa9b1c73b02",
+    "source": "rss",
+    "url": "https://scitechdaily.com/regained-weight-may-be-biologically-different-scientists-discover/",
+    "title": "Regained Weight May Be Biologically Different, Scientists Discover",
+    "author_name": "SciTechDaily",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2027-01-01T12:06:35+00:00",
+    "extra": {
+      "feed": "Google News — obesity",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

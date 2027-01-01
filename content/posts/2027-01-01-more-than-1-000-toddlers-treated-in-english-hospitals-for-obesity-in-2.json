@@ -1,0 +1,45 @@
+{
+  "slug": "2027-01-01-more-than-1-000-toddlers-treated-in-english-hospitals-for-obesity-in-2",
+  "headline": "More than 1,000 toddlers treated in English hospitals for obesity in 2025/26, NHS data show",
+  "seo_title": "Over 1,000 toddlers treated for obesity in English hospitals",
+  "dek": "NHS England figures analysed by the Press Association show 1,098 hospital cases involving obese children aged four and under in 2025/26, the highest number this decade.",
+  "body": "More than 1,000 toddlers in England were treated in hospital for obesity in 2025/26, according to NHS England data analysed by the Press Association and reported by The Independent.\n\nThe figures show 1,032 inpatient cases involving children aged one to four with a diagnosis of obesity, plus 66 cases among babies under one. The total of 1,098 children aged four and under is up from 1,052 the previous year and is the highest this decade.\n\nAmong all children aged nine and under, there were 4,072 cases where obesity was a primary or secondary diagnosis. In 220 of these, obesity was the main reason for treatment, down from 254 in 2024/25 but higher than in each of the four preceding years. For children aged 10 to 14, there were a further 6,239 cases, including 456 where obesity was the main reason for admission, up from 416 a year earlier and 327 in 2021/22.\n\nAcross all ages, there were 2.42 million instances of hospital treatment in which obesity was a factor, nearly double the 1.28 million recorded in 2019/20. Cases with obesity as the primary diagnosis totalled 13,671, up from 13,126 in 2024/25 and 13 per cent above the 2019/20 figure of 12,148.\n\nKatharine Jenner, executive director of the Obesity Health Alliance, said the rise may surprise some given the growing use of weight-loss injections, but that \"we cannot treat our way out of this crisis\". She called on ministers to publish the consultation on healthier food targets and reporting, with a commitment to implement it within this Parliament.\n\nSeparate data analysed by the Press Association showed 8,667 hospital cases in 2025/26 where an eating disorder was the main reason for treatment, the third consecutive annual increase.",
+  "key_quote": "We cannot expect parents to shoulder the responsibility alone when unhealthy food is cheap, readily available and relentlessly marketed.",
+  "tags": [
+    "obesity",
+    "paediatrics",
+    "policy",
+    "food-policy"
+  ],
+  "people": [
+    "Katharine Jenner"
+  ],
+  "for_patients": "NHS England figures show more young children in England were treated in hospital where obesity was a factor in 2025/26 than in recent years. The data cover hospital admissions, not how common obesity is overall.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2027-01-01T14:31:17+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.independent.co.uk/news/uk/home-news/child-obesity-england-nhs-hospitals-toddlers-uk-b3110986.html"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:6a0803dc287a2b61",
+    "source": "rss",
+    "url": "https://www.independent.co.uk/news/uk/home-news/child-obesity-england-nhs-hospitals-toddlers-uk-b3110986.html",
+    "title": "English hospitals treated more than 1,000 toddlers for obesity in 2026",
+    "author_name": "The Independent",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2027-01-01T09:50:00+00:00",
+    "extra": {
+      "feed": "Google News — obesity",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
