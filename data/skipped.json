@@ -922,5 +922,27 @@
     "title": "Lilly cuts Zepbound price to take on Novo’s new obesity med Glemway",
     "url": "https://endpoints.news/lilly-cuts-zepbound-price-to-take-on-novos-new-obesity-med-glemway/",
     "why": "writer: Source is only a headline and truncated teaser; too thin for an article"
+  },
+  {
+    "at": "2027-01-01T08:08:49+00:00",
+    "id": "rss:d19bdfee3ff07253",
+    "kind": "thin",
+    "score": 7.0,
+    "source": "rss",
+    "author": "더파마뉴스",
+    "title": "Korean drugmaker Dong-A ST wins approval for three-drug diabetes pill",
+    "url": "https://thepharmanews.net/en/article/donga-st-suganova-xr-approval-1230",
+    "why": "source too thin (13 words of text)"
+  },
+  {
+    "at": "2027-01-01T08:08:49+00:00",
+    "id": "rss:c1d734de4136ed79",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "The Guardian",
+    "title": "More than 1,000 under-fives with obesity treated in English hospitals in 2026",
+    "url": "https://www.theguardian.com/society/2027/jan/01/more-than-1000-under-fives-with-obesity-treated-in-english-hospitals-in-2026",
+    "why": "source too thin (16 words of text)"
   }
 ]

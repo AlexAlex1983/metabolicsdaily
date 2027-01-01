@@ -1,0 +1,47 @@
+{
+  "slug": "2027-01-01-fruit-at-dinner-linked-to-steadier-overnight-glucose-in-spanish-adults",
+  "headline": "Fruit at dinner linked to steadier overnight glucose in Spanish adults with obesity",
+  "seo_title": "Fruit at dinner linked to steadier overnight glucose",
+  "dek": "A University of Granada study of 146 adults with obesity found that dinners with more fruit were associated with less variable overnight blood sugar, while alcohol, processed meat and refined bread or pasta were not.",
+  "body": "Adults with obesity who ate more fruit at dinner had steadier blood sugar overnight, while those whose dinners included more alcohol, processed meat or refined bread and pasta had less stable readings, according to a University of Granada study published in Clinical Nutrition in June. The university issued an English-language news release on 30 December.\n\nThe 146 participants were aged 25 to 65, with a body mass index of at least 30 but below 40, and were volunteers for a lifestyle trial called TEMPUS. People with diabetes or on glucose-lowering drugs were excluded. Each wore a continuous glucose monitor for 14 days and a wrist accelerometer that tracked sleep. Diet came from one or two 24-hour dietary interviews. The analysis covered 180 breakfasts, 183 lunches and 171 dinners.\n\nAt breakfast, more fruit, dairy and unsweetened drinks such as coffee or tea were linked to smaller glucose swings. At lunch, a higher share of carbohydrates relative to fat was linked to larger swings. At dinner, eaten at about 9:40 p.m. on average, alcohol, processed meats and refined bread or pasta were associated with more variable overnight readings, even though those dinners contained less sugar. More fruit was associated with lower overnight variability.\n\nThe paper is more guarded than the release. It describes an observational, exploratory study that cannot show cause and effect, and says several associations were \"relatively small in magnitude\". The authors note that diet was recorded over only one or two days, that people commonly under-report intake, and that the findings need confirming in other studies. The glycaemic index of the foods was not available.\n\nIn the release, first author Juan José Martín Olmedo and senior author Lucas Jurado Fasoli took aim at social media claims that fruit should be avoided in the evening. They said avoiding fruit \"because of unfounded fears could even be counterproductive\" for people at increased risk of type 2 diabetes.",
+  "key_quote": "An alarmist narrative has spread across social media, demonizing the sugar found in fruit and discouraging its consumption, particularly at night.",
+  "tags": [
+    "obesity",
+    "type-2",
+    "nutrition",
+    "digital-health",
+    "cardiometabolic"
+  ],
+  "people": [
+    "Juan José Martín Olmedo",
+    "Lucas Jurado Fasoli"
+  ],
+  "for_patients": "A Spanish study of adults with obesity found that eating more fruit at dinner was linked to steadier overnight blood sugar. It shows an association only and cannot prove that fruit caused the difference.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2027-01-01T08:09:00+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://thinkpol.ca/2026/12/31/fruit-at-dinner-tied-to-steadier-overnight-blood-sugar-in-spanish-study-of-adults-with-obesity/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:ffa28a49553be406",
+    "source": "rss",
+    "url": "https://thinkpol.ca/2026/12/31/fruit-at-dinner-tied-to-steadier-overnight-blood-sugar-in-spanish-study-of-adults-with-obesity/",
+    "title": "Fruit at dinner tied to steadier overnight blood sugar in Spanish study of adults with obesity",
+    "author_name": "ThinkPol",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2027-01-01T04:17:00+00:00",
+    "extra": {
+      "feed": "Google News — diabetes devices",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
