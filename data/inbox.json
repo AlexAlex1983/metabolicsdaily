@@ -1,31 +1,23 @@
 [
   {
-    "id": "rss:81638f2bb9a23ede",
+    "id": "rss:d19bdfee3ff07253",
     "source": "rss",
-    "url": "https://www.kidney-international.org/article/S0085-2538(26)01142-7/fulltext?rss=yes",
-    "title": "ADPKD-spectrum phenotype in carriers of IFT172 pathogenic variants",
-    "text": "Autosomal dominant polycystic kidney disease (ADPKD) is a common, inherited cause of kidney failure. PKD1 and PKD2 are the major genes, but additional genetic heterogeneity includes seven minor genes; the third most frequent, IFT140, encodes an intraflagellar transport complex A (IFT-A) protein. Here we screened clinical and population cohorts to find additional genes associated with kidney cysts and identified IFT172, encoding an IFT-B protein.",
-    "author_name": "Kidney International (2026)",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8tV0d1ZE1jUXJjNFlKSTVlUjJVZ2tZcmM0UlFnTlJGTVZEVHNTQTlqLVozdDNrM05Ic0tHdHM0U3Z5TUlUV1pydS1PQmdOV252bW03ZmllbVdza0VEbU9nTU96UE41MmpNcjMzTHRPa01Wa2kxTTZ1dTU1QQ?oc=5",
+    "title": "Korean drugmaker Dong-A ST wins approval for three-drug diabetes pill",
+    "text": "Korean drugmaker Dong-A ST wins approval for three-drug diabetes pill 더파마뉴스",
+    "author_name": "더파마뉴스",
     "author_handle": "",
     "author_url": "",
     "author_headline": "",
-    "published_at": "2026-12-31T00:00:00+00:00",
+    "published_at": "2026-12-30T04:10:42+00:00",
     "metrics": {
       "likes": 0,
       "reposts": 0,
       "comments": 0
     },
     "extra": {
-      "feed": "Kidney International"
+      "feed": "Google News — metabolic trial results"
     },
-    "collected_at": "2026-12-31T20:09:18+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "research",
-      "author_type": "organisation",
-      "duplicate": false,
-      "reason": "Genetic study linking IFT172 variants to ADPKD-spectrum kidney cysts",
-      "at": "2026-12-31T20:09:26+00:00"
-    }
+    "collected_at": "2027-01-01T05:09:23+00:00"
   }
 ]

@@ -1,0 +1,109 @@
+{
+  "slug": "2027-01-01-remote-geriatric-informed-support-lifts-cgm-adoption-and-time-in-range",
+  "headline": "Remote geriatric-informed support lifts CGM adoption and time in range in older adults on insulin",
+  "seo_title": "Remote support boosts CGM use in older adults on insulin",
+  "dek": "In a 109-participant multicentre study, remote support built on geriatric principles led to 86% CGM adoption among newcomers and improved time in range at six months.",
+  "body": "A prospective, multicentre study has found that remote support incorporating geriatric principles enabled older adults treated with insulin to adopt and keep using continuous glucose monitoring (CGM). The results were published in Diabetes Technology & Therapeutics.\n\nThe researchers, led by Elena Toschi and Medha N Munshi, noted that CGM uptake remains low among older adults despite proven glycaemic outcomes. They enrolled 109 insulin-treated adults aged 65 or over (mean age 71 ± 5 years). Of these, 63% were CGM-naïve and 33% had type 1 diabetes; the remainder were CGM users with suboptimal metrics. Some 62% had cognitive dysfunction and 64% had intermediate health status.\n\nAmong CGM-naïve participants, adoption was 86%, with a median wear time of 94% at six months. Median time in range (TIR) improved by 11% (interquartile range -3.9 to 23%; P < 0.001), with comparable improvement in individualised TIR. HbA1c fell by 0.5% from baseline to six months (standard deviation 1.1; P < 0.001).\n\nHypoglycaemia did not change significantly in the overall cohort. However, participants with clinically significant hypoglycaemia at baseline (at least 1% of time below 70 mg/dL) had a median reduction of 1.1% at six months (IQR -4.2 to -0.8%; P < 0.001).\n\nUsing microsimulation modelling, the authors projected improved long-term clinical outcomes and favourable cost-effectiveness, with an incremental cost-effectiveness ratio of $8,091 per quality-adjusted life-year.",
+  "key_quote": "Remote support incorporating geriatric principles enabled successful CGM adoption and sustained use in older adults treated with insulin.",
+  "tags": [
+    "diabetes",
+    "technology",
+    "digital-health",
+    "trial"
+  ],
+  "people": [
+    "Elena Toschi",
+    "Medha N Munshi",
+    "Christine Slyne"
+  ],
+  "for_patients": "In a study of 109 insulin-treated people aged 65 or over, remote support tailored to older adults helped most newcomers start and keep using a continuous glucose monitor. Their time in target glucose range improved over six months.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2027-01-01T05:10:11+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43262212/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43262212",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43262212/",
+    "title": "A Remote Implementation Model Incorporating Geriatric Principles for Continuous Glucose Monitoring Adoption and Sustained Use in Older Adults: Results From the Readiness, Education and Sustainability for CGM Technology Adoption Study.",
+    "author_name": "Elena Toschi, Medha N Munshi, Christine Slyne et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-31T00:00:00+00:00",
+    "extra": {
+      "journal": "Diabetes technology & therapeutics",
+      "doi": "10.1177/15209156261519063",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Elena Toschi",
+      "authors": [
+        {
+          "name": "Elena Toschi",
+          "affil": "Adult Diabetes, Joslin Diabetes Center, Boston, Massachusetts, USA"
+        },
+        {
+          "name": "Medha N Munshi",
+          "affil": "Adult Diabetes, Joslin Diabetes Center, Boston, Massachusetts, USA"
+        },
+        {
+          "name": "Christine Slyne",
+          "affil": "Adult Diabetes, Joslin Diabetes Center, Boston, Massachusetts, USA"
+        },
+        {
+          "name": "Molly Savory",
+          "affil": "Adult Diabetes, Joslin Diabetes Center, Boston, Massachusetts, USA"
+        },
+        {
+          "name": "Colin Conery",
+          "affil": "Adult Diabetes, Joslin Diabetes Center, Boston, Massachusetts, USA"
+        },
+        {
+          "name": "Haley Brabant",
+          "affil": "Adult Diabetes, Joslin Diabetes Center, Boston, Massachusetts, USA"
+        },
+        {
+          "name": "Jane D Bulger",
+          "affil": "SUNY Upstate Medical University, Syracuse, New York, USA"
+        },
+        {
+          "name": "Noa Krakoff",
+          "affil": "Adult Diabetes, Joslin Diabetes Center, Boston, Massachusetts, USA"
+        },
+        {
+          "name": "Belinda Matthews",
+          "affil": "Cecelia Health, New York, New York, USA"
+        },
+        {
+          "name": "Amy Bradshaw",
+          "affil": "Cecelia Health, New York, New York, USA"
+        },
+        {
+          "name": "Simon Neuwahl",
+          "affil": "RTI International, Durham, North Carolina, USA"
+        },
+        {
+          "name": "Zohra Tayebali",
+          "affil": "RTI International, Durham, North Carolina, USA"
+        },
+        {
+          "name": "Atif Adam",
+          "affil": "Adult Diabetes, Joslin Diabetes Center, Boston, Massachusetts, USA"
+        },
+        {
+          "name": "Ruth S Weinstock",
+          "affil": "SUNY Upstate Medical University, Syracuse, New York, USA"
+        }
+      ]
+    }
+  },
+  "status": "ready"
+}

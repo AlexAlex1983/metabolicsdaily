@@ -1,137 +1,5 @@
 [
   {
-    "at": "2026-12-17T17:10:26+00:00",
-    "id": "rss:9539bb13c792bb46",
-    "kind": "thin",
-    "score": 7.0,
-    "source": "rss",
-    "author": "Technology Networks",
-    "title": "Largest Study Yet Weighs Up GLP-1s vs Bariatric Surgery for Obesity",
-    "url": "https://www.technologynetworks.com/tn/news/largest-study-yet-weighs-up-glp-1s-vs-bariatric-surgery-for-obesity-419147",
-    "why": "source too thin (14 words of text)"
-  },
-  {
-    "at": "2026-12-17T17:10:29+00:00",
-    "id": "rss:21846a4dfb909a13",
-    "kind": "thin",
-    "score": 6.0,
-    "source": "rss",
-    "author": "조선일보",
-    "title": "Huons' Diakon P8 Smart Insulin Pen Qualifies for Health Insurance Coverage",
-    "url": "https://www.chosun.com/english/industry-en/2026/12/18/WNF5TSUU2BAYRDXPRKC4L43TC4/",
-    "why": "source too thin (12 words of text)"
-  },
-  {
-    "at": "2026-12-17T17:10:29+00:00",
-    "id": "rss:b0c1208d7a5967f0",
-    "kind": "thin",
-    "score": 6.0,
-    "source": "rss",
-    "author": "Clinical Trials Arena",
-    "title": "Study identifies distinct subtypes of adult-onset type 1 diabetes",
-    "url": "https://www.clinicaltrialsarena.com/analyst-comment/study-distinct-subtypes-adult-onset-type-1-diabetes/",
-    "why": "source too thin (13 words of text)"
-  },
-  {
-    "at": "2026-12-17T17:10:29+00:00",
-    "id": "rss:e5f52c4d8478f631",
-    "kind": "thin",
-    "score": 6.0,
-    "source": "rss",
-    "author": "Medscape",
-    "title": "High-Normal Albuminuria Can Predict Kidney Decline in T2D",
-    "url": "https://www.medscape.com/viewarticle/high-normal-albuminuria-can-predict-kidney-function-decline-2026a1001cpj",
-    "why": "source too thin (10 words of text)"
-  },
-  {
-    "at": "2026-12-17T17:10:30+00:00",
-    "id": "rss:c18ed737fda103bd",
-    "kind": "thin",
-    "score": 6.0,
-    "source": "rss",
-    "author": "cbs19.tv",
-    "title": "Study finds gastric bypass surgery leads to greater weight loss than GLP-1 medication",
-    "url": "https://www.cbs19.tv/video/news/local/study-finds-gastric-bypass-surgery-leads-to-greater-weight-loss-than-glp-1-medication/501-41351efd-b5d7-4dce-91cb-f687ed295fce",
-    "why": "source too thin (16 words of text)"
-  },
-  {
-    "at": "2026-12-17T17:10:30+00:00",
-    "id": "rss:e6aea345f526c52a",
-    "kind": "thin",
-    "score": 6.0,
-    "source": "rss",
-    "author": "The Times of India",
-    "title": "Why free dialysis is still out of reach for many Indians",
-    "url": "https://timesofindia.indiatimes.com/toi-plus/health/why-free-dialysis-is-still-out-of-reach-for-many-indians/articleshow/136824017.cms",
-    "why": "source too thin (15 words of text)"
-  },
-  {
-    "at": "2026-12-17T20:09:44+00:00",
-    "id": "rss:c768179e4cc3892e",
-    "kind": "thin",
-    "score": 7.0,
-    "source": "rss",
-    "author": "The Hill",
-    "title": "Proposed new rules threaten obesity care for federal workers",
-    "url": "https://thehill.com/opinion/healthcare/6285419-federal-health-plans-obesity-restrictions/",
-    "why": "source too thin (11 words of text)"
-  },
-  {
-    "at": "2026-12-17T20:09:45+00:00",
-    "id": "rss:96ab878ec9984729",
-    "kind": "thin",
-    "score": 7.0,
-    "source": "rss",
-    "author": "Technology Networks",
-    "title": "Largest Study Yet Weighs Up GLP-1s vs Bariatric Surgery for Obesity",
-    "url": "https://www.technologynetworks.com/biopharma/news/largest-study-yet-weighs-up-glp-1s-vs-bariatric-surgery-for-obesity-419147",
-    "why": "source too thin (14 words of text)"
-  },
-  {
-    "at": "2026-12-17T20:10:33+00:00",
-    "id": "rss:1b660fd609f90edb",
-    "kind": "writer",
-    "score": 6.0,
-    "source": "rss",
-    "author": "Modern Ghana",
-    "title": "Korle Bu Dialysis Crisis: Patients who miss sessions risk losing their lives - Stranded patient.",
-    "url": "https://www.modernghana.com/videonews/joynews/1/773839",
-    "why": "writer: Only a headline and unrelated page navigation; no article facts provided."
-  },
-  {
-    "at": "2026-12-18T05:09:29+00:00",
-    "id": "rss:5f94cb1f74c564d3",
-    "kind": "thin",
-    "score": 9.0,
-    "source": "rss",
-    "author": "Reuters",
-    "title": "Novo gets US approval for next-gen obesity drug in race with Lilly",
-    "url": "https://www.reuters.com/legal/litigation/novos-next-gen-obesity-drug-secures-fda-nod-2026-12-17/",
-    "why": "source too thin (14 words of text)"
-  },
-  {
-    "at": "2026-12-18T05:09:29+00:00",
-    "id": "rss:42d72eae2da82984",
-    "kind": "thin",
-    "score": 9.0,
-    "source": "rss",
-    "author": "Fierce Pharma",
-    "title": "CagriSema becomes Glemway as Novo FDA nod brings amylin combo approach to obesity",
-    "url": "https://www.fiercepharma.com/pharma/cagrisema-becomes-glemway-novo-fda-nod-brings-amylin-combo-approach-obesity",
-    "why": "source too thin (15 words of text)"
-  },
-  {
-    "at": "2026-12-18T05:09:30+00:00",
-    "id": "rss:cc4cb4d8677ac90d",
-    "kind": "thin",
-    "score": 9.0,
-    "source": "rss",
-    "author": "Investing.com",
-    "title": "Novo Nordisk wins FDA approval for next-generation obesity shot Glemway",
-    "url": "https://www.investing.com/news/stock-market-news/novo-nordisk-wins-fda-approval-for-nextgeneration-obesity-shot-glemway-5093835",
-    "why": "source too thin (13 words of text)"
-  },
-  {
     "at": "2026-12-18T11:09:55+00:00",
     "id": "rss:9725d927296d8123",
     "kind": "thin",
@@ -1021,5 +889,38 @@
     "title": "National recognition for Bradford liver specialist’s distinguished career",
     "url": "https://asianleader.co.uk/national-recognition-for-bradford-liver-specialists-distinguished-career/",
     "why": "source too thin (11 words of text)"
+  },
+  {
+    "at": "2027-01-01T05:09:57+00:00",
+    "id": "rss:33c40670a8e43a18",
+    "kind": "thin",
+    "score": 7.0,
+    "source": "rss",
+    "author": "TipRanks",
+    "title": "Sandoz Launches Generic Semaglutide in Canada for Type 2 Diabetes",
+    "url": "https://www.tipranks.com/news/company-announcements/sandoz-launches-generic-semaglutide-in-canada-for-type-2-diabetes",
+    "why": "source too thin (11 words of text)"
+  },
+  {
+    "at": "2027-01-01T05:09:57+00:00",
+    "id": "rss:7754de3b7f5d3fc0",
+    "kind": "thin",
+    "score": 7.0,
+    "source": "rss",
+    "author": "The Lancet",
+    "title": "Effects of semaglutide on anthropometrics, cardiometabolic risk factors, and quality of life in women with overweight or obesity by menopausal status: an explor",
+    "url": "https://www.thelancet.com/journals/lanogw/article/PIIS3050-5038%2826%2900330-4/abstract",
+    "why": "source too thin (33 words of text)"
+  },
+  {
+    "at": "2027-01-01T05:10:43+00:00",
+    "id": "rss:fedfd0d941807182",
+    "kind": "writer",
+    "score": 6.0,
+    "source": "rss",
+    "author": "Endpoints News",
+    "title": "Lilly cuts Zepbound price to take on Novo’s new obesity med Glemway",
+    "url": "https://endpoints.news/lilly-cuts-zepbound-price-to-take-on-novos-new-obesity-med-glemway/",
+    "why": "writer: Source is only a headline and truncated teaser; too thin for an article"
   }
 ]

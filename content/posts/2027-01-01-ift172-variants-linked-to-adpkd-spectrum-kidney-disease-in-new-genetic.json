@@ -1,0 +1,43 @@
+{
+  "slug": "2027-01-01-ift172-variants-linked-to-adpkd-spectrum-kidney-disease-in-new-genetic",
+  "headline": "IFT172 variants linked to ADPKD-spectrum kidney disease in new genetic screen",
+  "seo_title": "IFT172 variants linked to ADPKD-spectrum phenotype",
+  "dek": "Screening of clinical and population cohorts identified IFT172, which encodes an IFT-B protein, as a gene associated with kidney cysts, according to a Kidney International paper.",
+  "body": "A study in Kidney International reports that carriers of pathogenic variants in the gene IFT172 show a phenotype within the spectrum of autosomal dominant polycystic kidney disease (ADPKD).\n\nAccording to the abstract, ADPKD is a common inherited cause of kidney failure. PKD1 and PKD2 are the major genes, but further genetic heterogeneity includes seven minor genes. The authors note that IFT140, which encodes a protein of the intraflagellar transport complex A (IFT-A), is the third most frequent.\n\nTo look for additional genes associated with kidney cysts, the researchers screened clinical and population cohorts. They identified IFT172, which encodes a protein of the IFT-B complex.",
+  "key_quote": "Here we screened clinical and population cohorts to find additional genes associated with kidney cysts and identified IFT172, encoding an IFT-B protein.",
+  "tags": [
+    "kidney",
+    "ckd",
+    "diagnostics"
+  ],
+  "people": [],
+  "for_patients": "Researchers screening patient and population groups identified another gene, IFT172, that is associated with kidney cysts. It is linked to a condition within the spectrum of inherited polycystic kidney disease.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2027-01-01T05:10:41+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.kidney-international.org/article/S0085-2538(26)01142-7/fulltext?rss=yes"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:81638f2bb9a23ede",
+    "source": "rss",
+    "url": "https://www.kidney-international.org/article/S0085-2538(26)01142-7/fulltext?rss=yes",
+    "title": "ADPKD-spectrum phenotype in carriers of IFT172 pathogenic variants",
+    "author_name": "Kidney International (2026)",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-31T00:00:00+00:00",
+    "extra": {
+      "feed": "Kidney International",
+      "long_feed_text": true,
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

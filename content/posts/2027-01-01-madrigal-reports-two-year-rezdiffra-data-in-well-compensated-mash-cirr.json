@@ -1,0 +1,45 @@
+{
+  "slug": "2027-01-01-madrigal-reports-two-year-rezdiffra-data-in-well-compensated-mash-cirr",
+  "headline": "Madrigal reports two-year Rezdiffra data in well compensated MASH cirrhosis",
+  "seo_title": "Rezdiffra two-year data in compensated MASH cirrhosis",
+  "dek": "Madrigal Pharmaceuticals reported two-year open-label extension results for Rezdiffra in well compensated MASH cirrhosis, with sustained improvements in noninvasive measures of liver disease.",
+  "body": "Madrigal Pharmaceuticals reported two-year data from the MAESTRO-NAFLD-1 open-label extension in patients with well compensated MASH cirrhosis, according to a Yahoo Finance report based on Simply Wall St analysis.\n\nThe Rezdiffra results showed sustained improvements in several noninvasive measures of liver disease severity over the two-year treatment period. Researchers also reported signals of reduced portal hypertension risk, based on noninvasive assessments.\n\nThe report cites sustained reductions in liver stiffness, measured by vibration-controlled transient elastography (VCTE), of 6.4 kPa at Year 1 and 6.7 kPa at Year 2. It also says 51% of patients reached a drop of at least 25% from baseline.\n\nThe report says the extension results bear on whether Rezdiffra might move from F2–F3 fibrosis into treated F4c cirrhosis. It describes the Phase 3 MAESTRO-NASH OUTCOMES trial in well compensated MASH cirrhosis as the next key milestone, with a result expected in late 2027.\n\nThe article is general commentary produced with AI automation and is not financial advice, according to its own disclaimer.",
+  "key_quote": "Sustained VCTE liver stiffness reductions of 6.4 kPa at Year 1 and 6.7 kPa at Year 2",
+  "tags": [
+    "masld",
+    "cirrhosis",
+    "liver",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [],
+  "for_patients": "",
+  "category": "approvals",
+  "score": 6.0,
+  "created_at": "2027-01-01T05:10:25+00:00",
+  "checker": {
+    "pass": true,
+    "issues": [],
+    "note": "patient box removed by fact-check"
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://finance.yahoo.com/healthcare/articles/madrigal-pharmaceuticals-mdgl-publishes-positive-011022847.html"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:18192c21f59c4734",
+    "source": "rss",
+    "url": "https://finance.yahoo.com/healthcare/articles/madrigal-pharmaceuticals-mdgl-publishes-positive-011022847.html",
+    "title": "Madrigal Pharmaceuticals (MDGL) Publishes Positive Two Year Rezdiffra Cirrhosis Results",
+    "author_name": "Yahoo Finance",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2027-01-01T01:26:32+00:00",
+    "extra": {
+      "feed": "Google News — liver disease",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
