@@ -1,0 +1,71 @@
+{
+  "slug": "2027-01-02-structured-exercise-may-cut-progression-from-prediabetes-to-type-2-dia",
+  "headline": "Structured exercise may cut progression from prediabetes to type 2 diabetes, low-certainty review finds",
+  "seo_title": "Structured exercise and prediabetes to type 2 diabetes",
+  "dek": "A meta-analysis of nine randomised trials found low-certainty evidence that structured exercise reduces progression to type 2 diabetes, while its effect on returning to normal glucose regulation remains uncertain.",
+  "body": "A systematic review and meta-analysis published in Frontiers in public health has examined whether structured exercise changes glycaemic state in adults with prediabetes. The authors, led by Zixia Liu, Jiangping Wu and Zongkai Zhou, focused on two primary outcomes: return to normal glucose regulation (NGR) and progression to type 2 diabetes.\n\nThe review included nine independent randomised controlled trials, represented by 23 reports. Eight contributed to at least one quantitative synthesis, and one was synthesised narratively. The authors searched nine bibliographic databases and two trial registries, and assessed risk of bias with RoB 2 and evidence certainty with GRADE.\n\nFor progression to type 2 diabetes, four trials involving 1,616 participants gave a pooled risk ratio of 0.58 (95% CI 0.42-0.79), with low-certainty evidence. Two trials reported three hazard ratios below 1, which the authors described as directionally consistent with the fixed follow-up risk ratios; these were not pooled.\n\nFor return to NGR, four trials with 222 participants yielded a pooled risk ratio of 2.04 (95% CI 0.95-4.35). The confidence interval included the null, and the certainty of evidence was very low. Evidence was also of very low certainty for fasting plasma glucose, 2-hour plasma glucose, fasting insulin and HOMA2-IR. HbA1c was reported by only one study and was not included in the final GRADE profile.\n\nThe authors concluded that the effect of structured exercise on return to NGR remains uncertain, while low-certainty evidence suggests it may reduce progression from prediabetes to type 2 diabetes. The review is registered in PROSPERO (CRD420261489585).",
+  "key_quote": "Low-certainty evidence suggests that structured exercise may reduce progression from prediabetes to T2DM.",
+  "tags": [
+    "diabetes",
+    "type-2",
+    "trial",
+    "screening"
+  ],
+  "people": [
+    "Zixia Liu",
+    "Jiangping Wu",
+    "Zongkai Zhou"
+  ],
+  "for_patients": "A review of nine trials in adults with prediabetes found that structured exercise may lower the chance of developing type 2 diabetes, though the evidence is low in certainty. Whether it helps blood sugar return to normal is still unclear.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2027-01-02T11:09:31+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43266081/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43266081",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43266081/",
+    "title": "Structured exercise and glycemic state transitions in adults with prediabetes: a systematic review and meta-analysis of randomized controlled trials.",
+    "author_name": "Zixia Liu, Jiangping Wu, Zongkai Zhou et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-18T00:00:00+00:00",
+    "extra": {
+      "journal": "Frontiers in public health",
+      "doi": "10.3389/fpubh.2026.1987476",
+      "pub_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis"
+      ],
+      "first_author": "Zixia Liu",
+      "authors": [
+        {
+          "name": "Zixia Liu",
+          "affil": "School of Physical Education, Hunan University, Changsha, China"
+        },
+        {
+          "name": "Jiangping Wu",
+          "affil": "School of Physical Education, Hunan University, Changsha, China"
+        },
+        {
+          "name": "Zongkai Zhou",
+          "affil": "School of Physical Education, Hunan University, Changsha, China"
+        },
+        {
+          "name": "Zuguo Tian",
+          "affil": "School of Physical Education, Hunan University, Changsha, China"
+        }
+      ]
+    }
+  },
+  "status": "ready"
+}
