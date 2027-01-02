@@ -1,16 +1,5 @@
 [
   {
-    "at": "2026-12-19T05:09:50+00:00",
-    "id": "rss:ece592a0693d8853",
-    "kind": "thin",
-    "score": 7.0,
-    "source": "rss",
-    "author": "The Lancet Diabetes & Endocrinology (2026)",
-    "title": "[Articles] Efficacy and safety of oral ribupatide (HRS9531) in Chinese adults with obesity: a multicentre, randomised, double-blind, placebo-controlled, phase 2",
-    "url": "https://www.thelancet.com/journals/landia/article/PIIS2213-8587(26)00283-4/fulltext?rss=yes",
-    "why": "source too thin (24 words of text)"
-  },
-  {
     "at": "2026-12-20T05:09:05+00:00",
     "id": "rss:71da6f4ce23ba154",
     "kind": "thin",
@@ -911,5 +900,16 @@
     "title": "MPs and Experts Call for Obesity Prevention to Become National Priority",
     "url": "https://www.bta.bg/en/news/bulgaria/1220533-mps-and-experts-call-for-obesity-prevention-to-become-national-priority",
     "why": "source too thin (12 words of text)"
+  },
+  {
+    "at": "2027-01-02T20:09:08+00:00",
+    "id": "rss:2117e9f3ef9b86c6",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "The Guardian",
+    "title": "‘I wanted to change myself’: what’s behind China’s boom in weight-loss camps?",
+    "url": "https://www.theguardian.com/world/2027/jan/02/china-boom-weight-loss-camps",
+    "why": "source too thin (17 words of text)"
   }
 ]
