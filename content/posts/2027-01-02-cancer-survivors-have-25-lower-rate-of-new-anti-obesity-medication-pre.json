@@ -1,0 +1,46 @@
+{
+  "slug": "2027-01-02-cancer-survivors-have-25-lower-rate-of-new-anti-obesity-medication-pre",
+  "headline": "Cancer survivors have 25% lower rate of new anti-obesity medication prescriptions, US study finds",
+  "seo_title": "Cancer survivors get fewer new anti-obesity prescriptions",
+  "dek": "A study of US health records found cancer survivors were prescribed semaglutide, liraglutide or tirzepatide for the first time at a 25% lower rate than adults with no cancer history.",
+  "body": "Cancer survivors received new prescriptions for three widely used anti-obesity medicines at a 25% lower rate than adults without a history of cancer, according to a US study published in Cancer Medicine.\n\nResearchers examined electronic health records for 130,706 adults who joined the US All of Us Research Program between 2017 and 2023, of whom 18,797 (14.4%) had a cancer diagnosis recorded before enrolment. Participants had a BMI of at least 30 kg/m², or at least 27 kg/m² alongside a weight-related health condition. People who had previously used a GLP-1 receptor agonist or a dual GIP/GLP-1 receptor agonist were excluded.\n\nOver a median follow-up of 3.2 years, 6,791 people received a first prescription for one of the three medicines. Semaglutide accounted for 73%, liraglutide for 21% and tirzepatide for 6%. Prescribing rates began to diverge from 2021 onwards. Across the study period there were 15.2 new prescriptions per 1,000 person-years among cancer survivors, compared with 19.0 among participants without a cancer history.\n\nCancer survivors had more frequent contact with healthcare services and were more likely to have Type 2 diabetes and high blood pressure at enrolment. After adjusting for these differences and for age, BMI, income and insurance cover, the rate remained 25% lower (hazard ratio 0.75, 95% CI 0.69–0.80). The gap was widest among people with higher incomes and private health insurance, and there was little evidence that it narrowed with time since diagnosis.\n\nBecause the medicines can also be prescribed to manage blood glucose, the researchers repeated the analysis excluding people with Type 2 diabetes or a history of diabetes medication use. The gap was almost unchanged. The records showed what clinicians prescribed, so the researchers could not establish whether patients obtained the medicines or whether insurers declined cover.\n\nThe authors called for further research to understand when clinical caution might explain the difference and where cancer survivors face barriers to treatment. They also highlighted the need to establish how these medicines could complement dietary and lifestyle support after cancer.",
+  "key_quote": "The authors called for further research to understand when clinical caution might explain the difference and where cancer survivors face barriers to treatment.",
+  "tags": [
+    "obesity",
+    "glp-1",
+    "therapeutics",
+    "equity",
+    "access"
+  ],
+  "people": [
+    "Kensler KH"
+  ],
+  "for_patients": "A US study of health records found people who had had cancer were given new prescriptions for semaglutide, liraglutide or tirzepatide less often than people without a cancer history. The study could not show whether patients actually received the medicines.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2027-01-02T14:28:50+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.emjreviews.com/oncology/news/cancer-survivors-had-lower-rate-of-new-anti-obesity-prescriptions/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:3c2d743060909020",
+    "source": "rss",
+    "url": "https://www.emjreviews.com/oncology/news/cancer-survivors-had-lower-rate-of-new-anti-obesity-prescriptions/",
+    "title": "Cancer Survivors Had Lower Rate of New Anti-Obesity Prescriptions",
+    "author_name": "EMJ",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2027-01-02T12:09:13+00:00",
+    "extra": {
+      "feed": "Google News — obesity",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
