@@ -508,8 +508,7 @@ body{font-size:16.5px}
 .rail-area.on{background:var(--ad,var(--a));border-left-color:#fff}
 .rail-area .q{background:var(--a);width:13px;height:13px;flex:none}
 .rail-area.on .q{background:#fff}
-.rail-digital{border-left-color:var(--accent)}
-.rail-area .rail-dot{width:13px;height:13px;border-radius:50%;background:var(--accent);flex:none}
+.rail-area .rail-dot{width:13px;height:13px;border-radius:50%;background:var(--a,var(--accent));flex:none}
 .rail-cats a{display:block;padding:6px 0 6px 12px;color:#eadcec;text-decoration:none;font-size:.93rem;border-left:2px solid transparent}
 .rail-cats a:hover{color:#fff;border-left-color:rgba(255,255,255,.4)}
 .rail-cats a.on{color:#fff;font-weight:600;border-left-color:var(--accent)}
@@ -544,7 +543,6 @@ body{font-size:16.5px}
 .rail-area{border-left-color:color-mix(in srgb,var(--a) 55%,#fff)}
 .rail-area .q{background:color-mix(in srgb,var(--a) 55%,#fff)}
 .rail-area.on{border-left-color:#fff}.rail-area.on .q{background:#fff}
-.rail-digital{border-left-color:var(--accent)}
 @media (max-width:1079px){
   .rail-menu[open]{position:static;padding:0;box-shadow:none;max-height:none;background:none}
   .rail-menu[open] summary{position:static}
@@ -592,18 +590,19 @@ body{font-size:16.5px}
 .quad .via{color:inherit}
 .ev-crosslink{margin:0 0 18px;font-weight:600}
 
-/* ---- the fifth pillar: AI & digital health (10 Dec 2026). Navy band, coral sun, like the centre of the mark ---- */
-.rail-area.rail-digital.on{background:var(--accent)}
-.rail-area.rail-digital.on .rail-dot{background:#fff}
-.foot .rail-dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--accent);margin-right:4px}
-.digital-band{background:#10242B;border-left-color:var(--accent);color:#fff}
+/* ---- the themes across all four areas: AI & digital health (navy band, coral sun) and, since January 2027,
+   Lifestyle & nutrition (light amber band). Their round dot is the centre of the mark ---- */
+.rail-area.rail-theme.on{background:var(--ai,var(--a))}
+.rail-area.rail-theme.on .rail-dot{background:#fff}
+.foot .rail-dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--a,var(--accent));margin-right:4px}
+.theme-band{background:var(--at);border-left-color:var(--a)}
+.theme-band .band-eyebrow{margin:0 0 2px;font:700 .72rem var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--ai)}
+.theme-band .sun-dot{width:40px;height:40px;border-radius:50%;background:var(--a);flex:none;box-shadow:0 0 0 7px color-mix(in srgb,var(--a) 25%,transparent)}
+.theme-band .card.tile h3 a{color:var(--ink)}
+.digital-band{background:#10242B;color:#fff}
 .digital-band .band-head h2 a{color:#fff}
-.digital-band .band-head p{color:#d3dde0}
-.digital-band .band-head .more{color:#ffb59c}
-.digital-band .band-eyebrow{margin:0 0 2px;font:700 .72rem var(--sans);letter-spacing:.14em;text-transform:uppercase;color:#ffb59c}
-.digital-band .sun-dot{width:40px;height:40px;border-radius:50%;background:var(--accent);flex:none;box-shadow:0 0 0 7px rgba(228,87,46,.25)}
-.digital-band .card.tile h3 a{color:var(--ink)}
-.digital-band .empty{color:#d3dde0}
+.digital-band .band-head p,.digital-band .empty{color:#d3dde0}
+.digital-band .band-head .more,.digital-band .band-head .band-eyebrow{color:#ffb59c}
 /* archive lists (SEO, 10 Dec 2026) */
 .archive-list{list-style:none;margin:0 0 2rem;padding:0;max-width:52rem}
 .archive-list li{padding:1rem 0;border-bottom:1px solid #e6e1e8}

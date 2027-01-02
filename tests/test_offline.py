@@ -960,8 +960,22 @@ import yaml as _ya
 _hb = {h["slug"]: h for h in _ya.safe_load(open("tests/fixtures/metabolics-hubs.yaml"))["hubs"]}   # this site's own hubs
 _al = _pa.areas()[0]
 assert _pa.area_of({"headline": "New CKD drug cuts dialysis need", "dek": "", "tags": ["kidney", "trial"]}, _al, _hb) == "kidney"
-assert _pa.area_of({"headline": "Sugar tax adopted", "dek": "", "tags": ["food-policy"]}, _al, _hb) == "diabetes"   # no area: the first
-# the fifth pillar, AI & digital health: a writer tag or a headline keyword wins over the disease area
+assert _pa.area_of({"headline": "Sugar tax adopted", "dek": "", "tags": ["policy"]}, _al, _hb) == "lifestyle"
+assert _pa.area_of({"headline": "Minister resigns", "dek": "", "tags": ["policy"]}, _al, _hb) == "diabetes"   # no area: the first
+# Lifestyle & nutrition: the headline or the writer's "lifestyle" tag; the loose "nutrition" tag alone is not enough
+for _h, _t, _want in (("Strict protein restriction linked to kidney failure in CKD", ["ckd", "nutrition"], "lifestyle"),
+                      ("Fruit at dinner linked to steadier overnight glucose", ["obesity", "digital-health"], "lifestyle"),
+                      ("Shorter nights and type 2 diabetes risk", ["type-2", "lifestyle"], "lifestyle"),
+                      ("Jersey survey: 54% of adults overweight or obese", ["obesity", "nutrition"], "obesity"),
+                      ("Review links GLP-1 drugs and ketogenic diets", ["obesity", "nutrition"], "obesity"),
+                      ("Orforglipron reduces sleep apnoea severity in obesity", ["obesity"], "obesity"),
+                      ("FDA clears insulin: Food and Drug Administration decision", ["diabetes"], "diabetes"),
+                      ("Deep-learning model predicts MASLD from lifestyle data", ["masld", "ai"], "digital")):
+    assert _pa.area_of({"headline": _h, "dek": "", "tags": _t}, _al, _hb) == _want, (_h, _want)
+assert _pa.area_of({"headline": "The Week in Metabolic Health: Strict protein restriction in CKD", "dek": "", "tags": [], "category": "this-week"}, _al, _hb) == "kidney"
+assert _pa.condition_of({"headline": "Protein restriction in CKD", "dek": "", "tags": ["ckd"]}, _al, _hb) == "kidney"
+assert _pa.condition_of({"headline": "Sugar tax adopted", "dek": "", "tags": []}, _al, _hb) is None
+# AI & digital health: a writer tag or a headline keyword wins over the disease area
 assert _pa.area_of({"headline": "AI model spots diabetic eye disease", "dek": "", "tags": ["diabetes", "screening"]}, _al, _hb) == "digital"
 assert _pa.area_of({"headline": "Wider CGM coverage proposed", "dek": "", "tags": ["type-2", "access"]}, _al, _hb) == "digital"
 assert _pa.area_of({"headline": "Kidney risk tool", "dek": "", "tags": ["ckd", "digital-health"]}, _al, _hb) == "digital"
@@ -969,11 +983,12 @@ assert _pa.area_of({"headline": "Semaglutide in type 1 diabetes", "dek": "In peo
 assert _pa.area_of({"headline": "Said to maintain HbA1c", "dek": "", "tags": ["diabetes"]}, _al, _hb) == "diabetes"   # "ai" inside words
 assert _pa.area_of({"headline": "Tirzepatide and fatty liver", "dek": "", "tags": ["masld", "liver", "glp-1"]}, _al, _hb) == "liver"
 build.build()
-for _a in ("diabetes", "obesity", "kidney", "liver", "digital"):
+for _a in ("diabetes", "obesity", "kidney", "liver", "digital", "lifestyle"):
     assert (site / _a / "index.html").exists(), _a
 assert "digital/" in (site / "across" / "index.html").read_text()   # old "Across metabolism" URL redirects
-assert 'class="area-band digital-band"' in (site / "index.html").read_text()
+assert 'class="area-band theme-band digital-band"' in (site / "index.html").read_text()
 assert 'class="board"' in (site / "index.html").read_text() and 'class="rail-area' in (site / "index.html").read_text()
+assert 'class="area-band theme-band lifestyle-band"' in (site / "index.html").read_text()
 print("OK area sections")
 # source pictures (Techmeme-style): og:image of the source page, cover-cropped, credited, skipped for logos/PubMed
 import io as _io

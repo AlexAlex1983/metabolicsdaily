@@ -42,9 +42,11 @@
           <li><a class="rail-area{% if active == a.slug %} on{% endif %}" href="{{ root }}{{ a.slug }}/" style="--a:{{ a.colour }};--ad:{{ a.deep or a.colour }};--at:{{ a.tint }}"{% if active == a.slug %} aria-current="page"{% endif %}><span class="q q{{ loop.index }}" aria-hidden="true"></span>{{ a.long }}</a></li>
         {% endfor %}
         </ul>
-        <p class="rail-h">The fifth pillar</p>
+        <p class="rail-h">Across all four</p>
         <ul class="rail-areas">
-          <li><a class="rail-area rail-digital{% if active == digital.slug %} on{% endif %}" href="{{ root }}{{ digital.slug }}/"{% if active == digital.slug %} aria-current="page"{% endif %}><span class="rail-dot" aria-hidden="true"></span>{{ digital.long }}</a></li>
+        {% for t in themes %}
+          <li><a class="rail-area rail-theme{% if active == t.slug %} on{% endif %}" href="{{ root }}{{ t.slug }}/" style="--a:{{ t.colour }};--ai:{{ t.ink }}"{% if active == t.slug %} aria-current="page"{% endif %}><span class="rail-dot" aria-hidden="true"></span>{{ t.long }}</a></li>
+        {% endfor %}
         </ul>
         <p class="rail-h">Sections</p>
         <ul class="rail-cats">
@@ -91,7 +93,7 @@
     <div>
       <h2>Areas</h2>
       <ul>{% for a in areas %}<li><a href="{{ root }}{{ a.slug }}/"><span class="q q{{ loop.index }}" style="--a:{{ a.colour }}" aria-hidden="true"></span> {{ a.long }}</a></li>{% endfor %}
-        <li><a href="{{ root }}{{ digital.slug }}/"><span class="rail-dot" aria-hidden="true"></span> {{ digital.long }}</a></li></ul>
+        {% for t in themes %}<li><a href="{{ root }}{{ t.slug }}/"><span class="rail-dot" style="--a:{{ t.colour }}" aria-hidden="true"></span> {{ t.long }}</a></li>{% endfor %}</ul>
       <h2>Sections</h2>
       <ul>{% for key, label in categories.items() %}<li><a href="{{ root }}{{ key }}/">{{ label }}</a></li>{% endfor %}
         <li><a href="{{ root }}news/">All stories</a></li><li><a href="{{ root }}topics/">Topics</a></li><li><a href="{{ root }}trackers/">Trackers</a></li>

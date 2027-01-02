@@ -1,8 +1,11 @@
-# The four areas of Metabolics Daily — the four quarters of the logo — plus the fifth pillar, AI & digital
-# health (the coral sun in the middle of the mark, which touches all four). Every article gets ONE area:
-# AI & digital health first when the story is mainly about AI, data or digital tools/devices (writer tag
-# ai or digital-health, or a keyword of the `digital` hub in hubs.yaml in the headline); otherwise the
-# area hub that matches best (tags count double, then keywords); stories matching none go to the first area.
+# The four areas of Metabolics Daily — the four quarters of the logo — plus two themes that run across all
+# four (the coral sun in the middle of the mark): AI & digital health, and Lifestyle & nutrition.
+# Every article gets ONE home, decided in this order (portal.area_of):
+#   1. an AI & digital keyword in the headline (`digital` hub in hubs.yaml)
+#   2. a lifestyle keyword in the headline (`lifestyle` hub), unless a `not_if` word is there too
+#   3. the writer's tags: ai / digital-health, then lifestyle
+#   4. the area hub that matches best (tags count double, then keywords); matching none = the first area.
+# A theme story also shows its condition, e.g. "Lifestyle · Kidney".
 # Order = position in the mark: top-left, top-right, bottom-left, bottom-right.
 # colour: the quarter's colour in the mark. deep: background behind white text (contrast >= 4.5:1). ink: a darker shade for text on white (contrast >= 4.5:1).
 areas:
@@ -40,7 +43,7 @@ areas:
     deep: "#844A88"
     ink: "#7A3E7E"
     tint: "#F4ECF4"
-# The fifth pillar (replaced "Across metabolism", which got no stories, 10 Dec 2026). Coral = the sun of the mark.
+# Theme 1 (replaced "Across metabolism", which got no stories, 10 Dec 2026). Coral = the sun of the mark.
 digital:
   slug: digital
   name: "AI & Digital"
@@ -52,3 +55,19 @@ digital:
   tint: "#FDEEE8"
   # writer tags that put an article here whatever its disease area
   tags: [ai, digital-health]
+# Theme 2 (added January 2027). Evidence only: trials, guidelines, major studies and food policy linked to the four
+# conditions; no diet trends, recipes or supplement promotion (the triage prompt scores those 0-3).
+lifestyle:
+  slug: lifestyle
+  name: "Lifestyle"
+  long: "Lifestyle & nutrition"
+  strap: "Diet, physical activity, sleep and food policy: what trials, guidelines and major studies show for diabetes, obesity, kidney and liver health"
+  colour: "#E9A23B"
+  deep: "#9C5A08"
+  ink: "#9C5A08"
+  tint: "#FDF3E1"
+  tags: [lifestyle]
+  # a headline with one of these is a medicine, surgery, lab or regulator story, even if it also says "diet" or "exercise"
+  not_if: ["GLP-1", "semaglutide", "tirzepatide", "orforglipron", "retatrutide", "mazdutide", "survodutide", "incretin", "SGLT2",
+           "Wegovy", "Ozempic", "Mounjaro", "Zepbound", "gastrectomy", "gastric bypass", "bariatric", "transplant",
+           "Food and Drug", "disordered eating", "eating disorder", "malnutrition", "mealtime insulin", " rat ", " rats ", " mice ", " mouse "]

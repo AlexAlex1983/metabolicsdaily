@@ -25,7 +25,9 @@ Cover ONLY these areas (search each separately):
 - Kidney disease (CKD, dialysis, transplantation, KDIGO guidelines, trials, approvals)
 - Liver disease (MASLD/MASH, cirrhosis, viral hepatitis, liver cancer)
 - AI & digital health IN THESE FOUR (AI/machine learning, CGMs, insulin pumps and closed-loop systems,
-  apps and digital therapeutics, telehealth, remote monitoring, health data){extra}
+  apps and digital therapeutics, telehealth, remote monitoring, health data)
+- Lifestyle & nutrition IN THESE FOUR (diet, physical activity, sleep, food policy: trials, guidelines and major
+  studies only; no diet trends, recipes or supplement promotion){extra}
 Ignore other topics, including general policy or health-tech news that is not about these four conditions.
 
 Rules:
@@ -42,7 +44,7 @@ Rules:
 
 Reply with JSON only:
 {{"items": [{{"title": "...", "url": "https://...", "publisher": "...", "published_date": "YYYY-MM-DD",
-  "topic": "diabetes|obesity|kidney|liver|digital", "summary": "3-5 factual sentences"}}]}}"""
+  "topic": "diabetes|obesity|kidney|liver|digital|lifestyle", "summary": "3-5 factual sentences"}}]}}"""
 
 
 def _due(cfg: dict) -> bool:

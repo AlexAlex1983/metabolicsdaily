@@ -73,9 +73,33 @@ DIGITAL_DEFAULT = {"slug": "digital", "name": "AI & Digital", "long": "AI & digi
 
 
 def areas() -> tuple[list[dict], dict]:
-    """The four areas (config/areas.yaml) and the fifth pillar, AI & digital health."""
+    """The four areas (config/areas.yaml) and the first theme, AI & digital health."""
     cfg = load_yaml("areas.yaml")
     return list(cfg.get("areas") or []), dict(cfg.get("digital") or DIGITAL_DEFAULT)
+
+
+def lifestyle_theme() -> dict | None:
+    """The second theme, Lifestyle & nutrition (None when areas.yaml has no `lifestyle` block)."""
+    return load_yaml("areas.yaml").get("lifestyle") or None
+
+
+def themes() -> list[dict]:
+    """The sections that run across all four areas: AI & digital health, then Lifestyle & nutrition."""
+    return [t for t in (areas()[1], lifestyle_theme()) if t]
+
+
+def sections() -> list[dict]:
+    """Every section an article can live in: the four areas, then the themes."""
+    return areas()[0] + themes()
+
+
+def _headline_match(theme: dict, p: dict, hub_by_slug: dict) -> bool:
+    """A keyword of the theme's hub in the HEADLINE, and none of the theme's `not_if` words. Headline only: a
+    passing mention in the dek ("in people using a pump", "with diet advice") should not move a drug story."""
+    head = {"headline": p.get("headline", "")}
+    h = hub_by_slug.get(theme["slug"]) or {}
+    return (hub_matches({"keywords": h.get("keywords") or []}, head)
+            and not hub_matches({"keywords": theme.get("not_if") or []}, head))
 
 
 def is_digital(p: dict, digital: dict | None = None, hub_by_slug: dict | None = None) -> bool:
@@ -87,26 +111,38 @@ def is_digital(p: dict, digital: dict | None = None, hub_by_slug: dict | None = 
         return True
     if hub_by_slug is None:
         hub_by_slug = {h["slug"]: h for h in hubs()}
-    h = hub_by_slug.get(digital["slug"]) or {}
-    # headline only: a passing mention in the dek ("in people using a pump") should not move a drug story here
-    return hub_matches({"keywords": h.get("keywords") or []}, {"headline": p.get("headline", "")})
+    return _headline_match(digital, p, hub_by_slug)
 
 
 def area_of(p: dict, area_list: list[dict] | None = None, hub_by_slug: dict | None = None,
-            digital: dict | None = None) -> str:
-    """Slug of the one area an article belongs to: AI & digital health when the story is about AI or digital
-    tools (is_digital), else the matching area hub with the most evidence (writer tags count 2, headline/dek
-    keywords 1; ties go to the order in areas.yaml), else the first area."""
+            digital: dict | None = None, life: dict | None = None) -> str:
+    """Slug of the one section an article belongs to: a theme when the headline or the writer's tags say so
+    (the headline decides first; AI & digital before Lifestyle & nutrition), else its condition (condition_of),
+    else the first area."""
     if area_list is None or digital is None:
         al, dg = areas()
         area_list, digital = area_list or al, digital or dg
-    if p.get("area_slug") and any(a["slug"] == p["area_slug"] for a in area_list + [digital]):
+    if p.get("area_slug") and any(a["slug"] == p["area_slug"] for a in area_list + [digital] + themes()):
         return p["area_slug"]          # set by the area newsletter round-ups
     if hub_by_slug is None:
         hub_by_slug = {h["slug"]: h for h in hubs()}
-    if is_digital(p, digital, hub_by_slug):
+    if p.get("category") == "this-week":       # the weekly digest covers everything: its lead story's theme is not its own
+        return condition_of(p, area_list, hub_by_slug) or area_list[0]["slug"]
+    life, tags = life or lifestyle_theme(), set(p.get("tags") or [])
+    if _headline_match(digital, p, hub_by_slug):
         return digital["slug"]
-    best, best_score = (area_list[0]["slug"] if area_list else digital["slug"]), 0
+    if life and _headline_match(life, p, hub_by_slug):
+        return life["slug"]
+    for t in (digital, life):
+        if t and tags & set(t.get("tags") or []):
+            return t["slug"]
+    return condition_of(p, area_list, hub_by_slug) or (area_list[0]["slug"] if area_list else digital["slug"])
+
+
+def condition_of(p: dict, area_list: list[dict], hub_by_slug: dict) -> str | None:
+    """The one of the four areas whose hub has the most evidence (writer tags count 2, headline/dek keywords 1;
+    ties go to the order in areas.yaml); None when nothing matches."""
+    best, best_score = None, 0
     tags, t = set(p.get("tags") or []), _text(p).lower()
     for a in area_list:
         h = hub_by_slug.get(a["slug"]) or {}
@@ -124,8 +160,11 @@ def hubs() -> list[dict]:
 def hub_pages(posts: list[dict], days_by_slug: dict | None = None) -> list[dict]:
     """One dict per hub: posts, papers, approvals, guidelines, voices, days."""
     out, vs = [], public_voices()
+    not_if = {t["slug"]: {"keywords": t.get("not_if") or []} for t in themes()}
     for h in hubs():
-        sel = [p for p in posts if hub_matches(h, p)]
+        # a medicine story whose summary only says "with diet and exercise" is not a lifestyle story
+        skip = not_if.get(h["slug"]) or {}
+        sel = [p for p in posts if hub_matches(h, p) and not hub_matches(skip, {"headline": p.get("headline", "")})]
         days = [days_by_slug[s] for s in h.get("days") or [] if days_by_slug and s in days_by_slug]
         facts = [dict(f, day=d["name"]) for d in days for f in (d.get("facts") or [])]
         out.append(dict(h, posts=sel, count=len(sel),

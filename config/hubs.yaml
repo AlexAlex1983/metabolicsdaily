@@ -49,11 +49,18 @@ hubs:
     intro: "GLP-1 and related medicines across diabetes, obesity, kidney and liver disease: trials, approvals, supply and prices."
     tags: [glp-1]
     keywords: ["GLP-1", "semaglutide", "tirzepatide", "retatrutide", "orforglipron", "incretin", "Wegovy", "Ozempic", "Mounjaro", "Zepbound"]
-  - slug: nutrition
-    name: "Food & nutrition policy"
-    intro: "Diet, food environments and nutrition policy: sugar taxes, labelling, marketing to children and the evidence behind them."
-    tags: [nutrition, food-policy]
-    keywords: ["sugar tax", "sugary drinks", "ultra-processed", "food labelling", "nutrition", "diet "]
+  - slug: lifestyle      # was "nutrition" (Food & nutrition policy) until January 2027; the old address redirects here
+    name: "Lifestyle & nutrition"
+    intro: "Diet, physical activity, sleep and food policy in diabetes, obesity, kidney and liver health: trials, guidelines and major studies."
+    tags: [lifestyle, nutrition, food-policy]
+    # Also decide the Lifestyle & nutrition section (areas.yaml): a keyword here in the HEADLINE puts the story there.
+    keywords: ["diet", "nutrition", "ultra-processed", "sugar tax", "sugary drink", "sugar-sweetened", "soft drink", "food label",
+               "food policy", "food marketing", "food environment", "food insecurity", "food contaminant", "junk food", "healthy food",
+               "school meal", "breakfast", "intermittent fasting", "time-restricted", "fast eating", "eating pattern", "eating habit",
+               "protein restriction", "protein intake", "energy restriction", "calorie", "salt intake", "sodium intake", "fibre intake",
+               "fiber intake", "nut intake", "fruit", "vegetable", "red meat", "processed meat", "coffee", "alcohol intake",
+               "alcohol consumption", "physical activity", "exercise", "sedentary", "walking", "resistance training", "aerobic training",
+               "fitness", "lifestyle", "sleep duration", "sleep quality", "insomnia", "shift work", "smoking", "tobacco", "vaping"]
   - slug: children
     name: "Children & young people"
     intro: "Metabolic health in childhood: type 1 diabetes, childhood obesity and early-life risk."
@@ -72,7 +79,7 @@ hubs:
     # Short UPPERCASE keywords match whole words only; lowercase ones match anywhere (keep the spaces in " app ").
     keywords: ["artificial intelligence", "AI", "machine learning", "machine-learning", "deep learning", "deep-learning",
                "large language model", "LLM", "chatbot", "ChatGPT", "neural network", "digital health", "digital therapeutic",
-               "digital tool", "digital programme", "digital program", "digital intervention", "digital platform", "smartphone",
+               "mHealth", "digital tool", "digital programme", "digital program", "digital intervention", "digital platform", "smartphone",
                " app ", " apps ", "app-based", "telemedicine", "telehealth", "virtual care", "remote monitoring", "remote patient monitoring",
                "wearable", "smartwatch", "continuous glucose", "CGM", "isCGM", "closed-loop", "closed loop", "automated insulin delivery",
                "artificial pancreas", "insulin pump", "smart pen", "connected pen", "retinal imaging", "electronic health record"]

@@ -35,7 +35,7 @@
 <div class="story cat-{{ post.category }} area-{{ post.area }}" style="--a:{{ post.area_info.colour }};--ai:{{ post.area_info.ink }};--at:{{ post.area_info.tint }}">
 <article class="article">
   <header class="story-head">
-    <p class="chips-k"><a class="achip" href="{{ root }}{{ post.area }}/"><span class="dot" aria-hidden="true"></span>{{ post.area_info.long or post.area_info.name }}</a>{% if post.kind == "review" %}<span class="kicker">{{ post.review.period }}</span>{% else %}<a class="kicker" href="{{ root }}{{ post.category }}/">{{ post.category_label }}</a>{% endif %}</p>
+    <p class="chips-k"><a class="achip" href="{{ root }}{{ post.area }}/"><span class="dot" aria-hidden="true"></span>{{ post.area_info.long or post.area_info.name }}</a>{% if post.condition_info %}<a class="achip" href="{{ root }}{{ post.condition_info.slug }}/" style="--a:{{ post.condition_info.colour }};--ai:{{ post.condition_info.ink }}"><span class="dot" aria-hidden="true"></span>{{ post.condition_info.long or post.condition_info.name }}</a>{% endif %}{% if post.kind == "review" %}<span class="kicker">{{ post.review.period }}</span>{% else %}<a class="kicker" href="{{ root }}{{ post.category }}/">{{ post.category_label }}</a>{% endif %}</p>
     <h1>{{ post.headline }}</h1>
     <p class="dek">{{ post.dek }}</p>
     <div class="byline">
@@ -130,7 +130,7 @@
   {% for r in items %}
     <article class="card tile compact cat-{{ r.category }}" style="--a:{{ r.area_info.colour }};--ai:{{ r.area_info.ink }}">
       <a class="thumb" href="{{ root }}news/{{ r.slug }}/" tabindex="-1" aria-hidden="true"><img src="{{ root }}{{ r.thumb }}" alt="" loading="lazy" width="1200" height="630"></a>
-      <span class="chips-k"><a class="achip" href="{{ root }}{{ r.area }}/"><span class="dot" aria-hidden="true"></span>{{ r.area_info.name }}</a><a class="kicker" href="{{ root }}{{ r.category }}/">{{ r.category_label }}</a></span>
+      <span class="chips-k"><a class="achip" href="{{ root }}{{ r.area }}/"><span class="dot" aria-hidden="true"></span>{{ r.area_info.name }}{% if r.condition_info %} · {{ r.condition_info.name }}{% endif %}</a><a class="kicker" href="{{ root }}{{ r.category }}/">{{ r.category_label }}</a></span>
       <h3><a href="{{ root }}news/{{ r.slug }}/">{{ r.headline }}</a></h3>
       <p class="meta"><time datetime="{{ r.date|isodate }}" data-rel>{{ r.date|shortdate }}</time>{% if r.source_name %} · <span class="via">via {{ r.source_name }}</span>{% endif %}</p>
     </article>
