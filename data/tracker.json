@@ -873,5 +873,17 @@
     "date_basis": "event",
     "v": 1,
     "at": "2027-01-02T06:00:15+00:00"
+  },
+  "2027-01-02-fda-sends-warning-letters-to-28-telehealth-firms-over-compounded-glp-1": {
+    "kind": "policy",
+    "body": "FDA",
+    "subject": "",
+    "condition": "",
+    "country": "US",
+    "outcome": "announced",
+    "date": "2027-01-02",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2027-01-02T20:00:16+00:00"
   }
 }
