@@ -1,0 +1,73 @@
+{
+  "slug": "2027-01-02-overview-of-22-reviews-lean-mass-falls-with-incretin-based-weight-loss",
+  "headline": "Overview of 22 reviews: lean mass falls with incretin-based weight loss, but muscle loss remains uncertain",
+  "seo_title": "Incretin weight loss and muscle: overview of 22 reviews",
+  "dek": "An overview of 22 systematic reviews found lean tissue falls in absolute terms with GLP-1 and GIP/GLP-1 drugs, but how much is muscle, and whether it is excessive, is unclear.",
+  "body": "An overview of reviews published in The Journal of nutrition has examined whether weight loss induced by incretin receptor agonists affects skeletal muscle mass, strength and physical function in adults with overweight or obesity and/or type 2 diabetes. The authors, led by Kelly V Chen and colleagues, noted that GLP-1 receptor agonists and dual GIP/GLP-1 agonists promote substantial weight loss, predominantly through fat mass reductions, but that accompanying loss of fat-free mass has raised concerns.\n\nThe team searched five databases following PRIOR guidelines and assessed methodological quality with the 11-item AMSTAR. They identified 22 systematic reviews: 17 on muscle-related indices and 5 on physical function. In six meta-analyses, pooled lean mass differences from placebo or control ranged from -0.56 kg (95% CI: -1.14 to 0.01) to -1.9 kg (95% CI: -3.5 to -0.2), which the authors said largely reflected greater weight loss. Lean mass made up roughly 12-45% of weight lost. In one meta-analysis the figure was 29.8% with incretin receptor agonists and 26.2% with lifestyle intervention.\n\nUsing standardised effectiveness statements, 4 of 17 reviews provided sufficient evidence of lean mass reduction, 7 some evidence and 6 insufficient evidence. Self-reported physical function improved versus placebo (standardised mean difference 0.12 to 0.27), with sufficient evidence in one of four reviews and some evidence in three. For objective performance, one of three reviews gave some evidence and two insufficient evidence. No review evaluated muscle strength.\n\nThe authors concluded that lean tissue measures fall in absolute terms during incretin receptor agonist-induced weight loss. How much of that loss is skeletal muscle, and whether it exceeds what would be expected for the weight lost, remain uncertain. They called for direct assessments of skeletal muscle mass, strength and objective physical performance. The review was registered with INPLASY (INPLASY2025110027).",
+  "key_quote": "Lean tissue measures fall in absolute terms during incretin receptor agonist-induced weight loss.",
+  "tags": [
+    "glp-1",
+    "obesity",
+    "type-2",
+    "therapeutics"
+  ],
+  "people": [
+    "Kelly V Chen",
+    "Caroline V Lowisz",
+    "Avesta Alizadeh"
+  ],
+  "for_patients": "A review of 22 earlier reviews found that people lose some lean tissue, which includes muscle, when losing weight with GLP-1-type medicines. It remains unclear how much is muscle or whether it is more than expected for the weight lost.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2027-01-02T17:08:55+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43258748/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43258748",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43258748/",
+    "title": "Incretin Receptor Agonist-Induced Weight Loss and Muscle-Related Outcomes: Overview of Reviews Examining Body Composition, Strength, and Physical Function.",
+    "author_name": "Kelly V Chen, Caroline V Lowisz, Avesta Alizadeh et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-30T00:00:00+00:00",
+    "extra": {
+      "journal": "The Journal of nutrition",
+      "doi": "10.1016/j.tjnut.2026.102006",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Kelly V Chen",
+      "authors": [
+        {
+          "name": "Kelly V Chen",
+          "affil": "Department of Kinesiology, Protein Metabolism Research Laboratory, McMaster University, Hamilton, Ontario, Canada"
+        },
+        {
+          "name": "Caroline V Lowisz",
+          "affil": "Department of Kinesiology, Protein Metabolism Research Laboratory, McMaster University, Hamilton, Ontario, Canada"
+        },
+        {
+          "name": "Avesta Alizadeh",
+          "affil": "Department of Kinesiology, Protein Metabolism Research Laboratory, McMaster University, Hamilton, Ontario, Canada"
+        },
+        {
+          "name": "Everson A Nunes",
+          "affil": "Department of Human Health Sciences, University of Guelph, Guelph, Ontario, Canada"
+        },
+        {
+          "name": "Stuart M Phillips",
+          "affil": "Department of Kinesiology, Protein Metabolism Research Laboratory, McMaster University, Hamilton, Ontario, Canada"
+        }
+      ]
+    }
+  },
+  "status": "ready"
+}

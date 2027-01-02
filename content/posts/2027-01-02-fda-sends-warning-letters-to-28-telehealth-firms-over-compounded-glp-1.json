@@ -1,0 +1,43 @@
+{
+  "slug": "2027-01-02-fda-sends-warning-letters-to-28-telehealth-firms-over-compounded-glp-1",
+  "headline": "FDA sends warning letters to 28 telehealth firms over compounded GLP-1 claims",
+  "seo_title": "FDA warns 28 telehealth firms over compounded GLP-1s",
+  "dek": "The US regulator has called out 28 telehealth companies for misleading claims about compounded GLP-1 drugs, including false suggestions of FDA approval, the New York Post reported.",
+  "body": "The US Food and Drug Administration (FDA) has sent warning letters to 28 telehealth companies over misleading marketing of compounded GLP-1 drugs, the New York Post reported on 2 January.\n\nAccording to the FDA, 17 of the 28 companies signalled to consumers that they compounded the drugs themselves when they did not. The agency said this makes it harder for consumers to establish whether the pharmacy making their medication is properly licensed and meets safety and quality standards.\n\nTwelve of the letters involved claims that the drugs came from an \"FDA-registered facility\". Five said they came from \"FDA-licensed\" or \"FDA approved\" pharmacies or distributors, implying the agency had evaluated or approved the operations or medications. The FDA does not license or approve compounding pharmacies. Five companies were warned about implying that compounded medications were \"FDA-approved\", three about referring to \"FDA-approved ingredients\", and two about comparing their products with the brand-name medicine.\n\nThe newspaper said compounded medications are not reviewed for safety, efficacy or quality before sale. It cited an October recall of 22 vials of compounded tirzepatide for possible contamination, and reports of dosing errors involving compounded GLP-1s that led to overdoses and hospitalisations. It said the market for compounded GLP-1s was valued at $3.2 billion in 2026.\n\nThe FDA says claims such as \"FDA-approved\", \"generic\" or \"clinically proven\" are misleading and violate federal law.",
+  "key_quote": "Most of the companies (17 of 28) signaled to consumers they compounded the drugs themselves when they did not, the FDA said.",
+  "tags": [
+    "glp-1",
+    "policy",
+    "digital-health",
+    "therapeutics"
+  ],
+  "people": [],
+  "for_patients": "The US FDA has warned 28 telehealth companies about misleading claims for compounded GLP-1 medicines, which are custom-mixed versions that are not reviewed for safety, effectiveness or quality before being sold.",
+  "category": "policy",
+  "score": 7.0,
+  "created_at": "2027-01-02T17:09:10+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://nypost.com/2027/01/02/health/fda-sends-warning-letters-to-28-telehealth-companies-over-glp-1-drugs/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:58e11e4a4e03bc2a",
+    "source": "rss",
+    "url": "https://nypost.com/2027/01/02/health/fda-sends-warning-letters-to-28-telehealth-companies-over-glp-1-drugs/",
+    "title": "FDA sends warning letters to 28 telehealth companies over GLP-1 drugs",
+    "author_name": "New York Post",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2027-01-02T16:45:00+00:00",
+    "extra": {
+      "feed": "Google News — GLP-1",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

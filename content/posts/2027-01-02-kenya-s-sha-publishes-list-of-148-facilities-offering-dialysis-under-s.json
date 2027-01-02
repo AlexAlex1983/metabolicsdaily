@@ -1,0 +1,43 @@
+{
+  "slug": "2027-01-02-kenya-s-sha-publishes-list-of-148-facilities-offering-dialysis-under-s",
+  "headline": "Kenya's SHA publishes list of 148 facilities offering dialysis under SHIF",
+  "seo_title": "SHA lists 148 Kenyan hospitals offering dialysis under SHIF",
+  "dek": "The Social Health Authority has released a register of facilities with active contracts to provide dialysis under the Social Health Insurance Fund, with Nairobi County having the most.",
+  "body": "The Social Health Authority (SHA) in Kenya has published a list of 148 healthcare facilities where dialysis services can be accessed under the Social Health Insurance Fund (SHIF). The register is dated Saturday, 2 January 2027.\n\nIt includes public hospitals, private medical institutions and faith-based providers with active SHIF contracts for dialysis. Nairobi County has the highest number of listed facilities, among them Kenyatta National Hospital, Kenyatta University Teaching, Referral and Research Hospital, The Nairobi Hospital, Aga Khan University Hospital and MP Shah Hospital. Nairobi Kidney Centre and Parklands Kidney Centre are also listed. Kiambu and Laikipia counties have eight facilities each, while Kisii, Meru and Uasin Gishu have seven each.\n\nThe publication comes as SHA continues contracting healthcare providers ahead of the 2027 service period. On the same day, the authority listed 733 facilities that had yet to return signed contracts, warning that providers could only offer services under funds for which they had active agreements.\n\nIn its notice, SHA said providers should complete the process through its E-Contracting Portal. Patients seeking dialysis have been advised to confirm that their preferred provider has an active contract covering the specific service before visiting. SHA can be contacted on the toll-free number 147 or through www.sha.go.ke.",
+  "key_quote": "Healthcare providers listed in the attachment are urged to expedite the signing and return of their outstanding contracts through the E-Contracting Portal for activation by SHA.",
+  "tags": [
+    "dialysis",
+    "kidney",
+    "policy",
+    "access"
+  ],
+  "people": [],
+  "for_patients": "Kenya's Social Health Authority has published a list of 148 facilities with active contracts for dialysis under SHIF. Patients are advised to confirm that their chosen provider has an active contract covering the service before visiting.",
+  "category": "policy",
+  "score": 6.0,
+  "created_at": "2027-01-02T17:09:16+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://peopledaily.digital/news/sha-lists-148-hospitals-where-kenyans-can-access-dialysis-services"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:eb89ba200d4f9a51",
+    "source": "rss",
+    "url": "https://peopledaily.digital/news/sha-lists-148-hospitals-where-kenyans-can-access-dialysis-services",
+    "title": "SHA lists 148 hospitals where Kenyans can access dialysis services",
+    "author_name": "People Daily",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2027-01-02T15:08:58+00:00",
+    "extra": {
+      "feed": "Google News — kidney disease",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
