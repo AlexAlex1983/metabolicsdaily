@@ -1,71 +1,5 @@
 [
   {
-    "at": "2026-12-18T11:09:55+00:00",
-    "id": "rss:9725d927296d8123",
-    "kind": "thin",
-    "score": 7.0,
-    "source": "rss",
-    "author": "Fierce Biotech",
-    "title": "Zealand pauses phase 1 trial of GIP obesity drug after viewing animal data",
-    "url": "https://www.fiercebiotech.com/biotech/zealand-halts-early-stage-gip-obesity-trial",
-    "why": "source too thin (15 words of text)"
-  },
-  {
-    "at": "2026-12-18T11:09:58+00:00",
-    "id": "rss:aa82e37072481d3a",
-    "kind": "thin",
-    "score": 7.0,
-    "source": "rss",
-    "author": "scanx.trade",
-    "title": "Novo Nordisk CagriSema beats tirzepatide in phase 3 weight loss trials",
-    "url": "https://scanx.trade/stock-market-news/companies/novo-cagrisema-achieves-12-4-weight-loss-vs-9-1-tirzepatide/51532385",
-    "why": "source too thin (13 words of text)"
-  },
-  {
-    "at": "2026-12-18T11:10:33+00:00",
-    "id": "rss:12bb59aa8c4a38ec",
-    "kind": "writer",
-    "score": 7.0,
-    "source": "rss",
-    "author": "Medical Daily",
-    "title": "Medicare Could Narrow CGM and Insulin Pump Suppliers From Hundreds to About 10 Under a 2028 Bidding Plan",
-    "url": "https://www.medicaldaily.com/medicare-cgm-insulin-pump-competitive-bidding-2028-suppliers-482527",
-    "why": "writer: Only a headline; page text covers unrelated stories, no facts on the bidding plan."
-  },
-  {
-    "at": "2026-12-18T17:09:14+00:00",
-    "id": "rss:468dd9b35527f814",
-    "kind": "thin",
-    "score": 8.0,
-    "source": "rss",
-    "author": "The Guardian",
-    "title": "Attempt to widen eligibility of Australia’s PBS subsidy for weight loss drug Wegovy rejected",
-    "url": "https://www.theguardian.com/science/2026/dec/19/glp-1-drugs-obesity-weight-loss-wegovy-rejected",
-    "why": "source too thin (17 words of text)"
-  },
-  {
-    "at": "2026-12-18T17:09:14+00:00",
-    "id": "rss:021d01bdd5c410c9",
-    "kind": "thin",
-    "score": 6.0,
-    "source": "rss",
-    "author": "Wiley: Obesity: Table of Contents",
-    "title": "Text Messages Alone or With Financial Incentives for Men With Obesity: Two‐Year Follow‐Up of the Game of Stones Trial",
-    "url": "https://onlinelibrary.wiley.com/doi/10.1002/oby.70337?af=R",
-    "why": "source too thin (2 words of text)"
-  },
-  {
-    "at": "2026-12-18T20:09:38+00:00",
-    "id": "rss:dd8c35a6197f38d6",
-    "kind": "writer",
-    "score": 6.0,
-    "source": "rss",
-    "author": "Medical Daily",
-    "title": "FDA gives Tablo dialysis machine correction its most serious recall classification; 5,412 consoles affected",
-    "url": "https://www.medicaldaily.com/tablo-dialysis-class-i-recall-5412-consoles-482529",
-    "why": "writer: Source has only a headline; article text is unrelated page navigation."
-  },
-  {
     "at": "2026-12-19T05:09:50+00:00",
     "id": "rss:ece592a0693d8853",
     "kind": "thin",
@@ -955,5 +889,27 @@
     "title": "Can We Protect the Insulin You Still Make After a T1D Diagnosis?",
     "url": "https://www.breakthrought1d.org/news-and-updates/protect-insulin-you-make-after-diagnosis/",
     "why": "source too thin (14 words of text)"
+  },
+  {
+    "at": "2027-01-02T05:08:48+00:00",
+    "id": "rss:57cd82e03226d2e0",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "EurekAlert!",
+    "title": "Study reveals inflammatory changes in human pancreatic alpha cells during aging",
+    "url": "https://www.eurekalert.org/news-releases/1157568",
+    "why": "source too thin (12 words of text)"
+  },
+  {
+    "at": "2027-01-02T05:08:48+00:00",
+    "id": "rss:2b87177df14a63ee",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "БТА",
+    "title": "MPs and Experts Call for Obesity Prevention to Become National Priority",
+    "url": "https://www.bta.bg/en/news/bulgaria/1220533-mps-and-experts-call-for-obesity-prevention-to-become-national-priority",
+    "why": "source too thin (12 words of text)"
   }
 ]

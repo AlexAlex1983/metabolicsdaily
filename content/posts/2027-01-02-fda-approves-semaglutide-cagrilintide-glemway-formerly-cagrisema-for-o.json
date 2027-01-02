@@ -1,0 +1,46 @@
+{
+  "slug": "2027-01-02-fda-approves-semaglutide-cagrilintide-glemway-formerly-cagrisema-for-o",
+  "headline": "FDA approves semaglutide-cagrilintide (Glemway, formerly CagriSema) for obesity in adults",
+  "seo_title": "FDA approves CagriSema (Glemway) for obesity",
+  "dek": "The US regulator's December 2026 decision covers adults with obesity, or overweight plus a weight-related comorbidity, alongside diet and physical activity, according to HCP Live.",
+  "body": "The US Food and Drug Administration (FDA) approved semaglutide and cagrilintide (Glemway), formerly CagriSema, on 17 December 2026, according to HCP Live. The approval covers adults with obesity, or with overweight and at least one weight-related comorbidity, alongside diet and physical activity. The product combines GLP-1 and amylin pathway targeting in a single weekly injection.\n\nThe decision was reviewed on the Diabetes Dialogue podcast by hosts Diana Isaacs, PharmD, and Natalie Bellini, DNP. Support came from the 68-week phase 3 REDEFINE 1 trial, in which mean baseline weight was 236 lb. Mean weight loss was 22.7% (54 lb) assuming full adherence and 20.4% (48 lb) regardless of discontinuation, compared with 14.9% for semaglutide alone in the latter analysis. About 23% of participants lost at least 30% of body weight assuming full adherence, and 19% did so regardless of adherence. Physical function scores rose 26 points against 14 with placebo.\n\nThe hosts noted that prescribing information gives no instructions for patients already taking semaglutide 2.4 mg. Moving directly to the maximum 2.4 mg/2.4 mg dose would add full-dose cagrilintide without titration. Stepping down one or two dose levels and re-escalating may limit adverse effects, although this has not been tested in trials.\n\nLabelling includes a boxed warning for thyroid C-cell tumours. Common adverse reactions include nausea, constipation, fatigue and vomiting. Self-pay pricing is $149 for one starter-dose fill and $299 per fill thereafter. Inclusion in the Medicare GLP-1 Bridge, which carries a $50 monthly copay, had not been confirmed as of 18 December.\n\nIsaacs and Bellini disclosed relationships with several companies, including Novo Nordisk and Lilly (Isaacs) and Abbott Diabetes Care and MannKind (Bellini).",
+  "key_quote": "Cost may shape uptake as much as efficacy.",
+  "tags": [
+    "obesity",
+    "glp-1",
+    "therapeutics",
+    "access"
+  ],
+  "people": [
+    "Diana Isaacs",
+    "Natalie Bellini"
+  ],
+  "for_patients": "The US FDA has approved a once-weekly injection combining semaglutide and cagrilintide (Glemway) for adults with obesity, or overweight with a weight-related health condition. In a 68-week trial, participants lost an average of 20.4% of body weight regardless of whether they stayed on treatment.",
+  "category": "approvals",
+  "score": 9.0,
+  "created_at": "2027-01-02T05:09:00+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.hcplive.com/view/cagrisema-glemway-wins-fda-approval-for-obesity"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:549155ef49a3daf5",
+    "source": "rss",
+    "url": "https://www.hcplive.com/view/cagrisema-glemway-wins-fda-approval-for-obesity",
+    "title": "CagriSema (Glemway) Wins FDA Approval for Obesity",
+    "author_name": "HCP Live",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2027-01-01T22:06:58+00:00",
+    "extra": {
+      "feed": "Google News — obesity",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
