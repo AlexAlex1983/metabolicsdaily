@@ -3,7 +3,7 @@
 <a class="thumb" href="{{ root }}news/{{ p.slug }}/" tabindex="-1" aria-hidden="true"><img src="{{ root }}{{ p.thumb }}" alt="" loading="lazy" width="1200" height="630"></a>
 {%- endmacro %}
 {% macro kicker(p) -%}
-<span class="chips-k"><a class="achip" href="{{ root }}{{ p.area }}/" style="--a:{{ p.area_info.colour }};--ai:{{ p.area_info.ink }}"><span class="dot" aria-hidden="true"></span>{{ p.area_info.name }}</a><a class="kicker" href="{{ root }}{{ p.category }}/">{{ p.category_label }}</a></span>
+<span class="chips-k"><a class="achip" href="{{ root }}{{ p.area }}/" style="--a:{{ p.area_info.colour }};--ai:{{ p.area_info.ink }}"><span class="dot" aria-hidden="true"></span>{{ p.area_info.name }}{% if p.condition_info %} · {{ p.condition_info.name }}{% endif %}</a><a class="kicker" href="{{ root }}{{ p.category }}/">{{ p.category_label }}</a></span>
 {%- endmacro %}
 {% macro av(a) -%}style="--a:{{ a.colour }};--ad:{{ a.deep or a.colour }};--ai:{{ a.ink }};--at:{{ a.tint }}"{%- endmacro %}
 {% macro when(p) -%}
@@ -57,11 +57,11 @@
 
   <section class="pulse-row">
     <div class="stream" aria-labelledby="stream-h">
-      <h2 id="stream-h" class="rail-title"><span class="pulse" aria-hidden="true"></span>Latest from all five</h2>
+      <h2 id="stream-h" class="rail-title"><span class="pulse" aria-hidden="true"></span>Latest news</h2>
       <ol>
       {% for p in front.stream %}
         <li style="--a:{{ p.area_info.colour }}"><span class="tick" aria-hidden="true"></span>
-          <div><p class="meta">{{ when(p) }} · <a href="{{ root }}{{ p.area }}/">{{ p.area_info.name }}</a> · {{ p.category_label }}</p>
+          <div><p class="meta">{{ when(p) }} · <a href="{{ root }}{{ p.area }}/">{{ p.area_info.name }}{% if p.condition_info %} · {{ p.condition_info.name }}{% endif %}</a> · {{ p.category_label }}</p>
           <a class="hl" href="{{ root }}news/{{ p.slug }}/">{{ p.headline }}</a></div></li>
       {% endfor %}
       </ol>
@@ -105,29 +105,30 @@
   </section>
   {% endif %}
 
-  {# ---- the fifth pillar: AI & digital health, the coral sun that touches all four quarters ---- #}
-  {% set d = front.digital %}
-  <section class="area-band digital-band" {{ av(d.area) }} aria-labelledby="a-{{ d.area.slug }}">
+  {# ---- the themes across all four areas (the coral sun of the mark): AI & digital health, Lifestyle & nutrition ---- #}
+  {% for d in front.themes %}
+  <section class="area-band theme-band {{ d.area.slug }}-band" {{ av(d.area) }} aria-labelledby="a-{{ d.area.slug }}">
     <header class="band-head">
       <span class="sun-dot" aria-hidden="true"></span>
-      <div><p class="band-eyebrow">The fifth pillar</p>
+      <div><p class="band-eyebrow">Across all four areas</p>
       <h2 id="a-{{ d.area.slug }}"><a href="{{ root }}{{ d.area.slug }}/">{{ d.area.long }}</a></h2>
       <p>{{ d.area.strap }}</p></div>
-      <a class="more" href="{{ root }}{{ d.area.slug }}/">All AI &amp; digital news{% if d.count %} ({{ d.count }}){% endif %} <span aria-hidden="true">→</span></a>
+      <a class="more" href="{{ root }}{{ d.area.slug }}/">All {{ d.area.long }} stories{% if d.count %} ({{ d.count }}){% endif %} <span aria-hidden="true">→</span></a>
     </header>
     {% if d.posts %}
     <div class="row four">
     {% for p in d.posts %}
       <article class="card tile compact">
         {{ thumb(p) }}
-        <a class="kicker" href="{{ root }}{{ p.category }}/">{{ p.category_label }}</a>
+        <span class="chips-k">{% if p.condition_info %}<a class="achip" href="{{ root }}{{ p.condition_info.slug }}/" style="--a:{{ p.condition_info.colour }};--ai:{{ p.condition_info.ink }}"><span class="dot" aria-hidden="true"></span>{{ p.condition_info.name }}</a>{% endif %}<a class="kicker" href="{{ root }}{{ p.category }}/">{{ p.category_label }}</a></span>
         <h3><a href="{{ root }}news/{{ p.slug }}/">{{ p.headline }}</a></h3>
         <p class="meta">{{ when(p) }}</p>
       </article>
     {% endfor %}
     </div>
-    {% else %}<p class="empty">AI and digital health stories appear here as they are published.</p>{% endif %}
+    {% else %}<p class="empty">{{ d.area.long }} stories appear here as they are published.</p>{% endif %}
   </section>
+  {% endfor %}
 
   {% for s in front.sections %}
   <section class="area-band" {{ av(s.area) }} aria-labelledby="a-{{ s.area.slug }}">

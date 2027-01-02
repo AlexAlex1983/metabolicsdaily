@@ -9,7 +9,7 @@
 <ol class="archive-list">
 {% for p in posts %}
   <li style="--a:{{ p.area_info.colour }}">
-    <p class="meta"><time datetime="{{ p.date|isodate }}">{{ p.date|shortdate }}</time> · <a class="achip" href="{{ root }}{{ p.area }}/"><span class="dot" aria-hidden="true"></span>{{ p.area_info.name }}</a> · <a href="{{ root }}{{ p.category }}/">{{ p.category_label }}</a>{% if p.source_name %} · <span class="via">via {{ p.source_name }}</span>{% endif %}</p>
+    <p class="meta"><time datetime="{{ p.date|isodate }}">{{ p.date|shortdate }}</time> · <a class="achip" href="{{ root }}{{ p.area }}/"><span class="dot" aria-hidden="true"></span>{{ p.area_info.name }}{% if p.condition_info %} · {{ p.condition_info.name }}{% endif %}</a> · <a href="{{ root }}{{ p.category }}/">{{ p.category_label }}</a>{% if p.source_name %} · <span class="via">via {{ p.source_name }}</span>{% endif %}</p>
     <h2><a href="{{ root }}news/{{ p.slug }}/">{{ p.headline }}</a></h2>
     <p class="dek">{{ p.dek }}</p>
   </li>

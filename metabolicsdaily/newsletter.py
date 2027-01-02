@@ -32,7 +32,7 @@ BEEHIIV = "https://api.beehiiv.com/v2"
 # ---------------------------------------------------------------- picking
 
 def _recent(days: int) -> list[dict]:
-    from .build import load_posts   # published articles with their area (diabetes/obesity/kidney/liver/digital)
+    from .build import load_posts   # published articles with their area (diabetes/obesity/kidney/liver/digital/lifestyle)
     since = now() - dt.timedelta(days=days)
     return [r for r in load_posts() if r["date"] >= since and r.get("kind") not in ("review", "roundup")]   # not the Week in Review / our own round-ups
 
@@ -92,7 +92,7 @@ def _item(r: dict, base: str, campaign: str, image: bool = False) -> list[str]:
 
 
 INTRO_SYSTEM = """You write the two- or three-sentence opening note of a weekly email for health professionals
-about diabetes, obesity, kidney and liver health, and AI and digital health in these conditions. You get this week's stories (headline + summary).
+about diabetes, obesity, kidney and liver health, lifestyle and nutrition, and AI and digital health in these conditions. You get this week's stories (headline + summary).
 Say what stood out this week, naming two or three of the stories. Use ONLY facts in the summaries;
 no new numbers, no advice, no hype, British spelling, plain and calm. Return ONLY JSON: {"intro": "..."}"""
 
@@ -121,14 +121,13 @@ def _footer(site: dict, base: str, campaign: str) -> list[str]:
 
 def compose_weekly(recs: list[dict], site: dict, base: str, campaign: str, intro: str = "") -> tuple[str, str]:
     from . import portal
-    area_list, digital = portal.areas()
     subject = f"The Week in Metabolic Health: {recs[0]['headline']}"
     lines = [f"*{_date_range()}*", ""]
     if intro:
         lines += [intro, ""]
     lines += _item(recs[0], base, campaign, image=True)
     rest = recs[1:]
-    for a in area_list + [digital]:
+    for a in portal.sections():
         sel = [r for r in rest if r.get("area") == a["slug"]]
         if sel:
             lines += [f"## {a.get('newsletter') or a.get('long') or a['name']}", ""]

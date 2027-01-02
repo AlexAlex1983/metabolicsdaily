@@ -1,7 +1,7 @@
 """The Week in Review: a weekly editor's take on the 3 to 5 biggest stories, published every Wednesday.
 
 Different on purpose from the Friday newsletter (which lists the best story in each area): the Review
-picks only the few stories that mattered most across all five pillars, says in a few sentences what
+picks only the few stories that mattered most across all sections, says in a few sentences what
 happened and why it matters, and ends with the thread that runs through the week.
 
 How it runs: every write run (slot-clock, 6x a day) calls maybe_make(). On the review day
@@ -25,7 +25,7 @@ CATEGORY = "week-in-review"
 WEEKDAYS = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"]
 
 SYSTEM = """You are the editor of Metabolics Daily, a news digest on diabetes, obesity, chronic kidney disease
-and liver disease, plus AI & digital health. Every Wednesday you write "The Week in Review": an editor's take
+and liver disease, plus lifestyle & nutrition and AI & digital health in these conditions. Every Wednesday you write "The Week in Review": an editor's take
 on the 3 to 5 stories of the past week that matter most to clinicians, researchers and health policy people.
 
 You get the week's best-scored published articles (slug, area, score, headline, dek, body, source).

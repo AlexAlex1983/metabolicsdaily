@@ -6,8 +6,9 @@
 <meta property="og:image" content="{{ base }}/static/icons/logo-512.png">{% endblock %}
 {% macro when(p) -%}<time datetime="{{ p.date|isodate }}" data-rel>{{ p.date|shortdate }}</time>{% if p.source_name %} · <span class="via">via {{ p.source_name }}</span>{% endif %}{%- endmacro %}
 {% macro thumb(p) -%}<a class="thumb" href="{{ root }}news/{{ p.slug }}/" tabindex="-1" aria-hidden="true"><img src="{{ root }}{{ p.thumb }}" alt="" loading="lazy" width="1200" height="630"></a>{%- endmacro %}
+{% macro cond(p) -%}{% if p.condition_info %}<a class="achip" href="{{ root }}{{ p.condition_info.slug }}/" style="--a:{{ p.condition_info.colour }};--ai:{{ p.condition_info.ink }}"><span class="dot" aria-hidden="true"></span>{{ p.condition_info.name }}</a> {% endif %}{%- endmacro %}
 {% block content %}
-{% set idx = {"diabetes": 1, "obesity": 2, "kidney": 3, "liver": 4, "digital": 5}.get(area.slug, 0) %}
+{% set idx = {"diabetes": 1, "obesity": 2, "kidney": 3, "liver": 4, "digital": 5, "lifestyle": 5}.get(area.slug, 0) %}
 <div class="area-page" style="--a:{{ area.colour }};--ad:{{ area.deep or area.colour }};--ai:{{ area.ink }};--at:{{ area.tint }}">
 <header class="area-hero">
   <svg class="area-mark" viewBox="0 0 120 120" aria-hidden="true">
@@ -20,7 +21,7 @@
     </g><circle cx="60" cy="60" r="14.8" fill="#E4572E"/>
   </svg>
   <div class="area-hero-text">
-    <p class="area-eyebrow">{% if idx in (1, 2, 3, 4) %}One of our four areas{% else %}The fifth pillar · across all four areas{% endif %}</p>
+    <p class="area-eyebrow">{% if idx in (1, 2, 3, 4) %}One of our four areas{% else %}Across all four areas{% endif %}</p>
     <h1>{{ area.long or area.name }}</h1>
     <p class="area-strap">{{ area.strap }}</p>
     <p class="area-stats"><b>{{ own|length }}</b> {{ "story" if own|length == 1 else "stories" }}{% if hub.papers %} · <b>{{ hub.papers|length }}</b> new papers{% endif %}{% if hub.approvals %} · <b>{{ hub.approvals|length }}</b> approvals &amp; trials{% endif %}</p>
@@ -35,7 +36,7 @@
     {% set lead = own[0] %}
     <article class="area-lead">
       {{ thumb(lead) }}
-      <div><a class="kicker" href="{{ root }}{{ lead.category }}/">{{ lead.category_label }}</a>
+      <div><span class="chips-k">{{ cond(lead) }}<a class="kicker" href="{{ root }}{{ lead.category }}/">{{ lead.category_label }}</a></span>
       <h2><a href="{{ root }}news/{{ lead.slug }}/">{{ lead.headline }}</a></h2>
       <p class="dek">{{ lead.dek }}</p>
       {% if lead.for_patients %}<p class="area-plain"><b>In plain words:</b> {{ lead.for_patients }}</p>{% endif %}
@@ -46,7 +47,7 @@
       <h2 class="rail-title">{{ c.label }}</h2>
       <div class="row two">
       {% for p in c.posts %}
-        <article class="card tile compact"><h3><a href="{{ root }}news/{{ p.slug }}/">{{ p.headline }}</a></h3><p class="dek">{{ p.dek }}</p><p class="meta">{{ when(p) }}</p></article>
+        <article class="card tile compact">{% if p.condition_info %}<span class="chips-k">{{ cond(p) }}</span>{% endif %}<h3><a href="{{ root }}news/{{ p.slug }}/">{{ p.headline }}</a></h3><p class="dek">{{ p.dek }}</p><p class="meta">{{ when(p) }}</p></article>
       {% endfor %}
       </div>
     </section>

@@ -38,7 +38,9 @@ def news_only(posts: list[dict]) -> list[dict]:
 def load_posts() -> list[dict]:
     takedown = set(load_yaml("optout.yaml").get("takedown") or [])
     area_list, digital = portal.areas()
-    area_by_slug = {a["slug"]: a for a in area_list + [digital]}
+    area_by_slug = {a["slug"]: a for a in portal.sections()}
+    life = portal.lifestyle_theme()
+    theme_slugs = {t["slug"] for t in portal.themes()}
     hub_by_slug = {h["slug"]: h for h in portal.hubs()}
     posts = []
     for p in POSTS.glob("*.json"):
@@ -55,8 +57,11 @@ def load_posts() -> list[dict]:
         rec["x_embed_url"] = emb.get("url") if emb.get("type") == "x" else None
         rec["read_min"] = max(1, round(len(rec["body"].split()) / 200))
         rec["source_type"] = portal.source_type(rec)
-        rec["area"] = portal.area_of(rec, area_list, hub_by_slug, digital)
+        rec["area"] = portal.area_of(rec, area_list, hub_by_slug, digital, life)
         rec["area_info"] = area_by_slug.get(rec["area"], digital)
+        # a theme story also shows its condition: "Lifestyle · Kidney"
+        rec["condition_info"] = (area_by_slug.get(portal.condition_of(rec, area_list, hub_by_slug))
+                                 if rec["area"] in theme_slugs else None)
         if is_review(rec):
             rec["area"], rec["area_info"], rec["category_label"] = REVIEW_AREA["slug"], REVIEW_AREA, "Editor's take"
         posts.append(rec)
@@ -106,9 +111,9 @@ PAGE_DESCRIPTIONS = {
     "approvals/": "FDA, EMA and other regulatory decisions, plus clinical trial results, in diabetes, obesity, kidney and liver disease.",
     "people/": "Appointments, awards and people news from diabetes, obesity, nephrology and hepatology.",
     "events/": "News from congresses, meetings and awareness days in diabetes, obesity, kidney and liver health.",
-    "week-in-review/": "Every Wednesday, the 3 to 5 stories that mattered most in diabetes, obesity, kidney, liver and AI & digital health, and why they matter.",
-    "news/": "Every Metabolics Daily article, newest first: diabetes, obesity, kidney, liver and AI & digital health news.",
-    "topics/": "Topic pages on diabetes, obesity, kidney and liver disease, GLP-1 drugs, nutrition, children and global health.",
+    "week-in-review/": "Every Wednesday, the 3 to 5 stories that mattered most in diabetes, obesity, kidney and liver health, lifestyle & nutrition and AI & digital health, and why they matter.",
+    "news/": "Every Metabolics Daily article, newest first: diabetes, obesity, kidney and liver health, lifestyle & nutrition and AI & digital health.",
+    "topics/": "Topic pages on diabetes, obesity, kidney and liver disease, GLP-1 drugs, lifestyle and nutrition, children and global health.",
     "directory/": "Organisations and experts featured in Metabolics Daily coverage of diabetes, obesity, kidney and liver health.",
     "trackers/": "Trackers of drug approvals, clinical guidelines, health policies and recruiting trials in metabolic health.",
     "today/": "Today's five most important stories in diabetes, obesity, kidney and liver health.",
@@ -162,7 +167,7 @@ def build() -> int:
            "build_id": build_id, "upcoming_events": upcoming_events()[:4], "all_events": upcoming_events(),
            "today": f"{now().strftime('%A')}, {now().day} {now().strftime('%B %Y')}",
            "awareness_banner": awareness.active(), "newsletter": cfg.get("newsletter") or {},
-           "areas": portal.areas()[0], "digital": portal.areas()[1]}
+           "areas": portal.areas()[0], "digital": portal.areas()[1], "themes": portal.themes()}
     t10cfg = cfg.get("top10") or {}
     if t10cfg.get("enabled"):   # monthly Top 10 PDF (lead magnet): banner + /top10/ sign-up page
         from . import top10 as _t10
@@ -360,10 +365,10 @@ def build_portal(env, ctx, posts, site, base, days_by_slug) -> list[str]:
         page(f"topics/{h['slug']}", "topic.html", h["name"], 2, hub=h, active="topics")
         _write(OUT / "topics" / h["slug"] / "rss.xml", rss(h["posts"][:30], dict(site, name=f"{name} — {h['name']}"), base))
     page("topics", "topics.html", "Topics", 1, hubs=hub_list, active="topics")
-    # the four area sections: /diabetes/, /obesity/, /kidney/, /liver/ + the fifth pillar /digital/ (AI & digital health)
+    # the four area sections: /diabetes/, /obesity/, /kidney/, /liver/ + the themes /digital/ and /lifestyle/
     hub_by_slug = {h["slug"]: h for h in hub_list}
     area_list, digital = portal.areas()
-    for a in area_list + [digital]:
+    for a in portal.sections():
         own = [p for p in posts if p["area"] == a["slug"]]
         h = hub_by_slug.get(a["slug"]) or {}
         also = [p for p in (h.get("posts") or []) if p["area"] != a["slug"]][:6]
@@ -371,11 +376,17 @@ def build_portal(env, ctx, posts, site, base, days_by_slug) -> list[str]:
         page(a["slug"], "area.html", a.get("long") or a["name"], 1, area=a, hub=h, own=own, also=also,
              by_cat=[c for c in by_cat if c["posts"]], active=a["slug"])
         paths.extend(archive_pages(env, ctx, f"{a['slug']}/all", f"All {(a.get('long') or a['name']).lower()} stories"
-                                   if a["slug"] != "digital" else f"All {a.get('long') or a['name']} stories", own, site,
+                                   if a in area_list else f"All {a.get('long') or a['name']} stories", own, site,
                                    back=(f"{a['slug']}/", a.get("long") or a["name"])))
     # old URLs: "Across metabolism" (/across/) and the AI topic (/topics/ai/) became AI & digital health, 10 Dec 2026
     _write(OUT / "across" / "index.html", redirect_page(f"{base}/{digital['slug']}/"))
     _write(OUT / "topics" / "ai" / "index.html", redirect_page(f"{base}/topics/digital/"))
+    # the topic "Food & nutrition policy" (/topics/nutrition/) became Lifestyle & nutrition, January 2027; its feed stays alive
+    life_hub = hub_by_slug.get("lifestyle")
+    if life_hub and "nutrition" not in hub_by_slug:
+        _write(OUT / "topics" / "nutrition" / "index.html", redirect_page(f"{base}/topics/lifestyle/"))
+        _write(OUT / "topics" / "nutrition" / "rss.xml",
+               rss(life_hub["posts"][:30], dict(site, name=f"{name} — {life_hub['name']}"), base))
 
     voices = portal.voice_pages(posts)
     for v in voices:
@@ -586,14 +597,14 @@ def front_page(posts: list[dict]) -> dict:
 
     quad = the newest article in each of the four areas (the 2x2 board around the coral sun);
     top = the five best-scored articles of the last 36 hours (the sun); stream = the newest
-    articles not on the board; areas = up to 3 more per area; digital = the fifth pillar, AI & digital health
-    (its newest four articles, whether or not they are elsewhere on the page).
+    articles not on the board; areas = up to 3 more per area; themes = AI & digital health and
+    Lifestyle & nutrition (the newest four articles of each, whether or not they are elsewhere on the page).
     """
     import datetime as dt
     import datetime as _d
     review = next((p for p in posts if is_review(p) and now() - p["date"] <= _d.timedelta(days=7)), None)
     posts = news_only(posts)
-    area_list, digital = portal.areas()
+    area_list = portal.areas()[0]
     quad, shown = [], set()
     for a in area_list:
         p = next((p for p in posts if p["area"] == a["slug"]), None)
@@ -608,9 +619,12 @@ def front_page(posts: list[dict]) -> dict:
         sel = [p for p in posts if p["area"] == a["slug"] and p["slug"] not in shown][:3]
         sections.append({"area": a, "posts": sel, "count": sum(1 for p in posts if p["area"] == a["slug"])})
     shown.update(p["slug"] for s_ in sections for p in s_["posts"])
-    digital_posts = [p for p in posts if p["area"] == digital["slug"]]
+    themes = []
+    for t in portal.themes():
+        sel = [p for p in posts if p["area"] == t["slug"]]
+        themes.append({"area": t, "posts": sel[:4], "count": len(sel)})
     return {"lead": posts[0] if posts else None, "quad": quad, "top": top, "stream": stream, "sections": sections,
-            "digital": {"area": digital, "posts": digital_posts[:4], "count": len(digital_posts)}, "review": review}
+            "themes": themes, "review": review}
 
 
 def rss(posts, site, base) -> str:
