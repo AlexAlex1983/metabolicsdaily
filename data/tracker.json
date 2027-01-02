@@ -861,5 +861,17 @@
     "kind": "none",
     "v": 1,
     "at": "2027-01-01T13:00:16+00:00"
+  },
+  "2027-01-02-fda-approves-semaglutide-cagrilintide-glemway-formerly-cagrisema-for-o": {
+    "kind": "approval",
+    "body": "US Food and Drug Administration (FDA)",
+    "subject": "semaglutide and cagrilintide (Glemway), formerly CagriSema",
+    "condition": "obesity",
+    "country": "",
+    "outcome": "approved",
+    "date": "2026-12-17",
+    "date_basis": "event",
+    "v": 1,
+    "at": "2027-01-02T06:00:15+00:00"
   }
 }
